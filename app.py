@@ -2,6 +2,7 @@
 import streamlit as st
 import json
 from datetime import datetime
+import time
 from google import genai
 
 st.set_page_config(
@@ -13,21 +14,40 @@ st.set_page_config(
 # ---------- AI CONNECTION ----------
 api_key = st.secrets.get("GEMINI_API_KEY", "")
 client = genai.Client(api_key=api_key) if api_key else None
-MODEL = "gemini-3.8-flash"
+# Try the lighter model first, then fall back to the original model.
+AI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
 
 def ask_ai(prompt):
     if not client:
         st.error("GEMINI_API_KEY is missing from Streamlit Secrets.")
         return None
-    try:
-        response = client.models.generate_content(
-            model=MODEL,
-            contents=prompt
-        )
-        return response.text
-    except Exception as e:
-        st.error(f"AI request failed: {e}")
-        return None
+
+    last_error = None
+    for model in AI_MODELS:
+        for attempt in range(2):
+            try:
+                response = client.models.generate_content(
+                    model=model,
+                    contents=prompt
+                )
+                if response.text:
+                    if model != AI_MODELS[0]:
+                        st.info(f"The backup AI model ({model}) handled this request.")
+                    return response.text
+                last_error = RuntimeError(f"{model} returned an empty response.")
+            except Exception as e:
+                last_error = e
+
+            # Brief exponential backoff before retrying a failed request.
+            if attempt == 0:
+                time.sleep(2)
+
+        # If the first model remains unavailable, automatically try the backup.
+        if model != AI_MODELS[-1]:
+            st.warning(f"{model} is temporarily unavailable. Trying the backup model...")
+
+    st.error(f"AI request failed on both models. Last error: {last_error}")
+    return None
 
 
 def build_invideo_handoff(story, production_package, video_format, visual_style, voice_direction):
