@@ -29,6 +29,24 @@ def ask_ai(prompt):
         st.error(f"AI request failed: {e}")
         return None
 
+
+def build_invideo_handoff(story, production_package, video_format, visual_style, voice_direction):
+    """Build a portable production brief for use in InVideo or another editor."""
+    return {
+        "project": "AI Drama Studio production handoff",
+        "created_at": datetime.now().isoformat(timespec="seconds"),
+        "video_format": video_format,
+        "visual_style": visual_style,
+        "voice_direction": voice_direction,
+        "story_script": story,
+        "scene_by_scene_production_instructions": production_package,
+        "handoff_note": (
+            "This is a production brief, not a rendered video. Import or paste its contents "
+            "into InVideo and review the generated scenes, voices, captions and edits. "
+            "This app does not directly upload the brief to InVideo."
+        )
+    }
+
 # ---------- SESSION DATA ----------
 if "productions" not in st.session_state:
     st.session_state.productions = []
@@ -41,6 +59,9 @@ if "video_package" not in st.session_state:
 
 if "analytics" not in st.session_state:
     st.session_state.analytics = []
+
+if "production_status" not in st.session_state:
+    st.session_state.production_status = {}
 
 PLATFORMS = [
     "YouTube",
@@ -96,6 +117,25 @@ if page == "Dashboard":
     for title, description in stages:
         st.markdown(f"**{title}** — {description}")
 
+    st.divider()
+    st.subheader("Production tracker")
+    if not st.session_state.productions:
+        st.caption("Your created dramas will appear here.")
+    else:
+        for index, production in enumerate(reversed(st.session_state.productions)):
+            production_title = production.get("title", f"Drama {index + 1}")
+            current_status = st.session_state.production_status.get(production_title, "Script created")
+            col_a, col_b = st.columns([2, 1])
+            col_a.write(f"**{production_title}**")
+            new_status = col_b.selectbox(
+                "Stage", 
+                ["Script created", "Production brief ready", "Video editing", "Ready to publish", "Published"],
+                index=["Script created", "Production brief ready", "Video editing", "Ready to publish", "Published"].index(current_status),
+                key=f"stage_{production_title}_{index}",
+                label_visibility="collapsed"
+            )
+            st.session_state.production_status[production_title] = new_status
+
     st.info("Start by creating your first drama in Story Factory.")
 
 # ---------- STORY FACTORY ----------
@@ -141,39 +181,7 @@ elif page == "Story Factory":
     )
 
     if st.button("✨ GENERATE DRAMA", type="primary"):
-        prompt = f"""
-Create a complete original human drama for video production.
-
-Setting: {region}
-Genre: {genre}
-Format: {format_type}
-Visual style: {style}
-Extra instructions: {extra}
-
-Requirements:
-1. Create a powerful opening hook.
-2. Use believable human characters and natural dialogue.
-3. Include emotional conflict and suspense.
-4. Give characters consistent names, ages and appearances.
-5. Divide the script into clearly numbered scenes.
-6. Include dialogue and visual directions.
-7. Include a satisfying ending or powerful cliffhanger.
-8. Avoid unnecessary dialogue and filler.
-9. Make the story original and suitable for a broad audience.
-
-Return:
-- Title
-- Short summary
-- Character profiles
-- Full scene-by-scene script
-- Camera and visual directions
-- Voiceover and dialogue
-- Sound and music suggestions
-- Thumbnail concept
-- YouTube description
-- Hashtags
-- Suggested audience
-"""
+        prompt = f""" Create a complete original human drama for video production. Setting: {region} Genre: {genre} Format: {format_type} Visual style: {style} Extra instructions: {extra} Requirements: 1. Create a powerful opening hook. 2. Use believable human characters and natural dialogue. 3. Include emotional conflict and suspense. 4. Give characters consistent names, ages and appearances. 5. Divide the script into clearly numbered scenes. 6. Include dialogue and visual directions. 7. Include a satisfying ending or powerful cliffhanger. 8. Avoid unnecessary dialogue and filler. 9. Make the story original and suitable for a broad audience. Return: - Title - Short summary - Character profiles - Full scene-by-scene script - Camera and visual directions - Voiceover and dialogue - Sound and music suggestions - Thumbnail concept - YouTube description - Hashtags - Suggested audience """
         with st.spinner("Creating your drama..."):
             result = ask_ai(prompt)
 
@@ -224,29 +232,7 @@ elif page == "Video Studio":
         )
 
         if st.button("BUILD VIDEO PRODUCTION PACKAGE", type="primary"):
-            prompt = f"""
-Based on this drama script:
-{st.session_state.current_story}
-
-Create a detailed video production package.
-
-Visual style: {video_style}
-Aspect ratio: {aspect}
-Voice direction: {voice}
-
-Provide:
-1. Scene-by-scene video generation prompts.
-2. Character appearance reference descriptions to maintain consistency.
-3. Dialogue and voiceover separated by character.
-4. Subtitle text.
-5. Camera movement and lighting directions.
-6. Sound effects and music cues.
-7. Scene durations.
-8. Editing and transition instructions.
-9. A final assembly sequence.
-
-Make the instructions practical for AI video generation.
-"""
+            prompt = f""" Based on this drama script: {st.session_state.current_story} Create a detailed video production package. Visual style: {video_style} Aspect ratio: {aspect} Voice direction: {voice} Provide: 1. Scene-by-scene video generation prompts. 2. Character appearance reference descriptions to maintain consistency. 3. Dialogue and voiceover separated by character. 4. Subtitle text. 5. Camera movement and lighting directions. 6. Sound effects and music cues. 7. Scene durations. 8. Editing and transition instructions. 9. A final assembly sequence. Make the instructions practical for AI video generation. """
             with st.spinner("Preparing video production instructions..."):
                 result = ask_ai(prompt)
 
@@ -262,9 +248,37 @@ Make the instructions practical for AI video generation.
                 file_name="video_production_package.txt"
             )
 
+            handoff = build_invideo_handoff(
+                st.session_state.current_story,
+                st.session_state.video_package,
+                aspect,
+                video_style,
+                voice
+            )
+            handoff_json = json.dumps(handoff, indent=2, ensure_ascii=False)
+            handoff_text = f"""AI DRAMA STUDIO — INVIDEO PRODUCTION HANDOFF VIDEO FORMAT: {aspect} VISUAL STYLE: {video_style} VOICE DIRECTION: {voice} ==================== STORY SCRIPT ==================== {st.session_state.current_story} ==================== SCENE-BY-SCENE PRODUCTION PACKAGE ==================== {st.session_state.video_package} ==================== HANDOFF NOTE ==================== This file is a production brief, not a rendered video. Use it as the creative brief when creating the project in InVideo. Review the generated scenes, character consistency, voices, captions and final edit before export. """
+            st.success("Your InVideo-ready handoff is prepared.")
+            c1, c2 = st.columns(2)
+            c1.download_button(
+                "Download InVideo handoff (.txt)",
+                handoff_text,
+                file_name="invideo_production_handoff.txt",
+                mime="text/plain",
+                use_container_width=True
+            )
+            c2.download_button(
+                "Download structured handoff (.json)",
+                handoff_json,
+                file_name="invideo_production_handoff.json",
+                mime="application/json",
+                use_container_width=True
+            )
+            st.caption("The handoff is downloaded to your device. It is not automatically sent to InVideo.")
+
         st.info(
-            "Actual video rendering, voice generation and automatic editing "
-            "will be connected in the next development stage."
+            "This stage prepares a complete production brief for InVideo. Actual video rendering, "
+            "voice generation and automatic editing still happen in the connected video editor, "
+            "not directly inside this Streamlit app."
         )
 
 # ---------- PUBLISHING CENTRE ----------
@@ -364,22 +378,7 @@ elif page == "AI Improvement":
         st.warning("Add performance records in Analytics first.")
     else:
         if st.button("ANALYSE PERFORMANCE", type="primary"):
-            prompt = f"""
-Analyse these drama platform performance records:
-{json.dumps(st.session_state.analytics, indent=2)}
-
-Identify:
-1. Which platforms are performing best based on available data.
-2. Which videos have the strongest results.
-3. Possible reasons for weak performance.
-4. Patterns in audience engagement.
-5. Improvements to story hooks, pacing and endings.
-6. Recommendations for future drama topics.
-7. A practical plan for the next five videos.
-
-Do not invent missing information.
-Explain limitations in the data.
-"""
+            prompt = f""" Analyse these drama platform performance records: {json.dumps(st.session_state.analytics, indent=2)} Identify: 1. Which platforms are performing best based on available data. 2. Which videos have the strongest results. 3. Possible reasons for weak performance. 4. Patterns in audience engagement. 5. Improvements to story hooks, pacing and endings. 6. Recommendations for future drama topics. 7. A practical plan for the next five videos. Do not invent missing information. Explain limitations in the data. """
             with st.spinner("Analysing your performance..."):
                 result = ask_ai(prompt)
 
