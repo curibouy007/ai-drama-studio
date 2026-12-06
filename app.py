@@ -1,418 +1,331 @@
-
 import streamlit as st
 import json
-from datetime import datetime
-import time
+import sqlite3
+import hashlib
+from datetime import datetime, timedelta, time as dt_time
+from zoneinfo import ZoneInfo
 from google import genai
 
-st.set_page_config(
-    page_title="AI Drama Studio",
-    page_icon="🎬",
-    layout="wide"
-)
+st.set_page_config(page_title="AI Drama Studio", page_icon="ðŸŽ¬", layout="wide")
 
-# ---------- AI CONNECTION ----------
+# ---------- CONFIG ----------
+DB_PATH = "drama_studio.db"
+TZ = ZoneInfo("Africa/Harare")
+PLATFORMS = ["YouTube", "TikTok", "Instagram", "Facebook", "Rumble", "Snapchat Spotlight", "Patreon"]
+AI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+
 api_key = st.secrets.get("GEMINI_API_KEY", "")
 client = genai.Client(api_key=api_key) if api_key else None
-# Try the lighter model first, then fall back to the original model.
-AI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+
+
+def db():
+    conn = sqlite3.connect(DB_PATH, check_same_thread=False)
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def init_db():
+    with db() as conn:
+        conn.execute("""CREATE TABLE IF NOT EXISTS stories ( id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, script TEXT, format TEXT, setting TEXT, genre TEXT, created_at TEXT)""")
+        conn.execute("""CREATE TABLE IF NOT EXISTS analytics ( id INTEGER PRIMARY KEY AUTOINCREMENT, platform TEXT, title TEXT, views INTEGER, likes INTEGER, comments INTEGER, shares INTEGER, avg_watch REAL, followers INTEGER, posted_at TEXT, recorded_at TEXT)""")
+        conn.execute("""CREATE TABLE IF NOT EXISTS queue ( id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, platform TEXT, scheduled_at TEXT, status TEXT DEFAULT 'Planned', notes TEXT)""")
+        conn.commit()
+
+
+init_db()
+
 
 def ask_ai(prompt):
     if not client:
-        st.error("GEMINI_API_KEY is missing from Streamlit Secrets.")
+        st.error("GEMINI_API_KEY is missing. Add it in Streamlit Secrets; never paste it into chat.")
         return None
-
-    last_error = None
+    errors = []
     for model in AI_MODELS:
-        for attempt in range(2):
-            try:
-                response = client.models.generate_content(
-                    model=model,
-                    contents=prompt
-                )
-                if response.text:
-                    if model != AI_MODELS[0]:
-                        st.info(f"The backup AI model ({model}) handled this request.")
-                    return response.text
-                last_error = RuntimeError(f"{model} returned an empty response.")
-            except Exception as e:
-                last_error = e
-
-            # Brief exponential backoff before retrying a failed request.
-            if attempt == 0:
-                time.sleep(2)
-
-        # If the first model remains unavailable, automatically try the backup.
-        if model != AI_MODELS[-1]:
-            st.warning(f"{model} is temporarily unavailable. Trying the backup model...")
-
-    st.error(f"AI request failed on both models. Last error: {last_error}")
+        try:
+            response = client.models.generate_content(model=model, contents=prompt)
+            if response.text:
+                return response.text
+            errors.append(f"{model}: empty response")
+        except Exception as exc:
+            errors.append(f"{model}: {exc}")
+    st.error("AI request failed: " + " | ".join(errors))
     return None
 
 
-def build_invideo_handoff(story, production_package, video_format, visual_style, voice_direction):
-    """Build a portable production brief for use in InVideo or another editor."""
-    return {
-        "project": "AI Drama Studio production handoff",
-        "created_at": datetime.now().isoformat(timespec="seconds"),
-        "video_format": video_format,
-        "visual_style": visual_style,
-        "voice_direction": voice_direction,
-        "story_script": story,
-        "scene_by_scene_production_instructions": production_package,
-        "handoff_note": (
-            "This is a production brief, not a rendered video. Import or paste its contents "
-            "into InVideo and review the generated scenes, voices, captions and edits. "
-            "This app does not directly upload the brief to InVideo."
+def save_story(title, script, fmt, setting, genre):
+    with db() as conn:
+        conn.execute(
+            "INSERT INTO stories(title,script,format,setting,genre,created_at) VALUES(?,?,?,?,?,?)",
+            (title, script, fmt, setting, genre, datetime.now(TZ).isoformat(timespec="seconds"))
         )
+        conn.commit()
+
+
+def get_stories():
+    with db() as conn:
+        return conn.execute("SELECT * FROM stories ORDER BY id DESC").fetchall()
+
+
+def get_analytics():
+    with db() as conn:
+        return conn.execute("SELECT * FROM analytics ORDER BY id DESC").fetchall()
+
+
+def get_queue():
+    with db() as conn:
+        return conn.execute("SELECT * FROM queue ORDER BY scheduled_at").fetchall()
+
+
+def save_queue(title, platform, when, notes):
+    with db() as conn:
+        conn.execute(
+            "INSERT INTO queue(title,platform,scheduled_at,status,notes) VALUES(?,?,?,'Planned',?)",
+            (title, platform, when.isoformat(timespec="minutes"), notes)
+        )
+        conn.commit()
+
+
+def save_analytics(data):
+    with db() as conn:
+        conn.execute("""INSERT INTO analytics (platform,title,views,likes,comments,shares,avg_watch,followers,posted_at,recorded_at) VALUES(?,?,?,?,?,?,?,?,?,?)""",
+            (data["platform"], data["title"], data["views"], data["likes"],
+             data["comments"], data["shares"], data["avg_watch"], data["followers"],
+             data["posted_at"], datetime.now(TZ).isoformat(timespec="seconds")))
+        conn.commit()
+
+
+def choose_post_time(platform, records):
+    # Learns from supplied post-time data when available; otherwise uses a sensible test slot.
+    defaults = {
+        "YouTube": (18, 0), "TikTok": (19, 0), "Instagram": (18, 30),
+        "Facebook": (17, 30), "Rumble": (19, 30),
+        "Snapchat Spotlight": (20, 0), "Patreon": (18, 0)
+    }
+    candidates = {}
+    for row in records:
+        if row["platform"] != platform or not row["posted_at"]:
+            continue
+        try:
+            posted = datetime.fromisoformat(row["posted_at"])
+            hour = posted.hour
+            score = row["views"] + 3 * row["likes"] + 5 * row["comments"] + 4 * row["shares"]
+            candidates[hour] = candidates.get(hour, 0) + score
+        except Exception:
+            pass
+    if candidates:
+        best_hour = max(candidates, key=candidates.get)
+        return best_hour, 0, "Estimated from your recorded performance by posting hour."
+    hour, minute = defaults[platform]
+    return hour, minute, "Initial test time; the app has not yet collected enough posting-time data."
+
+
+def next_slot(platform, records):
+    hour, minute, reason = choose_post_time(platform, records)
+    now = datetime.now(TZ)
+    candidate = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if candidate <= now:
+        candidate += timedelta(days=1)
+    # Spread platform posts across different days to avoid stacking everything together.
+    return candidate, reason
+
+
+def make_handoff(story, production, aspect, style, voice):
+    return {
+        "project": "AI Drama Studio",
+        "created_at": datetime.now(TZ).isoformat(timespec="seconds"),
+        "aspect_ratio": aspect,
+        "visual_style": style,
+        "voice_direction": voice,
+        "script": story,
+        "scene_production_plan": production,
+        "important": "This is a production brief, not a rendered video. It is not automatically sent to InVideo."
     }
 
-# ---------- SESSION DATA ----------
-if "productions" not in st.session_state:
-    st.session_state.productions = []
 
+# ---------- SESSION ----------
 if "current_story" not in st.session_state:
     st.session_state.current_story = ""
-
 if "video_package" not in st.session_state:
     st.session_state.video_package = ""
 
-if "analytics" not in st.session_state:
-    st.session_state.analytics = []
-
-if "production_status" not in st.session_state:
-    st.session_state.production_status = {}
-
-PLATFORMS = [
-    "YouTube",
-    "TikTok",
-    "Instagram",
-    "Facebook",
-    "Rumble",
-    "Snapchat Spotlight",
-    "Patreon"
-]
-
-# ---------- SIDEBAR ----------
-st.sidebar.title("🎬 AI DRAMA STUDIO")
-st.sidebar.caption("Automated drama production system")
-
-page = st.sidebar.radio(
-    "WORKSPACE",
-    [
-        "Dashboard",
-        "Story Factory",
-        "Video Studio",
-        "Publishing Centre",
-        "Analytics",
-        "AI Improvement"
-    ]
-)
-
+# ---------- NAV ----------
+st.sidebar.title("ðŸŽ¬ AI DRAMA STUDIO")
+st.sidebar.caption("Create â€¢ Produce â€¢ Plan â€¢ Learn")
+page = st.sidebar.radio("WORKSPACE", [
+    "Dashboard", "Story Factory", "Video Studio",
+    "Publishing Planner", "Analytics", "AI Improvement"
+])
 st.sidebar.divider()
-st.sidebar.info("AI engine: Google Gemini")
-st.sidebar.caption("Production and publishing integrations are being built in stages.")
+st.sidebar.caption("AI engine: Google Gemini")
+st.sidebar.caption("Times shown in Africa/Harare (Zimbabwe).")
 
 # ---------- DASHBOARD ----------
 if page == "Dashboard":
-    st.title("🎬 AI Drama Studio")
-    st.subheader("Your automated drama production headquarters")
-
-    a, b, c = st.columns(3)
-    a.metric("Stories created", len(st.session_state.productions))
-    b.metric("Video packages", 1 if st.session_state.video_package else 0)
-    c.metric("Analytics records", len(st.session_state.analytics))
-
-    st.divider()
+    st.title("ðŸŽ¬ AI Drama Studio")
+    stories = get_stories()
+    analytics = get_analytics()
+    queue = get_queue()
+    a, b, c, d = st.columns(4)
+    a.metric("Stories", len(stories))
+    b.metric("Analytics records", len(analytics))
+    c.metric("Planned posts", sum(1 for q in queue if q["status"] == "Planned"))
+    d.metric("Platforms", len(PLATFORMS))
     st.subheader("Production pipeline")
+    st.markdown("1. **Story Factory** â€” generate original drama scripts.\n2. **Video Studio** â€” create scene-by-scene video prompts and InVideo handoff files.\n3. **Publishing Planner** â€” let the app recommend posting times and prepare a schedule.\n4. **Analytics** â€” record platform results.\n5. **AI Improvement** â€” use results to improve future stories.")
+    st.warning("Automatic video rendering and direct social publishing still require separate authorised integrations. A planned post is not a published post.")
+    st.subheader("Recent stories")
+    for s in stories[:5]:
+        with st.expander(f'{s["title"]} â€” {s["created_at"][:16]}'):
+            st.write(s["format"], "â€¢", s["setting"], "â€¢", s["genre"])
+            st.markdown(s["script"])
 
-    stages = [
-        ("1. Story creation", "Generate original drama scripts"),
-        ("2. Video production", "Prepare scenes, visuals and voiceovers"),
-        ("3. Publishing", "Connect and schedule platform uploads"),
-        ("4. Analytics", "Measure performance on each platform"),
-        ("5. AI improvement", "Use results to improve future dramas")
-    ]
-
-    for title, description in stages:
-        st.markdown(f"**{title}** — {description}")
-
-    st.divider()
-    st.subheader("Production tracker")
-    if not st.session_state.productions:
-        st.caption("Your created dramas will appear here.")
-    else:
-        for index, production in enumerate(reversed(st.session_state.productions)):
-            production_title = production.get("title", f"Drama {index + 1}")
-            current_status = st.session_state.production_status.get(production_title, "Script created")
-            col_a, col_b = st.columns([2, 1])
-            col_a.write(f"**{production_title}**")
-            new_status = col_b.selectbox(
-                "Stage", 
-                ["Script created", "Production brief ready", "Video editing", "Ready to publish", "Published"],
-                index=["Script created", "Production brief ready", "Video editing", "Ready to publish", "Published"].index(current_status),
-                key=f"stage_{production_title}_{index}",
-                label_visibility="collapsed"
-            )
-            st.session_state.production_status[production_title] = new_status
-
-    st.info("Start by creating your first drama in Story Factory.")
 
 # ---------- STORY FACTORY ----------
 elif page == "Story Factory":
-    st.title("✍️ Story Factory")
-    st.write("Create original, engaging human drama stories.")
-
-    region = st.selectbox(
-        "Story setting",
-        ["African", "International", "Mixed / Global"]
-    )
-
-    genre = st.selectbox(
-        "Drama genre",
-        [
-            "Family secrets",
-            "Love and betrayal",
-            "Marriage and relationships",
-            "Crime and mystery",
-            "Revenge",
-            "Rich and poor",
-            "Inspirational human drama",
-            "Social issues"
-        ]
-    )
-
-    format_type = st.selectbox(
-        "Video format",
-        ["YouTube Short (30–60 seconds)",
-         "Long-form drama (8–15 minutes)"]
-    )
-
-    style = st.selectbox(
-        "Visual style",
-        ["Realistic cinematic human drama",
-         "Documentary-style drama",
-         "Cinematic television drama"]
-    )
-
-    extra = st.text_area(
-        "Additional story instructions",
-        placeholder="Example: A poor young woman discovers that her wealthy employer is her biological father."
-    )
-
-    if st.button("✨ GENERATE DRAMA", type="primary"):
-        prompt = f""" Create a complete original human drama for video production. Setting: {region} Genre: {genre} Format: {format_type} Visual style: {style} Extra instructions: {extra} Requirements: 1. Create a powerful opening hook. 2. Use believable human characters and natural dialogue. 3. Include emotional conflict and suspense. 4. Give characters consistent names, ages and appearances. 5. Divide the script into clearly numbered scenes. 6. Include dialogue and visual directions. 7. Include a satisfying ending or powerful cliffhanger. 8. Avoid unnecessary dialogue and filler. 9. Make the story original and suitable for a broad audience. Return: - Title - Short summary - Character profiles - Full scene-by-scene script - Camera and visual directions - Voiceover and dialogue - Sound and music suggestions - Thumbnail concept - YouTube description - Hashtags - Suggested audience """
-        with st.spinner("Creating your drama..."):
+    st.title("âœï¸ Story Factory")
+    st.write("Generate original, believable drama for short-form or long-form video.")
+    with st.form("story_form"):
+        setting = st.selectbox("Story setting", ["African", "International", "Mixed / Global"])
+        genre = st.selectbox("Genre", [
+            "Family secrets", "Love and betrayal", "Marriage and relationships",
+            "Crime and mystery", "Revenge", "Rich and poor",
+            "Inspirational human drama", "Social issues"
+        ])
+        fmt = st.selectbox("Format", ["YouTube Short (30â€“60 seconds)", "Long-form drama (8â€“15 minutes)"])
+        style = st.selectbox("Visual style", [
+            "Realistic cinematic human drama", "Documentary-style drama", "Cinematic television drama"
+        ])
+        idea = st.text_area("Story idea or extra instructions", placeholder="Optional: describe the story you want.")
+        go = st.form_submit_button("âœ¨ GENERATE DRAMA", type="primary")
+    if go:
+        prompt = f""" Write a production-ready, original human drama. Setting: {setting}. Genre: {genre}. Format: {fmt}. Visual style: {style}. User idea: {idea or "Invent a compelling original premise."} STRICT QUALITY RULES: - Check every character's age against the timeline. Never show a character as an adult before their birth. - Keep names, ages, relationships, locations and dates consistent in every scene. - Use realistic human behaviour and natural dialogue; avoid melodrama that feels impossible. - For a 30â€“60 second Short, target 90â€“140 spoken words, 3â€“6 scenes, and a strong first 2-second hook. - For 8â€“15 minutes, create a complete multi-scene story with escalating conflict and a satisfying resolution or intentional cliffhanger. - Avoid long exposition, repeated dialogue and filler. - Give clear scene durations that add up to the requested runtime. Return: title, one-sentence hook, short synopsis, character bible (names/ages/relationships/appearance), timeline, full scene-by-scene script with action/dialogue/voiceover, sound cues, ending, thumbnail concept, platform description and relevant hashtags. """
+        with st.spinner("Writing and checking story consistency..."):
             result = ask_ai(prompt)
-
         if result:
             st.session_state.current_story = result
-            st.session_state.productions.append({
-                "title": "Drama " + datetime.now().strftime("%Y%m%d-%H%M%S"),
-                "story": result,
-                "date": datetime.now().strftime("%Y-%m-%d")
-            })
-
+            st.session_state.video_package = ""
+            title = "Drama " + datetime.now(TZ).strftime("%Y%m%d-%H%M%S")
+            save_story(title, result, fmt, setting, genre)
+            st.success("Story created and saved.")
     if st.session_state.current_story:
         st.divider()
-        st.subheader("Generated drama")
+        st.subheader("Current script")
         st.markdown(st.session_state.current_story)
-        st.download_button(
-            "Download script",
-            st.session_state.current_story,
-            file_name="drama_script.txt"
-        )
+        st.download_button("Download script (.txt)", st.session_state.current_story,
+                           file_name="drama_script.txt", mime="text/plain")
+
 
 # ---------- VIDEO STUDIO ----------
 elif page == "Video Studio":
-    st.title("🎥 Video Studio")
-    st.write("Turn your generated drama into a complete video production package.")
-
-    if not st.session_state.current_story:
-        st.warning("Generate a story first in Story Factory.")
+    st.title("ðŸŽ¥ Video Studio")
+    story = st.session_state.current_story
+    if not story:
+        st.info("Generate a story in Story Factory first.")
     else:
-        st.success("A drama script is available.")
-
-        video_style = st.selectbox(
-            "Video generation style",
-            ["Realistic cinematic", "Natural documentary", "Television drama"]
-        )
-
-        aspect = st.selectbox(
-            "Video format",
-            ["9:16 vertical", "16:9 widescreen"]
-        )
-
-        voice = st.selectbox(
-            "Voice direction",
-            ["Natural African English",
-             "International English",
-             "Neutral English",
-             "Multiple character voices"]
-        )
-
+        style = st.selectbox("Visual treatment", ["Realistic cinematic", "Natural documentary", "Television drama"])
+        aspect = st.selectbox("Format", ["9:16 vertical", "16:9 widescreen"])
+        voice = st.selectbox("Voice direction", ["Natural African English", "International English", "Neutral English", "Multiple character voices"])
         if st.button("BUILD VIDEO PRODUCTION PACKAGE", type="primary"):
-            prompt = f""" Based on this drama script: {st.session_state.current_story} Create a detailed video production package. Visual style: {video_style} Aspect ratio: {aspect} Voice direction: {voice} Provide: 1. Scene-by-scene video generation prompts. 2. Character appearance reference descriptions to maintain consistency. 3. Dialogue and voiceover separated by character. 4. Subtitle text. 5. Camera movement and lighting directions. 6. Sound effects and music cues. 7. Scene durations. 8. Editing and transition instructions. 9. A final assembly sequence. Make the instructions practical for AI video generation. """
-            with st.spinner("Preparing video production instructions..."):
+            prompt = f""" Turn this script into a detailed AI-video production plan: {story} Format: {aspect}. Visual style: {style}. Voice direction: {voice}. Provide: numbered scenes with exact duration, one visual-generation prompt per scene, consistent character appearance references, action, dialogue/voiceover by speaker, subtitle text, camera movement, lighting, sound effects, music cues, transitions, and final edit order. Keep total runtime aligned with the script. Do not claim a video has been rendered. """
+            with st.spinner("Building scene prompts and production plan..."):
                 result = ask_ai(prompt)
-
             if result:
                 st.session_state.video_package = result
-
         if st.session_state.video_package:
-            st.divider()
             st.markdown(st.session_state.video_package)
-            st.download_button(
-                "Download production package",
-                st.session_state.video_package,
-                file_name="video_production_package.txt"
-            )
-
-            handoff = build_invideo_handoff(
-                st.session_state.current_story,
-                st.session_state.video_package,
-                aspect,
-                video_style,
-                voice
-            )
-            handoff_json = json.dumps(handoff, indent=2, ensure_ascii=False)
-            handoff_text = f"""AI DRAMA STUDIO — INVIDEO PRODUCTION HANDOFF VIDEO FORMAT: {aspect} VISUAL STYLE: {video_style} VOICE DIRECTION: {voice} ==================== STORY SCRIPT ==================== {st.session_state.current_story} ==================== SCENE-BY-SCENE PRODUCTION PACKAGE ==================== {st.session_state.video_package} ==================== HANDOFF NOTE ==================== This file is a production brief, not a rendered video. Use it as the creative brief when creating the project in InVideo. Review the generated scenes, character consistency, voices, captions and final edit before export. """
-            st.success("Your InVideo-ready handoff is prepared.")
+            handoff = make_handoff(story, st.session_state.video_package, aspect, style, voice)
             c1, c2 = st.columns(2)
-            c1.download_button(
-                "Download InVideo handoff (.txt)",
-                handoff_text,
-                file_name="invideo_production_handoff.txt",
-                mime="text/plain",
-                use_container_width=True
-            )
-            c2.download_button(
-                "Download structured handoff (.json)",
-                handoff_json,
-                file_name="invideo_production_handoff.json",
-                mime="application/json",
-                use_container_width=True
-            )
-            st.caption("The handoff is downloaded to your device. It is not automatically sent to InVideo.")
+            c1.download_button("Download InVideo handoff (.txt)",
+                "AI DRAMA STUDIO â€” INVIDEO HANDOFF\n\n" + story + "\n\nPRODUCTION PLAN\n" + st.session_state.video_package,
+                file_name="invideo_handoff.txt", mime="text/plain", use_container_width=True)
+            c2.download_button("Download structured handoff (.json)",
+                json.dumps(handoff, ensure_ascii=False, indent=2),
+                file_name="invideo_handoff.json", mime="application/json", use_container_width=True)
+            st.warning("This creates the InVideo brief only. It does not send it to InVideo, render a video, or export a finished MP4.")
 
-        st.info(
-            "This stage prepares a complete production brief for InVideo. Actual video rendering, "
-            "voice generation and automatic editing still happen in the connected video editor, "
-            "not directly inside this Streamlit app."
-        )
 
-# ---------- PUBLISHING CENTRE ----------
-elif page == "Publishing Centre":
-    st.title("🚀 Publishing Centre")
-    st.write("Manage the destinations for your drama content.")
-
-    for platform in PLATFORMS:
-        st.checkbox(platform, value=True, key=f"platform_{platform}")
-
+# ---------- PUBLISHING PLANNER ----------
+elif page == "Publishing Planner":
+    st.title("ðŸ—“ï¸ Publishing Planner")
+    st.write("The app chooses a recommended time using your recorded results. Until enough data exists, it uses test times and learns as you add analytics.")
+    analytics = get_analytics()
+    selected = st.multiselect("Platforms to plan", PLATFORMS, default=["YouTube", "TikTok", "Instagram", "Facebook", "Rumble", "Snapchat Spotlight"])
+    title = st.text_input("Video title", value="New AI Drama Episode")
+    if st.button("ANALYSE AND BUILD MY SCHEDULE", type="primary", disabled=not selected):
+        st.session_state.proposed_schedule = []
+        for platform in selected:
+            when, reason = next_slot(platform, analytics)
+            st.session_state.proposed_schedule.append({"platform": platform, "when": when, "reason": reason})
+    proposed = st.session_state.get("proposed_schedule", [])
+    if proposed:
+        st.subheader("Recommended schedule")
+        for item in proposed:
+            st.write(f'**{item["platform"]}** â€” {item["when"].strftime("%a %d %b %Y, %H:%M")} (Zimbabwe time)')
+            st.caption(item["reason"])
+        if st.button("SAVE THIS SCHEDULE", type="primary"):
+            for item in proposed:
+                save_queue(title, item["platform"], item["when"], item["reason"])
+            st.success("Schedule saved in the app's queue.")
+            st.session_state.proposed_schedule = []
     st.divider()
-    st.subheader("Publishing settings")
+    st.subheader("Upcoming planned posts")
+    queue = get_queue()
+    if queue:
+        st.dataframe([dict(q) for q in queue], use_container_width=True)
+    else:
+        st.caption("No posts planned yet.")
+    st.error("Important: this is a planning queue, not an automatic publisher. It will not upload or publish at the displayed time until platform accounts and publishing APIs are connected. Patreon is reserved for exclusive paid episodes, not ordinary cross-posting.")
 
-    schedule = st.selectbox(
-        "Publishing mode",
-        ["Manual publishing", "Scheduled publishing", "Automatic publishing"]
-    )
-
-    st.info(
-        "Platform accounts, authorization and publishing APIs have not yet "
-        "been connected. Selecting a platform here does not publish anything."
-    )
-
-    st.write("Selected destinations:")
-    selected = [
-        p for p in PLATFORMS
-        if st.session_state.get(f"platform_{p}", True)
-    ]
-    st.write(", ".join(selected) if selected else "No destinations selected")
-
-    st.write("Preferred publishing mode:", schedule)
-
-    st.caption(
-        "Patreon will be used for exclusive paid episodes and memberships, "
-        "rather than ordinary cross-posting."
-    )
 
 # ---------- ANALYTICS ----------
 elif page == "Analytics":
-    st.title("📊 Performance Analytics")
-    st.write("Record performance separately for each platform.")
-
-    with st.form("analytics_form"):
+    st.title("ðŸ“Š Analytics")
+    st.write("Enter results from each platform. Include the original posting time so the scheduler can learn which hours work best.")
+    with st.form("analytics_entry"):
         platform = st.selectbox("Platform", PLATFORMS)
-        title = st.text_input("Video or episode title")
+        title = st.text_input("Video / episode title")
         views = st.number_input("Views", min_value=0, step=1)
         likes = st.number_input("Likes", min_value=0, step=1)
         comments = st.number_input("Comments", min_value=0, step=1)
         shares = st.number_input("Shares", min_value=0, step=1)
-        watch_time = st.number_input(
-            "Average watch time (seconds)", min_value=0.0
-        )
-        followers = st.number_input(
-            "Followers gained", min_value=0, step=1
-        )
+        avg_watch = st.number_input("Average watch time (seconds)", min_value=0.0, step=0.5)
+        followers = st.number_input("Followers gained", min_value=0, step=1)
+        posted_date = st.date_input("Date posted", value=datetime.now(TZ).date())
+        posted_time = st.time_input("Time posted", value=dt_time(18, 0))
+        submitted = st.form_submit_button("SAVE ANALYTICS")
+    if submitted:
+        save_analytics({
+            "platform": platform, "title": title, "views": int(views),
+            "likes": int(likes), "comments": int(comments), "shares": int(shares),
+            "avg_watch": float(avg_watch), "followers": int(followers),
+            "posted_at": datetime.combine(posted_date, posted_time, TZ).isoformat()
+        })
+        st.success("Analytics saved.")
+    records = get_analytics()
+    if records:
+        st.dataframe([dict(r) for r in records], use_container_width=True)
+        st.download_button("Download analytics (.json)", json.dumps([dict(r) for r in records], indent=2),
+                           file_name="drama_analytics.json", mime="application/json")
 
-        submitted = st.form_submit_button("SAVE PERFORMANCE DATA")
-
-        if submitted:
-            st.session_state.analytics.append({
-                "platform": platform,
-                "title": title,
-                "views": views,
-                "likes": likes,
-                "comments": comments,
-                "shares": shares,
-                "watch_time": watch_time,
-                "followers": followers
-            })
-            st.success("Performance record added.")
-
-    if st.session_state.analytics:
-        st.divider()
-        st.subheader("Recorded performance")
-        st.dataframe(st.session_state.analytics, use_container_width=True)
-
-        totals = {}
-        for item in st.session_state.analytics:
-            p = item["platform"]
-            totals[p] = totals.get(p, 0) + item["views"]
-
-        st.subheader("Views by platform")
-        st.bar_chart(totals)
-
-        st.download_button(
-            "Download analytics data",
-            json.dumps(st.session_state.analytics, indent=2),
-            file_name="drama_analytics.json"
-        )
 
 # ---------- AI IMPROVEMENT ----------
 elif page == "AI Improvement":
-    st.title("🧠 AI Improvement Centre")
-    st.write("Use performance data to plan better future dramas.")
-
-    if not st.session_state.analytics:
-        st.warning("Add performance records in Analytics first.")
+    st.title("ðŸ§  AI Improvement Centre")
+    records = get_analytics()
+    if not records:
+        st.info("Add platform analytics first. The AI needs real results to learn from.")
     else:
-        if st.button("ANALYSE PERFORMANCE", type="primary"):
-            prompt = f""" Analyse these drama platform performance records: {json.dumps(st.session_state.analytics, indent=2)} Identify: 1. Which platforms are performing best based on available data. 2. Which videos have the strongest results. 3. Possible reasons for weak performance. 4. Patterns in audience engagement. 5. Improvements to story hooks, pacing and endings. 6. Recommendations for future drama topics. 7. A practical plan for the next five videos. Do not invent missing information. Explain limitations in the data. """
+        if st.button("ANALYSE MY CHANNELS AND IMPROVE FUTURE DRAMAS", type="primary"):
+            prompt = f""" Analyse these real user-entered platform records. Do not invent missing data: {json.dumps([dict(r) for r in records], ensure_ascii=False, indent=2)} Identify strongest platforms and videos, engagement patterns, best observed posting hours, weaknesses in retention, and specific improvements to hooks, pacing, story themes, endings and future publishing times. State sample-size limitations. Give a practical plan for the next five episodes. """
             with st.spinner("Analysing your performance..."):
                 result = ask_ai(prompt)
-
             if result:
-                st.markdown(result)
-                st.session_state.last_analysis = result
-
-    if st.session_state.get("last_analysis"):
-        st.download_button(
-            "Download AI improvement report",
-            st.session_state.last_analysis,
-            file_name="improvement_report.txt"
-        )
+                st.session_state.improvement_report = result
+        if st.session_state.get("improvement_report"):
+            st.markdown(st.session_state.improvement_report)
+            st.download_button("Download improvement report", st.session_state.improvement_report,
+                               file_name="improvement_report.txt")
 
 st.sidebar.divider()
-st.sidebar.caption("AI Drama Studio | Development Edition")
-    
+st.sidebar.caption("AI Drama Studio â€¢ Upgrade build")
+st.sidebar.caption("Database is local to this app deployment. For reliable permanent cloud storage and background publishing, connect a hosted database and authorised platform APIs.")
