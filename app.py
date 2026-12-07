@@ -11,7 +11,7 @@ st.set_page_config(page_title="AI Drama Studio", page_icon="🎬", layout="wide"
 DB_PATH = "drama_studio.db"
 TZ = ZoneInfo("Africa/Harare")
 PLATFORMS = ["YouTube", "TikTok", "Instagram", "Facebook", "Rumble", "Snapchat Spotlight", "Patreon"]
-AI_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"]
+AI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 
 api_key = st.secrets.get("GEMINI_API_KEY", "")
 client = genai.Client(api_key=api_key) if api_key else None
