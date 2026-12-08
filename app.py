@@ -23,8 +23,7 @@ PUBLISHING_PLATFORMS = [
     "Rumble", "Snapchat Spotlight"
 ]
 
-AI_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"]
-
+AI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 # ---------- AI CONNECTION ----------
 api_key = st.secrets.get("GEMINI_API_KEY", "")
 client = genai.Client(api_key=api_key) if api_key else None
