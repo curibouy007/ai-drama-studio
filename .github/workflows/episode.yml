@@ -1,0 +1,51 @@
+name: Make drama episode
+
+on:
+  schedule:
+    # 5 a day, UTC. Harare is UTC+2, so these are 07:00, 10:00, 13:00, 19:00, 21:00 there.
+    - cron: "0 5,8,11,17,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: episode
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -r factory/requirements.txt
+
+      - name: Make the episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python factory/make_episode.py
+
+      - name: Publish the video
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python factory/publish.py
+
+      - name: Save the series state
+        run: |
+          git config user.name "episode-bot"
+          git config user.email "episode-bot@users.noreply.github.com"
+          git add factory/state.json
+          git commit -m "Update series state" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push origin HEAD:main
