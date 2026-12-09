@@ -441,6 +441,8 @@ if supabase:
     st.sidebar.success("Supabase connected")
 else:
     st.sidebar.error("Supabase not connected")
+    if supabase_error:
+        st.sidebar.caption(supabase_error[:200])
 
 
 # ---------- DASHBOARD ----------
