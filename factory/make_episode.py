@@ -5,7 +5,9 @@ State (series number, episode number, story bible) lives in factory/state.json.
 
 Env vars:
   GEMINI_API_KEY   required (unless DRY_RUN=1)
-  PEXELS_API_KEY   required (unless DRY_RUN=1)
+  PIXABAY_API_KEY  free stock video key (https://pixabay.com/api/docs/), preferred
+  PEXELS_API_KEY   alternative stock video key (Pexels has paused new keys)
+                   at least one of the two is needed (unless DRY_RUN=1)
   GEMINI_MODELS    optional, comma separated, default below
   VOICE            optional edge-tts voice, default en-ZA-LeahNeural
   DRY_RUN=1        no network: fake story, generated footage, silent audio
@@ -152,6 +154,43 @@ def pexels_clip(query, dest):
     return False
 
 
+def pixabay_clip(query, dest):
+    import requests
+    key = os.environ["PIXABAY_API_KEY"]
+    r = requests.get("https://pixabay.com/api/videos/",
+                     params={"key": key, "q": query, "video_type": "film",
+                             "per_page": 20, "safesearch": "true"},
+                     timeout=30)
+    r.raise_for_status()
+    hits = r.json().get("hits", [])
+    random.shuffle(hits)
+    for h in hits:
+        vids = h.get("videos", {})
+        for size in ("large", "medium", "small"):
+            v = vids.get(size) or {}
+            if v.get("url") and (v.get("width") or 0) >= 720:
+                dl = requests.get(v["url"], timeout=180)
+                dl.raise_for_status()
+                dest.write_bytes(dl.content)
+                return True
+    return False
+
+
+def get_clip(query, dest):
+    """Tries Pixabay, then Pexels. Returns True if a clip was saved."""
+    for env, fn in (("PIXABAY_API_KEY", pixabay_clip), ("PEXELS_API_KEY", pexels_clip)):
+        if not os.environ.get(env):
+            continue
+        for q in (query, "night road"):
+            try:
+                if fn(q, dest):
+                    return True
+            except Exception as exc:  # noqa: BLE001
+                print(f"{env} failed:", str(exc)[:120], file=sys.stderr)
+                break
+    return False
+
+
 def fake_clip(dest, seed):
     colors = ["0x203040", "0x402030", "0x304020", "0x403020", "0x204040", "0x302040"]
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
@@ -253,12 +292,7 @@ def main():
             fake_clip(clip, i)
             got = True
         else:
-            try:
-                got = pexels_clip(sc.get("query", "city night"), clip)
-                if not got:
-                    got = pexels_clip("night road", clip)
-            except Exception as exc:  # noqa: BLE001
-                print("pexels failed:", str(exc)[:120], file=sys.stderr)
+            got = get_clip(sc.get("query", "city night"), clip)
         if not got:
             fake_clip(clip, i)
         voice = make_voice(sc.get("narration", ""), WORK / f"voice{i}.mp3")
