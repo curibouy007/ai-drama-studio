@@ -5,6 +5,8 @@ State (series number, episode number, story bible) lives in factory/state.json.
 
 Env vars:
   GEMINI_API_KEY   required (unless DRY_RUN=1)
+  IMAGE_MODEL      optional Gemini image model for scene pictures
+                   (default gemini-2.5-flash-image); used when no stock key works
   PIXABAY_API_KEY  free stock video key (https://pixabay.com/api/docs/), preferred
   PEXELS_API_KEY   alternative stock video key (Pexels has paused new keys)
                    at least one of the two is needed (unless DRY_RUN=1)
@@ -176,8 +178,47 @@ def pixabay_clip(query, dest):
     return False
 
 
-def get_clip(query, dest):
-    """Tries Pixabay, then Pexels. Returns True if a clip was saved."""
+def image_to_clip(png, dest, seconds=6):
+    """Slow zoom (Ken Burns) on a still picture -> vertical mp4 clip."""
+    vf = ("scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
+          f"zoompan=z='min(zoom+0.0009,1.2)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+          f"d={seconds * 30}:s=1080x1920:fps=30,format=yuv420p")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(png), "-vf", vf,
+         "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", str(dest)])
+
+
+def gemini_image_clip(scene, dest):
+    from google import genai
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    model = os.environ.get("IMAGE_MODEL", "gemini-2.5-flash-image")
+    prompt = ("Cinematic realistic photograph, vertical 9:16, moody natural light, no text, "
+              f"no logos, no watermark. Scene: {scene.get('query', '')}. "
+              f"Story moment: {scene.get('narration', '')}")
+    resp = client.models.generate_content(model=model, contents=prompt)
+    for cand in resp.candidates or []:
+        for part in cand.content.parts or []:
+            data = getattr(part, "inline_data", None)
+            if data and data.data:
+                png = dest.with_suffix(".png")
+                png.write_bytes(data.data)
+                image_to_clip(png, dest)
+                return True
+    return False
+
+
+def gradient_clip(dest, seed=0):
+    """Last resort: a calm dark moving gradient, so an episode always renders."""
+    c0, c1 = random.Random(seed).choice([
+        ("0x0f1b2d", "0x3a506b"), ("0x1b1030", "0x5a3d7a"),
+        ("0x241214", "0x7a3b3b"), ("0x0e2420", "0x2f6b5e")])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+         f"gradients=s=720x1280:d=6:r=30:c0={c0}:c1={c1}:speed=0.03",
+         "-vf", "format=yuv420p", "-c:v", "libx264", str(dest)])
+
+
+def get_clip(scene, dest):
+    """Stock video (Pixabay, Pexels) if a key works, else a Gemini picture."""
+    query = scene.get("query", "city night")
     for env, fn in (("PIXABAY_API_KEY", pixabay_clip), ("PEXELS_API_KEY", pexels_clip)):
         if not os.environ.get(env):
             continue
@@ -188,6 +229,11 @@ def get_clip(query, dest):
             except Exception as exc:  # noqa: BLE001
                 print(f"{env} failed:", str(exc)[:120], file=sys.stderr)
                 break
+    try:
+        if gemini_image_clip(scene, dest):
+            return True
+    except Exception as exc:  # noqa: BLE001
+        print("gemini image failed:", str(exc)[:160], file=sys.stderr)
     return False
 
 
@@ -292,9 +338,9 @@ def main():
             fake_clip(clip, i)
             got = True
         else:
-            got = get_clip(sc.get("query", "city night"), clip)
+            got = get_clip(sc, clip)
         if not got:
-            fake_clip(clip, i)
+            gradient_clip(clip, i)
         voice = make_voice(sc.get("narration", ""), WORK / f"voice{i}.mp3")
         part = WORK / f"part{i}.mp4"
         total += render_scene(i, sc, clip, voice, part)
