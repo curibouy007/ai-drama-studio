@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from google import genai
+from google.genai import types
 
 MODEL = os.environ.get("OMNI_MODEL", "gemini-omni-1.1-flash")
 RES = os.environ.get("OMNI_RES", "720p")
@@ -25,7 +26,10 @@ PROMPT = (
     "ambient factory hum and footsteps on gravel. No subtitles, no text, no logos."
 )
 
-client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+client = genai.Client(
+    api_key=os.environ["GEMINI_API_KEY"],
+    http_options=types.HttpOptions(api_version=os.environ.get("API_VERSION", "v1beta")),
+)
 try:
     interaction = client.interactions.create(
         model=MODEL,
