@@ -1,3 +1,4 @@
+
 import streamlit as st
 import json
 import sqlite3
@@ -1041,6 +1042,4 @@ elif page == "Social Skills":
                 "Download as text",
                 result,
                 file_name=f"{skill}.txt"
-     )
-
-         
+            )
