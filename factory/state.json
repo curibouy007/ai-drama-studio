@@ -1,6 +1,6 @@
 {
   "series": 1,
-  "episode": 2,
+  "episode": 3,
   "bible": {
     "title": "The Sovereign Trust",
     "premise": "When London logistics analyst Zoya Vance inherits a mysterious biometric signet ring from her late grandmother, she discovers she is the sole blood heir to a multibillion-dollar clean energy dynasty headquartered in Nairobi. Arriving in Kenya to claim her seat, Zoya is branded an imposter by her ruthless uncle Kofi, who has forged the corporate bylaws to seize control before her twenty-eighth birthday trust deadline. Racing across Nairobi, Lake Naivasha, and Zurich with a skeptical auditor and an allied archivist, Zoya must unearth her grandmother's buried records to reclaim her family legacy before the company is liquidated.",
@@ -51,6 +51,7 @@
   },
   "log": [
     "E1 The Inheritance Delivery: In London, Zoya Vance receives a biometric signet ring and a one-way ticket to Nairobi, inadvertently broadcasting her inheritance to her ruthless uncle.",
-    "E2 The Digital Trap: Testing her grandmother's signet ring triggers a complete freeze on Zoya's bank accounts and alerts an unknown surveillance team outside her London flat."
+    "E2 The Digital Trap: Testing her grandmother's signet ring triggers a complete freeze on Zoya's bank accounts and alerts an unknown surveillance team outside her London flat.",
+    "E3 The Tarmac Ambush: Upon landing at Jomo Kenyatta International Airport, Zoya is intercepted on the tarmac by armed private security and locked in the basement of Mwangi Tower."
   ]
 }
