@@ -26,19 +26,41 @@ PROMPT = (
     "ambient factory hum and footsteps on gravel. No subtitles, no text, no logos."
 )
 
+import time
+
+t0 = time.time()
 client = genai.Client(
     api_key=os.environ["GEMINI_API_KEY"],
-    http_options=types.HttpOptions(api_version=os.environ.get("API_VERSION", "v1beta")),
+    http_options=types.HttpOptions(
+        api_version=os.environ.get("API_VERSION", "v1beta"), timeout=900_000
+    ),
 )
 try:
+    print("requesting clip...", flush=True)
     interaction = client.interactions.create(
         model=MODEL,
         input=PROMPT,
-        response_format={"type": "video", "aspect_ratio": "9:16", "resolution": RES},
+        store=False,
+        response_format={"type": "video", "aspect_ratio": "9:16", "resolution": RES, "delivery": "uri"},
     )
-    data = base64.b64decode(interaction.output_video.data)
-    (OUT / "omni_test.mp4").write_bytes(data)
-    print("saved", len(data), "bytes")
+    print("got response after", int(time.time() - t0), "s", flush=True)
+    vid = interaction.output_video
+    if getattr(vid, "data", None):
+        data = base64.b64decode(vid.data)
+        (OUT / "omni_test.mp4").write_bytes(data)
+    else:
+        name = "files/" + vid.uri.split("/")[-1]
+        for _ in range(120):
+            info = client.files.get(name=name)
+            state = str(getattr(info, "state", "")).upper()
+            print("file state", state, flush=True)
+            if "ACTIVE" in state:
+                break
+            if "FAILED" in state:
+                raise RuntimeError("file processing failed")
+            time.sleep(5)
+        client.files.download(file=vid.uri, destination=str(OUT / "omni_test.mp4"))
+    print("saved", (OUT / "omni_test.mp4").stat().st_size, "bytes in", int(time.time() - t0), "s")
 except Exception as exc:  # noqa: BLE001
-    print("OMNI TEST FAILED:", type(exc).__name__, str(exc)[:900])
+    print("OMNI TEST FAILED:", type(exc).__name__, str(exc)[:900], "after", int(time.time() - t0), "s")
     sys.exit(1)
