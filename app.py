@@ -1,6 +1,7 @@
 
 import streamlit as st
 import json
+import time
 import sqlite3
 from datetime import datetime, timedelta, time as dt_time
 from zoneinfo import ZoneInfo
@@ -151,7 +152,7 @@ init_db()
 
 
 # ---------- AI FUNCTIONS ----------
-def ask_ai(prompt):
+(def ask_ai(prompt):
     if not client:
         st.error(
             "GEMINI_API_KEY is missing. Add it in Streamlit Secrets."
@@ -161,19 +162,29 @@ def ask_ai(prompt):
     errors = []
 
     for model in AI_MODELS:
-        try:
-            response = client.models.generate_content(
-                model=model,
-                contents=prompt
-            )
+        for attempt in range(3):
+            try:
+                response = client.models.generate_content(
+                    model=model,
+                    contents=prompt
+                )
 
-            if response.text:
-                return response.text
+                if response.text:
+                    return response.text
 
-            errors.append(f"{model}: empty response")
+                errors.append(f"{model}: empty response")
+                break
 
-        except Exception as exc:
-            errors.append(f"{model}: {exc}")
+            except Exception as exc:
+                msg = str(exc)
+                busy = "503" in msg or "UNAVAILABLE" in msg or "429" in msg
+
+                if busy and attempt < 2:
+                    time.sleep(4 * (attempt + 1))
+                    continue
+
+                errors.append(f"{model}: {msg[:150]}")
+                break
 
     st.error("AI request failed: " + " | ".join(errors))
     return None
