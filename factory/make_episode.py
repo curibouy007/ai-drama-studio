@@ -274,15 +274,18 @@ def render_scene(i, scene, clip, voice, dest):
     dur = 4.0
     if voice:
         dur = max(3.5, duration(voice) + 0.5)
-    caption = "\n".join(textwrap.wrap(scene["caption"].strip(), 20)) or " "
-    capfile = WORK / f"cap{i}.txt"
-    capfile.write_text(caption)
+    lines = textwrap.wrap(scene["caption"].strip(), 20) or [" "]
+    draws = []
+    for k, line in enumerate(lines[:6]):
+        lf = WORK / f"cap{i}_{k}.txt"
+        lf.write_text(line)  # one line per file: no newline characters at all
+        draws.append(
+            f"drawtext=fontfile={FONT}:textfile={lf}:fontsize=70:fontcolor=white:"
+            f"borderw=5:bordercolor=black:x=(w-text_w)/2:y=h*0.58+{k * 92}")
     vf = (
         "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,"
         "drawbox=x=0:y=0:w=iw:h=ih:color=black@0.28:t=fill,"
-        f"drawtext=fontfile={FONT}:textfile={capfile}:fontsize=70:fontcolor=white:"
-        "borderw=5:bordercolor=black:line_spacing=14:x=(w-text_w)/2:y=h*0.60,"
-        "format=yuv420p"
+        + ",".join(draws) + ",format=yuv420p"
     )
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(clip)]
     if voice:
