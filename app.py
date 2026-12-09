@@ -736,4 +736,169 @@ Do not claim a video has been rendered.
 
 # ---------- CLOUD PRODUCTION QUEUE ----------
 elif page == "Cloud Production Queue":
-        
+    st.title("☁️ Cloud Production Queue")
+
+    if not supabase:
+        st.warning(
+            "Supabase is not connected. Add SUPABASE_URL and "
+            "SUPABASE_KEY in Streamlit Secrets."
+        )
+    else:
+        try:
+            jobs = get_production_jobs()
+        except Exception as exc:
+            jobs = []
+            st.error(f"Could not retrieve cloud jobs: {exc}")
+
+        st.metric("Jobs in cloud queue", len(jobs))
+
+        if not jobs:
+            st.info("No production jobs yet. Send one from Video Studio.")
+
+        for job in jobs:
+            label = (
+                f'{job.get("title", "Untitled")} — '
+                f'{job.get("status", "queued")}'
+            )
+            with st.expander(label):
+                st.write("Platforms:", ", ".join(job.get("platforms") or []))
+                st.write("Format:", job.get("video_format", ""))
+                st.write("Created:", str(job.get("created_at", ""))[:16])
+                plan = job.get("production_plan") or {}
+                st.markdown(plan.get("content", ""))
+
+
+# ---------- PUBLISHING PLANNER ----------
+elif page == "Publishing Planner":
+    st.title("🗓️ Publishing Planner")
+    st.caption(
+        "Plans posting times. Nothing is posted from here; "
+        "mark items Published after you post them."
+    )
+
+    records = get_analytics()
+
+    with st.form("plan_form"):
+        plan_title = st.text_input("Video title")
+        plan_platforms = st.multiselect(
+            "Platforms",
+            PUBLISHING_PLATFORMS,
+            default=PUBLISHING_PLATFORMS
+        )
+        plan_notes = st.text_area("Notes (optional)")
+        add = st.form_submit_button("Plan posting times", type="primary")
+
+    if add:
+        if not plan_title.strip() or not plan_platforms:
+            st.warning("Enter a title and choose at least one platform.")
+        else:
+            for p in plan_platforms:
+                when, reason = next_slot(p, records)
+                save_queue(plan_title.strip(), p, when, f"{plan_notes} {reason}".strip())
+            st.success("Posting times planned.")
+
+    st.subheader("Schedule")
+    queue = get_queue()
+
+    if not queue:
+        st.info("Nothing planned yet.")
+
+    for q in queue:
+        c1, c2, c3 = st.columns([4, 2, 2])
+        c1.write(f'**{q["title"]}** — {q["platform"]}')
+        c2.write(f'{q["scheduled_at"]} · {q["status"]}')
+        new_status = c3.selectbox(
+            "Status",
+            ["Planned", "Ready", "Publishing", "Published", "Failed", "Cancelled"],
+            index=["Planned", "Ready", "Publishing", "Published", "Failed", "Cancelled"].index(q["status"]),
+            key=f'status_{q["id"]}',
+            label_visibility="collapsed"
+        )
+        if new_status != q["status"]:
+            update_queue_status(q["id"], new_status)
+            st.rerun()
+
+
+# ---------- ANALYTICS ----------
+elif page == "Analytics":
+    st.title("📊 Analytics")
+
+    with st.form("analytics_form"):
+        a_platform = st.selectbox("Platform", PLATFORMS)
+        a_title = st.text_input("Video title")
+        c1, c2, c3, c4 = st.columns(4)
+        a_views = c1.number_input("Views", min_value=0, step=1)
+        a_likes = c2.number_input("Likes", min_value=0, step=1)
+        a_comments = c3.number_input("Comments", min_value=0, step=1)
+        a_shares = c4.number_input("Shares", min_value=0, step=1)
+        c5, c6 = st.columns(2)
+        a_watch = c5.number_input("Average watch time (seconds)", min_value=0.0, step=1.0)
+        a_followers = c6.number_input("Followers gained", min_value=0, step=1)
+        a_posted = st.date_input("Posted on")
+        a_hour = st.time_input("Posted at", value=dt_time(18, 0))
+        save = st.form_submit_button("Save results", type="primary")
+
+    if save:
+        if not a_title.strip():
+            st.warning("Enter a video title.")
+        else:
+            posted = datetime.combine(a_posted, a_hour).isoformat(timespec="minutes")
+            save_analytics({
+                "platform": a_platform,
+                "title": a_title.strip(),
+                "views": int(a_views),
+                "likes": int(a_likes),
+                "comments": int(a_comments),
+                "shares": int(a_shares),
+                "avg_watch": float(a_watch),
+                "followers": int(a_followers),
+                "posted_at": posted
+            })
+            st.success("Saved.")
+
+    rows = get_analytics()
+    st.subheader("Recorded results")
+
+    if not rows:
+        st.info("No results recorded yet.")
+    else:
+        st.dataframe(
+            [dict(r) for r in rows],
+            use_container_width=True
+        )
+
+
+# ---------- AI IMPROVEMENT ----------
+elif page == "AI Improvement":
+    st.title("🧠 AI Improvement")
+    st.write(
+        "Use your recorded results to get ideas for better dramas."
+    )
+
+    rows = get_analytics()
+
+    if not rows:
+        st.info("Record some results in Analytics first.")
+    else:
+        if st.button("Analyse my results", type="primary"):
+            lines = "\n".join(
+                f'{r["platform"]} | {r["title"]} | views {r["views"]} | '
+                f'likes {r["likes"]} | comments {r["comments"]} | '
+                f'shares {r["shares"]} | avg watch {r["avg_watch"]}s | '
+                f'posted {r["posted_at"]}'
+                for r in rows[:50]
+            )
+            prompt = f"""
+Here are the recorded results of short drama videos:
+
+{lines}
+
+Say what is working and what is not, using only these numbers.
+Do not invent numbers. Suggest five concrete changes for the next
+episodes (hook, length, platform, posting time, story type).
+If there is too little data to conclude something, say so.
+"""
+            with st.spinner("Analysing..."):
+                result = ask_ai(prompt)
+            if result:
+                st.markdown(result)
