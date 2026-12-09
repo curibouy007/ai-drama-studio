@@ -466,4 +466,14 @@ The multiple is the signal. The formula line is a judgement about the TITLE or f
 against 21 hook formulas. It is not a claim about why the video worked, and you should say so.
 
 What to hand back: the top five with their multiples, the formula each used, and the ONE structural
-thing they share. The
+thing they share. Then the harder line: which of those the creator could actually make this week, in
+their voice, with what they have, and on which selected platform it would land best.
+
+If there is no tool output, explain what to collect and offer to analyse it when pasted. Do not invent
+trending videos or view counts.
+
+'''
+        + GATE,
+    },
+
+}
