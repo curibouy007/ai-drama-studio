@@ -1,5 +1,4 @@
 
-
 import streamlit as st
 import json
 import time
@@ -406,6 +405,14 @@ if "video_package" not in st.session_state:
 if "social_package" not in st.session_state:
     st.session_state.social_package = ""
 
+if "video_social" not in st.session_state:
+    st.session_state.video_social = ""
+
+
+def open_in_social_skills(text):
+    st.session_state.ss_request = text
+    st.session_state.page_nav = "Social Skills"
+
 
 # ---------- NAVIGATION ----------
 st.sidebar.title("🎬 AI DRAMA STUDIO")
@@ -422,7 +429,8 @@ page = st.sidebar.radio(
         "Analytics",
         "AI Improvement",
         "Social Skills"
-    ]
+    ],
+    key="page_nav"
 )
 
 st.sidebar.divider()
@@ -623,6 +631,12 @@ sound cues, ending, thumbnail concept, description and hashtags.
             mime="text/plain"
         )
 
+        st.button(
+            "📣 Open this script in Social Skills",
+            on_click=open_in_social_skills,
+            args=(st.session_state.current_story,)
+        )
+
         if st.session_state.social_package:
             st.divider()
             st.subheader("Posts for each platform")
@@ -708,9 +722,34 @@ Do not claim a video has been rendered.
 
             if result:
                 st.session_state.video_package = result
+                st.session_state.video_social = ""
+
+                with st.spinner("Writing titles, cover text and captions..."):
+                    st.session_state.video_social = ask_ai(
+                        social_skills.build_prompt(
+                            "package",
+                            "Script and production plan for the video:\n\n"
+                            + story + "\n\n" + result,
+                            st.session_state.get("ss_voice", ""),
+                            "",
+                            ["YouTube", "TikTok", "Instagram",
+                             "Facebook", "Rumble"]
+                        )
+                    ) or ""
 
         if st.session_state.video_package:
             st.markdown(st.session_state.video_package)
+
+            if st.session_state.video_social:
+                st.divider()
+                st.subheader("Titles, cover text and captions")
+                st.markdown(st.session_state.video_social)
+                st.download_button(
+                    "Download titles and captions (.txt)",
+                    st.session_state.video_social,
+                    file_name="titles_and_captions.txt",
+                    mime="text/plain"
+                )
 
             handoff = make_handoff(
                 story,
