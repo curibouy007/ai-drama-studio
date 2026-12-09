@@ -40,7 +40,6 @@ try:
     interaction = client.interactions.create(
         model=MODEL,
         input=PROMPT,
-        store=False,
         response_format={"type": "video", "aspect_ratio": "9:16", "resolution": RES, "delivery": "uri"},
     )
     print("got response after", int(time.time() - t0), "s", flush=True)
