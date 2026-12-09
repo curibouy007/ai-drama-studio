@@ -1,4 +1,3 @@
-
 import streamlit as st
 import json
 import sqlite3
@@ -7,49 +6,49 @@ from zoneinfo import ZoneInfo
 from google import genai
 from supabase import create_client
 import social_skills
- 
+
 st.set_page_config(page_title="AI Drama Studio", page_icon="🎬", layout="wide")
- 
+
 # ---------- CONFIG ----------
 DB_PATH = "drama_studio.db"
 TZ = ZoneInfo("Africa/Harare")
- 
+
 PLATFORMS = [
     "YouTube", "TikTok", "Instagram", "Facebook",
     "Rumble", "Snapchat Spotlight", "Patreon"
 ]
- 
+
 PUBLISHING_PLATFORMS = [
     "YouTube", "TikTok", "Instagram", "Facebook",
     "Rumble", "Snapchat Spotlight"
 ]
- 
+
 AI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 # ---------- AI CONNECTION ----------
 api_key = st.secrets.get("GEMINI_API_KEY", "")
 client = genai.Client(api_key=api_key) if api_key else None
- 
+
 # ---------- SUPABASE CONNECTION ----------
 supabase = None
 supabase_error = None
- 
+
 try:
     supabase_url = st.secrets.get("SUPABASE_URL", "")
     supabase_key = st.secrets.get("SUPABASE_KEY", "")
- 
+
     if supabase_url and supabase_key:
         supabase = create_client(supabase_url, supabase_key)
     else:
         supabase_error = "Supabase credentials are missing from Streamlit Secrets."
 except Exception as exc:
     supabase_error = str(exc)
- 
- 
+
+
 def save_production_job(title, story, platforms, video_format, production_plan):
     """Save a production job to the permanent Supabase queue."""
     if not supabase:
         raise RuntimeError(supabase_error or "Supabase is not connected.")
- 
+
     job = {
         "title": title,
         "story": story,
@@ -61,16 +60,16 @@ def save_production_job(title, story, platforms, video_format, production_plan):
         },
         "status": "queued"
     }
- 
+
     result = supabase.table("production_jobs").insert(job).execute()
     return result.data
- 
- 
+
+
 def get_production_jobs():
     """Retrieve recent cloud production jobs."""
     if not supabase:
         return []
- 
+
     result = (
         supabase.table("production_jobs")
         .select("*")
@@ -79,15 +78,15 @@ def get_production_jobs():
         .execute()
     )
     return result.data or []
- 
- 
+
+
 # ---------- LOCAL DATABASE ----------
 def db():
     conn = sqlite3.connect(DB_PATH, check_same_thread=False)
     conn.row_factory = sqlite3.Row
     return conn
- 
- 
+
+
 def init_db():
     with db() as conn:
         conn.execute("""CREATE TABLE IF NOT EXISTS stories (
@@ -99,7 +98,7 @@ def init_db():
             genre TEXT,
             created_at TEXT
         )""")
- 
+
         conn.execute("""CREATE TABLE IF NOT EXISTS analytics (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             platform TEXT,
@@ -113,7 +112,7 @@ def init_db():
             posted_at TEXT,
             recorded_at TEXT
         )""")
- 
+
         conn.execute("""CREATE TABLE IF NOT EXISTS queue (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             title TEXT,
@@ -126,13 +125,13 @@ def init_db():
             last_error TEXT,
             updated_at TEXT
         )""")
- 
+
         existing = {
             row[1] for row in conn.execute(
                 "PRAGMA table_info(queue)"
             ).fetchall()
         }
- 
+
         for column, definition in {
             "attempts": "INTEGER DEFAULT 0",
             "external_post_id": "TEXT",
@@ -143,13 +142,13 @@ def init_db():
                 conn.execute(
                     f"ALTER TABLE queue ADD COLUMN {column} {definition}"
                 )
- 
+
         conn.commit()
- 
- 
+
+
 init_db()
- 
- 
+
+
 # ---------- AI FUNCTIONS ----------
 def ask_ai(prompt):
     if not client:
@@ -157,28 +156,28 @@ def ask_ai(prompt):
             "GEMINI_API_KEY is missing. Add it in Streamlit Secrets."
         )
         return None
- 
+
     errors = []
- 
+
     for model in AI_MODELS:
         try:
             response = client.models.generate_content(
                 model=model,
                 contents=prompt
             )
- 
+
             if response.text:
                 return response.text
- 
+
             errors.append(f"{model}: empty response")
- 
+
         except Exception as exc:
             errors.append(f"{model}: {exc}")
- 
+
     st.error("AI request failed: " + " | ".join(errors))
     return None
- 
- 
+
+
 # ---------- SOCIAL SKILLS (AUTOMATIC) ----------
 def run_social_package(story, platforms):
     """Apply the crosspost skill to a finished script, for each platform."""
@@ -190,8 +189,8 @@ def run_social_package(story, platforms):
         platforms
     )
     return ask_ai(prompt)
- 
- 
+
+
 # ---------- STORY DATABASE ----------
 def save_story(title, script, fmt, setting, genre):
     with db() as conn:
@@ -209,23 +208,23 @@ def save_story(title, script, fmt, setting, genre):
             )
         )
         conn.commit()
- 
- 
+
+
 def get_stories():
     with db() as conn:
         return conn.execute(
             "SELECT * FROM stories ORDER BY id DESC"
         ).fetchall()
- 
- 
+
+
 # ---------- ANALYTICS DATABASE ----------
 def get_analytics():
     with db() as conn:
         return conn.execute(
             "SELECT * FROM analytics ORDER BY id DESC"
         ).fetchall()
- 
- 
+
+
 def save_analytics(data):
     with db() as conn:
         conn.execute(
@@ -247,19 +246,19 @@ def save_analytics(data):
             )
         )
         conn.commit()
- 
- 
+
+
 # ---------- PUBLISHING QUEUE ----------
 def get_queue():
     with db() as conn:
         return conn.execute(
             "SELECT * FROM queue ORDER BY scheduled_at"
         ).fetchall()
- 
- 
+
+
 def save_queue(title, platform, when, notes):
     now = datetime.now(TZ).isoformat(timespec="seconds")
- 
+
     with db() as conn:
         conn.execute(
             """INSERT INTO queue
@@ -274,17 +273,17 @@ def save_queue(title, platform, when, notes):
             )
         )
         conn.commit()
- 
- 
+
+
 def update_queue_status(queue_id, status, error=""):
     allowed = {
         "Planned", "Ready", "Publishing",
         "Published", "Failed", "Cancelled"
     }
- 
+
     if status not in allowed:
         raise ValueError("Unsupported queue status")
- 
+
     with db() as conn:
         conn.execute(
             """UPDATE queue
@@ -298,8 +297,8 @@ def update_queue_status(queue_id, status, error=""):
             )
         )
         conn.commit()
- 
- 
+
+
 # ---------- AUTOMATIC POST-TIME SELECTION ----------
 def choose_post_time(platform, records):
     defaults = {
@@ -311,29 +310,29 @@ def choose_post_time(platform, records):
         "Snapchat Spotlight": (20, 0),
         "Patreon": (18, 0)
     }
- 
+
     candidates = {}
- 
+
     for row in records:
         if row["platform"] != platform or not row["posted_at"]:
             continue
- 
+
         try:
             posted = datetime.fromisoformat(row["posted_at"])
             hour = posted.hour
- 
+
             score = (
                 row["views"]
                 + 3 * row["likes"]
                 + 5 * row["comments"]
                 + 4 * row["shares"]
             )
- 
+
             candidates[hour] = candidates.get(hour, 0) + score
- 
+
         except Exception:
             pass
- 
+
     if candidates:
         best_hour = max(candidates, key=candidates.get)
         return (
@@ -341,33 +340,33 @@ def choose_post_time(platform, records):
             0,
             "Estimated from recorded performance by posting hour."
         )
- 
+
     hour, minute = defaults[platform]
- 
+
     return (
         hour,
         minute,
         "Initial test time; more performance data is needed."
     )
- 
- 
+
+
 def next_slot(platform, records):
     hour, minute, reason = choose_post_time(platform, records)
     now = datetime.now(TZ)
- 
+
     candidate = now.replace(
         hour=hour,
         minute=minute,
         second=0,
         microsecond=0
     )
- 
+
     if candidate <= now:
         candidate += timedelta(days=1)
- 
+
     return candidate, reason
- 
- 
+
+
 # ---------- INVIDEO HANDOFF ----------
 def make_handoff(story, production, aspect, style, voice):
     return {
@@ -382,23 +381,23 @@ def make_handoff(story, production, aspect, style, voice):
             "This is a production brief, not a rendered video."
         )
     }
- 
- 
+
+
 # ---------- SESSION ----------
 if "current_story" not in st.session_state:
     st.session_state.current_story = ""
- 
+
 if "video_package" not in st.session_state:
     st.session_state.video_package = ""
- 
+
 if "social_package" not in st.session_state:
     st.session_state.social_package = ""
- 
- 
+
+
 # ---------- NAVIGATION ----------
 st.sidebar.title("🎬 AI DRAMA STUDIO")
 st.sidebar.caption("Create • Produce • Plan • Learn")
- 
+
 page = st.sidebar.radio(
     "WORKSPACE",
     [
@@ -412,34 +411,34 @@ page = st.sidebar.radio(
         "Social Skills"
     ]
 )
- 
+
 st.sidebar.divider()
 st.sidebar.caption("AI engine: Google Gemini")
 st.sidebar.caption("Times: Africa/Harare")
- 
+
 if supabase:
     st.sidebar.success("Supabase connected")
 else:
     st.sidebar.error("Supabase not connected")
- 
- 
+
+
 # ---------- DASHBOARD ----------
 if page == "Dashboard":
     st.title("🎬 AI Drama Studio")
- 
+
     stories = get_stories()
     analytics = get_analytics()
     queue = get_queue()
- 
+
     cloud_jobs = []
     if supabase:
         try:
             cloud_jobs = get_production_jobs()
         except Exception as exc:
             st.warning(f"Could not retrieve cloud jobs: {exc}")
- 
+
     a, b, c, d = st.columns(4)
- 
+
     a.metric("Stories", len(stories))
     b.metric("Analytics records", len(analytics))
     c.metric(
@@ -450,9 +449,9 @@ if page == "Dashboard":
         )
     )
     d.metric("Cloud production jobs", len(cloud_jobs))
- 
+
     st.subheader("Production pipeline")
- 
+
     st.markdown("""
     1. **Story Factory** — generate original drama scripts.
     2. **Video Studio** — create detailed scene production plans.
@@ -461,15 +460,15 @@ if page == "Dashboard":
     5. **Analytics** — record platform performance.
     6. **AI Improvement** — use results to improve future dramas.
     """)
- 
+
     st.info(
         "Cloud production jobs are now stored in Supabase. "
         "An external worker still needs to connect the queue to InVideo "
         "before videos can be rendered automatically."
     )
- 
+
     st.subheader("Recent stories")
- 
+
     for s in stories[:5]:
         with st.expander(
             f'{s["title"]} — {s["created_at"][:16]}'
@@ -482,23 +481,23 @@ if page == "Dashboard":
                 s["genre"]
             )
             st.markdown(s["script"])
- 
- 
+
+
 # ---------- STORY FACTORY ----------
 elif page == "Story Factory":
     st.title("✍️ Story Factory")
- 
+
     st.write(
         "Generate original, believable drama for short-form "
         "or long-form video."
     )
- 
+
     with st.form("story_form"):
         setting = st.selectbox(
             "Story setting",
             ["African", "International", "Mixed / Global"]
         )
- 
+
         genre = st.selectbox(
             "Genre",
             [
@@ -512,7 +511,7 @@ elif page == "Story Factory":
                 "Social issues"
             ]
         )
- 
+
         fmt = st.selectbox(
             "Format",
             [
@@ -520,7 +519,7 @@ elif page == "Story Factory":
                 "Long-form drama (8–15 minutes)"
             ]
         )
- 
+
         style = st.selectbox(
             "Visual style",
             [
@@ -529,39 +528,39 @@ elif page == "Story Factory":
                 "Cinematic television drama"
             ]
         )
- 
+
         idea = st.text_area(
             "Story idea or extra instructions",
             placeholder="Optional: describe the story you want."
         )
- 
+
         auto_social = st.checkbox(
             "Also write the posts for each platform automatically",
             value=True
         )
- 
+
         social_platforms = st.multiselect(
             "Platforms for the posts",
             social_skills.platform_names(),
             default=["YouTube", "TikTok", "Instagram", "Facebook", "Rumble"]
         )
- 
+
         go = st.form_submit_button(
             "✨ GENERATE DRAMA",
             type="primary"
         )
- 
+
     if go:
         prompt = f"""
 Write a production-ready, original human drama.
- 
+
 Setting: {setting}.
 Genre: {genre}.
 Format: {fmt}.
 Visual style: {style}.
- 
+
 User idea: {idea or "Invent a compelling original premise."}
- 
+
 STRICT QUALITY RULES:
 - Check every character's age against the timeline.
 - Keep names, ages, relationships, locations and dates consistent.
@@ -571,46 +570,46 @@ STRICT QUALITY RULES:
 - For 8–15 minutes, create a complete multi-scene story.
 - Avoid long exposition, repeated dialogue and filler.
 - Give clear scene durations that add up to the runtime.
- 
+
 Return:
 Title, hook, synopsis, character bible, timeline,
 full scene-by-scene script, action, dialogue, voiceover,
 sound cues, ending, thumbnail concept, description and hashtags.
 """
- 
+
         with st.spinner("Writing and checking story consistency..."):
             result = ask_ai(prompt)
- 
+
         if result:
             st.session_state.current_story = result
             st.session_state.video_package = ""
- 
+
             title = "Drama " + datetime.now(TZ).strftime(
                 "%Y%m%d-%H%M%S"
             )
- 
+
             save_story(title, result, fmt, setting, genre)
             st.success("Story created and saved.")
- 
+
             st.session_state.social_package = ""
             if auto_social and social_platforms:
                 with st.spinner("Applying social skills for each platform..."):
                     package = run_social_package(result, social_platforms)
                 if package:
                     st.session_state.social_package = package
- 
+
     if st.session_state.current_story:
         st.divider()
         st.subheader("Current script")
         st.markdown(st.session_state.current_story)
- 
+
         st.download_button(
             "Download script (.txt)",
             st.session_state.current_story,
             file_name="drama_script.txt",
             mime="text/plain"
         )
- 
+
         if st.session_state.social_package:
             st.divider()
             st.subheader("Posts for each platform")
@@ -619,24 +618,24 @@ sound cues, ending, thumbnail concept, description and hashtags.
                 "Nothing is posted; copy what you want."
             )
             st.markdown(st.session_state.social_package)
- 
+
             st.download_button(
                 "Download platform posts (.txt)",
                 st.session_state.social_package,
                 file_name="platform_posts.txt",
                 mime="text/plain"
             )
- 
- 
+
+
 # ---------- VIDEO STUDIO ----------
 elif page == "Video Studio":
     st.title("🎥 Video Studio")
- 
+
     story = st.session_state.current_story
- 
+
     if not story:
         st.info("Generate a story in Story Factory first.")
- 
+
     else:
         style = st.selectbox(
             "Visual treatment",
@@ -646,12 +645,12 @@ elif page == "Video Studio":
                 "Television drama"
             ]
         )
- 
+
         aspect = st.selectbox(
             "Format",
             ["9:16 vertical", "16:9 widescreen"]
         )
- 
+
         voice = st.selectbox(
             "Voice direction",
             [
@@ -661,20 +660,20 @@ elif page == "Video Studio":
                 "Multiple character voices"
             ]
         )
- 
+
         if st.button(
             "BUILD VIDEO PRODUCTION PACKAGE",
             type="primary"
         ):
             prompt = f"""
 Turn this script into a detailed AI-video production plan:
- 
+
 {story}
- 
+
 Format: {aspect}.
 Visual style: {style}.
 Voice direction: {voice}.
- 
+
 Provide:
 - Numbered scenes with exact duration.
 - One visual-generation prompt per scene.
@@ -684,22 +683,22 @@ Provide:
 - Camera movement and lighting.
 - Sound effects and music cues.
 - Transitions and final edit order.
- 
+
 Keep total runtime aligned with the script.
 Do not claim a video has been rendered.
 """
- 
+
             with st.spinner(
                 "Building scene prompts and production plan..."
             ):
                 result = ask_ai(prompt)
- 
+
             if result:
                 st.session_state.video_package = result
- 
+
         if st.session_state.video_package:
             st.markdown(st.session_state.video_package)
- 
+
             handoff = make_handoff(
                 story,
                 st.session_state.video_package,
@@ -707,9 +706,9 @@ Do not claim a video has been rendered.
                 style,
                 voice
             )
- 
+
             c1, c2 = st.columns(2)
- 
+
             c1.download_button(
                 "Download InVideo handoff (.txt)",
                 "AI DRAMA STUDIO — INVIDEO HANDOFF\n\n"
@@ -720,7 +719,7 @@ Do not claim a video has been rendered.
                 mime="text/plain",
                 use_container_width=True
             )
- 
+
             c2.download_button(
                 "Download structured handoff (.json)",
                 json.dumps(
@@ -732,18 +731,6 @@ Do not claim a video has been rendered.
                 mime="application/json",
                 use_container_width=True
             )
-
-
-
-
-
-
-
-
-
-
-     
-
 
             st.divider()
             st.subheader("Send to cloud production queue")
@@ -1055,3 +1042,5 @@ elif page == "Social Skills":
                 result,
                 file_name=f"{skill}.txt"
      )
+
+         
