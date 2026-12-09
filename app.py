@@ -1,4 +1,5 @@
 
+
 import streamlit as st
 import json
 import time
@@ -152,7 +153,7 @@ init_db()
 
 
 # ---------- AI FUNCTIONS ----------
-(def ask_ai(prompt):
+def ask_ai(prompt):
     if not client:
         st.error(
             "GEMINI_API_KEY is missing. Add it in Streamlit Secrets."
