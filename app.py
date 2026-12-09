@@ -902,3 +902,94 @@ If there is too little data to conclude something, say so.
                 result = ask_ai(prompt)
             if result:
                 st.markdown(result)
+
+
+
+# ---------- SOCIAL SKILLS ----------
+elif page == "Social Skills":
+    st.title("📣 Social Skills")
+    st.caption(
+        "Twelve skills for YouTube, TikTok, Instagram, Facebook, Rumble and Snapchat Spotlight. "
+        "Adapted from youtube-agent-skill (MIT, by Jake Schincariol). "
+        "They draft and analyse only. Nothing is posted from this page."
+    )
+
+    platforms = st.multiselect(
+        "Platforms",
+        social_skills.platform_names(),
+        default=["YouTube", "TikTok", "Instagram", "Facebook", "Rumble"],
+        key="ss_platforms"
+    )
+    skill = st.selectbox(
+        "Skill",
+        social_skills.skill_names(),
+        format_func=social_skills.skill_label
+    )
+    st.caption(social_skills.skill_description(skill))
+
+    if platforms:
+        with st.expander("Platform notes used by the skills"):
+            for name in platforms:
+                st.markdown(f"**{name}** — {social_skills.PLATFORMS[name]}")
+
+    voice = st.text_area(
+        "Your voice profile (optional, improves every result)",
+        height=140,
+        key="ss_voice",
+        placeholder="How you talk on camera, words you never use, who you talk to..."
+    )
+    with st.expander("Voice profile template"):
+        st.code(social_skills.VOICE_TEMPLATE, language="markdown")
+
+    cfg = social_skills.TOOLS.get(skill)
+    tool_out = ""
+
+    if cfg:
+        st.subheader("Checker tool")
+        if cfg["kind"] == "lines":
+            tool_text = st.text_area(cfg["label"], height=120, key="ss_tool_text")
+            thumb = ""
+            if cfg.get("thumb"):
+                thumb = st.text_input("Cover / thumbnail text (optional)", key="ss_thumb")
+            if tool_text.strip():
+                tool_out = social_skills.run_tool(
+                    skill,
+                    text=tool_text,
+                    thumb=thumb or None,
+                    platforms=platforms
+                )
+        else:
+            up = st.file_uploader(cfg["label"], type=cfg["types"], key="ss_tool_file")
+            tr = None
+            if skill == "retention":
+                tr_up = st.file_uploader(
+                    "Transcript (optional)", type=["srt", "vtt"], key="ss_tool_tr"
+                )
+                tr = tr_up.getvalue() if tr_up else None
+            if up:
+                suffix = "." + up.name.rsplit(".", 1)[-1].lower()
+                tool_out = social_skills.run_tool(
+                    skill, data=up.getvalue(), suffix=suffix, transcript=tr
+                )
+        if tool_out:
+            with st.expander("Tool output", expanded=True):
+                st.code(tool_out)
+
+    request = st.text_area(
+        "What do you want?",
+        height=140,
+        key="ss_request",
+        placeholder="Your idea, topic, script, notes or the question for this skill"
+    )
+
+    if st.button("Run skill", type="primary"):
+        prompt = social_skills.build_prompt(skill, request, voice, tool_out, platforms)
+        with st.spinner("Working..."):
+            result = ask_ai(prompt)
+        if result:
+            st.markdown(result)
+            st.download_button(
+                "Download as text",
+                result,
+                file_name=f"{skill}.txt"
+            )
