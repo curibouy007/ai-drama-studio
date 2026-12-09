@@ -1,4 +1,3 @@
-
 import streamlit as st
 import json
 import sqlite3
@@ -6,6 +5,7 @@ from datetime import datetime, timedelta, time as dt_time
 from zoneinfo import ZoneInfo
 from google import genai
 from supabase import create_client
+import social_skills
 
 st.set_page_config(page_title="AI Drama Studio", page_icon="🎬", layout="wide")
 
@@ -391,7 +391,8 @@ page = st.sidebar.radio(
         "Cloud Production Queue",
         "Publishing Planner",
         "Analytics",
-        "AI Improvement"
+        "AI Improvement",
+        "Social Skills"
     ]
 )
 
@@ -735,6 +736,4 @@ Do not claim a video has been rendered.
 
 # ---------- CLOUD PRODUCTION QUEUE ----------
 elif page == "Cloud Production Queue":
-    st.title("☁️ Cloud Production Queue")
-
-    st
+        
