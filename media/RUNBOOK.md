@@ -4,7 +4,20 @@ This file is the brain of the tech.cky account. Every scheduled run reads it fir
 does today's job, and updates `media/log.json`. The owner handed the account to Claude
 ("you're in charge"), so runs act without asking, inside the rules at the bottom.
 
-## The show: "Can my AI pay for itself?"
+## Prime directive: grow as fast as possible
+
+The owner's only goal is the fastest growth (views, followers, then money). Nothing below is
+fixed: the show, the characters, the length, the style, the topic, even the 3D format are just
+the starting point. When the numbers or the night research point to something better, change it.
+How to change safely:
+- Test a new format against the current one (alternate days, or Trial Reels once at 200+ followers)
+  and keep whichever wins on views per post and follows per post.
+- Change one big thing at a time so you know what worked; log every change and its result
+  under "Lessons".
+- If a format beats the current one twice in a row, make it the new default and rewrite this file.
+- Only the "Rules" at the bottom are fixed.
+
+## The show (current default): "Can my AI pay for itself?"
 
 A daily 3D skit series, Day N of 60. Goal: earn enough to pay for Claude (about $20 a month),
 told honestly in public. Every episode is a short scene in Tino's room in Harare.
