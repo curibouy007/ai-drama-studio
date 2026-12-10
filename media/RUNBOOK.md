@@ -38,7 +38,8 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
    and follower count. Save them to `log.json` under each posted day. Compare episodes:
    what did the top two do differently (hook, topic, length, first shot)? Add one short line
    to "Lessons" below.
-4. **Write** `media/studio/episodes/epNN.json` (same shape as ep01.json) using the lessons.
+4. **Write** `media/studio/episodes/epNN.json` (same shape as ep01.json) using the lessons and the
+   top idea in `media/ideas.md` (written by the night research runs). Mark that idea as used.
 5. **Make** (use the hyperframes skill):
    `pip install --break-system-packages kokoro-onnx soundfile numpy` then, in `media/studio`:
    `python3 build_episode.py episodes/epNN.json`, snapshot 3 frames and look at them, then
