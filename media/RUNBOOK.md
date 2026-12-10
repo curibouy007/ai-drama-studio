@@ -65,6 +65,11 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
    - Once the account has 200+ followers, post as a Trial Reel instead
      (`trial_params: {graduation_strategy: "SS_PERFORMANCE"}`) and test two hooks of the same
      episode on alternate days.
+   **YouTube Shorts**: if Windsor's `youtube` connector shows a connected channel, also run
+   `upload_video` with the same `video_url`, `title` = hook + " #Shorts" (max 100 chars),
+   `description` = caption + "Day NN of 60. Follow for tomorrow's episode.", `tags`,
+   `made_for_kids: false`, `privacy_status: "public"`, `category_id: "28"` (Science & Tech).
+   Record the YouTube video id in log.json and pull its views in step 3 too.
    TikTok via Windsor refuses GitHub links; leave TikTok to the owner (the video is in the repo).
 7. **Engage**: read new comments; reply to every genuine one in Byte's voice, short and warm.
    Hide spam. Reply to DMs within 24 hours (Windsor `reply_to_message`).
@@ -93,7 +98,8 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
 
 ## Rules
 
-- Post only to the tech.cky Instagram account. Never touch other accounts or brands.
+- Post only to the tech.cky Instagram account and the owner's tech.cky YouTube channel (once
+  connected in Windsor). Never touch other accounts or brands.
 - Original characters and stories only; never copy another creator's characters or scripts.
 - Always set the AI label. Never claim money, followers or results that did not happen.
 - No spam: one episode a day, at most 3 posts a day even when testing.
