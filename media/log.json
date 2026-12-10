@@ -1,0 +1,12 @@
+{
+  "account": "tech.cky (Instagram)",
+  "series": "Can my AI pay for itself? Day N of 60",
+  "start_date": "2026-12-11",
+  "money_earned_usd": 0,
+  "followers": null,
+  "episodes": [
+    {"day": 1, "file": "media/videos/day01.mp4", "script": "media/studio/episodes/ep01.json",
+     "hook": "I told my AI to pay for itself", "topic": "the challenge begins",
+     "posted": false, "media_id": null, "metrics": {}}
+  ]
+}

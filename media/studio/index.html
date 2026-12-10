@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="lib/gsap.min.js"></script>
+<script src="episode.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #1b1430; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #hook { position: absolute; left: 130px; width: 740px; top: 300px; text-align: center;
+    font-family: "Poppins", sans-serif; font-weight: 700; font-size: 54px; line-height: 1.15; color: #fff;
+    text-shadow: 0 4px 0 rgba(0,0,0,.55), 0 0 24px rgba(0,0,0,.5); opacity: 0; }
+  #cap { position: absolute; left: 130px; width: 650px; top: 1060px; text-align: center;
+    font-family: "Poppins", sans-serif; font-weight: 700; font-size: 62px; line-height: 1.08; color: #fff;
+    text-transform: uppercase; letter-spacing: .01em;
+    -webkit-text-stroke: 3px #120c22; paint-order: stroke fill;
+    text-shadow: 0 6px 0 rgba(10,6,24,.6); }
+  #cap.byte { color: #b9fff6; }
+  #screen { position: absolute; left: 150px; top: 330px; width: 720px; height: 600px; border-radius: 34px;
+    background: #121022; border: 6px solid #2a2540; box-shadow: 0 30px 90px rgba(0,0,0,.6);
+    padding: 34px 34px; font-family: "Inter", sans-serif; color: #fff; opacity: 0; }
+  #scr-title { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 40px; }
+  #scr-sub { font-size: 28px; color: #9d97c4; margin-top: 4px; }
+  #scr-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 24px; }
+  .tile { height: 150px; border-radius: 14px; position: relative; overflow: hidden; }
+  .tile i { position: absolute; left: 10px; right: 10px; bottom: 10px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.35); }
+  .tile b { position: absolute; left: 10px; bottom: 10px; height: 8px; border-radius: 4px; background: #7dffb0; }
+  .tile s { position: absolute; left: 10px; top: 10px; font-size: 28px; text-decoration: none; font-weight: 700;
+    background: rgba(0,0,0,.45); padding: 2px 8px; border-radius: 8px; }
+  #cta { position: absolute; inset: 0; opacity: 0; }
+  #cta-dim { position: absolute; inset: 0; background: rgba(16,10,34,.62); }
+  #cta-day { position: absolute; left: 120px; width: 768px; top: 560px; text-align: center;
+    font-family: "Poppins", sans-serif; font-weight: 700; font-size: 112px; line-height: 1; color: #ffd54a;
+    -webkit-text-stroke: 4px #120c22; paint-order: stroke fill; }
+  #cta-sub { position: absolute; left: 120px; width: 768px; top: 720px; text-align: center;
+    font-family: "Poppins", sans-serif; font-weight: 700; font-size: 46px; color: #fff; }
+  #cta-btn { position: absolute; left: 254px; width: 500px; top: 850px; height: 112px; border-radius: 56px;
+    background: #ff3b6b; color: #fff; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 48px;
+    text-align: center; line-height: 112px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="21.29" data-width="1080" data-height="1920">
+  <canvas id="stage" width="1080" height="1920" data-layout-ignore></canvas>
+  <div id="hook" data-layout-allow-overlap></div>
+  <div id="screen"><div id="scr-title"></div><div id="scr-sub"></div><div id="scr-grid"></div></div>
+  <div id="cap"></div>
+  <div id="cta"><div id="cta-dim"></div><div id="cta-day"></div><div id="cta-sub"></div><div id="cta-btn">Follow</div></div>
+  <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="21.29" data-track-index="2" data-volume="1"></audio>
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = gsap.timeline({ paused: true });
+</script>
+<script type="module">
+import * as THREE from "./lib/three.module.js";
+const EP = window.EP;
+const W = 1080, H = 1920;
+const canvas = document.getElementById("stage");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#e9a27a");
+const cam = new THREE.PerspectiveCamera(38, W / H, 0.05, 50);
+
+// ---------- helpers
+const M = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, roughness: 0.55, metalness: 0 }, o));
+function mesh(g, m, p = [0,0,0], parent = scene, cast = true) {
+  const x = new THREE.Mesh(g, m); x.position.set(...p); x.castShadow = cast; x.receiveShadow = true; parent.add(x); return x;
+}
+const box = (w,h,d,r=0.04) => new THREE.BoxGeometry(w,h,d,1,1,1);
+const lerp = (a,b,k) => a + (b-a)*k;
+const ease = k => k<0?0:k>1?1:k*k*(3-2*k);
+const clamp = (v,a,b) => Math.max(a, Math.min(b, v));
+
+// ---------- room
+mesh(new THREE.PlaneGeometry(14, 14), M("#b97a4f", { roughness: .8 }), [0,0,0]).rotation.x = -Math.PI/2;
+const wall = mesh(new THREE.PlaneGeometry(14, 8), M("#d9734f", { roughness: .9 }), [0,4,-2.2], scene, false);
+const side = mesh(new THREE.PlaneGeometry(10, 8), M("#f0d6b8", { roughness: .9 }), [-3.2,4,1], scene, false); side.rotation.y = Math.PI/2;
+// window with afternoon light
+const win = new THREE.Group(); win.position.set(1.55, 2.35, -2.18); scene.add(win);
+mesh(new THREE.PlaneGeometry(1.8, 1.5), new THREE.MeshBasicMaterial({ color: "#ffe9a8" }), [0,0,0], win, false);
+for (const x of [-0.9, 0, 0.9]) mesh(box(0.07,1.62,0.08), M("#fbf3e4"), [x,0,0.03], win);
+for (const y of [-0.75, 0, 0.75]) mesh(box(1.86,0.07,0.08), M("#fbf3e4"), [0,y,0.03], win);
+// poster
+const pc = document.createElement("canvas"); pc.width = 512; pc.height = 700;
+{ const g = pc.getContext("2d"); g.fillStyle = "#1f1a3a"; g.fillRect(0,0,512,700);
+  g.fillStyle = "#ffd54a"; g.font = "bold 92px sans-serif"; g.textAlign = "center"; g.fillText("tech", 256, 300); g.fillText(".cky", 256, 400);
+  g.fillStyle = "#ff3b6b"; g.fillRect(156, 470, 200, 16); }
+const ptex = new THREE.CanvasTexture(pc); ptex.colorSpace = THREE.SRGBColorSpace;
+mesh(new THREE.PlaneGeometry(0.75, 1.02), new THREE.MeshStandardMaterial({ map: ptex, roughness: .7 }), [-1.55, 2.45, -2.17], scene, false);
+// desk
+const desk = new THREE.Group(); desk.position.set(0.35, 0, -0.9); scene.add(desk);
+mesh(box(2.6, 0.08, 1.0), M("#8a5a36", { roughness: .6 }), [0, 0.92, 0], desk);
+for (const [x,z] of [[-1.2,-.42],[1.2,-.42],[-1.2,.42],[1.2,.42]]) mesh(box(0.07,0.92,0.07), M("#5b3a22"), [x,0.46,z], desk);
+// laptop
+const lap = new THREE.Group(); lap.position.set(0.05, 0.96, 0.05); desk.add(lap);
+mesh(box(0.62,0.03,0.42), M("#c9ccd6", { metalness: .4, roughness: .35 }), [0,0,0], lap);
+const lid = new THREE.Group(); lid.position.set(0,0.01,-0.2); lap.add(lid); lid.rotation.x = -0.32;
+mesh(box(0.62,0.42,0.02), M("#c9ccd6", { metalness: .4, roughness: .35 }), [0,0.21,0], lid);
+const glow = mesh(new THREE.PlaneGeometry(0.56,0.36), new THREE.MeshBasicMaterial({ color: "#6be3ff" }), [0,0.21,0.012], lid, false);
+// mug + plant
+mesh(new THREE.CylinderGeometry(0.06,0.055,0.13,24), M("#ffd54a"), [-0.75,1.03,0.15], desk);
+mesh(new THREE.CylinderGeometry(0.11,0.08,0.18,24), M("#3d2a6b"), [1.05,1.05,-0.2], desk);
+for (let i=0;i<5;i++){ const a=i*1.3; mesh(new THREE.SphereGeometry(0.11,16,12), M("#3f9b5a"), [1.05+Math.cos(a)*0.07,1.24+i*0.03,-0.2+Math.sin(a)*0.07], desk); }
+
+// lights
+scene.add(new THREE.HemisphereLight("#fff1dc", "#7a4a3a", 0.9));
+const sun = new THREE.DirectionalLight("#ffd9a0", 2.4); sun.position.set(2.5, 5, 3.5); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048); sun.shadow.camera.left = -4; sun.shadow.camera.right = 4; sun.shadow.camera.top = 4; sun.shadow.camera.bottom = -2; sun.shadow.bias = -0.0005; sun.shadow.radius = 6;
+scene.add(sun);
+const fill = new THREE.PointLight("#8fd8ff", 6, 4); fill.position.set(0.4, 1.5, 0.4); scene.add(fill);
+
+// ---------- Tino
+const tino = new THREE.Group(); tino.position.set(-0.75, 0, 0.15); scene.add(tino);
+const skin = M("#8a5a3c", { roughness: .5 }), hood = M("#f07a2b", { roughness: .7 }), dark = M("#1d1622", { roughness: .4 });
+mesh(new THREE.CapsuleGeometry(0.13, 0.75, 8, 16), M("#2f3a5e"), [-0.13,0.45,0], tino);
+mesh(new THREE.CapsuleGeometry(0.13, 0.75, 8, 16), M("#2f3a5e"), [0.13,0.45,0], tino);
+const torso = mesh(new THREE.CapsuleGeometry(0.33, 0.45, 8, 20), hood, [0,1.18,0], tino);
+mesh(new THREE.TorusGeometry(0.2, 0.06, 10, 24), M("#ffe1c4"), [0,1.5,0.05], tino).rotation.x = Math.PI/2;
+const armL = new THREE.Group(); armL.position.set(-0.4,1.42,0); tino.add(armL);
+mesh(new THREE.CapsuleGeometry(0.09,0.45,6,12), hood, [0,-0.27,0], armL); mesh(new THREE.SphereGeometry(0.09,16,12), skin, [0,-0.56,0], armL);
+const armR = new THREE.Group(); armR.position.set(0.4,1.42,0); tino.add(armR);
+mesh(new THREE.CapsuleGeometry(0.09,0.45,6,12), hood, [0,-0.27,0], armR); mesh(new THREE.SphereGeometry(0.09,16,12), skin, [0,-0.56,0], armR);
+const head = new THREE.Group(); head.position.set(0,1.88,0); tino.add(head);
+mesh(new THREE.SphereGeometry(0.36,40,32), skin, [0,0,0], head);
+// hair: short tight curls on top
+const hairM = M("#151018", { roughness: .9 });
+for (let i=0;i<46;i++){ const a=i*2.399, r=Math.sqrt(i/46)*0.3; mesh(new THREE.SphereGeometry(0.075,10,8), hairM, [Math.cos(a)*r, 0.27+ (0.3-r)*0.25, Math.sin(a)*r-0.04], head); }
+for (const s of [-1,1]) mesh(new THREE.SphereGeometry(0.075,16,12), skin, [s*0.355,0,0], head); // ears
+const eyes = [];
+for (const s of [-1,1]) {
+  const e = new THREE.Group(); e.position.set(s*0.13,0.05,0.3); head.add(e);
+  mesh(new THREE.SphereGeometry(0.095,24,18), M("#ffffff", { roughness: .2 }), [0,0,0], e, false);
+  const p = mesh(new THREE.SphereGeometry(0.05,20,14), M("#120d18", { roughness: .1 }), [0,0,0.065], e, false);
+  mesh(new THREE.SphereGeometry(0.016,10,8), new THREE.MeshBasicMaterial({ color: "#ffffff" }), [0.018,0.022,0.045], p, false);
+  const lidT = mesh(new THREE.SphereGeometry(0.1,24,12,0,Math.PI*2,0,Math.PI/2), skin, [0,0,0], e, false);
+  const brow = mesh(box(0.13,0.03,0.03), hairM, [0,0.15,0.02], e, false);
+  eyes.push({ e, p, lidT, brow, s });
+}
+const tMouth = mesh(new THREE.SphereGeometry(0.07,20,12), M("#3a0f1c"), [0,-0.16,0.31], head, false);
+const tTeeth = mesh(box(0.08,0.02,0.02), M("#ffffff"), [0,-0.135,0.355], head, false);
+mesh(new THREE.SphereGeometry(0.05,12,10), M("#7a4b31"), [0,-0.04,0.35], head, false); // nose
+for (const s of [-1,1]) mesh(new THREE.SphereGeometry(0.05,12,10), M("#b9705a", { transparent: true, opacity: .45 }), [s*0.22,-0.09,0.27], head, false);
+
+// ---------- Byte (floating AI orb)
+const byte = new THREE.Group(); byte.position.set(0.95, 1.45, -0.55); scene.add(byte);
+const shell = mesh(new THREE.SphereGeometry(0.27, 48, 32), M("#25c9b8", { roughness: .2, metalness: .1 }), [0,0,0], byte);
+const face = mesh(new THREE.SphereGeometry(0.2, 40, 24), new THREE.MeshStandardMaterial({ color: "#0d1a24", roughness: .15 }), [0,0.01,0.13], byte, false);
+face.scale.set(1, 0.72, 0.75);
+const bEyes = [];
+for (const s of [-1,1]) bEyes.push(mesh(new THREE.CapsuleGeometry(0.03,0.05,6,12), new THREE.MeshBasicMaterial({ color: "#9ffcff", toneMapped: false }), [s*0.075,0.04,0.285], byte, false));
+const bMouth = mesh(new THREE.TorusGeometry(0.05,0.012,8,24,Math.PI), new THREE.MeshBasicMaterial({ color: "#9ffcff", toneMapped: false }), [0,-0.04,0.283], byte, false); bMouth.rotation.z = Math.PI;
+const ant = mesh(new THREE.CylinderGeometry(0.01,0.01,0.14,8), M("#e7f6ff"), [0,0.33,0], byte);
+const antB = mesh(new THREE.SphereGeometry(0.035,16,12), new THREE.MeshBasicMaterial({ color: "#ffd54a" }), [0,0.41,0], byte, false);
+const ring = mesh(new THREE.TorusGeometry(0.38,0.012,8,64), new THREE.MeshBasicMaterial({ color: "#ffd54a" }), [0,-0.16,0], byte, false);
+const bShadow = mesh(new THREE.CircleGeometry(0.18, 32), new THREE.MeshBasicMaterial({ color: "#000", transparent: true, opacity: .18 }), [0.95,0.965,-0.55], scene, false); bShadow.rotation.x = -Math.PI/2;
+const bLight = new THREE.PointLight("#25c9b8", 2.5, 1.6); byte.add(bLight);
+
+// ---------- timeline data
+const env = {}; for (const [t, who, v] of EP.env) env[who + Math.round(t * 30)] = v;
+const mouthAt = (who, t) => env[who + Math.round(t * 30)] || 0;
+const lineAt = t => EP.lines.find(l => t >= l.start - 0.05 && t < l.end + 0.18) || null;
+const lastLine = t => { let L = null; for (const l of EP.lines) if (l.start <= t) L = l; return L; };
+const BROWS = { normal: [0,0], worried: [0.35,0.04], doubt: [-0.25,0.02], smug: [-0.15,-0.01], happy: [0.15,0.05] };
+
+const SHOTS = {
+  hook:   { from: [0.3,1.45,1.0],  to: [0.25,1.32,0.6],  look: [0.35,1.12,-0.9], fov: 44 },
+  wide:   { from: [0.1,1.75,6.0],  to: [0.1,1.68,5.4],  look: [0.1,1.2,-0.3], fov: 48 },
+  tino:   { from: [-0.3,1.85,3.2], to: [-0.36,1.85,2.85], look: [-0.72,1.62,0.15], fov: 32 },
+  byte:   { from: [0.55,1.6,1.25], to: [0.6,1.56,1.0], look: [0.95,1.42,-0.55], fov: 34 },
+  screen: { from: [0.0,1.6,2.8], to: [0.05,1.55,2.4], look: [0.35,1.15,-0.85], fov: 44 },
+  cta:    { from: [0.1,1.68,5.4], to: [0.1,1.8,6.6], look: [0.1,1.35,-0.3], fov: 48 },
+};
+
+// ---------- DOM
+const $ = id => document.getElementById(id);
+$("hook").textContent = EP.hook; $("cta-day").textContent = EP.cta; $("cta-sub").textContent = EP.ctaSub;
+const palette = ["#ff3b6b","#7b61ff","#ffb02e","#25c9b8","#3f9bff","#ff7a2b","#c04bff","#2fbf71"];
+let scrKind = null;
+function fillScreen(sc) {
+  if (scrKind === sc.kind + sc.title) return; scrKind = sc.kind + sc.title;
+  $("scr-title").textContent = sc.title;
+  $("scr-sub").textContent = sc.kind === "trials" ? "Shown to non-followers first" : "Made while you slept";
+  const n = sc.kind === "trials" ? 8 : 12; let h = "";
+  for (let i = 0; i < n; i++) {
+    const c = palette[(i * 5) % palette.length];
+    const pct = [72, 18, 91, 35, 55, 12, 84, 40, 63, 27, 77, 49][i];
+    h += `<div class="tile" style="background:linear-gradient(160deg, ${c}, #1b1430)">` +
+      (sc.kind === "trials" ? `<s>${pct > 60 ? "keep" : "drop"}</s><i></i><b style="width:${pct * 0.8}%"></b>` : `<s>#${i + 1}</s>`) + `</div>`;
+  }
+  $("scr-grid").innerHTML = h;
+}
+
+function setCam(t) {
+  const hookEnd = EP.lines[0].start, ctaStart = EP.duration - 2.3;
+  let key, t0, t1;
+  if (t < hookEnd) { key = "hook"; t0 = 0; t1 = hookEnd; }
+  else if (t >= ctaStart) { key = "cta"; t0 = ctaStart; t1 = EP.duration; }
+  else { const L = lastLine(t); key = L.shot === "screen" ? "screen" : L.shot; t0 = L.start; const i = EP.lines.indexOf(L); t1 = i + 1 < EP.lines.length ? EP.lines[i+1].start : ctaStart; }
+  const s = SHOTS[key] || SHOTS.wide, k = ease((t - t0) / Math.max(0.5, t1 - t0));
+  cam.position.set(lerp(s.from[0], s.to[0], k), lerp(s.from[1], s.to[1], k), lerp(s.from[2], s.to[2], k));
+  cam.fov = s.fov; cam.updateProjectionMatrix(); cam.lookAt(...s.look);
+  return key;
+}
+
+function renderAt(t) {
+  const L = lineAt(t), last = lastLine(t);
+  const shot = setCam(t);
+  // Tino
+  const tm = mouthAt("tino", t), bm = mouthAt("byte", t);
+  const tMood = (last && last.who === "tino") ? last.mood : (t > EP.duration - 2.6 ? "happy" : "normal");
+  tino.position.y = Math.sin(t * 1.7) * 0.008;
+  torso.scale.set(1, 1 + Math.sin(t * 1.7) * 0.012, 1);
+  const lookByte = L && L.who === "byte" ? 1 : 0;
+  head.rotation.y = lerp(0.05, 0.55, lookByte) + Math.sin(t * 0.9) * 0.03;
+  head.rotation.z = Math.sin(t * 1.3) * 0.03 + (tm > 0.2 ? Math.sin(t * 9) * 0.02 : 0);
+  head.rotation.x = -0.05 + tm * 0.06;
+  armL.rotation.z = -0.12 + Math.sin(t * 1.1) * 0.03; armR.rotation.z = 0.12 + (L && L.who === "tino" ? Math.sin(t * 3.1) * 0.25 + 0.35 : 0) ;
+  armR.rotation.x = L && L.who === "tino" ? -0.5 : 0;
+  const blink = [2.1, 5.3, 8.8, 12.4, 15.9, 19.2].some(b => Math.abs(t - b) < 0.07);
+  const [bAng, bY] = BROWS[tMood] || BROWS.normal;
+  for (const E of eyes) {
+    E.p.position.x = lerp(0, 0.025, lookByte) ; E.p.position.y = 0.005;
+    E.lidT.rotation.x = blink ? 0 : (tMood === "smug" ? -0.9 : -1.45);
+    E.brow.rotation.z = E.s * bAng; E.brow.position.y = 0.15 + bY;
+  }
+  tMouth.scale.set(1 + (tMood === "happy" ? 0.4 : 0), 0.25 + tm * 1.1, 0.5);
+  tTeeth.visible = tm > 0.25 || tMood === "happy";
+  // Byte
+  byte.position.y = 1.45 + Math.sin(t * 2.2) * 0.04;
+  byte.rotation.y = -0.2 + Math.sin(t * 0.8) * 0.1 + (L && L.who === "tino" ? -0.35 : 0);
+  byte.rotation.z = Math.sin(t * 1.6) * 0.05 + (bm > 0.2 ? Math.sin(t * 11) * 0.03 : 0);
+  ring.rotation.set(Math.PI / 2 - 0.18, 0, t * 0.9);
+  const bMood = (last && last.who === "byte") ? last.mood : "normal";
+  for (const e of bEyes) e.scale.set(1, (bMood === "smug" ? 0.45 : 1) * ([3.4, 9.7, 14.2, 18.4].some(b => Math.abs(t - b) < 0.07) ? 0.1 : 1), 1);
+  bMouth.scale.set(1 + bm * 0.6, 0.6 + bm * 1.6, 1);
+  bShadow.scale.setScalar(1 - Math.sin(t * 2.2) * 0.08);
+  antB.material.color.set(bm > 0.15 ? "#ffffff" : "#ffd54a");
+  glow.material.color.setHSL(0.52 + Math.sin(t * 0.7) * 0.03, 0.9, 0.62);
+  renderer.render(scene, cam);
+  // overlays
+  const hkEnd = EP.lines[0].start + 1.6; const hk = t < hkEnd ? clamp(Math.min(t / 0.25, (hkEnd - t) / 0.3), 0, 1) : 0;
+  $("hook").style.opacity = hk; $("hook").style.transform = `translateY(${(1 - hk) * 14}px)`;
+  const sc = last && shot === "screen" && last.screen;
+  if (sc) fillScreen(sc);
+  const so = sc ? clamp((t - last.start) / 0.25, 0, 1) : 0;
+  $("screen").style.opacity = so; $("screen").style.transform = `translateY(${(1 - so) * 40}px) scale(${0.96 + so * 0.04})`;
+  const cap = EP.captions.find(c => t >= c.start && t < c.end + 0.12);
+  const capEl = $("cap");
+  if (cap) { capEl.textContent = cap.text; capEl.className = cap.who; const k = clamp((t - cap.start) / 0.09, 0, 1); capEl.style.opacity = 1; capEl.style.transform = `scale(${0.85 + 0.15 * k})`; }
+  else capEl.style.opacity = 0;
+  const ctaStart = EP.duration - 2.3, co = clamp((t - ctaStart) / 0.35, 0, 1);
+  $("cta").style.opacity = co; $("cta-btn").style.transform = `scale(${co < 1 ? 0.8 + co * 0.2 : 1 + Math.sin((t - ctaStart) * 6) * 0.03})`;
+}
+window.addEventListener("hf-seek", e => renderAt(e.detail.time));
+renderAt(0);
+</script>
+</body>
+</html>

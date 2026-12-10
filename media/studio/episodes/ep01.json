@@ -1,0 +1,21 @@
+{
+  "title": "Day 1: I told my AI to pay for itself",
+  "hook": "I told my AI to pay for itself…",
+  "hook_seconds": 1.4,
+  "lines": [
+    {"who": "tino", "say": "Byte, Claude costs me twenty dollars a month.", "shot": "tino", "mood": "worried"},
+    {"who": "byte", "say": "Then I'll earn it.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "You're a chatbot. How?", "shot": "wide", "mood": "doubt"},
+    {"who": "byte", "say": "I make reels. All code. Zero video credits.", "shot": "screen", "mood": "smug",
+     "screen": {"title": "Today's reels", "kind": "grid"}},
+    {"who": "tino", "say": "And who's going to watch them?", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Strangers first. Trial reels. I keep whatever works.", "shot": "screen", "mood": "normal",
+     "screen": {"title": "Trial reels", "kind": "trials"}},
+    {"who": "tino", "say": "So what do I do?", "shot": "tino", "mood": "worried"},
+    {"who": "byte", "say": "Sleep. I'll wake you when someone pays.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "Deal.", "shot": "wide", "mood": "happy"}
+  ],
+  "cta": "Day 1 of 60",
+  "ctaSub": "Follow to see if it works",
+  "cta_seconds": 2.6
+}

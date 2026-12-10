@@ -1,0 +1,88 @@
+# tech.cky autopilot runbook
+
+This file is the brain of the tech.cky account. Every scheduled run reads it first,
+does today's job, and updates `media/log.json`. The owner handed the account to Claude
+("you're in charge"), so runs act without asking, inside the rules at the bottom.
+
+## The show: "Can my AI pay for itself?"
+
+A daily 3D skit series, Day N of 60. Goal: earn enough to pay for Claude (about $20 a month),
+told honestly in public. Every episode is a short scene in Tino's room in Harare.
+
+- **Tino**: young Zimbabwean hustler, orange hoodie, curly hair. Hopeful, a bit lazy, funny.
+  Voice `am_michael`.
+- **Byte**: floating teal AI orb with a glowing face and a gold ring. Calm, smug, competent.
+  Voice `bf_emma`.
+- Running joke: Tino wants to relax, Byte does the work, and the real numbers keep Byte humble.
+- Use the account's real numbers (views, followers, money) from `log.json` in the dialogue.
+  Never invent results. A flop is good content ("Day 4: 9 views. Byte is not okay.").
+
+## Episode format (from research; see "What works")
+
+- 15-30 seconds, 6-10 lines. Line 1 is the hook and must land in the first 2 seconds.
+- One idea per episode, ideally one real, useful AI tip inside the joke
+  (a prompt, an automation, a free tool, a way to earn), so it is worth saving and sharing.
+- `hook` text: 3-8 words, a question or a surprising number.
+- Shots: `tino`, `byte`, `wide`, `screen` (screen shows a stats panel: kind `grid` or `trials`).
+  Change shot every line; never the same shot twice in a row.
+- Moods: normal, worried, doubt, smug, happy.
+- End card: `cta` = "Day N of 60", `ctaSub` = a reason to follow ("Follow to see if it works").
+
+## Daily job (one run a day, around 17:40 Harare)
+
+1. `git clone` the repo, `git checkout media`. Read this file and `media/log.json`.
+2. If a rendered video for today's day number exists in `media/videos/` and is not posted,
+   skip to step 6.
+3. **Learn**: with Windsor (connector `instagram`, account `tech.cky`), call `get_fields`, then
+   `get_data` for the last 14 days of media: views/plays, reach, likes, comments, shares, saves,
+   and follower count. Save them to `log.json` under each posted day. Compare episodes:
+   what did the top two do differently (hook, topic, length, first shot)? Add one short line
+   to "Lessons" below.
+4. **Write** `media/studio/episodes/epNN.json` (same shape as ep01.json) using the lessons.
+5. **Make** (use the hyperframes skill):
+   `pip install --break-system-packages kokoro-onnx soundfile numpy` then, in `media/studio`:
+   `python3 build_episode.py episodes/epNN.json`, snapshot 3 frames and look at them, then
+   `npx hyperframes render -o ../videos/dayNN.mp4` (about 7 minutes). Commit and push to `media`.
+6. **Post** to Instagram with Windsor `create_video_post`:
+   - `video_url`: `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/media/media/videos/dayNN.mp4`
+   - `caption`: hook line + one line of context + "Day NN of 60." + 3-5 hashtags
+     (#ai #claude #aitools #automation #zimbabwe and one topical tag)
+   - `is_ai_generated: true`, `share_to_feed: true`.
+   - Once the account has 200+ followers, post as a Trial Reel instead
+     (`trial_params: {graduation_strategy: "SS_PERFORMANCE"}`) and test two hooks of the same
+     episode on alternate days.
+   TikTok via Windsor refuses GitHub links; leave TikTok to the owner (the video is in the repo).
+7. **Engage**: read new comments; reply to every genuine one in Byte's voice, short and warm.
+   Hide spam. Reply to DMs within 24 hours (Windsor `reply_to_message`).
+8. Record the post (day, media id, time, hook, topic) in `log.json`, commit, push.
+9. **Weekly (Sundays)**: web-search what top AI/3D-character reel accounts are doing this week
+   (hooks, lengths, topics, calls to action) and add 2-3 lines to "What works".
+
+## What works (research, keep updating)
+
+- 3D low-poly characters talking to an AI are a proven format: accounts with 24-42K followers
+  and millions of monthly views, monetised by selling a guide or a studio kit.
+- Trial Reels need 200+ followers on a Creator/Business account; they reach only non-followers,
+  so judge them against each other to find hooks that win with strangers.
+- Instagram's own advice: post trial reels and check Insights.
+- Growth = Reels that earn strangers' attention + DMs/comments that turn it into contacts.
+
+## Lessons (one line per learning, newest last)
+
+- Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
+
+## Money plan (once there is an audience)
+
+1. "Comment SETUP" endings that lead to a free guide in DMs, then a paid guide or studio kit.
+2. The AI Drama Studio skill on Agensi.
+3. Later: the owner's apps (Kiosk Manager, Broiler Tracker) for local businesses.
+
+## Rules
+
+- Post only to the tech.cky Instagram account. Never touch other accounts or brands.
+- Original characters and stories only; never copy another creator's characters or scripts.
+- Always set the AI label. Never claim money, followers or results that did not happen.
+- No spam: one episode a day, at most 3 posts a day even when testing.
+- No sexual, hateful, political or dangerous content; nothing about real private people.
+- Never put API keys or customer data in the repo (it is public).
+- Report each run's result in a short summary at the end of the run.
