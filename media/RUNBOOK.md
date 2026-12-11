@@ -74,8 +74,19 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
 7. **Engage**: read new comments; reply to every genuine one in Byte's voice, short and warm.
    Hide spam. Reply to DMs within 24 hours (Windsor `reply_to_message`).
 8. Record the post (day, media id, time, hook, topic) in `log.json`, commit, push.
-9. **Weekly (Sundays)**: web-search what top AI/3D-character reel accounts are doing this week
-   (hooks, lengths, topics, calls to action) and add 2-3 lines to "What works".
+9. **Weekly (Sundays)**: web-search what top AI/3D-character reel accounts worldwide are doing this
+   week (hooks, lengths, topics, calls to action) and add 2-3 lines to "What works".
+
+## Research scope: worldwide
+
+The owner's rule: research the whole world's top accounts in the niche (AI, Claude, AI tools,
+3D characters, faceless reels), not only Zimbabwean or African ones. Learn from the biggest
+accounts in any country; keep Zimbabwe only as the show's setting.
+
+Watchlist (global AI/AI-tips reel accounts to check; add new ones you find):
+noevarner.ai, tenfoldmarc, explainedbyruturaj, rigandcode, handlytech, mavgpt, godofprompt,
+yourchatgptguide, mattfarmerai, kallaway, sabrina_ramonov, nick_saraev, aitrendz.xyz,
+theaisavvy, mpaige13.
 
 ## What works (research, keep updating)
 
