@@ -107,6 +107,7 @@ theaisavvy, mpaige13.
 
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
 - Day 1 posted 2026-12-11 (media 18126482456075382) to an account with 0 followers and 0 prior posts: Day 2 numbers are pure non-follower reach, the true baseline.
+- Day 1 early check (3 h, 20:36 Harare): 28 views, 21 reach, 0 interactions, avg watch 5.6 s of 21 s, skip rate ~56%. Normal reach for a 0-follower account; the weak spot is the first 3 seconds, so next hooks need a visual or a number on screen at frame 1, not a setup line.
 - Windsor cannot read Instagram DMs (no messaging permission); skip DM step until that changes. YouTube upload waits until a channel titled tech.cky is connected.
 
 ## Money plan (once there is an audience)

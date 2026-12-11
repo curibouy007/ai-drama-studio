@@ -13,7 +13,23 @@
       "topic": "the challenge begins",
       "posted": true,
       "media_id": "18126482456075382",
-      "metrics": {},
+      "metrics": {
+        "early_check": {
+          "fetched_at_utc": "2026-12-11T18:36:57",
+          "hours_after_post": 3.0,
+          "posted_at_utc": "2026-12-11T15:38:55",
+          "views": 28,
+          "reach": 21,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5642,
+          "total_watch_ms": 129777,
+          "skip_rate_raw": 0.56,
+          "note": "skip_rate returned as 0.56 (field type PERCENT; most likely 56% skipped in first 3 s). Avg watch 5.6 s of a 21 s reel (~27%). Zero interactions. reposts metric unavailable with Instagram Login."
+        }
+      },
       "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
       "caption_hashtags": [
         "#ai",
@@ -32,6 +48,12 @@
       "date": "2026-12-11",
       "followers": 0,
       "media_count_before_post": 0
+    },
+    {
+      "date": "2026-12-11",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 1
     }
   ],
   "blockers": [
