@@ -106,6 +106,8 @@ theaisavvy, mpaige13.
 ## Lessons (one line per learning, newest last)
 
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
+- Day 1 posted 2026-12-11 (media 18126482456075382) to an account with 0 followers and 0 prior posts: Day 2 numbers are pure non-follower reach, the true baseline.
+- Windsor cannot read Instagram DMs (no messaging permission); skip DM step until that changes. YouTube upload waits until a channel titled tech.cky is connected.
 
 ## Money plan (once there is an audience)
 

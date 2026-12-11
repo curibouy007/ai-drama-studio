@@ -3,10 +3,39 @@
   "series": "Can my AI pay for itself? Day N of 60",
   "start_date": "2026-12-11",
   "money_earned_usd": 0,
-  "followers": null,
+  "followers": 0,
   "episodes": [
-    {"day": 1, "file": "media/videos/day01.mp4", "script": "media/studio/episodes/ep01.json",
-     "hook": "I told my AI to pay for itself", "topic": "the challenge begins",
-     "posted": false, "media_id": null, "metrics": {}}
+    {
+      "day": 1,
+      "file": "media/videos/day01.mp4",
+      "script": "media/studio/episodes/ep01.json",
+      "hook": "I told my AI to pay for itself",
+      "topic": "the challenge begins",
+      "posted": true,
+      "media_id": "18126482456075382",
+      "metrics": {},
+      "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#sidehustle"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube channel is 'Curious Kudakwashe Goza', not tech.cky"
+    }
+  ],
+  "follower_history": [
+    {
+      "date": "2026-12-11",
+      "followers": 0,
+      "media_count_before_post": 0
+    }
+  ],
+  "blockers": [
+    "Instagram DMs: Windsor lacks messaging permission; cannot read/reply to DMs",
+    "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
   ]
 }
