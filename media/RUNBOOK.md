@@ -86,7 +86,8 @@ accounts in any country; keep Zimbabwe only as the show's setting.
 Watchlist (global AI/AI-tips reel accounts to check; add new ones you find):
 noevarner.ai, tenfoldmarc, explainedbyruturaj, rigandcode, handlytech, mavgpt, godofprompt,
 yourchatgptguide, mattfarmerai, kallaway, sabrina_ramonov, nick_saraev, aitrendz.xyz,
-theaisavvy, mpaige13.
+theaisavvy, mpaige13, aaronparnas1 (US news/tech, 4.7M-view AI shock hook 8 Dec 2026),
+cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series).
 
 ## What works (research, keep updating)
 
@@ -102,6 +103,19 @@ theaisavvy, mpaige13.
   Saves were not on that list. Write for "send this to a friend" and finish-to-the-end.
   (keywordseverywhere.com/news/instagram-algorithm-updates, updated 9 Dec 2026)
 - Growth = Reels that earn strangers' attention + DMs/comments that turn it into contacts.
+- Hook types, global TikTok snapshot 11 Dec 2026 (Virlo, 1.48M TikToks, share reaching its virality bar):
+  POV setup 33.4%, cliffhanger 33.4%, shock statement 32.6%, relatable 31.1%, question only 27%.
+  Our hooks lean on questions; test "POV: your AI has 60 days to pay rent" and cliffhanger endings.
+  Top AI post that week: @aaronparnas1 (US), 4.7M views, shock line about AI systems talking to each other.
+  (virlo.ai/trending-on-tiktok-this-week; vendor data, unverified)
+- Daily "goal" series are working now (28 Nov-5 Dec 2026): @cookingwhatever1 "Dinners That Pay My Rent"
+  (numbered episodes) and @athenalaylaa's daily December series. Pattern: name the world, not just the
+  episode, and put the finished result first. Our show is the same shape: open on the running money
+  total ("$0.00 of $20") before any joke. (lightreel.ai/blogs/viral-ugc-trends; countries not stated)
+- 3D characters + money is a live meme: "Money Longer alien" (3D alien dancing to a rap song, first seen
+  2 Dec 2026, flagged "use with caution"). Take the pattern only (a 3D character flexing money it doesn't
+  have), never the character or the copyrighted song. Top Instagram Reels sound new this week:
+  "December Magic" by Peaceful Reveries (231 new videos). (trendhaus.ai/tiktok-trends/month/2026-12; virlo.ai)
 
 ## Lessons (one line per learning, newest last)
 
