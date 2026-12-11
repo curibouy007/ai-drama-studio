@@ -84,6 +84,12 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
 - Trial Reels need 200+ followers on a Creator/Business account; they reach only non-followers,
   so judge them against each other to find hooks that win with strangers.
 - Instagram's own advice: post trial reels and check Insights.
+- Unverified conflict: SocialPilot (Sep 2026, citing SocialSamosa Jul 2025) says Trial Reels need
+  1,000+ followers, not 200. If Windsor's post with trial_params fails, fall back to normal reels.
+  (socialpilot.co/blog/instagram-reels-algorithm)
+- Mosseri's named top ranking signals: watch time, likes per reach, sends per reach (Jan 2025).
+  Saves were not on that list. Write for "send this to a friend" and finish-to-the-end.
+  (keywordseverywhere.com/news/instagram-algorithm-updates, updated 9 Dec 2026)
 - Growth = Reels that earn strangers' attention + DMs/comments that turn it into contacts.
 
 ## Lessons (one line per learning, newest last)
