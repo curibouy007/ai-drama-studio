@@ -1,0 +1,171 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-layout-allow-overlap": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 197.03,
+          "y": 143,
+          "width": 605.94,
+          "height": 138.09
+        },
+        "time": 1.292,
+        "rect": {
+          "left": 197.03,
+          "top": 143,
+          "right": 802.97,
+          "bottom": 281.09,
+          "width": 605.94,
+          "height": 138.09
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Half of you swiped me away in 3 seconds",
+        "message": "<div> \"Half of you swiped me away in 3 seconds\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.292,
+        "lastSeen": 1.292,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.292
+        ]
+      },
+      {
+        "selector": "div.row.gold > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 551.28,
+          "y": 807,
+          "width": 272.72,
+          "height": 61
+        },
+        "time": 1.292,
+        "rect": {
+          "left": 551.28,
+          "top": 807,
+          "right": 824,
+          "bottom": 868,
+          "width": 272.72,
+          "height": 61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "$0.00 of $20",
+        "message": "<b> \"$0.00 of $20\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.292,
+        "lastSeen": 3.875,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.292,
+          3.875
+        ]
+      }
+    ],
+    "duration": 23.25,
+    "samples": [
+      1.292,
+      3.875,
+      6.458,
+      9.042,
+      11.625,
+      14.208,
+      16.792,
+      19.375,
+      21.958,
+      23.217
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.292,
+      6.458,
+      11.625,
+      16.792,
+      21.958
+    ],
+    "checked": 17,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 186
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

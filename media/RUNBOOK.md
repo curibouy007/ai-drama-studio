@@ -36,7 +36,7 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
 - One idea per episode, ideally one real, useful AI tip inside the joke
   (a prompt, an automation, a free tool, a way to earn), so it is worth saving and sharing.
 - `hook` text: 3-8 words, a question or a surprising number.
-- Shots: `tino`, `byte`, `wide`, `screen` (screen shows a stats panel: kind `grid` or `trials`).
+- Shots: `tino`, `byte`, `wide`, `screen` (screen panel kinds: `grid`, `trials`, or `stats` with real `rows` [[label, value, hot|gold|good]], max 5 rows). Optional `hook_screen` (same shape) shows a panel from frame 1.
   Change shot every line; never the same shot twice in a row.
 - Moods: normal, worried, doubt, smug, happy.
 - End card: `cta` = "Day N of 60", `ctaSub` = a reason to follow ("Follow to see if it works").
@@ -124,6 +124,7 @@ cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series)
 - Day 1 early check (3 h, 20:36 Harare): 28 views, 21 reach, 0 interactions, avg watch 5.6 s of 21 s, skip rate ~56%. Normal reach for a 0-follower account; the weak spot is the first 3 seconds, so next hooks need a visual or a number on screen at frame 1, not a setup line.
 - Day 1 at ~11 h (04:36 Harare): 31 views, 26 reach, still 0 interactions, skip 57%, avg watch 5.4 s. Reach stalled after the first 3 h; Day 2 must open on a number on screen at frame 1.
 - Windsor cannot read Instagram DMs (no messaging permission); skip DM step until that changes. YouTube upload waits until a channel titled tech.cky is connected.
+- Day 1 at 24 h: 125 views, 104 reach, 0 interactions, skip 51%, avg watch 6.6 s of 21 s. Most reach came after hour 11, so judge an episode at 24 h, not 3 h. Day 2 tests one change: a real number on screen at frame 1 (stats panel). Compare Day 2's 24 h skip rate against 51%.
 
 ## Money plan (once there is an audience)
 

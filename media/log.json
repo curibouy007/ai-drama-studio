@@ -41,6 +41,20 @@
      "avg_watch_ms": 5439,
      "skip_rate_raw": 0.571,
      "note": "Windsor cached copy (plan has no on-demand refresh). Reach stalled after the 3 h check (+3 views, +5 reach)."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-12T15:38:12",
+     "hours_after_post": 24.0,
+     "views": 125,
+     "reach": 104,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 6573,
+     "total_watch_ms": 703363,
+     "skip_rate_raw": 0.509,
+     "note": "Reach grew 4x between 11 h and 24 h (26 -> 104) with zero interactions; skip fell to 51%, avg watch rose to 6.6 s (31% of 21 s)."
     }
    },
    "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
@@ -54,6 +68,29 @@
    ],
    "youtube_id": null,
    "youtube_note": "skipped: connected YouTube channel is 'Curious Kudakwashe Goza', not tech.cky"
+  },
+  {
+   "day": 2,
+   "file": "media/videos/day02.mp4",
+   "script": "media/studio/episodes/ep02.json",
+   "hook": "Half of you swiped me away in 3 seconds",
+   "topic": "Day 1 numbers reveal + the 3-second hook fix (tip)",
+   "length_s": 23.3,
+   "first_frame": "stats panel with real Day 1 numbers (125 views, 51%, 0, $0.00 of $20) + hook text",
+   "posted": true,
+   "media_id": "18134736850868411",
+   "posted_at_utc": "2026-12-12T15:48:58",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#contentcreator"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "change_tested": "frame 1 = real number on screen (vs Day 1 frame 1 = setup line over the room)"
   }
  ],
  "follower_history": [
@@ -73,6 +110,12 @@
    "time_harare": "04:36",
    "followers": 0,
    "media_count": 1
+  },
+  {
+   "date": "2026-12-12",
+   "time_harare": "17:40",
+   "followers": 0,
+   "media_count_before_post": 1
   }
  ],
  "blockers": [
