@@ -30,6 +30,11 @@
   .tile b { position: absolute; left: 10px; bottom: 10px; height: 8px; border-radius: 4px; background: #7dffb0; }
   .tile s { position: absolute; left: 10px; top: 10px; font-size: 28px; text-decoration: none; font-weight: 700;
     background: rgba(0,0,0,.45); padding: 2px 8px; border-radius: 8px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 6px; border-bottom: 2px solid #2a2540; font-size: 32px; }
+  .row span { color: #c9c3ee; }
+  .row b { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 40px; color: #fff; }
+  .row.hot b { color: #ff5c86; } .row.gold b { color: #ffd54a; } .row.good b { color: #7dffb0; }
+  #hook.top { top: 150px; }
   #cta { position: absolute; inset: 0; opacity: 0; }
   #cta-dim { position: absolute; inset: 0; background: rgba(16,10,34,.62); }
   #cta-day { position: absolute; left: 120px; width: 768px; top: 560px; text-align: center;
@@ -43,13 +48,13 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="21.29" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="23.25" data-width="1080" data-height="1920">
   <canvas id="stage" width="1080" height="1920" data-layout-ignore></canvas>
   <div id="hook" data-layout-allow-overlap></div>
   <div id="screen"><div id="scr-title"></div><div id="scr-sub"></div><div id="scr-grid"></div></div>
   <div id="cap"></div>
   <div id="cta"><div id="cta-dim"></div><div id="cta-day"></div><div id="cta-sub"></div><div id="cta-btn">Follow</div></div>
-  <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="21.29" data-track-index="2" data-volume="1"></audio>
+  <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="23.25" data-track-index="2" data-volume="1"></audio>
 </div>
 <script>
   window.__timelines = window.__timelines || {};
@@ -181,12 +186,19 @@ const SHOTS = {
 
 // ---------- DOM
 const $ = id => document.getElementById(id);
-$("hook").textContent = EP.hook; $("cta-day").textContent = EP.cta; $("cta-sub").textContent = EP.ctaSub;
+$("hook").textContent = EP.hook; if (EP.hook_screen) $("hook").classList.add("top"); $("cta-day").textContent = EP.cta; $("cta-sub").textContent = EP.ctaSub;
 const palette = ["#ff3b6b","#7b61ff","#ffb02e","#25c9b8","#3f9bff","#ff7a2b","#c04bff","#2fbf71"];
 let scrKind = null;
 function fillScreen(sc) {
-  if (scrKind === sc.kind + sc.title) return; scrKind = sc.kind + sc.title;
+  const sk = sc.kind + sc.title + JSON.stringify(sc.rows || ""); if (scrKind === sk) return; scrKind = sk;
   $("scr-title").textContent = sc.title;
+  if (sc.kind === "stats") {
+    $("scr-sub").textContent = sc.sub || "";
+    $("scr-grid").style.display = "block";
+    $("scr-grid").innerHTML = (sc.rows || []).map(r => `<div class="row ${r[2] || ""}"><span>${r[0]}</span><b>${r[1]}</b></div>`).join("");
+    return;
+  }
+  $("scr-grid").style.display = "grid";
   $("scr-sub").textContent = sc.kind === "trials" ? "Shown to non-followers first" : "Made while you slept";
   const n = sc.kind === "trials" ? 8 : 12; let h = "";
   for (let i = 0; i < n; i++) {
@@ -246,11 +258,12 @@ function renderAt(t) {
   glow.material.color.setHSL(0.52 + Math.sin(t * 0.7) * 0.03, 0.9, 0.62);
   renderer.render(scene, cam);
   // overlays
-  const hkEnd = EP.lines[0].start + 1.6; const hk = t < hkEnd ? clamp(Math.min(t / 0.25, (hkEnd - t) / 0.3), 0, 1) : 0;
+  const hkEnd = EP.lines[0].start + 1.6; const hk = t < hkEnd ? clamp(Math.min(EP.hook_screen ? 1 : t / 0.25, (hkEnd - t) / 0.3), 0, 1) : 0;
   $("hook").style.opacity = hk; $("hook").style.transform = `translateY(${(1 - hk) * 14}px)`;
-  const sc = last && shot === "screen" && last.screen;
+  const hookSc = shot === "hook" && EP.hook_screen;
+  const sc = hookSc ? EP.hook_screen : (last && shot === "screen" && last.screen);
   if (sc) fillScreen(sc);
-  const so = sc ? clamp((t - last.start) / 0.25, 0, 1) : 0;
+  const so = hookSc ? 1 : (sc ? clamp((t - last.start) / 0.25, 0, 1) : 0);
   $("screen").style.opacity = so; $("screen").style.transform = `translateY(${(1 - so) * 40}px) scale(${0.96 + so * 0.04})`;
   const cap = EP.captions.find(c => t >= c.start && t < c.end + 0.12);
   const capEl = $("cap");

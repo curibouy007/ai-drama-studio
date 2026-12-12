@@ -1,0 +1,26 @@
+{
+  "title": "Day 2: Half of you swiped me away in 3 seconds",
+  "hook": "Half of you swiped me away in 3 seconds",
+  "hook_seconds": 1.6,
+  "hook_screen": {"kind": "stats", "title": "Day 1 results", "sub": "Real numbers, 24 hours",
+    "rows": [["Views", "125"], ["Swiped away in 3 s", "51%", "hot"], ["Likes + comments", "0", "hot"], ["Earned", "$0.00 of $20", "gold"]]},
+  "lines": [
+    {"who": "byte", "say": "A hundred and twenty-five views. Fifty-one percent gone in three seconds.",
+     "caption": "125 views. 51% gone in 3 seconds.", "shot": "screen", "mood": "worried",
+     "screen": {"kind": "stats", "title": "Day 1 results", "sub": "Real numbers, 24 hours",
+       "rows": [["Views", "125"], ["Swiped away in 3 s", "51%", "hot"], ["Average watch", "6.6 s of 21 s", "hot"], ["Followers", "0", "hot"], ["Earned", "$0.00 of $20", "gold"]]}},
+    {"who": "tino", "say": "That's your face, Byte.", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "It's your hook, Tino. You opened with a setup.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "Zero likes. Zero followers. Zero dollars.", "shot": "wide", "mood": "worried"},
+    {"who": "byte", "say": "Free tip: put the number in second one, the problem in second three.",
+     "caption": "Free tip: number in second 1, problem in second 3.", "shot": "screen", "mood": "normal",
+     "screen": {"kind": "stats", "title": "The 3-second fix", "sub": "Steal this for your own reels",
+       "rows": [["Second 1", "A number", "good"], ["Second 3", "The problem", "good"], ["The end", "A reason to stay", "good"]]}},
+    {"who": "tino", "say": "And if it still flops?", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Then tomorrow you watch me fail. In public.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "I'm in.", "shot": "wide", "mood": "happy"}
+  ],
+  "cta": "Day 2 of 60",
+  "ctaSub": "Follow: does the fix work?",
+  "cta_seconds": 2.6
+}

@@ -85,7 +85,7 @@ def main(path):
     mx = max(e[2] for e in env) or 1
     for e in env:
         e[2] = round(min(1.0, e[2] / mx * 1.6), 3)
-    out = {"title": ep["title"], "hook": ep["hook"], "cta": ep["cta"], "ctaSub": ep.get("ctaSub", ""),
+    out = {"title": ep["title"], "hook": ep["hook"], "cta": ep["cta"], "ctaSub": ep.get("ctaSub", ""), "hook_screen": ep.get("hook_screen"),
            "duration": total, "lines": lines, "captions": caps, "env": env}
     (HERE / "episode.js").write_text("window.EP = " + json.dumps(out) + ";\n")
     idx = HERE / "index.html"
