@@ -122,6 +122,7 @@ cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series)
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
 - Day 1 posted 2026-12-11 (media 18126482456075382) to an account with 0 followers and 0 prior posts: Day 2 numbers are pure non-follower reach, the true baseline.
 - Day 1 early check (3 h, 20:36 Harare): 28 views, 21 reach, 0 interactions, avg watch 5.6 s of 21 s, skip rate ~56%. Normal reach for a 0-follower account; the weak spot is the first 3 seconds, so next hooks need a visual or a number on screen at frame 1, not a setup line.
+- Day 1 at ~11 h (04:36 Harare): 31 views, 26 reach, still 0 interactions, skip 57%, avg watch 5.4 s. Reach stalled after the first 3 h; Day 2 must open on a number on screen at frame 1.
 - Windsor cannot read Instagram DMs (no messaging permission); skip DM step until that changes. YouTube upload waits until a channel titled tech.cky is connected.
 
 ## Money plan (once there is an audience)
