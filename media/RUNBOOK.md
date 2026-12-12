@@ -87,7 +87,9 @@ Watchlist (global AI/AI-tips reel accounts to check; add new ones you find):
 noevarner.ai, tenfoldmarc, explainedbyruturaj, rigandcode, handlytech, mavgpt, godofprompt,
 yourchatgptguide, mattfarmerai, kallaway, sabrina_ramonov, nick_saraev, aitrendz.xyz,
 theaisavvy, mpaige13, aaronparnas1 (US news/tech, 4.7M-view AI shock hook 8 Dec 2026),
-cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series).
+cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series),
+ai.georg, louis_rlee, deanbuildsai, thesurajverse, erika.prompts (AI-tip reels in Ignix's US trending list, week of 7 Dec 2026;
+home countries not stated), ai.cinema021 (TikTok, anonymous; "Fruit Love Island" AI microdrama, 300M+ views, Mar 2026).
 
 ## What works (research, keep updating)
 
@@ -116,6 +118,24 @@ cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series)
   2 Dec 2026, flagged "use with caution"). Take the pattern only (a 3D character flexing money it doesn't
   have), never the character or the copyrighted song. Top Instagram Reels sound new this week:
   "December Magic" by Peaceful Reveries (231 new videos). (trendhaus.ai/tiktok-trends/month/2026-12; virlo.ai)
+- Keyword-comment CTAs are what small AI accounts ride to millions right now (Ignix US trending, week of 7 Dec 2026):
+  @ai.georg 18M views on 11.6K followers (0:20, "Comment 'Tokyo' and I'll DM you the prompt"), @louis_rlee 7.1M
+  (0:59, "Comment CODES"), @thesurajverse 6.3M (0:52, "Comment PROMPT"), @deanbuildsai 3.2M (0:20, "Comment DRAFT").
+  All give away one concrete prompt or tool. Pattern for us: put one real prompt in the episode and end with
+  "Comment PROMPT"; we can't send DMs (Windsor), so reply to each such comment with the prompt instead.
+  (ignix.social/trends/instagram; vendor data, US trending list, creators' countries not stated)
+- Episodic animated cliffhanger stories with comment voting are trending (7 Dec 2026): made-up animated zombie-outbreak
+  "survival" parts where each part "ends just as something goes wrong" and viewers vote in comments on what happens.
+  AI microdrama "Fruit Love Island" (TikTok, Mar 2026, 300M+ views) also let the audience vote, but drew "AI slop"
+  backlash and stopped after two weeks. Pattern for us: end on a cliffhanger and let comments pick tomorrow's hustle,
+  then credit the voter on screen; keep each episode honest and useful so it isn't slop. Cliffhanger and POV hooks
+  still tie for the top hit rate (33.4%, Virlo 11 Dec). (yahoo.com/entertainment, Chris Pugh, 7 Dec 2026;
+  en.wikipedia.org/wiki/Fruit_Love_Island; virlo.ai/trending-on-tiktok-this-week)
+- Instagram AI-label rule (from 2 Dec 2026): unlabeled realistic AI photos, video or voice-overs can't be recommended to
+  new people until labeled; cartoons, animation and clearly stylized images are exempt. Our 3D style is probably exempt
+  but our AI voices may count as realistic AI voice-overs, so keep `is_ai_generated: true` on every post. Instagram is
+  also building a "Series" feature to group Reels into episodes (not launched): when it appears, put Day 1-60 in it.
+  (blog.chatplace.io/en/instagram-update-what-changed, 10 Dec 2026; socialbee.com/blog/instagram-updates-news-features, 7 Dec 2026)
 
 ## Lessons (one line per learning, newest last)
 
