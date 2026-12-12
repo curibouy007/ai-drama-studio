@@ -125,6 +125,7 @@ cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series)
 - Day 1 at ~11 h (04:36 Harare): 31 views, 26 reach, still 0 interactions, skip 57%, avg watch 5.4 s. Reach stalled after the first 3 h; Day 2 must open on a number on screen at frame 1.
 - Windsor cannot read Instagram DMs (no messaging permission); skip DM step until that changes. YouTube upload waits until a channel titled tech.cky is connected.
 - Day 1 at 24 h: 125 views, 104 reach, 0 interactions, skip 51%, avg watch 6.6 s of 21 s. Most reach came after hour 11, so judge an episode at 24 h, not 3 h. Day 2 tests one change: a real number on screen at frame 1 (stats panel). Compare Day 2's 24 h skip rate against 51%.
+- Day 2 early check (2.8 h, 20:36 Harare): 124 views, 109 reach (about 4x Day 1 at 3 h), first like, but skip 72% (Day 1: 56%) and avg watch 4.1 s of 23.3 s. The number-on-screen opening reached more people but held fewer; re-check skip at 24 h before keeping it as the default.
 
 ## Money plan (once there is an audience)
 
