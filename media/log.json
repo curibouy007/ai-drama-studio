@@ -29,7 +29,7 @@
      "skip_rate_raw": 0.56,
      "note": "skip_rate returned as 0.56 (field type PERCENT; most likely 56% skipped in first 3 s). Avg watch 5.6 s of a 21 s reel (~27%). Zero interactions. reposts metric unavailable with Instagram Login."
     },
-    "check_13h": {
+    "check_11h": {
      "fetched_at_utc": "2026-12-12T02:37:00",
      "hours_after_post": 11.0,
      "views": 31,
