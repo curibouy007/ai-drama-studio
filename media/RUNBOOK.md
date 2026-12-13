@@ -36,7 +36,7 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
 - One idea per episode, ideally one real, useful AI tip inside the joke
   (a prompt, an automation, a free tool, a way to earn), so it is worth saving and sharing.
 - `hook` text: 3-8 words, a question or a surprising number.
-- Shots: `tino`, `byte`, `wide`, `screen` (screen panel kinds: `grid`, `trials`, or `stats` with real `rows` [[label, value, hot|gold|good]], max 5 rows). Optional `hook_screen` (same shape) shows a panel from frame 1.
+- Shots: `tino`, `byte`, `wide`, `screen` (screen panel kinds: `grid`, `trials`, or `stats` with real `rows` [[label, value, hot|gold|good]], max 5 rows). Optional `hook_screen` (same shape) shows a panel from frame 1. Optional `hook_shot` (`byte`, `tino`, `wide`) puts a character's face at frame 1 instead of the desk.
   Change shot every line; never the same shot twice in a row.
 - Moods: normal, worried, doubt, smug, happy.
 - End card: `cta` = "Day N of 60", `ctaSub` = a reason to follow ("Follow to see if it works").
@@ -73,6 +73,7 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
    TikTok via Windsor refuses GitHub links; leave TikTok to the owner (the video is in the repo).
 7. **Engage**: read new comments; reply to every genuine one in Byte's voice, short and warm.
    Hide spam. Reply to DMs within 24 hours (Windsor `reply_to_message`).
+   Anyone who comments a keyword (e.g. PROMPT) gets a public reply with that episode's `prompt_reply` from log.json.
 8. Record the post (day, media id, time, hook, topic) in `log.json`, commit, push.
 9. **Weekly (Sundays)**: web-search what top AI/3D-character reel accounts worldwide are doing this
    week (hooks, lengths, topics, calls to action) and add 2-3 lines to "What works".
@@ -137,6 +138,14 @@ home countries not stated), ai.cinema021 (TikTok, anonymous; "Fruit Love Island"
   also building a "Series" feature to group Reels into episodes (not launched): when it appears, put Day 1-60 in it.
   (blog.chatplace.io/en/instagram-update-what-changed, 10 Dec 2026; socialbee.com/blog/instagram-updates-news-features, 7 Dec 2026)
 
+- Originality rule (30 Apr 2026): Instagram stopped recommending photos and carousels from aggregator accounts (most posts in a
+  rolling 30 days are reposts). Original uploads, how-tos and visual stories are favoured. We make everything ourselves, so keep
+  it that way; never repost clips, even our own reels re-cut, as the bulk of a month. (socialmediatoday.com/news/instagram-expands-originality-reach-penalties/819016)
+- Weekly scan 13 Dec 2026: no new Reels-ranking change since the 2 Dec AI-label rule; named signals are still watch time, likes per
+  reach and sends per reach. A 2026 guide (unsourced) says 40%+ of Reels are watched muted and the first 1-2 s decide retention:
+  keep burned-in captions on every line and a face in motion at frame 1. (keywordseverywhere.com/news/instagram-algorithm-updates, updated 9 Dec 2026;
+  dev.to/fermainpariz/instagram-reels-strategy-2026-what-actually-works-data-backed-guide-11hn)
+
 ## Lessons (one line per learning, newest last)
 
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
@@ -147,6 +156,7 @@ home countries not stated), ai.cinema021 (TikTok, anonymous; "Fruit Love Island"
 - Day 1 at 24 h: 125 views, 104 reach, 0 interactions, skip 51%, avg watch 6.6 s of 21 s. Most reach came after hour 11, so judge an episode at 24 h, not 3 h. Day 2 tests one change: a real number on screen at frame 1 (stats panel). Compare Day 2's 24 h skip rate against 51%.
 - Day 2 early check (2.8 h, 20:36 Harare): 124 views, 109 reach (about 4x Day 1 at 3 h), first like, but skip 72% (Day 1: 56%) and avg watch 4.1 s of 23.3 s. The number-on-screen opening reached more people but held fewer; re-check skip at 24 h before keeping it as the default.
 - Day 2 at ~11 h (04:36 Harare): unchanged at 124 views, 109 reach, 1 like, skip 72%, same stall as Day 1 at 11 h. Until 24 h says otherwise, Day 3 opens on a character's face with the hook text and brings the number in on line 2, not as a full-screen slide.
+- Day 2 at 24 h: still 124 views, 109 reach, 1 like, skip 72%, avg watch 4.1 s (Windsor cache, may be stale). Day 1 grew 4x between 11 h and 24 h; Day 2 did not. So far the stats-slide opening = more first-hour reach, worse hold, no late growth. Day 3 drops the slide: Byte's face at frame 1, number on line 6, plus 'Comment PROMPT' CTA. Compare Day 3's 24 h skip against 51% (Day 1) and 72% (Day 2).
 
 ## Money plan (once there is an audience)
 

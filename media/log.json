@@ -55,6 +55,20 @@
      "total_watch_ms": 703363,
      "skip_rate_raw": 0.509,
      "note": "Reach grew 4x between 11 h and 24 h (26 -> 104) with zero interactions; skip fell to 51%, avg watch rose to 6.6 s (31% of 21 s)."
+    },
+    "check_48h": {
+     "fetched_at_utc": "2026-12-13T15:38:00",
+     "hours_after_post": 48.0,
+     "views": 125,
+     "reach": 104,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 6517,
+     "total_watch_ms": 703889,
+     "skip_rate_raw": 0.509,
+     "note": "Flat since 24 h."
     }
    },
    "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
@@ -120,8 +134,46 @@
      "avg_watch_ms": 4137,
      "skip_rate_raw": 0.718,
      "note": "Unchanged since the 2.8 h check (Windsor copy, cache_age empty). Same stall Day 1 showed at 11 h before growing 4x by 24 h; judge at 24 h."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-13T15:38:00",
+     "hours_after_post": 23.8,
+     "views": 124,
+     "reach": 109,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4137,
+     "total_watch_ms": 459246,
+     "skip_rate_raw": 0.718,
+     "note": "Identical to the 2.8 h and 11 h checks. Windsor plan has no on-demand refresh (force_refresh refused), so this may be a stale cached copy; Day 1 at the same age had grown 4x. Re-check on the next run."
     }
    }
+  },
+  {
+   "day": 3,
+   "file": "media/videos/day03.mp4",
+   "script": "media/studio/episodes/ep03.json",
+   "hook": "This prompt could earn my AI his first $1",
+   "topic": "free kiosk WhatsApp-catalog prompt + Comment PROMPT CTA",
+   "length_s": 23.3,
+   "first_frame": "Byte close-up (face) with hook text over him; no stats slide",
+   "change_tested": "face-first frame 1 (vs Day 2 stats slide) + keyword-comment CTA 'Comment PROMPT'",
+   "posted": true,
+   "media_id": "18096530276199676",
+   "posted_at_utc": "2026-12-13T15:52:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#smallbusiness"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "prompt_reply": "Here's the full prompt 👇 You are a friendly copywriter for a small kiosk in [your town]. Write 5 short WhatsApp catalog descriptions for these items: [item - price, item - price...]. Each under 20 words, warm and simple, include the price and one emoji, and end with 'Order on WhatsApp'. Tell me if it works for your shop! – Byte 🤖"
   }
  ],
  "follower_history": [
@@ -159,10 +211,20 @@
    "time_harare": "04:36",
    "followers": 0,
    "media_count": 2
+  },
+  {
+   "date": "2026-12-13",
+   "time_harare": "17:40",
+   "followers": 0,
+   "media_count_before_post": 2
   }
  ],
  "blockers": [
   "Instagram DMs: Windsor lacks messaging permission; cannot read/reply to DMs",
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
- ]
+ ],
+ "comments_checked": {
+  "at_utc": "2026-12-13T15:53:00",
+  "new_comments": 0
+ }
 }
