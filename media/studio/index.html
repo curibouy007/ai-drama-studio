@@ -48,13 +48,13 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="23.25" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="23.24" data-width="1080" data-height="1920">
   <canvas id="stage" width="1080" height="1920" data-layout-ignore></canvas>
   <div id="hook" data-layout-allow-overlap></div>
   <div id="screen"><div id="scr-title"></div><div id="scr-sub"></div><div id="scr-grid"></div></div>
   <div id="cap"></div>
   <div id="cta"><div id="cta-dim"></div><div id="cta-day"></div><div id="cta-sub"></div><div id="cta-btn">Follow</div></div>
-  <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="23.25" data-track-index="2" data-volume="1"></audio>
+  <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="23.24" data-track-index="2" data-volume="1"></audio>
 </div>
 <script>
   window.__timelines = window.__timelines || {};
@@ -213,7 +213,7 @@ function fillScreen(sc) {
 function setCam(t) {
   const hookEnd = EP.lines[0].start, ctaStart = EP.duration - 2.3;
   let key, t0, t1;
-  if (t < hookEnd) { key = "hook"; t0 = 0; t1 = hookEnd; }
+  if (t < hookEnd) { key = EP.hook_shot || "hook"; t0 = 0; t1 = hookEnd; }
   else if (t >= ctaStart) { key = "cta"; t0 = ctaStart; t1 = EP.duration; }
   else { const L = lastLine(t); key = L.shot === "screen" ? "screen" : L.shot; t0 = L.start; const i = EP.lines.indexOf(L); t1 = i + 1 < EP.lines.length ? EP.lines[i+1].start : ctaStart; }
   const s = SHOTS[key] || SHOTS.wide, k = ease((t - t0) / Math.max(0.5, t1 - t0));
