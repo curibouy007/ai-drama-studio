@@ -261,5 +261,17 @@
  "comments_checked": {
   "at_utc": "2026-12-13T15:53:00",
   "new_comments": 0
- }
+ },
+ "research_runs": [
+  {
+   "date": "2026-12-14",
+   "time_harare": "00:36",
+   "added_to_what_works": [
+    "Wrapped season (ChatGPT Wrapped, Later 11 Dec)",
+    "Story beats beat AI slop (TechCrunch 13 Dec; @xmliisu 3.6M)",
+    "December TikTok formats: Elf-on-the-Shelf proof, steering-wheel AI transition (Virlo 13 Dec)"
+   ],
+   "unread": "lindseygamble.com creator-economy 8 Dec 2026 (Instagram AI-label change details) - fetch refused, retry next run"
+  }
+ ]
 }

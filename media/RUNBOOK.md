@@ -91,6 +91,8 @@ theaisavvy, mpaige13, aaronparnas1 (US news/tech, 4.7M-view AI shock hook 8 Dec 
 cookingwhatever1 (daily money-goal series), athenalaylaa (daily December series),
 ai.georg, louis_rlee, deanbuildsai, thesurajverse, erika.prompts (AI-tip reels in Ignix's US trending list, week of 7 Dec 2026;
 home countries not stated), ai.cinema021 (TikTok, anonymous; "Fruit Love Island" AI microdrama, 300M+ views, Mar 2026).
+xmliisu (X, country not stated; Seedance AI-animated story shorts, 3.6M views 18 Nov 2026),
+wilderreedmusic / "Bjorn Bonebreaker" (AI music persona, ~0.5M TikTok followers, Viking father-son songs, Dec 2026).
 
 ## What works (research, keep updating)
 
@@ -145,6 +147,20 @@ home countries not stated), ai.cinema021 (TikTok, anonymous; "Fruit Love Island"
   reach and sends per reach. A 2026 guide (unsourced) says 40%+ of Reels are watched muted and the first 1-2 s decide retention:
   keep burned-in captions on every line and a face in motion at frame 1. (keywordseverywhere.com/news/instagram-algorithm-updates, updated 9 Dec 2026;
   dev.to/fermainpariz/instagram-reels-strategy-2026-what-actually-works-data-backed-guide-11hn)
+- "Wrapped" season is live (Later, 11 Dec 2026): "Forget Spotify Wrapped... the group chat is all about ChatGPT Wrapped" (audio:
+  "God's Plan x Love Me - arti.djs"). Year-end recap is a ready-made frame strangers already understand. Pattern for us: "Byte's
+  2026 Wrapped" built only from our real numbers (days posted, total views, likes, $0.00 earned); the honest flop totals are the joke.
+  Use it before ~20 Dec while the trend is hot. (later.com/blog/instagram-reels-trends; US-based blog, creators' countries not stated)
+- Story beats beat slop (TechCrunch, 13 Dec 2026; revid.ai, figures as of 23 Nov 2026): AI "Viking slop" songs and AI POV history
+  reels pull millions (one POV video 3M+ TikTok views; Bjorn Bonebreaker persona ~0.5M TikTok followers) but are now mocked as
+  slop and called "misinformation masquerading as educational content". Meanwhile @xmliisu's 100 s AI-animated toddler-and-dragon
+  short hit 3.6M views on X with a simple emotional arc. Pattern: a tiny real story with a want, an obstacle and a payoff in every
+  episode; never pass off invented facts as education. (techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet;
+  revid.ai/ai-animation-better-than-disney; countries not stated)
+- December TikTok formats (Virlo tracker, updated 13 Dec 2026, worldwide TikTok, vendor data): "Elf on the Shelf proof" (caught-it-moving
+  prank proof) examples at 21.4M, 19.8M and 10.7M views; "Steering wheel AI transition" (real shot cut to a stylized AI version) is new
+  this week; "Avril Lavigne slow-mo" rising +103%. Pattern for us: a "caught on camera" proof episode (Tino's phone "catches" Byte doing
+  something overnight), and a real-to-3D transition opener; never copy the songs, use original audio. (virlo.ai/trends)
 
 ## Lessons (one line per learning, newest last)
 
