@@ -148,6 +148,19 @@
      "total_watch_ms": 459246,
      "skip_rate_raw": 0.718,
      "note": "Identical to the 2.8 h and 11 h checks. Windsor plan has no on-demand refresh (force_refresh refused), so this may be a stale cached copy; Day 1 at the same age had grown 4x. Re-check on the next run."
+    },
+    "check_27h": {
+     "fetched_at_utc": "2026-12-13T18:37:00",
+     "hours_after_post": 26.8,
+     "views": 124,
+     "reach": 109,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4137,
+     "skip_rate_raw": 0.718,
+     "note": "Still identical to the 2.8 h numbers with cache_age empty, so this now looks real, not stale: Day 2 got no late growth (Day 1 grew 4x between 11 h and 24 h)."
     }
    }
   },
@@ -162,7 +175,7 @@
    "change_tested": "face-first frame 1 (vs Day 2 stats slide) + keyword-comment CTA 'Comment PROMPT'",
    "posted": true,
    "media_id": "18096530276199676",
-   "posted_at_utc": "2026-12-13T15:52:00",
+   "posted_at_utc": "2026-12-13T15:48:04",
    "caption_hashtags": [
     "#ai",
     "#claude",
@@ -173,7 +186,23 @@
    ],
    "youtube_id": null,
    "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "prompt_reply": "Here's the full prompt 👇 You are a friendly copywriter for a small kiosk in [your town]. Write 5 short WhatsApp catalog descriptions for these items: [item - price, item - price...]. Each under 20 words, warm and simple, include the price and one emoji, and end with 'Order on WhatsApp'. Tell me if it works for your shop! – Byte 🤖"
+   "prompt_reply": "Here's the full prompt 👇 You are a friendly copywriter for a small kiosk in [your town]. Write 5 short WhatsApp catalog descriptions for these items: [item - price, item - price...]. Each under 20 words, warm and simple, include the price and one emoji, and end with 'Order on WhatsApp'. Tell me if it works for your shop! – Byte 🤖",
+   "metrics": {
+    "early_check": {
+     "fetched_at_utc": "2026-12-13T18:37:00",
+     "hours_after_post": 2.8,
+     "posted_at_utc": "2026-12-13T15:48:04",
+     "views": 42,
+     "reach": 37,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 6050,
+     "skip_rate_raw": 0.564,
+     "note": "Face-first frame 1 held better than Day 2 (skip 56% vs 72%, avg watch 6.1 s vs 4.1 s of 23.3 s, 26% vs 18%) and matches Day 1 at 3 h (56%). Reach is 1/3 of Day 2 at the same age (37 vs 109) but above Day 1 (21). No likes, comments or PROMPT keywords yet. Windsor cache_age empty."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -217,6 +246,12 @@
    "time_harare": "17:40",
    "followers": 0,
    "media_count_before_post": 2
+  },
+  {
+   "date": "2026-12-13",
+   "time_harare": "20:36",
+   "followers": 0,
+   "media_count": 3
   }
  ],
  "blockers": [

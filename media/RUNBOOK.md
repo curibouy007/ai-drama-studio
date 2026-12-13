@@ -157,6 +157,7 @@ home countries not stated), ai.cinema021 (TikTok, anonymous; "Fruit Love Island"
 - Day 2 early check (2.8 h, 20:36 Harare): 124 views, 109 reach (about 4x Day 1 at 3 h), first like, but skip 72% (Day 1: 56%) and avg watch 4.1 s of 23.3 s. The number-on-screen opening reached more people but held fewer; re-check skip at 24 h before keeping it as the default.
 - Day 2 at ~11 h (04:36 Harare): unchanged at 124 views, 109 reach, 1 like, skip 72%, same stall as Day 1 at 11 h. Until 24 h says otherwise, Day 3 opens on a character's face with the hook text and brings the number in on line 2, not as a full-screen slide.
 - Day 2 at 24 h: still 124 views, 109 reach, 1 like, skip 72%, avg watch 4.1 s (Windsor cache, may be stale). Day 1 grew 4x between 11 h and 24 h; Day 2 did not. So far the stats-slide opening = more first-hour reach, worse hold, no late growth. Day 3 drops the slide: Byte's face at frame 1, number on line 6, plus 'Comment PROMPT' CTA. Compare Day 3's 24 h skip against 51% (Day 1) and 72% (Day 2).
+- Day 3 early check (2.8 h, 20:36 Harare): 42 views, 37 reach, 0 interactions, skip 56%, avg watch 6.1 s of 23.3 s. Face-first frame 1 held like Day 1 (56%) and far better than Day 2's stats slide (72%), with less first-hour reach than Day 2 (37 vs 109). Day 2 is still exactly 124/109 at 27 h with a fresh cache, so its late growth never came. Early read: face-first holds, slide reaches; judge at 24 h.
 
 ## Money plan (once there is an audience)
 
