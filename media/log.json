@@ -401,6 +401,22 @@
     "followers": 0,
     "money_usd": 0
    }
+  },
+  {
+   "date": "2026-12-15",
+   "time_harare": "00:36",
+   "job": "research",
+   "added_to_what_works": [
+    "Claude-named reels winning (Ignix 14 Dec: @ai.with.hemant 3M, @youhadmeatllm 2.2M, ~60 s)",
+    "Short recurring animated characters (@oddlumeai 15M at 0:10; aijourn 15 s dog series 97.2% non-follower views)",
+    "Sounds/formats 14 Dec: VOGUE #1 IG audio, Panem lip-sync +7425%, 'commit to a format' (mock news/game show)"
+   ],
+   "watchlist_added": [
+    "ai.with.hemant",
+    "youhadmeatllm",
+    "oddlumeai"
+   ],
+   "unread": "world-today-journal.com China AI short-drama 1.6B views article - fetch refused, don't retry"
   }
  ]
 }

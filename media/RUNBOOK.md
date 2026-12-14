@@ -93,6 +93,8 @@ ai.georg, louis_rlee, deanbuildsai, thesurajverse, erika.prompts (AI-tip reels i
 home countries not stated), ai.cinema021 (TikTok, anonymous; "Fruit Love Island" AI microdrama, 300M+ views, Mar 2026).
 xmliisu (X, country not stated; Seedance AI-animated story shorts, 3.6M views 18 Nov 2026),
 wilderreedmusic / "Bjorn Bonebreaker" (AI music persona, ~0.5M TikTok followers, Viking father-son songs, Dec 2026).
+ai.with.hemant (Claude-to-Instagram workflow reel, 3M views on 17.8K followers, week of 14 Dec 2026), youhadmeatllm (Claude Code prompt reel, 2.2M on 26.7K),
+oddlumeai (10 s animated POV reels, 15M on 11.3K followers, week of 14 Dec 2026); countries not stated.
 
 ## What works (research, keep updating)
 
@@ -161,6 +163,24 @@ wilderreedmusic / "Bjorn Bonebreaker" (AI music persona, ~0.5M TikTok followers,
   prank proof) examples at 21.4M, 19.8M and 10.7M views; "Steering wheel AI transition" (real shot cut to a stylized AI version) is new
   this week; "Avril Lavigne slow-mo" rising +103%. Pattern for us: a "caught on camera" proof episode (Tino's phone "catches" Byte doing
   something overnight), and a real-to-3D transition opener; never copy the songs, use original audio. (virlo.ai/trends)
+
+- Claude itself is a winning reel topic this week (Ignix, Instagram US trending, week of 14 Dec 2026): @ai.with.hemant 3M views on
+  17.8K followers (1:06, "Connect Claude to Instagram and Plan a Week of Reels", CTA "link in bio"); @youhadmeatllm 2.2M on 26.7K
+  (1:00, a Claude Code prompt, CTA prompt "on the page linked in my bio"); @thesurajverse again with "comment PROMPT". Our show IS
+  Claude running an Instagram account, so say "Claude" in the hook and show one real step of how it runs tech.cky (the honest
+  version, with our real numbers). Note these winners run ~60 s, 2-3x our length. (ignix.social/trends/instagram; countries not stated)
+- Short recurring animated characters keep winning with strangers: @oddlumeai 15M views on 11.3K followers, 0:10, hook "POV: Your
+  hamster hears the beat and goes WILD!" (Ignix, week of 14 Dec 2026). Case study (AI artist Oksana Bondarieva, Los Angeles; aijourn,
+  15 Sep 2026): ~15 s 3D episodes of one recurring dog in everyday situations, 4.4M views in 90 days, 97.2% from non-followers,
+  ep1 1.08M views and 1,155 follows, AI label on every post. Pattern: one recognisable everyday situation per episode, 10-15 s,
+  same characters; test a 10-12 s cut against our 21-24 s. (ignix.social/trends/instagram; aijourn.com/one-person-one-studio-what-4-4-million-views-reveal-about-ai-native-animation)
+- Sounds and formats, 14 Dec 2026: No. 1 Instagram Reels audio is "VOGUE" (Don Toliver feat. Tame Impala & FKA Twigs, 129 new Reels
+  in 7 days), then "December Magic" (97). Windsor can't attach Instagram library audio, so we keep original audio; the owner could
+  add a trending sound in-app only if they post by hand. Fastest-growing TikTok format: "Panem today, Panem tomorrow" lip-sync
+  (+7425% creators week on week, examples 8.1M/3M; Virlo, 14 Dec), whose advice is "copy the Christmas trend, not the idea".
+  AI-show makers (Fruit Love Island's own blog, self-reported 300M+ views) say AI series work best when they "commit to a format"
+  (dating show, news broadcast): consider framing Byte's numbers as a mock "nightly news" or "game show" segment. (virlo.ai/data/trending-songs-on-instagram;
+  virlo.ai/trends; fruitloveisland.ai/blog/ai-shows-tiktok-2026)
 
 ## Lessons (one line per learning, newest last)
 
