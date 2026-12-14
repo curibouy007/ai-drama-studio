@@ -69,6 +69,17 @@
      "total_watch_ms": 703889,
      "skip_rate_raw": 0.509,
      "note": "Flat since 24 h."
+    },
+    "check_72h": {
+     "fetched_at_utc": "2026-12-14T15:38:01",
+     "hours_after_post": 72.0,
+     "views": 125,
+     "reach": 104,
+     "likes": 0,
+     "comments": 0,
+     "avg_watch_ms": 6517,
+     "skip_rate_raw": 0.509,
+     "note": "Flat since 24 h."
     }
    },
    "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
@@ -161,6 +172,17 @@
      "avg_watch_ms": 4137,
      "skip_rate_raw": 0.718,
      "note": "Still identical to the 2.8 h numbers with cache_age empty, so this now looks real, not stale: Day 2 got no late growth (Day 1 grew 4x between 11 h and 24 h)."
+    },
+    "check_48h": {
+     "fetched_at_utc": "2026-12-14T15:38:01",
+     "hours_after_post": 47.8,
+     "views": 124,
+     "reach": 109,
+     "likes": 1,
+     "comments": 0,
+     "avg_watch_ms": 4137,
+     "skip_rate_raw": 0.718,
+     "note": "Flat since 2.8 h."
     }
    }
   },
@@ -214,8 +236,46 @@
      "avg_watch_ms": 5643,
      "skip_rate_raw": 0.549,
      "note": "Up from 42/37 at 2.8 h (Day 2 was flat over the same window). Skip 55% still matches Day 1 (51% at 24 h), far better than Day 2 (72%). No PROMPT comments yet. cache_age empty."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-14T15:38:01",
+     "hours_after_post": 23.8,
+     "views": 120,
+     "reach": 109,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 5413,
+     "total_watch_ms": 600856,
+     "skip_rate_raw": 0.55,
+     "note": "Grew 55 -> 120 views between 11 h and 24 h. Reach 109 = Day 2's 24 h reach exactly, with skip 55% vs 72%. Still zero interactions. cache_age empty."
     }
    }
+  },
+  {
+   "day": 4,
+   "file": "media/videos/day04.mp4",
+   "script": "media/studio/episodes/ep04.json",
+   "hook": "My AI's 2026 Wrapped is rough",
+   "topic": "Byte's 2026 Wrapped from real totals + 'don't open on a data slide' lesson + comment-your-worst-number CTA",
+   "length_s": 24.0,
+   "first_frame": "Byte close-up (face) with hook text",
+   "change_tested": "trend frame (Wrapped) + low-effort comment prompt ('Comment your worst number this year'), keeping face-first frame 1",
+   "posted": true,
+   "media_id": "17912141769599235",
+   "posted_at_utc": "2026-12-14T15:50:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#wrapped"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {}
   }
  ],
  "follower_history": [
@@ -271,6 +331,12 @@
    "time_harare": "04:36",
    "followers": 0,
    "media_count": 3
+  },
+  {
+   "date": "2026-12-14",
+   "time_harare": "17:40",
+   "followers": 0,
+   "media_count_before_post": 3
   }
  ],
  "blockers": [
@@ -278,7 +344,7 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-13T15:53:00",
+  "at_utc": "2026-12-14T15:52:00",
   "new_comments": 0
  },
  "research_runs": [
