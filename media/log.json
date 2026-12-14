@@ -201,6 +201,19 @@
      "avg_watch_ms": 6050,
      "skip_rate_raw": 0.564,
      "note": "Face-first frame 1 held better than Day 2 (skip 56% vs 72%, avg watch 6.1 s vs 4.1 s of 23.3 s, 26% vs 18%) and matches Day 1 at 3 h (56%). Reach is 1/3 of Day 2 at the same age (37 vs 109) but above Day 1 (21). No likes, comments or PROMPT keywords yet. Windsor cache_age empty."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-14T02:38:00",
+     "hours_after_post": 10.8,
+     "views": 55,
+     "reach": 51,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 5643,
+     "skip_rate_raw": 0.549,
+     "note": "Up from 42/37 at 2.8 h (Day 2 was flat over the same window). Skip 55% still matches Day 1 (51% at 24 h), far better than Day 2 (72%). No PROMPT comments yet. cache_age empty."
     }
    }
   }
@@ -252,6 +265,12 @@
    "time_harare": "20:36",
    "followers": 0,
    "media_count": 3
+  },
+  {
+   "date": "2026-12-14",
+   "time_harare": "04:36",
+   "followers": 0,
+   "media_count": 3
   }
  ],
  "blockers": [
@@ -272,6 +291,29 @@
     "December TikTok formats: Elf-on-the-Shelf proof, steering-wheel AI transition (Virlo 13 Dec)"
    ],
    "unread": "lindseygamble.com creator-economy 8 Dec 2026 (Instagram AI-label change details) - fetch refused, retry next run"
+  },
+  {
+   "date": "2026-12-14",
+   "time_harare": "04:36",
+   "job": "ideas",
+   "added_ideas": [
+    "Byte's 2026 Wrapped (real totals)",
+    "Caught on camera: what my AI does at 3am",
+    "Instagram's skip-rate number (send-to-a-creator tip)"
+   ],
+   "removed_ideas": [
+    "My AI wants a salary now (thin, unsourced)",
+    "Me explaining to my AI why 1 like is a win (merged into Wrapped)"
+   ],
+   "totals_at_run": {
+    "posts": 3,
+    "views": 304,
+    "reach_sum": 264,
+    "likes": 1,
+    "comments": 0,
+    "followers": 0,
+    "money_usd": 0
+   }
   }
  ]
 }
