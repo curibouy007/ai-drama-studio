@@ -199,6 +199,7 @@ oddlumeai (10 s animated POV reels, 15M on 11.3K followers, week of 14 Dec 2026)
 - Day 4 early check (2.8 h, 20:36 Harare): only 6 views, 4 reach (Days 1-3 at ~3 h: 21-109 reach), 0 interactions, skip 50%, avg watch 3.6 s of 24 s. Slowest start yet with the Wrapped trend frame; not a verdict (Day 1 also grew late), re-check at 11 h and 24 h. If still <30 reach at 24 h, suspect the post was held back (check AI label/caption) rather than the hook.
 - Day 4 at ~11 h (04:36 Harare): 13 views, 11 reach, skip 62%, avg watch 5.4 s, 0 interactions; still the weakest reel (Days 1-3 at ~11 h: 26-109 reach). The Wrapped trend frame did not lift reach; next ideas switch to 'Claude' in the hook and 10-12 s everyday-situation cuts.
 - Day 4 at 24 h: 17 views, 14 reach, skip 59%, 0 interactions; Days 1-3 at 24 h all reached 104-109. Skip was normal, so viewers didn't reject it, Instagram barely showed it: the Wrapped trend frame/#wrapped tag is the only new variable. Avoid trend-tag frames for now; Day 5 tests 'Claude' in the hook with a normal tag set.
+- Day 5 early check (2.8 h, 20:36 Harare): 41 views, 30 reach, 0 interactions, skip 51%, avg watch 6.7 s of 22.4 s. Back to a normal start (Day 3 at 3 h: 42/37) after Day 4's 4 reach, which supports "#wrapped/trend frame held Day 4 back". Best 3 h hold yet (skip 51%, 30% of the reel watched) with Tino's face + "Claude" in the hook. Still no likes/comments/CLAUDE keywords; judge reach at 24 h vs the ~105-110 norm.
 
 ## Money plan (once there is an audience)
 
