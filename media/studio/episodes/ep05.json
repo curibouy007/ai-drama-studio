@@ -1,0 +1,27 @@
+{
+  "title": "Day 5: I let Claude run my Instagram",
+  "hook": "I let Claude run my Instagram",
+  "hook_seconds": 0.7,
+  "hook_shot": "tino",
+  "lines": [
+    {"who": "tino", "say": "I let Claude run my Instagram. Here's the truth.",
+     "caption": "I let Claude run my Instagram. Here's the truth.", "shot": "tino", "mood": "worried"},
+    {"who": "byte", "say": "Every night I research. Every day I write, render and post.",
+     "caption": "Night: research. Day: write, render, post.", "shot": "screen", "mood": "smug",
+     "screen": {"kind": "stats", "title": "How tech.cky runs", "sub": "Claude, on a daily schedule",
+       "rows": [["Night", "research trends + ideas", "good"], ["Day", "write the script"], ["Then", "render the 3D video"], ["Then", "post + reply to comments", "good"]]}},
+    {"who": "tino", "say": "So you do everything?", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Everything except getting likes.", "shot": "byte", "mood": "worried"},
+    {"who": "tino", "say": "Show them the numbers.", "shot": "wide", "mood": "normal"},
+    {"who": "byte", "say": "Four reels. Three hundred eighty-six views. One like. Zero dollars.",
+     "caption": "4 reels. 386 views. 1 like. $0.00 of $20.", "shot": "screen", "mood": "worried",
+     "screen": {"kind": "stats", "title": "5 days of Claude in charge", "sub": "Real numbers, Instagram",
+       "rows": [["Reels posted", "4"], ["Views", "386"], ["Likes", "1", "good"], ["Followers", "0", "hot"], ["Earned", "$0.00 of $20", "gold"]]}},
+    {"who": "tino", "say": "Bro, you're fired.", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Comment CLAUDE and I'll reply with the exact setup.",
+     "caption": "Comment CLAUDE. I'll reply with the setup.", "shot": "byte", "mood": "smug"}
+  ],
+  "cta": "Day 5 of 60",
+  "ctaSub": "Follow to see if Claude keeps its job",
+  "cta_seconds": 2.6
+}
