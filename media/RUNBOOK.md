@@ -95,6 +95,7 @@ xmliisu (X, country not stated; Seedance AI-animated story shorts, 3.6M views 18
 wilderreedmusic / "Bjorn Bonebreaker" (AI music persona, ~0.5M TikTok followers, Viking father-son songs, Dec 2026).
 ai.with.hemant (Claude-to-Instagram workflow reel, 3M views on 17.8K followers, week of 14 Dec 2026), youhadmeatllm (Claude Code prompt reel, 2.2M on 26.7K),
 oddlumeai (10 s animated POV reels, 15M on 11.3K followers, week of 14 Dec 2026); countries not stated.
+masti_kids_tv (3D cartoon bee dance reel, 2.4M on 18.9K followers, 0:10, week of 14 Dec 2026; country not stated).
 
 ## What works (research, keep updating)
 
@@ -181,6 +182,21 @@ oddlumeai (10 s animated POV reels, 15M on 11.3K followers, week of 14 Dec 2026)
   AI-show makers (Fruit Love Island's own blog, self-reported 300M+ views) say AI series work best when they "commit to a format"
   (dating show, news broadcast): consider framing Byte's numbers as a mock "nightly news" or "game show" segment. (virlo.ai/data/trending-songs-on-instagram;
   virlo.ai/trends; fruitloveisland.ai/blog/ai-shows-tiktok-2026)
+- Night scan 16 Dec 2026 (00:36 Harare): "AI runs my Instagram" is now the biggest AI reel topic. @thesurajverse's reel grew to
+  7.6M views on 41.7K followers (0:52, hook "What if AI could manage your Instagram content for an entire week?", CTA comment PROMPT);
+  @ai.with.hemant 3M and @youhadmeatllm 2.2M are both Claude reels. A 0:10 3D cartoon bee (@masti_kids_tv) got 2.4M on 18.9K. Our
+  premise is that exact hook, told honestly: lead with "Claude runs this account" plus the real number, one real step shown.
+  (ignix.social/trends/instagram, updated 15 Dec 2026; vendor data, countries not stated)
+- Series that binge win more now: Meta's Q3 update says Reels recommendations "now considers sequences of videos" with finer
+  watch-time signals (+4% Reels time) (brandnation.co.uk/the-social-media-updates-to-know-in-december-2026, 8 Dec 2026). Daily
+  countdown series are hitting: Virlo headline "TikTok Advent Calendar Series: A Diet Coke Countdown's Day 2 Hit 1.3M" (13 Dec 2026;
+  article not readable, headline only, unverified). Pattern: "Day N of 60" visible at frame 1, each episode ends on a hook for the next
+  ("tomorrow Byte tries X"), and a recurring visual counter so a stranger who sees one wants the next.
+- Audience mood: Merriam-Webster's 2026 word of the year is "agency" (AP via Fast Company, 14 Dec 2026), chosen for "fresh anxieties"
+  about losing control to AI plus "a new resolve"; 2025's was "slop". Editor: "We value human writing ... more than artificial
+  writing." Pattern for us: Tino stays the one who decides, Byte does the work and gets checked by real numbers; frame episodes as
+  "a human keeping control of an AI", never as AI replacing people, and keep every episode useful so it never reads as slop.
+  (fastcompany.com/91657680/merriam-webster-announces-2026-word-year-snapshot-of-fresh-anxieties)
 
 ## Lessons (one line per learning, newest last)
 
