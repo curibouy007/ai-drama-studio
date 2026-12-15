@@ -289,6 +289,19 @@
      "total_watch_ms": 17841,
      "skip_rate_raw": 0.5,
      "note": "UNUSUAL: very slow start. Day 1-3 at ~3 h: 28/21, 124/109, 42/37 views/reach. Day 4 only 6/4. Skip 50% (best yet, tiny sample), avg watch 3.6 s of 24 s. Possible causes: distribution delay, #wrapped/trend frame classified differently, or AI-label/originality check. Re-check at 11 h and 24 h before drawing conclusions. data_fetched_at is this run, cache_age empty."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-15T02:40:00",
+     "hours_after_post": 10.8,
+     "views": 13,
+     "reach": 11,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 5375,
+     "skip_rate_raw": 0.615,
+     "note": "Still far behind Days 1-3 at ~11 h (31/26, 124/109, 55/51 views/reach). Windsor cache (plan has no on-demand refresh), cache_age empty. Skip 61.5% on a face-first open (Day 3: 55%). Judge at 24 h; if <30 reach, suspect the trend frame/#wrapped tag or a hold-back, not just the hook."
     }
    }
   }
@@ -358,6 +371,12 @@
    "time_harare": "20:36",
    "followers": 0,
    "media_count": 4
+  },
+  {
+   "date": "2026-12-15",
+   "time_harare": "04:36",
+   "followers": 0,
+   "media_count": 4
   }
  ],
  "blockers": [
@@ -417,6 +436,29 @@
     "oddlumeai"
    ],
    "unread": "world-today-journal.com China AI short-drama 1.6B views article - fetch refused, don't retry"
+  },
+  {
+   "date": "2026-12-15",
+   "time_harare": "04:36",
+   "job": "ideas",
+   "added_ideas": [
+    "I let Claude run my Instagram (real numbers, one real step)",
+    "Byte News at 9 (mock nightly news, ~12 s)",
+    "POV: your AI hears a payment notification (10 s everyday situation)"
+   ],
+   "removed_ideas": [
+    "Instagram just changed the rules for AIs like me (stale, 2 Dec rule)",
+    "My AI is flexing money he doesn't have (use-with-caution meme, aging)"
+   ],
+   "totals_at_run": {
+    "posts": 4,
+    "views": 382,
+    "reach_sum": 333,
+    "likes": 1,
+    "comments": 0,
+    "followers": 0,
+    "money_usd": 0
+   }
   }
  ]
 }
