@@ -715,6 +715,30 @@
     "followers": 0,
     "money_usd": 0
    }
+  },
+  {
+   "date": "2026-12-17",
+   "time_harare": "00:36",
+   "job": "research",
+   "findings": [
+    "Claude-runs-my-X keeps winning: @pedrambuilds 1.4M on 15.4K ('Claude can run your YouTube channel', 1:02) (ignix, 16 Dec)",
+    "Tech/AI formats 2x+ usual reach: result in second one (15x), explain via familiar thing (22x), daily annoyance first (13x) (tryvolume, 16 Dec)",
+    "No ranking change 10-17 Dec; 45% of recommended Reels <1 day old; Trial Reels capped per 30 days; new TikTok AI meme 'Theater going insane Gemini AI' (virlo, 16 Dec)"
+   ],
+   "sources": [
+    "ignix.social/trends/instagram",
+    "tryvolume.app/working/tech-and-ai",
+    "keywordseverywhere.com/news/instagram-algorithm-updates",
+    "metricool.com/instagram-news",
+    "virlo.ai/trends"
+   ],
+   "watchlist_added": [
+    "pedrambuilds",
+    "maverickgpt",
+    "custom_adventurist",
+    "jaestech",
+    "marcinteodoru"
+   ]
   }
  ]
 }

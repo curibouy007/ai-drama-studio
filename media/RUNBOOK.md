@@ -96,6 +96,9 @@ wilderreedmusic / "Bjorn Bonebreaker" (AI music persona, ~0.5M TikTok followers,
 ai.with.hemant (Claude-to-Instagram workflow reel, 3M views on 17.8K followers, week of 14 Dec 2026), youhadmeatllm (Claude Code prompt reel, 2.2M on 26.7K),
 oddlumeai (10 s animated POV reels, 15M on 11.3K followers, week of 14 Dec 2026); countries not stated.
 masti_kids_tv (3D cartoon bee dance reel, 2.4M on 18.9K followers, 0:10, week of 14 Dec 2026; country not stated).
+pedrambuilds ("Claude can run your YouTube channel" reel, 1.4M on 15.4K, 1:02, Ignix 16 Dec 2026), maverickgpt (TikTok, 637K followers,
+"Claude doubled my Wi-Fi speed" 34x usual), custom_adventurist (Instagram, 290K), jaestech (TikTok, 212K), marcinteodoru (Instagram, 57K)
+(tech/AI result-first and meme hooks, tryvolume.app 16 Dec 2026); countries not stated.
 
 ## What works (research, keep updating)
 
@@ -197,6 +200,24 @@ masti_kids_tv (3D cartoon bee dance reel, 2.4M on 18.9K followers, 0:10, week of
   writing." Pattern for us: Tino stays the one who decides, Byte does the work and gets checked by real numbers; frame episodes as
   "a human keeping control of an AI", never as AI replacing people, and keep every episode useful so it never reads as slop.
   (fastcompany.com/91657680/merriam-webster-announces-2026-word-year-snapshot-of-fresh-anxieties)
+
+- Night scan 17 Dec 2026 (00:36 Harare), 1/3: "Claude runs my X" keeps spreading to new platforms. @pedrambuilds 1.4M views on 15.4K
+  followers (1:02, hook "Claude can run your YouTube channel for you now. Setup takes thirty seconds.", no CTA, caption walks the real
+  setup). Third Claude-runs-an-account reel in the top list in a week (after @thesurajverse 7.6M, @ai.with.hemant 3M). Pattern: our
+  sequel/"Claude ran my Instagram" line is the right lane; say the time cost ("setup took X") and show one real step, no fake ease.
+  (ignix.social/trends/instagram, updated 16 Dec 2026; vendor data, country not stated)
+- Night scan 17 Dec, 2/3: tech/AI formats beating their creators' usual reach by 2x+ this week (tryvolume.app/working/tech-and-ai,
+  measured 16 Dec 2026, 283 posts by 129 accounts, TikTok + Instagram, vendor data): "show the finished result in second one" (typically
+  15x; e.g. @maverickgpt, TikTok, 637K: "Claude doubled my Wi-Fi speed", 34x), "explain hard tech through something familiar" (22x),
+  "name the exact daily annoyance first" (13x), "scary AI update, then a quick fix" (12x). Pattern for us: frame 1 = the payoff or the
+  annoyance (e.g. the $0.00 counter or a kiosk owner's messy price list), then the explanation; explain Byte's work through everyday
+  Harare things (kiosk, kombi, bread). (countries not stated)
+- Night scan 17 Dec, 3/3: platform notes. No confirmed Instagram ranking change 10-17 Dec (keywordseverywhere.com, updated 9 Dec).
+  Meta Q3: "nearly 45% of recommended Reels" are under a day old, so post daily and on time; a missed day costs more than a weak one.
+  Metricool (entries undated): Trial Reels now have a cap per 30 days, so spend them only on hook A/B tests once eligible; "Series" is
+  still a limited test. Fresh TikTok formats (Virlo, updated 16 Dec 2026, worldwide): "Doomsday movie interview meme" (new, 231 creators,
+  examples 6.9M) and "Theater going insane Gemini AI" (new, 83 creators, no view data yet): an AI-reaction meme is forming; check it
+  next scan before using, original audio only. (keywordseverywhere.com/news/instagram-algorithm-updates; metricool.com/instagram-news; virlo.ai/trends)
 
 ## Lessons (one line per learning, newest last)
 
