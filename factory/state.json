@@ -1,6 +1,6 @@
 {
   "series": 2,
-  "episode": 2,
+  "episode": 3,
   "bible": {
     "title": "Inheritance of Shadows",
     "premise": "When Parisian art conservator Amina Diallo inherits the controlling stake of her late father's shipping dynasty in Mombasa, she is thrown into a ruthless succession war against her bitter stepfamily. As she investigates her father's suspicious demise alongside her estranged childhood sweetheart, a trail of poisoned secrets leads from Kenyan docks to high-stakes auction houses in Geneva. To survive, Amina must decipher a hidden family cipher before her father's true killer claims her life and legacy.",
@@ -51,6 +51,7 @@
   },
   "log": [
     "E1 The Warm Lockbox: In Paris, art conservator Amina Diallo learns of her estranged father's sudden death and receives an antique lockbox that is mysteriously warm to the touch.",
-    "E2 Shattered Welcome: Upon arriving at her late father's Mombasa estate, Amina is threatened by stepmother Victoria to sign away her inheritance until a sniper shot shatters the foyer window."
+    "E2 Shattered Welcome: Upon arriving at her late father's Mombasa estate, Amina is threatened by stepmother Victoria to sign away her inheritance until a sniper shot shatters the foyer window.",
+    "E3 The Poisoned Codicil: Ousmane's secret codicil disinherits Victoria and awards the shipping empire to Amina, provoking a violent death threat from Tariq."
   ]
 }
