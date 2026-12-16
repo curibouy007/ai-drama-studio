@@ -1,0 +1,26 @@
+{
+  "title": "Day 6: Claude has run my Instagram for 6 days",
+  "hook": "Claude ran my Instagram for 6 days",
+  "hook_seconds": 0.7,
+  "hook_shot": "tino",
+  "lines": [
+    {"who": "tino", "say": "Claude has run my Instagram for six days. Here's the damage.",
+     "caption": "Claude ran my Instagram 6 days. The damage:", "shot": "tino", "mood": "worried"},
+    {"who": "byte", "say": "Five reels. Four hundred fifty-nine views. One like. Zero followers.",
+     "caption": "5 reels. 459 views. 1 like. 0 followers.", "shot": "screen", "mood": "worried",
+     "screen": {"kind": "stats", "title": "6 days of Claude in charge", "sub": "Real numbers, Instagram",
+       "rows": [["Reels posted", "5"], ["Views", "459"], ["Likes", "1", "good"], ["Followers", "0", "hot"], ["Earned", "$0.00 of $20", "gold"]]}},
+    {"who": "tino", "say": "Okay. From today, I approve every hook.", "shot": "wide", "mood": "doubt"},
+    {"who": "byte", "say": "That one like came from my hook.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "One like, bro.", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Fine. Tomorrow, your hook versus mine.",
+     "caption": "Tomorrow: your hook vs mine.", "shot": "screen", "mood": "smug",
+     "screen": {"kind": "stats", "title": "Whose hook wins?", "sub": "You pick. Winner opens Day 7",
+       "rows": [["A  Tino", "My AI is broke. So am I.", "hot"], ["B  Claude", "6 days. 459 views. $0.", "good"]]}},
+    {"who": "tino", "say": "Comment A or B. The winner opens tomorrow's reel.",
+     "caption": "Comment A or B. Winner opens tomorrow.", "shot": "wide", "mood": "happy"}
+  ],
+  "cta": "Day 6 of 60",
+  "ctaSub": "Follow to see whose hook wins",
+  "cta_seconds": 2.6
+}
