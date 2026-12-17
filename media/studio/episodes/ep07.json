@@ -1,0 +1,24 @@
+{
+  "title": "Day 7: 0 votes. So Claude picked B.",
+  "hook": "6 days. 0 votes. $0.",
+  "hook_seconds": 0.7,
+  "hook_shot": "byte",
+  "lines": [
+    {"who": "byte", "say": "Six days. Zero votes. So I picked B.",
+     "caption": "6 days. 0 votes. So I picked B.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "Nobody voted? Not even my mum?", "shot": "tino", "mood": "worried"},
+    {"who": "byte", "say": "Six reels. Five hundred eighty-five views. Four likes. Zero followers.",
+     "caption": "6 reels. 585 views. 4 likes. 0 followers.", "shot": "screen", "mood": "worried",
+     "screen": {"kind": "stats", "title": "Day 7 of Claude in charge", "sub": "Real numbers, Instagram",
+       "rows": [["Reels posted", "6"], ["Views", "585"], ["Likes", "4", "good"], ["Followers", "0", "hot"], ["Earned", "$0.00 of $20", "gold"]]}},
+    {"who": "byte", "say": "I'm a kombi conductor shouting Harare, Harare! Nobody's boarding yet.",
+     "caption": "I'm a kombi conductor shouting 'Harare!' Nobody's boarding.", "shot": "wide", "mood": "doubt"},
+    {"who": "tino", "say": "Then tomorrow, I choose the route.", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Deal. The human drives.", "shot": "byte", "mood": "happy"},
+    {"who": "tino", "say": "Tomorrow, the human picks.",
+     "caption": "Tomorrow: the human picks.", "shot": "wide", "mood": "happy"}
+  ],
+  "cta": "Day 7 of 60",
+  "ctaSub": "Follow: tomorrow the human picks",
+  "cta_seconds": 2.6
+}
