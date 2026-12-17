@@ -376,6 +376,12 @@
      "likes": 0,
      "skip_rate_raw": 0.588,
      "note": "Flat."
+    },
+    "recheck_d4": {
+     "fetched_at_utc": "2026-12-17T18:37:00",
+     "views": 17,
+     "reach": 15,
+     "note": "Still held back."
     }
    }
   },
@@ -461,6 +467,15 @@
      "skip_rate_raw": 0.477,
      "interactions": 1,
      "note": "First like arrived after 24 h; +4 views since 24 h."
+    },
+    "recheck_d3": {
+     "fetched_at_utc": "2026-12-17T18:37:00",
+     "views": 76,
+     "reach": 59,
+     "likes": 1,
+     "skip_rate_raw": 0.477,
+     "avg_watch_ms": 7174,
+     "note": "Unchanged since the previous recheck."
     }
    }
   },
@@ -558,7 +573,23 @@
    ],
    "youtube_id": null,
    "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {}
+   "metrics": {
+    "check_3h": {
+     "fetched_at_utc": "2026-12-17T18:37:00",
+     "hours_after_post": 2.7,
+     "views": 57,
+     "reach": 52,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4238,
+     "total_watch_ms": 228905,
+     "skip_rate_raw": 0.618,
+     "interactions": 0,
+     "note": "Mid-pack 3 h start (Day 6: 88/72, Day 2: 124/109; Days 3,5: 42/37, 41/30). Weak hold: avg watch 4.2 s of 21.4 s (20%), the lowest since Day 2's stats slide (4.1 s); skip 61.8%. No interactions. cache_age empty (fresh)."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -674,6 +705,12 @@
    "time_harare": "17:40",
    "followers": 0,
    "media_count_before_post": 6
+  },
+  {
+   "date": "2026-12-17",
+   "time_harare": "20:36",
+   "followers": 0,
+   "media_count": 7
   }
  ],
  "blockers": [
