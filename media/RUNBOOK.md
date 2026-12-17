@@ -99,6 +99,9 @@ masti_kids_tv (3D cartoon bee dance reel, 2.4M on 18.9K followers, 0:10, week of
 pedrambuilds ("Claude can run your YouTube channel" reel, 1.4M on 15.4K, 1:02, Ignix 16 Dec 2026), maverickgpt (TikTok, 637K followers,
 "Claude doubled my Wi-Fi speed" 34x usual), custom_adventurist (Instagram, 290K), jaestech (TikTok, 212K), marcinteodoru (Instagram, 57K)
 (tech/AI result-first and meme hooks, tryvolume.app 16 Dec 2026); countries not stated.
+mymaplemimi (3D AI-animated dance reel, 26.4M on 34.9K, 0:30, CTA 'Tag your dancing buddy'), mannygnotes (34.7M on 48.2K, 0:26),
+shiivi_arts0 ('Day 8/100 of scribble art', 9.8M on 19.7K), bir_obje (AI-generated decor, 6.1M on 58.7K), theecommguy (AI tips, 2.9M on 23.5K)
+(Ignix, week of 14 Dec 2026); heydin.ai, cctemplatessz (TikTok AI-template accounts, TrendTemplate 17 Dec 2026); countries not stated.
 
 ## What works (research, keep updating)
 
@@ -218,6 +221,23 @@ pedrambuilds ("Claude can run your YouTube channel" reel, 1.4M on 15.4K, 1:02, I
   still a limited test. Fresh TikTok formats (Virlo, updated 16 Dec 2026, worldwide): "Doomsday movie interview meme" (new, 231 creators,
   examples 6.9M) and "Theater going insane Gemini AI" (new, 83 creators, no view data yet): an AI-reaction meme is forming; check it
   next scan before using, original audio only. (keywordseverywhere.com/news/instagram-algorithm-updates; metricool.com/instagram-news; virlo.ai/trends)
+
+- Night scan 18 Dec 2026 (00:36 Harare), 1/3: no Claude/ChatGPT reel made Ignix's top 30 this week (after three last week); the AI-adjacent
+  winners were short animated characters. @mymaplemimi 26.4M views on 34.9K followers (0:30, tagged "AI animated video, 3D animation, cute
+  cartoon characters", CTA "Tag your dancing buddy"); @oddlumeai still climbing (15.5M on 11.6K, 0:10, POV hamster); @shiivi_arts0 9.8M on
+  19.7K with a numbered challenge, "Day 8/100 of scribble art". Pattern: the cute character carries the reach, the topic doesn't; a "tag
+  someone who..." line asks for a send/tag (a ranking signal) instead of a comment, which has drawn 0 replies in 4 tries for us.
+  (ignix.social/trends/instagram, updated 17 Dec 2026; vendor data, countries not stated)
+- Night scan 18 Dec, 2/3: year-end AI templates lead TikTok's AI posts (TrendTemplate, checked 17 Dec 2026, worldwide): "Goodbye 2026 Welcome
+  2027" is the biggest AI trend (top AI version 6.2M, @cctemplatessz; 82% of its posts are AI versions; "you set 2026 on fire and walk into
+  2027"); "Theater Going Insane" AI audience-reaction format is peaking (top 819.6K). Caution from our own data: Day 4's Wrapped/trend-tag
+  frame got 14 reach vs ~105 norm, so use the "leaving 2026" idea only as a story beat with normal tags, never the trend tag or template
+  audio. (trendtemplate.com/tiktok-ai-trends; virlo.ai/trends, updated 17 Dec 2026)
+- Night scan 18 Dec, 3/3: formats 2x+ over creators' usual views (tryvolume.app/working, measured 17 Dec 2026, 14,203 posts, TikTok +
+  Instagram): "wordless hack demo, payoff named in hook" (typically 38x), "countdown that saves the best for last" (Money niche, 25x),
+  "coin a named concept for your take" (10x). Platform: still no Instagram ranking change dated after the 2 Dec AI-label rule (keywordseverywhere,
+  chatplace, socialbee checked 18 Dec); Meta says Reels now rank as sequences (21 Oct 2026). Pattern for us: a top-3 countdown of Byte's real
+  lessons with the best last, a named concept ("the $20 test"), and keep "Day N of 60" at frame 1 for sequence binging.
 
 ## Lessons (one line per learning, newest last)
 
