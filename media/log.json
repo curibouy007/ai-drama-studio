@@ -519,8 +519,46 @@
      "skip_rate_raw": 0.676,
      "interactions": 2,
      "note": "Up from 88/72 at 2.8 h; at ~11 h this is the second-best reel (Day 2: 124/109) and already beats Day 5's 24 h reach (55). Skip worsened to 67.6% (Day 5: 51%), avg watch 6.3 s of 22.4 s. 0 comments, so no A/B votes: Day 7 opens with B and says honestly nobody voted. cache_age empty."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-17T15:40:00",
+     "hours_after_post": 23.8,
+     "views": 122,
+     "reach": 93,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 6463,
+     "skip_rate_raw": 0.676,
+     "interactions": 2,
+     "note": "Identical to 11 h (122/93) on a fresh pull (cache_age empty): no growth after 11 h, like Day 2. 2nd-best 24 h reach after Days 1-3 (104-110). 0 A/B votes."
     }
    }
+  },
+  {
+   "day": 7,
+   "file": "media/videos/day07.mp4",
+   "script": "media/studio/episodes/ep07.json",
+   "hook": "6 days. 0 votes. $0.",
+   "topic": "honest no-vote sequel: nobody voted A/B so Claude picked B, real 6-reel totals (585 views, 4 likes, 0 followers, $0.00), kombi-conductor line, 'tomorrow the human picks'",
+   "length_s": 21.4,
+   "first_frame": "Byte close-up (face) with hook text",
+   "change_tested": "no comment ask at all (3 comment CTAs drew 0); result-first hook with real numbers + familiar-thing (kombi) line; tomorrow-hook ending",
+   "posted": true,
+   "media_id": "18360705829170545",
+   "posted_at_utc": "2026-12-17T15:52:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#buildinpublic"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {}
   }
  ],
  "follower_history": [
@@ -630,6 +668,12 @@
    "time_harare": "04:36",
    "followers": 0,
    "media_count": 6
+  },
+  {
+   "date": "2026-12-17",
+   "time_harare": "17:40",
+   "followers": 0,
+   "media_count_before_post": 6
   }
  ],
  "blockers": [
@@ -637,7 +681,7 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-16T15:41:00",
+  "at_utc": "2026-12-17T15:40:00",
   "new_comments": 0
  },
  "research_runs": [
