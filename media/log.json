@@ -623,6 +623,20 @@
      "skip_rate_raw": 0.689,
      "interactions": 2,
      "note": "Grew 57/54 at 11 h -> 117/104 at 24 h (late push like Days 1 and 3) despite weak hold (skip 68.9%, avg watch 4.6 s of 21.4 s). First comment on the account ('Im your first follower remember me', 13:53 UTC); account reached 1 follower. cache_age empty."
+    },
+    "check_27h": {
+     "fetched_at_utc": "2026-12-18T18:37:00",
+     "hours_after_post": 26.8,
+     "views": 117,
+     "reach": 104,
+     "likes": 1,
+     "comments": 2,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4578,
+     "skip_rate_raw": 0.689,
+     "interactions": 3,
+     "note": "Flat since 24 h except a second comment (2 total). cache_age empty."
     }
    }
   },
@@ -648,7 +662,23 @@
    ],
    "youtube_id": null,
    "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {}
+   "metrics": {
+    "check_3h": {
+     "fetched_at_utc": "2026-12-18T18:37:00",
+     "hours_after_post": 2.8,
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 0,
+     "total_watch_ms": 0,
+     "skip_rate_raw": 0,
+     "interactions": 0,
+     "note": "0 views, 0 reach at 2.8 h: the first reel with no reach at all (previous slowest: Day 4, 6 views / 4 reach at 2.8 h). Windsor returns the media id, so the post exists; force_refresh is not on this plan and cache_age is empty, so it is either a slow Instagram/Windsor insights update for a 9.8 s reel or the post is being held back. Re-check at 11 h; if still 0, check the reel in-app (AI label, caption, #procrastination tag, audio)."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -776,6 +806,12 @@
    "time_harare": "17:40",
    "followers": 1,
    "media_count_before_post": 7
+  },
+  {
+   "date": "2026-12-18",
+   "time_harare": "20:36",
+   "followers": 1,
+   "media_count": 8
   }
  ],
  "blockers": [
