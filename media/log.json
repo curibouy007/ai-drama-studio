@@ -588,6 +588,20 @@
      "skip_rate_raw": 0.618,
      "interactions": 0,
      "note": "Mid-pack 3 h start (Day 6: 88/72, Day 2: 124/109; Days 3,5: 42/37, 41/30). Weak hold: avg watch 4.2 s of 21.4 s (20%), the lowest since Day 2's stats slide (4.1 s); skip 61.8%. No interactions. cache_age empty (fresh)."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-18T02:37:00",
+     "hours_after_post": 10.8,
+     "views": 57,
+     "reach": 54,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4207,
+     "skip_rate_raw": 0.636,
+     "interactions": 0,
+     "note": "Almost flat since 2.7 h (57/52 -> 57/54); skip worsened to 63.6%, avg watch 4.2 s of 21.4 s (20%). Same stall as the other weak-hold reels (Days 2, 6). Numbers-in-the-hook opening cost hold again. cache_age empty (Windsor plan has no on-request refresh)."
     }
    }
   }
@@ -891,6 +905,29 @@
     "heydin.ai",
     "cctemplatessz"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "time_harare": "04:36",
+   "job": "ideas",
+   "added_ideas": [
+    "Tag the friend who says 'I'll start Monday' (Day 8, Tino's pick, ~12 s everyday moment, tag CTA)",
+    "3 things Claude learned running my Instagram (#1 hurts) (countdown, best last, real log.json lessons)",
+    "The $20 test: does your AI pay its own rent? (named concept)"
+   ],
+   "removed_ideas": [
+    "Name one job AI will never do (comment ask; 0 comments in 4 tries)",
+    "You pick my AI's first hustle: A or B? (Day 6 vote got 0 votes)"
+   ],
+   "totals_at_run": {
+    "posts": 7,
+    "views": 642,
+    "reach_sum": 544,
+    "likes": 4,
+    "comments": 0,
+    "followers": 0,
+    "money_usd": 0
+   }
   }
  ]
 }
