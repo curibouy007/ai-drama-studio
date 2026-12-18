@@ -102,6 +102,8 @@ pedrambuilds ("Claude can run your YouTube channel" reel, 1.4M on 15.4K, 1:02, I
 mymaplemimi (3D AI-animated dance reel, 26.4M on 34.9K, 0:30, CTA 'Tag your dancing buddy'), mannygnotes (34.7M on 48.2K, 0:26),
 shiivi_arts0 ('Day 8/100 of scribble art', 9.8M on 19.7K), bir_obje (AI-generated decor, 6.1M on 58.7K), theecommguy (AI tips, 2.9M on 23.5K)
 (Ignix, week of 14 Dec 2026); heydin.ai, cctemplatessz (TikTok AI-template accounts, TrendTemplate 17 Dec 2026); countries not stated.
+gecko.aiart.studio (AI animal micro-drama, 105.3M on 265.3K, 0:24, Ignix 18 Dec 2026), corraldelao (TikTok, "Cochita Consentida" AI-promoted
+song, 3.1M, listed under "Latin TikTok" by Chatfuel 15 Dec 2026), ricothebullyrescue ("Where did all your money go?" format); countries not stated unless noted.
 
 ## What works (research, keep updating)
 
@@ -238,6 +240,24 @@ shiivi_arts0 ('Day 8/100 of scribble art', 9.8M on 19.7K), bir_obje (AI-generate
   "coin a named concept for your take" (10x). Platform: still no Instagram ranking change dated after the 2 Dec AI-label rule (keywordseverywhere,
   chatplace, socialbee checked 18 Dec); Meta says Reels now rank as sequences (21 Oct 2026). Pattern for us: a top-3 countdown of Byte's real
   lessons with the best last, a named concept ("the $20 test"), and keep "Day N of 60" at frame 1 for sequence binging.
+
+- Night scan 19 Dec 2026 (00:36 Harare), 1/3: the biggest reel on Ignix's weekly list is an AI-made animal micro-drama. @gecko.aiart.studio
+  105.3M views on 265.3K followers (0:24, hook = the character's own outraged line in caps: "WHY IS HE ACTING LIKE I'M TAKING HIS WHOLE PAW
+  OFF?!", AI-labelled, no CTA); @mymaplemimi still 26.4M (3D cartoon). Again no Claude/ChatGPT reel in the top 15. Pattern: a small character
+  wildly overreacting to a tiny everyday thing, with that line as the hook text; for us Byte's outraged one-liner over a tiny real number
+  ("WHY DID 14 PEOPLE SCROLL PAST MY BEST WORK?!"). Ours only, never the puppy. (ignix.social/trends/instagram, updated 18 Dec 2026; country not stated)
+- Night scan 19 Dec, 2/3: money-reveal and "busy hustler" Reels formats this week (Chatfuel, week of 8-14 Dec, updated 15 Dec 2026): "Where
+  did all your money go?" (a bank card taps one item per chime; @ricothebullyrescue 45K likes), "Like I don't have a business to run" (one long
+  line of text over a walk; @pattyrodriguez 303K views), and the "2026 accomplishment cake" (@megg_allred 558K). India's Daily Jagran (18 Dec)
+  reports a "New Year 2027" AI transition reel going viral (2026 numbers burst into 2027). Pattern for us: "Where did my AI's money go?" with
+  Byte's card tapping nothing because the total is $0.00 (original chime audio, normal tags; Day 4's trend-tag lesson still applies).
+  (chatfuel.com/blog/instagram-reels-trends; thedailyjagran.com, 18 Dec 2026; countries not stated except Jagran's Indian audience)
+- Night scan 19 Dec, 3/3: platform + TikTok. Still no Instagram ranking change after the 2 Dec AI-label rule (keywordseverywhere, stored
+  18 Dec); its entry quotes Instagram: "clearly stylized work, such as cartoons or animation, do not need a label" (creators.instagram.com, 2 Dec);
+  we keep the label anyway for the AI voices. TikTok (Virlo, updated 17 Dec 2026, worldwide): "Eye trend acting challenge" up 210x (examples
+  3.5M/3.2M), "Doomsday movie interview meme" now 562 creators, "Theater going insane Gemini AI" still no view data, so still skip it. Latin
+  TikTok's No. 1 song worldwide, "Cochita Consentida", is promoted as AI-made (Tokchart 15 Dec via Chatfuel; @corraldelao 3.1M). Pattern:
+  an "acting challenge" fits Byte's moods (normal/worried/doubt/smug/happy in 5 quick cuts). (virlo.ai/trends; keywordseverywhere.com/news/instagram-algorithm-updates)
 
 ## Lessons (one line per learning, newest last)
 
