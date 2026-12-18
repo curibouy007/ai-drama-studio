@@ -3,7 +3,7 @@
  "series": "Can my AI pay for itself? Day N of 60",
  "start_date": "2026-12-11",
  "money_earned_usd": 0,
- "followers": 0,
+ "followers": 1,
  "episodes": [
   {
    "day": 1,
@@ -476,6 +476,13 @@
      "skip_rate_raw": 0.477,
      "avg_watch_ms": 7174,
      "note": "Unchanged since the previous recheck."
+    },
+    "recheck_d4": {
+     "fetched_at_utc": "2026-12-18T15:38:00",
+     "views": 76,
+     "reach": 60,
+     "likes": 1,
+     "note": "Flat."
     }
    }
   },
@@ -602,8 +609,46 @@
      "skip_rate_raw": 0.636,
      "interactions": 0,
      "note": "Almost flat since 2.7 h (57/52 -> 57/54); skip worsened to 63.6%, avg watch 4.2 s of 21.4 s (20%). Same stall as the other weak-hold reels (Days 2, 6). Numbers-in-the-hook opening cost hold again. cache_age empty (Windsor plan has no on-request refresh)."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-18T15:38:00",
+     "hours_after_post": 23.8,
+     "views": 117,
+     "reach": 104,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4578,
+     "skip_rate_raw": 0.689,
+     "interactions": 2,
+     "note": "Grew 57/54 at 11 h -> 117/104 at 24 h (late push like Days 1 and 3) despite weak hold (skip 68.9%, avg watch 4.6 s of 21.4 s). First comment on the account ('Im your first follower remember me', 13:53 UTC); account reached 1 follower. cache_age empty."
     }
    }
+  },
+  {
+   "day": 8,
+   "file": "media/videos/day08.mp4",
+   "script": "media/studio/episodes/ep08.json",
+   "hook": "New plan: I start Monday",
+   "topic": "Tino's pick (keeps Day 7's promise): 'I'll start Monday' everyday moment, real $0.00 of $20 / 52 days left panel, tag-a-friend CTA",
+   "length_s": 9.8,
+   "first_frame": "Tino close-up (face) with hook text, no numbers",
+   "change_tested": "length ~10 s (vs 21-24 s), everyday relatable moment, tag-a-friend CTA instead of comment ask; face-first kept",
+   "posted": true,
+   "media_id": "18122023901324310",
+   "posted_at_utc": "2026-12-18T15:47:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#procrastination"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {}
   }
  ],
  "follower_history": [
@@ -725,6 +770,12 @@
    "time_harare": "20:36",
    "followers": 0,
    "media_count": 7
+  },
+  {
+   "date": "2026-12-18",
+   "time_harare": "17:40",
+   "followers": 1,
+   "media_count_before_post": 7
   }
  ],
  "blockers": [
@@ -732,8 +783,16 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-17T15:40:00",
-  "new_comments": 0
+  "at_utc": "2026-12-18T15:40:00",
+  "new_comments": 1,
+  "replied": [
+   {
+    "comment_id": "17975683464194213",
+    "media_id": "18360705829170545",
+    "reply_id": "18111212807571973",
+    "note": "first-follower comment, replied in Byte's voice"
+   }
+  ]
  },
  "research_runs": [
   {
