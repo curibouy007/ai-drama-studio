@@ -1,0 +1,20 @@
+{
+  "title": "Day 8: I'll start Monday",
+  "hook": "New plan: I start Monday",
+  "hook_seconds": 0.7,
+  "hook_shot": "tino",
+  "lines": [
+    {"who": "tino", "say": "New plan. I start Monday.",
+     "caption": "New plan. I start Monday.", "shot": "tino", "mood": "happy"},
+    {"who": "byte", "say": "We started eight days ago.",
+     "caption": "We started 8 days ago.", "shot": "byte", "mood": "doubt"},
+    {"who": "tino", "say": "Okay. Next Monday.", "shot": "wide", "mood": "worried"},
+    {"who": "byte", "say": "I'll tell the twenty dollars.",
+     "caption": "I'll tell the $20.", "shot": "screen", "mood": "smug",
+     "screen": {"kind": "stats", "title": "Day 8 of 60", "sub": "Real numbers",
+       "rows": [["Earned", "$0.00 of $20", "gold"], ["Days left", "52", "hot"]]}}
+  ],
+  "cta": "Day 8 of 60",
+  "ctaSub": "Tag the friend who starts Monday",
+  "cta_seconds": 2.4
+}
