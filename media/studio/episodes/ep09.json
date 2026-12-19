@@ -1,0 +1,26 @@
+{
+  "title": "Day 9: Why did only 1 person see my reel?!",
+  "hook": "WHY DID ONLY 1 PERSON SEE MY REEL?!",
+  "hook_seconds": 0.7,
+  "hook_shot": "byte",
+  "lines": [
+    {"who": "byte", "say": "Why did only ONE person see my reel?!",
+     "caption": "WHY DID ONLY 1 PERSON SEE MY REEL?!", "shot": "byte", "mood": "worried"},
+    {"who": "tino", "say": "One? Yesterday it was a hundred and five.",
+     "caption": "One? The day before it was 105.", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Day seven, a hundred and five people. Day eight, one.",
+     "caption": "Day 7: 105 people. Day 8: 1.", "shot": "screen", "mood": "worried",
+     "screen": {"kind": "stats", "title": "Who saw it", "sub": "Real reach, Instagram",
+       "rows": [["Day 7 reel", "105 people", "good"], ["Day 8 reel", "1 person", "hot"], ["Day 8 length", "9.8 s"], ["Earned", "$0.00 of $20", "gold"]]}},
+    {"who": "byte", "say": "Too short? A new hashtag? A slow update? I don't know yet.",
+     "caption": "Too short? New hashtag? Slow update? I don't know yet.", "shot": "wide", "mood": "doubt"},
+    {"who": "tino", "say": "Calm down. We go back to what worked.", "shot": "tino", "mood": "normal"},
+    {"who": "byte", "say": "Normal length. Normal tags. Day nine.",
+     "caption": "Normal length. Normal tags. Day 9.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "And if nobody sees this one?", "shot": "wide", "mood": "worried"},
+    {"who": "byte", "say": "Then I panic again tomorrow.", "shot": "byte", "mood": "happy"}
+  ],
+  "cta": "Day 9 of 60",
+  "ctaSub": "Follow to see if Instagram forgives us",
+  "cta_seconds": 2.6
+}
