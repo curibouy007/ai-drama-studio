@@ -677,6 +677,20 @@
      "skip_rate_raw": 0,
      "interactions": 0,
      "note": "0 views, 0 reach at 2.8 h: the first reel with no reach at all (previous slowest: Day 4, 6 views / 4 reach at 2.8 h). Windsor returns the media id, so the post exists; force_refresh is not on this plan and cache_age is empty, so it is either a slow Instagram/Windsor insights update for a 9.8 s reel or the post is being held back. Re-check at 11 h; if still 0, check the reel in-app (AI label, caption, #procrastination tag, audio)."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-19T02:37:00",
+     "hours_after_post": 10.8,
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 0,
+     "skip_rate_raw": 0,
+     "interactions": 0,
+     "note": "Still 0 views / 0 reach at 10.8 h (Day 4, the previous low, had 11 reach at 11 h). Older reels updated in the same pull (Day 7 118/105, Day 5 76/60), so Windsor is refreshing; Day 8 is not being shown or its insights are stuck. Day 8 changed 3 things (9.8 s, tag CTA, #procrastination). Check the reel in-app before blaming length; Day 9 should go back to ~20 s face-first with the normal tag set."
     }
    }
   }
@@ -1021,6 +1035,29 @@
     "likes": 4,
     "comments": 0,
     "followers": 0,
+    "money_usd": 0
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time_harare": "04:36",
+   "job": "ideas",
+   "added_ideas": [
+    "WHY DID INSTAGRAM SHOW MY REEL TO ZERO PEOPLE?! (Byte's outraged one-liner over Day 8's real 0 reach, back to ~20 s)",
+    "Where did my AI's money go? (card-tap money reveal, $0.00, original chime)",
+    "Byte's acting challenge: 5 moods, 5 real numbers (5 quick cuts)"
+   ],
+   "removed_ideas": [
+    "I gave my AI 10 seconds to earn $1 (oldest, overlaps the $20 test and countdown; 10 s length unproven after Day 8's 0 reach)",
+    "Byte News at 9 (built to test a ~12 s length; on hold after Day 8's 9.8 s reel got 0 reach; the mock-news frame can come back at normal length)"
+   ],
+   "totals_at_run": {
+    "posts": 8,
+    "views": 703,
+    "reach_sum": 601,
+    "likes": 5,
+    "comments": 2,
+    "followers": 1,
     "money_usd": 0
    }
   }
