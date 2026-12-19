@@ -287,6 +287,7 @@ song, 3.1M, listed under "Latin TikTok" by Chatfuel 15 Dec 2026), ricothebullyre
 - Day 8 early check (2.8 h, 20:36 Harare): 0 views, 0 reach, 0 interactions: the first reel with no reach at all (Day 4's slow start was still 4 reach). Day 8 changed three things at once (9.8 s length, tag-a-friend CTA, #procrastination tag), so the cause is unknown; could also be a delayed insights update. Re-check at 11 h; if still 0, check the post in-app before blaming the 10 s format. Day 7 now has 2 comments; followers still 1.
 - Day 8 at ~11 h (04:36 Harare): still 0 views, 0 reach, while the same Windsor pull updated older reels (Day 7 118/105), so it is not a stale cache. Unknown which of the 3 changes (9.8 s, tag CTA, #procrastination) caused it. Day 9 goes back to ~18-22 s face-first with the normal tag set and no new tag, so it doubles as the control; check the Day 8 reel in-app.
 - Day 8 at 24 h: 3 views, 1 reach, skip 100% (Day 7 at 24 h: 117/104), fresh pull. Instagram all but withheld it, the worst result of 8 reels and the second (after Day 4's #wrapped) where a new tag coincided with a collapse. Working rule until disproven: one plain extra tag from a tested set only (#buildinpublic, #instagramgrowth), no fresh niche tags. Day 9 (22 s, face-first, #buildinpublic) is the control.
+- Day 9 early check (2.5 h, 20:36 Harare): 37 views, 31 reach, 0 interactions, skip 44.4% (lowest of all 9 reels), avg watch 4.9 s of 22.3 s. Reach is back to a normal start (Days 3/5: 30-37 at ~3 h) after Day 8's 1 reach, with the usual ~22 s length and normal tag set, which supports the one-plain-tag rule. The outraged-caps Byte hook holds the opening best so far, but viewers still leave mid-reel; judge reach at 24 h vs the ~93-110 norm.
 
 ## Money plan (once there is an audience)
 
@@ -304,4 +305,3 @@ song, 3.1M, listed under "Latin TikTok" by Chatfuel 15 Dec 2026), ricothebullyre
 - No sexual, hateful, political or dangerous content; nothing about real private people.
 - Never put API keys or customer data in the repo (it is public).
 - Report each run's result in a short summary at the end of the run.
-- Day 9 early check (2.5 h, 20:36 Harare): 37 views, 31 reach, 0 interactions, skip 44.4% (lowest of all 9 reels), avg watch 4.9 s of 22.3 s. Reach is back to a normal start (Days 3/5: 30-37 at ~3 h) after Day 8's 1 reach, with the usual ~22 s length and normal tag set, which supports the one-plain-tag rule. The outraged-caps Byte hook holds the opening best so far, but viewers still leave mid-reel; judge reach at 24 h vs the ~93-110 norm.
