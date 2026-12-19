@@ -637,6 +637,19 @@
      "skip_rate_raw": 0.689,
      "interactions": 3,
      "note": "Flat since 24 h except a second comment (2 total). cache_age empty."
+    },
+    "check_48h": {
+     "fetched_at_utc": "2026-12-19T15:38:00",
+     "hours_after_post": 47.8,
+     "views": 118,
+     "reach": 105,
+     "likes": 1,
+     "comments": 2,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4550,
+     "skip_rate_raw": 0.692,
+     "interactions": 3
     }
    }
   },
@@ -691,8 +704,45 @@
      "skip_rate_raw": 0,
      "interactions": 0,
      "note": "Still 0 views / 0 reach at 10.8 h (Day 4, the previous low, had 11 reach at 11 h). Older reels updated in the same pull (Day 7 118/105, Day 5 76/60), so Windsor is refreshing; Day 8 is not being shown or its insights are stuck. Day 8 changed 3 things (9.8 s, tag CTA, #procrastination). Check the reel in-app before blaming length; Day 9 should go back to ~20 s face-first with the normal tag set."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-19T15:38:00",
+     "hours_after_post": 23.9,
+     "views": 3,
+     "reach": 1,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 3124,
+     "skip_rate_raw": 1.0,
+     "interactions": 0,
+     "note": "3 views / 1 reach at 24 h (Day 7 at 24 h: 117/104). Fresh pull (cache_age empty). Every viewer skipped (skip 100%). Instagram effectively did not distribute it; cause still unknown among 9.8 s length, tag-a-friend CTA, #procrastination."
     }
    }
+  },
+  {
+   "day": 9,
+   "file": "media/videos/day09.mp4",
+   "script": "media/studio/episodes/ep09.json",
+   "hook": "WHY DID ONLY 1 PERSON SEE MY REEL?!",
+   "topic": "Byte's outraged overreaction to Day 8's real reach (1 person vs Day 7's 105), honest suspects, back to normal length and tags",
+   "length_s": 22.3,
+   "first_frame": "Byte close-up (face) with outraged caps hook text",
+   "change_tested": "control after Day 8's 0-reach: back to ~22 s, face-first, normal tag set; new element is the outraged-character hook (gecko.aiart.studio pattern)",
+   "posted": true,
+   "media_id": "17915835105307221",
+   "posted_at_utc": "2026-12-19T16:04:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#buildinpublic"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky"
   }
  ],
  "follower_history": [
@@ -826,6 +876,12 @@
    "time_harare": "20:36",
    "followers": 1,
    "media_count": 8
+  },
+  {
+   "date": "2026-12-19",
+   "time_harare": "17:38",
+   "followers": 1,
+   "media_count_before_post": 8
   }
  ],
  "blockers": [
@@ -833,16 +889,10 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-18T15:40:00",
-  "new_comments": 1,
-  "replied": [
-   {
-    "comment_id": "17975683464194213",
-    "media_id": "18360705829170545",
-    "reply_id": "18111212807571973",
-    "note": "first-follower comment, replied in Byte's voice"
-   }
-  ]
+  "at_utc": "2026-12-19T15:38:00",
+  "new_comments": 0,
+  "replied": [],
+  "note": "no new comments since 18 Dec reply"
  },
  "research_runs": [
   {
