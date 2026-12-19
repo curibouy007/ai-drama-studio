@@ -104,6 +104,8 @@ shiivi_arts0 ('Day 8/100 of scribble art', 9.8M on 19.7K), bir_obje (AI-generate
 (Ignix, week of 14 Dec 2026); heydin.ai, cctemplatessz (TikTok AI-template accounts, TrendTemplate 17 Dec 2026); countries not stated.
 gecko.aiart.studio (AI animal micro-drama, 105.3M on 265.3K, 0:24, Ignix 18 Dec 2026), corraldelao (TikTok, "Cochita Consentida" AI-promoted
 song, 3.1M, listed under "Latin TikTok" by Chatfuel 15 Dec 2026), ricothebullyrescue ("Where did all your money go?" format); countries not stated unless noted.
+ayla74250 (TikTok, AI "Don Moretti Mafia Boss Dance" remake 24.8M), xdwshfzqi0k (TikTok, AI "Goodbye 2026 Welcome 2027" 5.4M), ezyleotl5484 (TikTok, AI
+"Theater Going Insane" 935.2K), moorr087 (TikTok, AI "Pimpwalk Entrance" 907.4K) (TrendTemplate, checked 19 Dec 2026; countries not stated).
 
 ## What works (research, keep updating)
 
@@ -258,6 +260,25 @@ song, 3.1M, listed under "Latin TikTok" by Chatfuel 15 Dec 2026), ricothebullyre
   3.5M/3.2M), "Doomsday movie interview meme" now 562 creators, "Theater going insane Gemini AI" still no view data, so still skip it. Latin
   TikTok's No. 1 song worldwide, "Cochita Consentida", is promoted as AI-made (Tokchart 15 Dec via Chatfuel; @corraldelao 3.1M). Pattern:
   an "acting challenge" fits Byte's moods (normal/worried/doubt/smug/happy in 5 quick cuts). (virlo.ai/trends; keywordseverywhere.com/news/instagram-algorithm-updates)
+
+- Night scan 20 Dec 2026 (00:36 Harare), 1/3: Instagram's top new Reels format is a villain POV. "POV: you're the villain but..." (lip-sync to a
+  villain monologue, "Living in the Dark (Evil Larry Version)") is Peaking on Reels, top examples 3M, 796.8K, 561.9K views. Next in line from
+  TikTok, not yet on Reels: "Eye trend acting challenge" (210 creators, new, examples 3.7M/3.4M/3M) and "Doomsday movie interview meme" (634).
+  Pattern for us: a POV hook with Byte as the smug "villain" of Tino's room ("POV: you're the AI and your human wants a day off"), spoken in
+  our own original lines and audio, never the monologue; the acting challenge still fits Byte's 5 moods and we'd be early on Reels.
+  (virlo.ai/instagram-trends and virlo.ai/trends, both updated 19 Dec 2026; vendor data, countries not stated)
+- Night scan 20 Dec, 2/3: fresh real Claude news to hang an episode on (AI Weekly, 17-18 Dec 2026): Anthropic opened Claude "Quick Write" (desktop)
+  and "Live Translation" (iPhone/Android, paid plans) betas and grew voice dictation from 23 to 60 languages; Anthropic's Jack Clark says 2027
+  will "feel like 10 times this year" (Fortune). Earlier scans: "scary AI update, then a quick fix" runs ~12x usual reach. Pattern: "Claude got
+  a new trick this week" + Byte trying it on one real Tino task, honest result shown; check whether Shona is among the 60 languages before
+  saying so. (aiweekly.co/ai-news-today/edition/2026-12-18; Anthropic product news via AI Weekly, not read first-hand)
+- Night scan 20 Dec, 3/3: year-end and nightly formats lead; AI remakes of them win TikTok. Later (18 Dec) adds "Yearly recap" (year as a scrapbook)
+  and "If you don't fail..."; SocialPilot (14 Dec) lists "December Really Said..." at 1.8M Reels ("December really said, let's see how much you can
+  handle") and nightly "Elf on the Shelf" ideas (133K Reels, one a night to Christmas Eve). TikTok AI remakes (TrendTemplate, 19 Dec): "Don Moretti
+  Mafia Boss Dance" top AI version 24.8M, "Goodbye 2026 Welcome 2027" 5.4M, "Theater Going Insane" now has data (top 935.2K, Rising). Pattern:
+  "December really said: Day N, $0.00" as a spoken line over our own scene (no trend tag or audio; Day 4/8 tag lesson), and a "Goodbye 2026"
+  beat in the last episode of the year. Still no Instagram ranking change after 2 Dec (keywordseverywhere, updated 9 Dec; only a 3 Dec US teen
+  feed option). (later.com/blog/instagram-reels-trends; socialpilot.co/blog/instagram-reels-trends; trendtemplate.com/tiktok-ai-trends)
 
 ## Lessons (one line per learning, newest last)
 
