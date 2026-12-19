@@ -304,3 +304,4 @@ song, 3.1M, listed under "Latin TikTok" by Chatfuel 15 Dec 2026), ricothebullyre
 - No sexual, hateful, political or dangerous content; nothing about real private people.
 - Never put API keys or customer data in the repo (it is public).
 - Report each run's result in a short summary at the end of the run.
+- Day 9 early check (2.5 h, 20:36 Harare): 37 views, 31 reach, 0 interactions, skip 44.4% (lowest of all 9 reels), avg watch 4.9 s of 22.3 s. Reach is back to a normal start (Days 3/5: 30-37 at ~3 h) after Day 8's 1 reach, with the usual ~22 s length and normal tag set, which supports the one-plain-tag rule. The outraged-caps Byte hook holds the opening best so far, but viewers still leave mid-reel; judge reach at 24 h vs the ~93-110 norm.

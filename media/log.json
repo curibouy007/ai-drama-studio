@@ -742,7 +742,24 @@
     "#buildinpublic"
    ],
    "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky"
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {
+    "check_3h": {
+     "fetched_at_utc": "2026-12-19T18:37:00",
+     "hours_after_post": 2.5,
+     "views": 37,
+     "reach": 31,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4850,
+     "total_watch_ms": 174623,
+     "skip_rate_raw": 0.444,
+     "interactions": 0,
+     "note": "Reach is back after Day 8's 1 reach (3 views / 1 reach at 24 h): 37/31 at 2.5 h, a normal start (Days 3/5 at ~3 h: 37/30 reach; Day 7: 52). Lowest skip rate of all 9 reels (44.4%; previous best Day 5 47.5% at 24 h) with the outraged-caps Byte hook, but avg watch is only 4.9 s of 22.3 s, so people stay past the hook and drop mid-reel. 0 interactions so far. Media cache_age empty (fresh); the followers/media_count row was cached ~3 h (still shows 8 media)."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -882,6 +899,13 @@
    "time_harare": "17:38",
    "followers": 1,
    "media_count_before_post": 8
+  },
+  {
+   "date": "2026-12-19",
+   "time_harare": "20:36",
+   "followers": 1,
+   "media_count": 8,
+   "note": "account row cached ~3 h (Windsor cache_age 10717 s); Day 9 media row exists, so real count is 9"
   }
  ],
  "blockers": [
@@ -1110,6 +1134,16 @@
     "followers": 1,
     "money_usd": 0
    }
+  },
+  {
+   "date": "2026-12-19",
+   "time_harare": "20:36",
+   "job": "early_numbers",
+   "findings": [
+    "Day 9 at 2.5 h: 37 views, 31 reach, skip 44.4% (best of 9 reels), avg watch 4.9 s of 22.3 s, 0 interactions",
+    "Day 8 unchanged at 3 views / 1 reach; Day 7 118/105 with 2 comments; followers 1",
+    "Back to normal tag set + ~22 s restored reach, which fits the 'new niche tag held it back' rule from Day 4 and Day 8"
+   ]
   }
  ]
 }
