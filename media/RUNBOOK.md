@@ -106,6 +106,9 @@ gecko.aiart.studio (AI animal micro-drama, 105.3M on 265.3K, 0:24, Ignix 18 Dec 
 song, 3.1M, listed under "Latin TikTok" by Chatfuel 15 Dec 2026), ricothebullyrescue ("Where did all your money go?" format); countries not stated unless noted.
 ayla74250 (TikTok, AI "Don Moretti Mafia Boss Dance" remake 24.8M), xdwshfzqi0k (TikTok, AI "Goodbye 2026 Welcome 2027" 5.4M), ezyleotl5484 (TikTok, AI
 "Theater Going Insane" 935.2K), moorr087 (TikTok, AI "Pimpwalk Entrance" 907.4K) (TrendTemplate, checked 19 Dec 2026; countries not stated).
+finding.jules ("haven't done much this year" recap, 480K first week, NapoleonCat Dec 2026), just_avirtualhuman (TikTok virtual human, top AI
+"Goodbye 2026 Welcome 2027" 10.8M), cadyebs (TikTok, Doomsday meme 1.9M), Matheus Borges / Agency Machine (Brazil, "Claude made me go viral" promo,
+7 Dec 2026) (checked 21 Dec 2026; countries not stated unless noted).
 
 ## What works (research, keep updating)
 
@@ -288,6 +291,27 @@ ayla74250 (TikTok, AI "Don Moretti Mafia Boss Dance" remake 24.8M), xdwshfzqi0k 
   or Card Declined" skit ~50M, alarm-clock meltdown clips 1M+ for micro-creators; AI story series named as a format. Pattern: our "Where did my AI's
   money go?" card-declined beat and the villain-POV idea both fit; an overreaction to a tiny everyday thing keeps showing up as the common thread.
   (anijam.ai/blog/instagram-reels-trends; blog.mean.ceo/instagram-reels-trends-december-2026 lists only audio/meme trends, no numbers)
+
+- Night scan 21 Dec 2026 (00:36 Harare), 1/3: year-recap Reels that admit little happened are working. NapoleonCat's December trend "I feel like I
+  haven't done much this year" (one clip per month, "a random day in January"..., 12-20 s; @finding.jules 480K views in its first week; the
+  Harry Styles audio passed 150K Reels); NewEngen (updated 18 Dec) adds "Vision Board vs. Reality" (goal next to what happened, often original
+  audio). Pattern for us, follow-first: "I feel like my AI hasn't done much in 11 days" with one ~1.5 s cut per day showing that day's real reach,
+  ending on the true total ($0.00, 1 follower) and the goal ($20) beside it. Our own audio and lines; no trend tag (Day 4/8 lesson). A recap gives
+  new viewers the whole story in one reel, which is the missing follow reason. (napoleoncat.com/blog/instagram-reels-trends, 1 Dec 2026;
+  newengen.com/insights/instagram-trends, 18 Dec 2026; countries not stated)
+- Night scan 21 Dec, 2/3: "Claude made me go viral" is now a sales hook. A Brazilian 60 s promo (Matheus Borges, 7 Dec 2026) opens "Claude made me
+  go viral in one week" and sells a paid Claude agent setup ("Agency Machine", ~US$68/yr); a reviewer found 225 likes and 44 comments on it, no view
+  proof. NewEngen also lists "A Study I Just Made Up" ("People who ___ are ___ according to a study I just made up", no set sound). Pattern: we are the
+  honest counter-programme. Hook idea: "Everyone says Claude made them go viral. Here are mine: 1 follower." And Byte's made-up-study joke, said
+  plainly as made up ("People who let their AI do all the work have 1 follower, according to a study I just made up: us"). Never name or mock the
+  creator. (digitalzoomstudio.net/2026/12/agency-machine-..., 11 Dec 2026, Brazil; newengen.com/insights/instagram-trends)
+- Night scan 21 Dec, 3/3: new global signals, 14-20 Dec. Instagram's newest trend on Virlo is "Define aura" (on-screen "Define aura:", Indian film
+  song "Baadshah O Baadshah", top Reel 432.3K; 32 creators this week); top Reels sounds of the week mix Christmas songs with Indian/Punjabi tracks
+  ("Tuu", "Dilruba Dilnasheen") and "Avengers: Doomsday Theme". TikTok: "Doomsday movie interview meme" up to 612-649 creators (@cadyebs 1.9M,
+  @charlidamelio 1.4M); newest AI remake "Ethan Blackwood" top AI version 26.1M (@ayla74250, first seen 17 Dec). Platform: still no ranking change
+  (keywordseverywhere, updated 19 Dec). Pattern: "Define aura:" is a text-card format that needs no audio: "Define aura: an AI with 1 follower
+  acting like it runs Silicon Valley" over smug Byte. Use our own sound, no trend tag. (virlo.ai/instagram-trends and virlo.ai/trends, updated
+  20 Dec 2026; trendtemplate.com/tiktok-ai-trends, checked 20 Dec 2026; vendor data; India only implied by the songs)
 
 ## Lessons (one line per learning, newest last)
 
