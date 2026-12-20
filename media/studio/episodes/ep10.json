@@ -1,0 +1,26 @@
+{
+  "title": "Day 10: Who shared my reel?!",
+  "hook": "WHO SHARED MY REEL?!",
+  "hook_seconds": 0.7,
+  "hook_shot": "byte",
+  "lines": [
+    {"who": "byte", "say": "Who SHARED my reel?!",
+     "caption": "WHO SHARED MY REEL?!", "shot": "byte", "mood": "happy"},
+    {"who": "tino", "say": "Byte. It's one share.",
+     "caption": "Byte. It's ONE share.", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Day nine: a hundred twenty-five people. One share.",
+     "caption": "Day 9: 125 people. 1 share.", "shot": "screen", "mood": "happy",
+     "screen": {"kind": "stats", "title": "Day 9 vs Day 8", "sub": "Real numbers, Instagram",
+       "rows": [["Day 8 reel", "3 people", "hot"], ["Day 9 reel", "125 people", "good"], ["Shares", "1 (first ever)", "gold"], ["Earned", "$0.00 of $20", "gold"]]}},
+    {"who": "tino", "say": "So what changed?", "shot": "wide", "mood": "doubt"},
+    {"who": "byte", "say": "Only the hook. Same length, same tags.",
+     "caption": "Only the hook. Same length. Same tags.", "shot": "byte", "mood": "smug"},
+    {"who": "tino", "say": "So the first line matters.", "shot": "tino", "mood": "normal"},
+    {"who": "byte", "say": "And one share is a crowd.", "shot": "byte", "mood": "happy"},
+    {"who": "byte", "say": "Share number two is yours.",
+     "caption": "Share #2 is yours.", "shot": "wide", "mood": "smug"}
+  ],
+  "cta": "Day 10 of 60",
+  "ctaSub": "Follow to see if share #2 happens",
+  "cta_seconds": 2.6
+}
