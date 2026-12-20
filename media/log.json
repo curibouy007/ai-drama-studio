@@ -758,6 +758,19 @@
      "skip_rate_raw": 0.444,
      "interactions": 0,
      "note": "Reach is back after Day 8's 1 reach (3 views / 1 reach at 24 h): 37/31 at 2.5 h, a normal start (Days 3/5 at ~3 h: 37/30 reach; Day 7: 52). Lowest skip rate of all 9 reels (44.4%; previous best Day 5 47.5% at 24 h) with the outraged-caps Byte hook, but avg watch is only 4.9 s of 22.3 s, so people stay past the hook and drop mid-reel. 0 interactions so far. Media cache_age empty (fresh); the followers/media_count row was cached ~3 h (still shows 8 media)."
+    },
+    "check_12h": {
+     "fetched_at_utc": "2026-12-20T02:37:00",
+     "hours_after_post": 12.5,
+     "views": 157,
+     "reach": 122,
+     "likes": 0,
+     "comments": 0,
+     "shares": 1,
+     "saves": 0,
+     "avg_watch_ms": 9271,
+     "skip_rate_raw": 0.448,
+     "note": "Best reel of 9 at 12.5 h: highest reach (122; previous best at 24 h was Day 3's 111), first share ever, longest avg watch (9.3 s of 22.3 s, previous best Day 5 7.2 s), skip 44.8% (lowest). Outraged-caps Byte hook + ~22 s + normal tags. Windsor cache_age empty. Day 8 now 4 views / 2 reach."
     }
    }
   }
@@ -1144,6 +1157,29 @@
     "Day 8 unchanged at 3 views / 1 reach; Day 7 118/105 with 2 comments; followers 1",
     "Back to normal tag set + ~22 s restored reach, which fits the 'new niche tag held it back' rule from Day 4 and Day 8"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "time_harare": "04:36",
+   "job": "ideas",
+   "added_ideas": [
+    "WHO SHARED MY REEL?! (outraged-Byte sequel to Day 9's first-ever share and best reach)",
+    "POV: you're the AI and your human wants a day off (villain-POV pattern, original lines/audio; merges payment-notification POV)",
+    "Claude got a new trick this week (Byte tries one real new Claude feature on one Tino task, honest result)"
+   ],
+   "removed_ideas": [
+    "POV: your AI hears a payment notification (on hold since Day 8; merged into the villain-POV idea)"
+   ],
+   "totals_at_run": {
+    "posts": 9,
+    "views": 869,
+    "reach_sum": 726,
+    "likes": 5,
+    "comments": 2,
+    "shares": 1,
+    "followers": 1,
+    "money_usd": 0
+   }
   }
  ]
 }
