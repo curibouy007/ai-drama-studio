@@ -91,6 +91,14 @@
      "avg_watch_ms": 6517,
      "skip_rate_raw": 0.509,
      "note": "Flat since 24 h."
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 126,
+     "reach": 105,
+     "likes": 0,
+     "comments": 0,
+     "skip_rate_raw": 0.514
     }
    },
    "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
@@ -205,6 +213,14 @@
      "avg_watch_ms": 4137,
      "skip_rate_raw": 0.718,
      "note": "Flat since 2.8 h."
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 125,
+     "reach": 110,
+     "likes": 1,
+     "comments": 0,
+     "skip_rate_raw": 0.721
     }
    }
   },
@@ -292,6 +308,14 @@
      "skip_rate_raw": 0.554,
      "interactions": 0,
      "note": "Flat after 24 h, like Days 1-2."
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 122,
+     "reach": 111,
+     "likes": 0,
+     "comments": 0,
+     "skip_rate_raw": 0.549
     }
    }
   },
@@ -382,6 +406,14 @@
      "views": 17,
      "reach": 15,
      "note": "Still held back."
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 18,
+     "reach": 16,
+     "likes": 0,
+     "comments": 0,
+     "skip_rate_raw": 0.611
     }
    }
   },
@@ -483,6 +515,14 @@
      "reach": 60,
      "likes": 1,
      "note": "Flat."
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 76,
+     "reach": 61,
+     "likes": 1,
+     "comments": 0,
+     "skip_rate_raw": 0.477
     }
    }
   },
@@ -555,6 +595,14 @@
      "skip_rate_raw": 0.676,
      "interactions": 2,
      "note": "Identical to 11 h (122/93) on a fresh pull (cache_age empty): no growth after 11 h, like Day 2. 2nd-best 24 h reach after Days 1-3 (104-110). 0 A/B votes."
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 123,
+     "reach": 94,
+     "likes": 2,
+     "comments": 0,
+     "skip_rate_raw": 0.67
     }
    }
   },
@@ -650,6 +698,14 @@
      "avg_watch_ms": 4550,
      "skip_rate_raw": 0.692,
      "interactions": 3
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 118,
+     "reach": 105,
+     "likes": 1,
+     "comments": 2,
+     "skip_rate_raw": 0.692
     }
    }
   },
@@ -718,6 +774,14 @@
      "skip_rate_raw": 1.0,
      "interactions": 0,
      "note": "3 views / 1 reach at 24 h (Day 7 at 24 h: 117/104). Fresh pull (cache_age empty). Every viewer skipped (skip 100%). Instagram effectively did not distribute it; cause still unknown among 9.8 s length, tag-a-friend CTA, #procrastination."
+    },
+    "recheck_2026_12_20": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "views": 5,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "skip_rate_raw": 0.667
     }
    }
   },
@@ -771,8 +835,46 @@
      "avg_watch_ms": 9271,
      "skip_rate_raw": 0.448,
      "note": "Best reel of 9 at 12.5 h: highest reach (122; previous best at 24 h was Day 3's 111), first share ever, longest avg watch (9.3 s of 22.3 s, previous best Day 5 7.2 s), skip 44.8% (lowest). Outraged-caps Byte hook + ~22 s + normal tags. Windsor cache_age empty. Day 8 now 4 views / 2 reach."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-20T15:37:00",
+     "hours_after_post": 23.6,
+     "views": 160,
+     "reach": 125,
+     "likes": 0,
+     "comments": 0,
+     "shares": 1,
+     "saves": 0,
+     "avg_watch_ms": 9241,
+     "total_watch_ms": 1256795,
+     "skip_rate_raw": 0.449,
+     "note": "Windsor cache (no on-demand refresh). Best reel of 10 on reach, hold and shares. Likes shows 0 (earlier pull had none either)."
     }
    }
+  },
+  {
+   "day": 10,
+   "file": "media/videos/day10.mp4",
+   "script": "media/studio/episodes/ep10.json",
+   "hook": "WHO SHARED MY REEL?!",
+   "topic": "sequel to Day 9's first-ever share: real Day 8 vs Day 9 reach (3 vs 125), 'only the hook changed', 'share #2 is yours'",
+   "length_s": 17.3,
+   "first_frame": "Byte close-up (happy) with caps hook text",
+   "change_tested": "keeps Day 9's outraged/overjoyed-Byte caps hook, tighter pacing (8 short lines, 17.3 s vs 22.3 s) to fix the mid-reel drop",
+   "posted": true,
+   "media_id": "18144169468554922",
+   "posted_at_utc": "2026-12-20T16:00:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#buildinpublic"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {}
   }
  ],
  "follower_history": [
@@ -919,6 +1021,12 @@
    "followers": 1,
    "media_count": 8,
    "note": "account row cached ~3 h (Windsor cache_age 10717 s); Day 9 media row exists, so real count is 9"
+  },
+  {
+   "date": "2026-12-20",
+   "time_harare": "17:38",
+   "followers": 1,
+   "media_count_before_post": 9
   }
  ],
  "blockers": [
@@ -926,10 +1034,10 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-19T15:38:00",
+  "at_utc": "2026-12-20T15:38:00",
   "new_comments": 0,
   "replied": [],
-  "note": "no new comments since 18 Dec reply"
+  "note": "only comments are on Day 7 (william__cool + our reply); nothing new"
  },
  "research_runs": [
   {
@@ -1180,6 +1288,20 @@
     "followers": 1,
     "money_usd": 0
    }
+  },
+  {
+   "date": "2026-12-20",
+   "time_harare": "18:00",
+   "job": "weekly_research",
+   "findings": [
+    "No Instagram ranking change after 2 Dec; Mosseri 18 Dec: no banned-word list, 'link in bio' doesn't limit reach; tracker says the AI label itself doesn't limit reach",
+    "Undated vendor list: 'POV: [ordinary thing] in 2026' 16M+, 'Smile More or Card Declined' skit ~50M, alarm-clock meltdowns 1M+ for micro-creators; AI story series named as a format"
+   ],
+   "sources": [
+    "keywordseverywhere.com/news/instagram-algorithm-updates",
+    "anijam.ai/blog/instagram-reels-trends",
+    "blog.mean.ceo/instagram-reels-trends-december-2026"
+   ]
   }
  ]
 }

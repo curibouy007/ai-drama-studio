@@ -280,6 +280,15 @@ ayla74250 (TikTok, AI "Don Moretti Mafia Boss Dance" remake 24.8M), xdwshfzqi0k 
   beat in the last episode of the year. Still no Instagram ranking change after 2 Dec (keywordseverywhere, updated 9 Dec; only a 3 Dec US teen
   feed option). (later.com/blog/instagram-reels-trends; socialpilot.co/blog/instagram-reels-trends; trendtemplate.com/tiktok-ai-trends)
 
+- Weekly scan 20 Dec 2026 (Sunday daily run): still no Reels-ranking change after 2 Dec (keywordseverywhere, updated 19 Dec). Mosseri on Threads
+  (18 Dec): Instagram has no secret banned-word list and "link in bio" does not limit reach; the tracker adds "the AI label itself does not limit
+  reach", so keep `is_ai_generated: true` with no cost. Other Dec news is not ranking: Instagram for TV in more countries (8 Dec), teen
+  chronological-feed option (16 Dec). (keywordseverywhere.com/news/instagram-algorithm-updates; primary Threads posts not opened)
+- Reels formats with numbers (anijam.ai, vendor page, modified 3 Dec 2026, examples undated): "POV: [ordinary thing] in 2026" 16M+, a "Smile More
+  or Card Declined" skit ~50M, alarm-clock meltdown clips 1M+ for micro-creators; AI story series named as a format. Pattern: our "Where did my AI's
+  money go?" card-declined beat and the villain-POV idea both fit; an overreaction to a tiny everyday thing keeps showing up as the common thread.
+  (anijam.ai/blog/instagram-reels-trends; blog.mean.ceo/instagram-reels-trends-december-2026 lists only audio/meme trends, no numbers)
+
 ## Lessons (one line per learning, newest last)
 
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
@@ -310,6 +319,7 @@ ayla74250 (TikTok, AI "Don Moretti Mafia Boss Dance" remake 24.8M), xdwshfzqi0k 
 - Day 8 at 24 h: 3 views, 1 reach, skip 100% (Day 7 at 24 h: 117/104), fresh pull. Instagram all but withheld it, the worst result of 8 reels and the second (after Day 4's #wrapped) where a new tag coincided with a collapse. Working rule until disproven: one plain extra tag from a tested set only (#buildinpublic, #instagramgrowth), no fresh niche tags. Day 9 (22 s, face-first, #buildinpublic) is the control.
 - Day 9 early check (2.5 h, 20:36 Harare): 37 views, 31 reach, 0 interactions, skip 44.4% (lowest of all 9 reels), avg watch 4.9 s of 22.3 s. Reach is back to a normal start (Days 3/5: 30-37 at ~3 h) after Day 8's 1 reach, with the usual ~22 s length and normal tag set, which supports the one-plain-tag rule. The outraged-caps Byte hook holds the opening best so far, but viewers still leave mid-reel; judge reach at 24 h vs the ~93-110 norm.
 - Day 9 at ~12.5 h (04:36 Harare): 157 views, 122 reach, 1 share (first ever), avg watch 9.3 s of 22.3 s, skip 44.8%: best of 9 reels on reach, hold and shares already. Only the hook changed vs the ~105-reach norm (Byte's outraged face + caps line, same ~22 s and tags), so the outraged-character hook is the current best opener; next test keeps it and tightens the middle.
+- Day 9 at ~24 h: 160 views, 125 reach, 1 share, avg watch 9.2 s of 22.3 s, skip 44.9%: best of 9 reels and it beat the ~105 norm with the same length and tags as Day 7, so the hook was the variable. Day 10 keeps the caps-Byte hook (sequel 'WHO SHARED MY REEL?!') and tests tighter pacing: 17.3 s, 8 short lines. Compare avg watch % (Day 9: 41%) and reach at 24 h.
 
 ## Money plan (once there is an audience)
 
