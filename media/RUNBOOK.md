@@ -109,6 +109,9 @@ ayla74250 (TikTok, AI "Don Moretti Mafia Boss Dance" remake 24.8M), xdwshfzqi0k 
 finding.jules ("haven't done much this year" recap, 480K first week, NapoleonCat Dec 2026), just_avirtualhuman (TikTok virtual human, top AI
 "Goodbye 2026 Welcome 2027" 10.8M), cadyebs (TikTok, Doomsday meme 1.9M), Matheus Borges / Agency Machine (Brazil, "Claude made me go viral" promo,
 7 Dec 2026) (checked 21 Dec 2026; countries not stated unless noted).
+fruit_love_island_ai (TikTok, AI Cinema's AI microdrama, Season 2 vegetables), Sujal Jaiswar (Bengaluru, India; AI-assisted "Sajan Sajan" Desi Batman,
+one of India's top 2026 Instagram trends), itsbaba83.official (TikTok "Unicorn toothpaste glow" 9.5M), charlidamelio (US; Doomsday meme 2.4M)
+(checked 22 Dec 2026).
 
 ## What works (research, keep updating)
 
@@ -312,6 +315,27 @@ finding.jules ("haven't done much this year" recap, 480K first week, NapoleonCat
   (keywordseverywhere, updated 19 Dec). Pattern: "Define aura:" is a text-card format that needs no audio: "Define aura: an AI with 1 follower
   acting like it runs Silicon Valley" over smug Byte. Use our own sound, no trend tag. (virlo.ai/instagram-trends and virlo.ai/trends, updated
   20 Dec 2026; trendtemplate.com/tiktok-ai-trends, checked 20 Dec 2026; vendor data; India only implied by the songs)
+
+- Night scan 22 Dec 2026 (00:36 Harare), 1/3: the top hook type changed. Virlo's worldwide TikTok snapshot of 20 Dec (2,039,735 TikToks) puts
+  "Curiosity / mystery" first at 43.5% hitting its virality bar, then "Trend reference" 41.9% and "Cliffhanger" 40.4% (11 Dec: POV and cliffhanger
+  tied at 33.4%). Top new Instagram sound this week: "Hot Cocoa Swing" (Peaceful Reveries, 78 new Reels, tied with Wham!'s "Last Christmas").
+  Pattern for us: open on an unanswered question the scene answers at the end ("Byte found out why 14 people scrolled past. It's not the hook."),
+  keep the cliffhanger close for tomorrow; Byte's outraged face stays at frame 1 (Day 9 lesson). (virlo.ai/trending-on-tiktok-this-week, updated
+  21 Dec 2026; vendor data, countries not stated)
+- Night scan 22 Dec, 2/3: Christmas money lines are the timely frame (Later, 18 Dec 2026): "All I want for Christmas is..." lip-sync that cuts to
+  "money, money, money" ("We all want money this year", original audio) and "If you don't fail..." (montage of a goal still in progress, original
+  audio); SocialPilot (14 Dec) still has "December Really Said..." at 1.8M Reels and "ChatGPT Wrapped" at 98K. Pattern for us, for the 24/25 Dec
+  episode: Byte says "All I want for Christmas is... $20" over our own scene with the real total ($0.00) on screen, spoken in our own audio, no
+  trend tag (Day 4/8 lesson); "If you don't fail" suits an honest progress beat. (later.com/blog/instagram-reels-trends; socialpilot.co/blog/instagram-reels-trends;
+  US-based blogs, creators' countries not stated)
+- Night scan 22 Dec, 3/3: AI-animation templates are rising on TikTok, and local remixes of global icons won India's year. Virlo (updated 21 Dec,
+  worldwide): "Doomsday movie interview meme" 734 creators (+24,367% week on week; @charlidamelio, US, 2.4M; @cadyebs 2.3M); new "Lalala Pipipi
+  animation" (CapCut template that animates "a single photo of a person or character", 83 creators); "Theater going insane Gemini AI" 117 creators
+  (+11,600%), still no example views. BuzzInContent's India 2026 list (11 Dec) includes "Sajan Sajan" Desi Batman (Bengaluru creator Sujal Jaiswar,
+  AI-assisted: a global character dropped into Indian settings) and says 89% of Indian micro-drama viewers found them through social feeds
+  (Meta-Ormax, Mar 2026). Platform: still no Instagram ranking change (keywordseverywhere, updated 19 Dec). Pattern for us: our Harare setting is
+  the hook, not a backdrop: drop a global AI moment into a Harare everyday scene (Byte vs ZESA load-shedding, a kombi queue), original characters
+  only, never a borrowed one. (virlo.ai/trends; buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134)
 
 ## Lessons (one line per learning, newest last)
 

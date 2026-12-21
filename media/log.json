@@ -1471,6 +1471,29 @@
     "Third slowing start in a row (Day 9 31 -> Day 10 19 -> Day 11 16 reach at ~2.5-3 h), yet retention is the best since Day 9: Instagram is showing it to fewer people, not losing them",
     "Day 9 final-ish 162/125 + 1 share; Day 10 at 24 h 52/45; followers still 1 after 11 reels (~1,000 views)"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "time_harare": "00:36",
+   "job": "night_research",
+   "findings": [
+    "Top hook type changed: Virlo 20 Dec snapshot (2.04M TikToks) puts curiosity/mystery first at 43.5%, trend reference 41.9%, cliffhanger 40.4% (11 Dec: POV/cliffhanger 33.4%); top new IG sound 'Hot Cocoa Swing' (78 Reels)",
+    "Christmas money frame (Later 18 Dec): 'All I want for Christmas is... money, money, money' (original audio) and 'If you don't fail...' goal-in-progress montage; idea for 24/25 Dec: 'All I want for Christmas is $20' with the real $0.00",
+    "AI-animation templates rising on TikTok ('Lalala Pipipi animation' new, 'Theater going insane Gemini AI' +11,600%, Doomsday meme 734 creators); India's 2026 list rewards global icons in local settings (AI-assisted Desi Batman); still no IG ranking change after 2 Dec"
+   ],
+   "sources": [
+    "virlo.ai/trending-on-tiktok-this-week",
+    "virlo.ai/trends",
+    "virlo.ai/trends/2026-12",
+    "later.com/blog/instagram-reels-trends",
+    "socialpilot.co/blog/instagram-reels-trends",
+    "keywordseverywhere.com/news/instagram-algorithm-updates",
+    "buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134"
+   ],
+   "not_read": [
+    "ignix.social/trends/instagram, tryvolume.app/working, signal.virlo.ai note (fetch permission not granted in unattended run)",
+    "lilachbullock.com AI news 20 Dec, time.com AI granny, knowyourmeme (site errors)"
+   ]
   }
  ]
 }
