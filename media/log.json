@@ -889,6 +889,20 @@
      "skip_rate_raw": 0.429,
      "interactions": 1,
      "note": "Slower start than Day 9 (37 views / 31 reach at 2.5 h) but a normal-range start, not a Day 8-style stall. Lowest skip rate of all 10 reels (42.9%; Day 9 44.4% at 2.5 h), so the caps Byte hook still holds the first seconds. Avg watch 4.2 s of 17.3 s (24% of length; Day 9 at 2.5 h was 4.9 s of 22.3 s, 22%), so the shorter cut has not yet fixed the mid-reel drop. First like in the first 3 h since Day 7. Windsor cache_age empty (fresh)."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-21T02:37:00",
+     "hours_after_post": 10.6,
+     "views": 30,
+     "reach": 26,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4146,
+     "skip_rate_raw": 0.481,
+     "interactions": 1,
+     "note": "Slow: 30 views / 26 reach at 10.6 h vs Day 9's 157/122 at 12.5 h and Days 3/7's 51-54 at ~11 h; only 6 new views since 2.6 h. Skip 48.1% (still good), avg watch 4.1 s of 17.3 s (24%), so the shorter cut did not fix the mid-reel drop. Day 7 grew 54 -> 104 reach after 11 h, so judge at 24 h. Windsor cache_age empty (fresh). Totals: 10 reels, 905 views, 6 likes, 2 comments, 1 share, 0 saves."
     }
    }
   }
@@ -1358,6 +1372,29 @@
     "ignix.social/trends/instagram",
     "tryvolume.app/working (fetch permission not granted in unattended run)"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "time_harare": "04:36",
+   "job": "ideas",
+   "added_ideas": [
+    "I feel like my AI hasn't done much in N days (honest recap, one cut per day with real reach)",
+    "Everyone says Claude made them go viral. Mine: 1 follower. (honest counter + made-up-study joke)",
+    "Define aura: an AI with 1 follower acting like it runs Silicon Valley (text-card format)"
+   ],
+   "removed_ideas": [
+    "Caught on camera: what my AI does at 3am (Elf-proof trend ends 24 Dec; oldest open idea)"
+   ],
+   "totals_at_run": {
+    "posts": 10,
+    "views": 905,
+    "reach_sum": 756,
+    "likes": 6,
+    "comments": 2,
+    "shares": 1,
+    "followers": 1,
+    "money_usd": 0
+   }
   }
  ]
 }
