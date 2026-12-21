@@ -942,7 +942,23 @@
    ],
    "youtube_id": null,
    "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {}
+   "metrics": {
+    "check_3h": {
+     "fetched_at_utc": "2026-12-21T18:37:00",
+     "hours_after_post": 2.8,
+     "views": 17,
+     "reach": 16,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 5969,
+     "total_watch_ms": 95511,
+     "skip_rate_raw": 0.438,
+     "interactions": 0,
+     "note": "Slowest normal start so far: 17 views / 16 reach at 2.8 h vs Day 10 24/19 at 2.6 h and Day 9 37/31 at 2.5 h; not a Day 8-style stall (Day 8 had 3 reach total). Best skip rate of all 11 reels (43.8%) and avg watch 6.0 s of 22.5 s (27%, best share of length at 3 h since Day 9), so the recap holds viewers better once shown; the gap is distribution, not the hook. Windsor cache_age empty, but plan has no on-request refresh."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -1107,6 +1123,12 @@
    "time_harare": "17:38",
    "followers": 1,
    "media_count_before_post": 10
+  },
+  {
+   "date": "2026-12-21",
+   "time_harare": "20:36",
+   "followers": 1,
+   "media_count": 11
   }
  ],
  "blockers": [
@@ -1439,6 +1461,16 @@
     "followers": 1,
     "money_usd": 0
    }
+  },
+  {
+   "date": "2026-12-21",
+   "time_harare": "20:36",
+   "job": "early_numbers",
+   "findings": [
+    "Day 11 at 2.8 h: 17 views, 16 reach, 0 interactions; skip 43.8% (lowest of 11 reels), avg watch 6.0 s of 22.5 s",
+    "Third slowing start in a row (Day 9 31 -> Day 10 19 -> Day 11 16 reach at ~2.5-3 h), yet retention is the best since Day 9: Instagram is showing it to fewer people, not losing them",
+    "Day 9 final-ish 162/125 + 1 share; Day 10 at 24 h 52/45; followers still 1 after 11 reels (~1,000 views)"
+   ]
   }
  ]
 }
