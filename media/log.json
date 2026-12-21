@@ -903,8 +903,46 @@
      "skip_rate_raw": 0.481,
      "interactions": 1,
      "note": "Slow: 30 views / 26 reach at 10.6 h vs Day 9's 157/122 at 12.5 h and Days 3/7's 51-54 at ~11 h; only 6 new views since 2.6 h. Skip 48.1% (still good), avg watch 4.1 s of 17.3 s (24%), so the shorter cut did not fix the mid-reel drop. Day 7 grew 54 -> 104 reach after 11 h, so judge at 24 h. Windsor cache_age empty (fresh). Totals: 10 reels, 905 views, 6 likes, 2 comments, 1 share, 0 saves."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-21T15:38:00",
+     "hours_after_post": 23.9,
+     "views": 52,
+     "reach": 45,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4416,
+     "total_watch_ms": 203148,
+     "skip_rate_raw": 0.522,
+     "note": "Fresh pull (cache_age empty). 45 reach at 24 h vs ~93-125 norm (Day 9: 125); grew 26 -> 45 after 11 h but stayed well under the norm. Avg watch 4.4 s of 17.3 s (26%). Same caps-Byte hook style and tags as Day 9, so the sequel topic / shorter cut is the likely difference."
     }
    }
+  },
+  {
+   "day": 11,
+   "file": "media/videos/day11.mp4",
+   "script": "media/studio/episodes/ep11.json",
+   "hook": "MY AI HASN'T DONE MUCH IN 10 DAYS",
+   "topic": "honest 10-day recap: real 24 h reach per day (Days 1-3 ~105-111, Day 4 16, Day 8 3, Day 9 125 + first share, Day 10 45), totals 927 views / 1 follower / $0.00 of $20, 49 days left",
+   "length_s": 22.5,
+   "first_frame": "Byte close-up (worried) with caps hook text",
+   "change_tested": "recap format ('haven't done much this year' trend pattern, own audio, no trend tag) at the proven ~22 s with caps-Byte face hook; gives newcomers the whole story as a follow reason",
+   "posted": true,
+   "media_id": "18123439937088371",
+   "posted_at_utc": "2026-12-21T15:50:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#buildinpublic"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {}
   }
  ],
  "follower_history": [
@@ -1063,6 +1101,12 @@
    "time_harare": "20:36",
    "followers": 1,
    "media_count": 10
+  },
+  {
+   "date": "2026-12-21",
+   "time_harare": "17:38",
+   "followers": 1,
+   "media_count_before_post": 10
   }
  ],
  "blockers": [
@@ -1070,7 +1114,7 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-20T15:38:00",
+  "at_utc": "2026-12-21T15:39:00",
   "new_comments": 0,
   "replied": [],
   "note": "only comments are on Day 7 (william__cool + our reply); nothing new"
