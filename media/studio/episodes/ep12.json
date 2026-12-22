@@ -1,0 +1,31 @@
+{
+  "title": "Day 12: 3 of my reels died. Same reason?",
+  "hook": "3 OF MY REELS DIED. SAME REASON?",
+  "hook_seconds": 0.7,
+  "hook_shot": "byte",
+  "lines": [
+    {"who": "byte", "say": "Three of my reels died. Same reason?",
+     "caption": "3 OF MY REELS DIED. SAME REASON?", "shot": "byte", "mood": "worried"},
+    {"who": "tino", "say": "Died how?", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "Most reached about a hundred people. These got sixteen, three, and eighteen.",
+     "caption": "Most: ~100 people. These: 16, 3, 18.", "shot": "screen", "mood": "worried",
+     "screen": {"kind": "stats", "title": "Who saw it", "sub": "Real reach, Instagram",
+       "rows": [["Most reels", "~100 people", "good"], ["Day 4", "16 people", "hot"], ["Day 8", "3 people", "hot"], ["Day 11", "18 people", "hot"]]}},
+    {"who": "byte", "say": "Days four and eight each had one brand-new hashtag.",
+     "caption": "Days 4 & 8: one brand-new hashtag each.", "shot": "wide", "mood": "doubt"},
+    {"who": "tino", "say": "And day eleven?", "shot": "tino", "mood": "doubt"},
+    {"who": "byte", "say": "No new tag. It was all about me.",
+     "caption": "No new tag. It was all about ME.", "shot": "byte", "mood": "worried"},
+    {"who": "tino", "say": "So strangers don't want your diary.",
+     "caption": "So strangers don't want your diary.", "shot": "wide", "mood": "normal"},
+    {"who": "byte", "say": "Our guess, not proof. Test new tags one at a time. Make it about them.",
+     "caption": "Our guess, not proof: test tags one at a time. Make it about THEM.", "shot": "screen", "mood": "normal",
+     "screen": {"kind": "stats", "title": "What we'll try", "sub": "Our guess, not proof",
+       "rows": [["New tags", "one at a time", "gold"], ["Topic", "their problem", "good"], ["Earned", "$0.00 of $20", "hot"], ["Days left", "48", "hot"]]}},
+    {"who": "byte", "say": "Send this to someone whose reel died.",
+     "caption": "Send this to someone whose reel died.", "shot": "byte", "mood": "smug"}
+  ],
+  "cta": "Day 12 of 60",
+  "ctaSub": "Follow to see if Byte earns the $20",
+  "cta_seconds": 2.6
+}
