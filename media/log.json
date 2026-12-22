@@ -1609,6 +1609,28 @@
     "Fourth falling start in a row (3 h reach 31 -> 19 -> 16 -> 10) despite switching back to a stranger-relevant curiosity hook; looks like an account-level dip, not one bad hook",
     "Day 11 final-ish 22/18; Day 9 still 162/125 + 1 share; followers still 1 after 12 reels"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "time_harare": "00:36",
+   "job": "web_research",
+   "findings": [
+    "Virlo week of 21 Dec: curiosity/mystery hooks 45.4% hit rate (top), controversy up 30.2% -> 40.7%, question-only last at 30.4%",
+    "Year-end list formats: 'Things we're leaving in 2026' (1.2M, last item is the joke), 'If you don't fail' (11K Reels); Word ladder challenge peaking on Reels (2.5M)",
+    "AI cartoon-onto-real-footage edits (Jimmy Neutron 'Wassup', 4.8M in a week): pattern = our Byte in a real Harare shot; no new IG ranking change after 2 Dec"
+   ],
+   "sources": [
+    "virlo.ai/trending-on-tiktok-this-week",
+    "chatfuel.com/blog/instagram-reels-trends",
+    "virlo.ai/instagram-trends",
+    "meme.com/memes/jimmy-neutron-wassup-dance",
+    "metricool.com/instagram-news"
+   ],
+   "unreadable": [
+    "ignix.social/trends/instagram (fetch permission not granted this run)",
+    "digitalcreators.jp Claude Code YouTube trends",
+    "akglobalconnect.com algorithm post"
+   ]
   }
  ]
 }

@@ -112,6 +112,8 @@ finding.jules ("haven't done much this year" recap, 480K first week, NapoleonCat
 fruit_love_island_ai (TikTok, AI Cinema's AI microdrama, Season 2 vegetables), Sujal Jaiswar (Bengaluru, India; AI-assisted "Sajan Sajan" Desi Batman,
 one of India's top 2026 Instagram trends), itsbaba83.official (TikTok "Unicorn toothpaste glow" 9.5M), charlidamelio (US; Doomsday meme 2.4M)
 (checked 22 Dec 2026).
+reqdeca (TikTok, AI cartoon-onto-dancer "Wassup" edit, 4.8M in a week, Dec 2026), tmcandrewsphotography ("Things we're leaving in 2026" 1.2M),
+sea_atlas ("If you don't fail" 315K), juliesufi (Instagram story-tease hook 2.0M, 21-22 Dec) (checked 23 Dec 2026; countries not stated).
 
 ## What works (research, keep updating)
 
@@ -336,6 +338,26 @@ one of India's top 2026 Instagram trends), itsbaba83.official (TikTok "Unicorn t
   (Meta-Ormax, Mar 2026). Platform: still no Instagram ranking change (keywordseverywhere, updated 19 Dec). Pattern for us: our Harare setting is
   the hook, not a backdrop: drop a global AI moment into a Harare everyday scene (Byte vs ZESA load-shedding, a kombi queue), original characters
   only, never a borrowed one. (virlo.ai/trends; buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134)
+
+- Night scan 23 Dec 2026 (00:36 Harare), 1/3: curiosity still leads and "controversy" jumped. Virlo's worldwide TikTok snapshot for the week of
+  21 Dec (2,161,875 TikToks): Curiosity/mystery 45.4% hit its virality bar (median 66K views), Trend reference 43.8%, Cliffhanger 42.2%, Controversy
+  40.7% (up from 30.2%), POV 40.3%; plain Question is last at 30.4% and "Bold claim" only 23.6%. Top new posts were story teases (e.g. @juliesufi,
+  Instagram, 2.0M: "The party is December 18th."); Virlo also notes a 12 s Reel at 3.5M (15 Dec). Pattern for us: hooks as a mild honest
+  disagreement or an unanswered mystery ("Everyone says post more. Byte posted 12 reels. Reach went DOWN."), never a question-only or bold-money
+  hook. (virlo.ai/trending-on-tiktok-this-week, updated 22 Dec 2026; vendor data, AI/animated posts excluded, countries not stated)
+- Night scan 23 Dec, 2/3: year-end list formats for the last episodes of 2026 (Chatfuel, updated 22 Dec 2026): "Things we're leaving in 2026" (title,
+  then 3-5 one-cut items, the LAST item is the joke; @tmcandrewsphotography 1.2M views, no fixed sound) and "If you don't fail, you're not even
+  trying" (words 2-4 at a time over work-in-progress, cut to the result and hold 2 s; @sea_atlas 315K, original audio on ~11,000 Reels). On Reels,
+  "Word ladder challenge" is peaking (one letter changed at a time on a whiteboard to reach a target word; examples 2.5M/1.1M/970K, Virlo 22 Dec).
+  Pattern for us: "Things Byte is leaving in 2026" (real flops: #wrapped, the 9.8 s cut, comment CTAs with 0 replies; last item "...not leaving: the
+  $20 goal"), spoken in our own audio, no trend tag (Day 4/8 lesson). A Byte word ladder ("POST" -> "PAID") is a cheap, original puzzle that invites
+  answers. (chatfuel.com/blog/instagram-reels-trends; virlo.ai/instagram-trends, updated 22 Dec 2026; countries not stated)
+- Night scan 23 Dec, 3/3: cartoon-onto-real-footage AI edits are the AI meme of the week. "Jimmy Neutron 'Wassup' dance": AI swaps cartoon characters
+  onto dancers in real clips; @reqdeca's original (7 Dec) passed 4.8M views in a week, @real5starrjxrdan 850K, @5ivstar2 702K, and Instagram copies
+  (@bensmp_ 320K likes in 2 days) (meme.com, 17 Dec 2026). The characters and song are someone else's, so pattern only: put OUR 3D Byte into a real
+  Harare street/kiosk shot (owner-filmed, no people identifiable without consent) for a "Byte leaves the room" episode. Platform: no new Instagram
+  ranking change found dated after 2 Dec (Metricool updated 18 Dec lists only product news: Edits cloud storage, Instagram TV in more countries).
+  (meme.com/memes/jimmy-neutron-wassup-dance; metricool.com/instagram-news; countries not stated)
 
 ## Lessons (one line per learning, newest last)
 
