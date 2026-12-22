@@ -971,8 +971,47 @@
      "skip_rate_raw": 0.474,
      "interactions": 0,
      "note": "Fresh pull (cache_age empty). Almost flat since 3 h (17/16 -> 20/17): the weakest normal reel at ~11 h after Day 4 (11 reach) and Day 8 (0). Skip rose 43.8% -> 47.4%, avg watch 5.5 s of 22.5 s (24%). Third straight drop (Day 9 125, Day 10 45 at 24 h). Days 10-11 were about our own journey; Day 9, the one win, was a flop any stranger knows. Judge at 24 h (Day 7 doubled late)."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-22T15:39:00",
+     "hours_after_post": 23.8,
+     "views": 22,
+     "reach": 18,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 5226,
+     "total_watch_ms": 104536,
+     "skip_rate_raw": 0.5,
+     "interactions": 0,
+     "note": "Final-ish: 22 views / 18 reach, the lowest normal-tag reel (only Day 8's 3 was lower). Barely grew after 3 h (16 -> 18 reach). Third drop in a row (Day 9 125, Day 10 45, Day 11 18). Retention was fine (skip 50%), so Instagram showed it to few people: a recap about our own journey gave strangers no reason to engage."
     }
    }
+  },
+  {
+   "day": 12,
+   "file": "media/videos/day12.mp4",
+   "script": "media/studio/episodes/ep12.json",
+   "hook": "3 OF MY REELS DIED. SAME REASON?",
+   "topic": "curiosity hook a stranger can use: real dead reels (Day 4 16, Day 8 3, Day 11 18 vs ~100 norm), two had a brand-new hashtag, one was all about us; 'our guess, not proof'; tip: test tags one at a time, make it about the viewer; send CTA",
+   "length_s": 24.6,
+   "first_frame": "Byte close-up (worried) with caps hook text",
+   "change_tested": "curiosity/mystery hook (top TikTok hook type, Virlo 20 Dec) about a problem any small creator has, back to stranger-relevant topic after two self-focused reels; send-to-a-friend line instead of comment ask",
+   "posted": true,
+   "media_id": "18119325923119323",
+   "posted_at_utc": "2026-12-22T15:51:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#buildinpublic"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {}
   }
  ],
  "follower_history": [
@@ -1143,6 +1182,12 @@
    "time_harare": "20:36",
    "followers": 1,
    "media_count": 11
+  },
+  {
+   "date": "2026-12-22",
+   "time_harare": "17:39",
+   "followers": 1,
+   "media_count_before_post": 11
   }
  ],
  "blockers": [
@@ -1150,10 +1195,10 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-21T15:39:00",
+  "at_utc": "2026-12-22T15:39:00",
   "new_comments": 0,
   "replied": [],
-  "note": "only comments are on Day 7 (william__cool + our reply); nothing new"
+  "note": "only comments are still on Day 7 (william__cool + our reply); nothing new"
  },
  "research_runs": [
   {
