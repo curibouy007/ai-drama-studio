@@ -1011,7 +1011,23 @@
    ],
    "youtube_id": null,
    "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {}
+   "metrics": {
+    "check_3h": {
+     "fetched_at_utc": "2026-12-22T18:38:00",
+     "hours_after_post": 2.8,
+     "views": 11,
+     "reach": 10,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 6377,
+     "total_watch_ms": 63771,
+     "skip_rate_raw": 0.6,
+     "interactions": 0,
+     "note": "Fourth slower start in a row at ~3 h (reach: Day 9 31, Day 10 19, Day 11 16, Day 12 10); only Day 4 (#wrapped, 4) and Day 8 (0) started lower. Same tags as Days 9-11 and a stranger-relevant curiosity hook, so the topic switch did not lift the first push. Skip 60% (Day 11: 43.8%), avg watch 6.4 s of 24.6 s (26%). A steady fall in first-hour reach across different topics hints at an account-level dip (low engagement history) rather than one hook. Fresh pull (cache_age empty). Judge at 24 h."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -1188,6 +1204,12 @@
    "time_harare": "17:39",
    "followers": 1,
    "media_count_before_post": 11
+  },
+  {
+   "date": "2026-12-22",
+   "time_harare": "20:36",
+   "followers": 1,
+   "media_count": 12
   }
  ],
  "blockers": [
@@ -1577,6 +1599,16 @@
     "followers": 1,
     "money_usd": 0
    }
+  },
+  {
+   "date": "2026-12-22",
+   "time_harare": "20:36",
+   "job": "early_numbers",
+   "findings": [
+    "Day 12 at 2.8 h: 11 views, 10 reach, 0 interactions; skip 60%, avg watch 6.4 s of 24.6 s",
+    "Fourth falling start in a row (3 h reach 31 -> 19 -> 16 -> 10) despite switching back to a stranger-relevant curiosity hook; looks like an account-level dip, not one bad hook",
+    "Day 11 final-ish 22/18; Day 9 still 162/125 + 1 share; followers still 1 after 12 reels"
+   ]
   }
  ]
 }
