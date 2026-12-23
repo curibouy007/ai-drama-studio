@@ -1,0 +1,12 @@
+{"voice":"am_fenrir","speed":1.22,"start":0.05,"gap":0.05,"lines":[
+"Imagine your best friend is trapped on a falling island.",
+"The ropes are snapping, and nobody can reach him.",
+"You want to save him, but you're just a normal kid.",
+"Suddenly, a stranger appears.",
+["He offers you three magic blocks.",0.1],
+"The red block makes you super strong, but everything you touch explodes.",
+"The blue block lets you fly, but only for ten seconds.",
+["The gold block stops time, but your friend forgets you forever.",0.15],
+"The last rope is breaking.",
+"You can only pick one.",
+"So which block do you choose?"]}

@@ -1,1 +1,47 @@
-{"timezone":"Africa/Harare","episodes":[{"id":"ep01","name":"The one-block house","seconds":27.2,"status":"posted","posted_at":"2026-12-23T21:40+02:00","slot":"21:40","hook":"He forgot ONE thing...","caption":"He checked everything. Except the wall. 😭 What would you have done?","ids":{"instagram":"18105112820410192","facebook":"1173007435542960","youtube":"3ypQiDZZS8U","tiktok":"posted, no id returned"},"metrics":{}}]}
+{
+ "timezone": "Africa/Harare",
+ "episodes": [
+  {
+   "id": "ep01",
+   "name": "The one-block house",
+   "seconds": 27.2,
+   "status": "posted",
+   "posted_at": "2026-12-23T21:40+02:00",
+   "slot": "21:40",
+   "hook": "He forgot ONE thing...",
+   "caption": "He checked everything. Except the wall. 😭 What would you have done?",
+   "ids": {
+    "instagram": "18105112820410192",
+    "facebook": "1173007435542960",
+    "youtube": "3ypQiDZZS8U",
+    "tiktok": "posted, no id returned"
+   },
+   "metrics": {}
+  },
+  {
+   "id": "ep02",
+   "name": "Which block saves your best friend?",
+   "seconds": 25.8,
+   "status": "ready",
+   "style": "smooth narrated (first one)",
+   "hook": "Imagine your best friend is trapped...",
+   "caption": "RED, BLUE or GOLD: which block would you choose to save your best friend? 😱 Comment your block!",
+   "youtube_title": "Which block would you choose to save your best friend? 😱 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#wouldyourather",
+    "#shorts"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "would you rather",
+    "choose your power",
+    "shorts"
+   ],
+   "metrics": {}
+  }
+ ]
+}

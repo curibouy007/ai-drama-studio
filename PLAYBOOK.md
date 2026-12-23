@@ -84,16 +84,22 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 5. An error: read the action history before one single retry, so nothing is posted twice. Never delete or edit posts.
 6. Mark it "posted" with time, slot, ids and per-platform results; commit and push `blockycky`.
 
-## Studio
+## Studio (`studio2/`, smooth style)
 
-`./setup.sh` once. Then per episode write three files and run two scripts:
-- `episodes/epNN.js`: `HOOK`, `CAPS`, `CAPY`, `CUT`, `setup(t)`. Copy the approach of ep01.js. Runs after `kit.js`, before `tail.js`, in one scope.
-  Kit gives: `K` keyframes, `E` eases, `pose()` for Cky, `run()`, `nib()`, `mob()`, `puff()` dust, `hop()`, `blink()`, `look()` camera, `shake()`,
-  `box/put/inst/L` to build sets, `showWorld(false)` to hide the house and forest and build another place. World objects are plain three.js.
-- `episodes/epNN_voice.json`: `[["name","text",speed]]`. `episodes/epNN_sound.py`: `add(fx,sound,time,gain,pan)`, `seq()` music, `v()` voice.
-- `./stills.sh epNN 0,1.5,3,...` then look at `build/sheet.jpg`. `./film.sh epNN SECONDS` (7-8 minutes; run it in the background, one at a time).
-- Everything is a function of `t`: no Math.random, no clocks. Text stays between y 288 and 1300, x 120-888. Captions never cover a face.
-- New characters, props and sets are welcome when they are our own designs.
+`./setup.sh` once (also run `mkdir -p build`). Per episode write three files, then run two scripts:
+- `episodes/epNN_nar.json`: the narration, one sentence per line (voice am_fenrir, speed about 1.22). `python3 narr.py epNN` prints each sentence's start time
+  and writes `epNN_words.js` (`WORDS`, `ST` sentence starts, `NEND`). Use `ST[n]` for shot times so pictures follow the voice.
+- `episodes/epNN.js`: `const G={WCOL:{...}}`, `D` (length, at least NEND+2), `CUT` (shot start times, last = D), `setup(t)`. Use ep02.js as the model.
+- `episodes/epNN_sound.py`: use ep02_sound.py as the model (narration, effects at `ST` times, `pulse()` music).
+- `./stills.sh epNN 0,1.5,3,...` then LOOK at `build/sheet.jpg`; check every shot, not only a few. Then `nohup ./film.sh epNN SECONDS > build/film.log 2>&1 &`:
+  about 1 second per frame, 13 minutes for 26 s. One film at a time; wait for `build/contact.png`, then look at it.
+
+Kit (`kit.js`): `act(C|N|Z,{x,y,z,ry,rx, turn,lean,roll, squat, hx,hy,hz, aL:[raise,out,twist,elbow], aR, lL:[hip,knee], lR, hand, fing, f:{face}})` poses Cky, Nib,
+the Stranger. Face: `eye,pupil,open,px,py,brow,tilt(-worried +angry),mouth(smile happy talk sad flat scared),talk,tear,soot`; ready-made `PANIC(t)` arms and `SCARED` face.
+Arms: raise -3.05 is straight up, -1.35 forward. `person({skin,jacket,trim,pants,shoe,closed})` makes new people; `mkHood` a hood. `look()` camera, `shake()`, `smoke()`,
+`boom()`, `chips()`, `K()` keyframes, `blink()`, `sunAt(x,y,z)` moves light and shadows to the scene, `setFire(true)` burns the bakery, `rb/cyl/sph/put/std/cv/spr` build props.
+The city street, bakery, tower and skyline are in the kit; build new places inside the episode file (hide street objects you don't need) and move good ones into the kit.
+Everything is a function of `t`: no Math.random, no clocks. Characters are about 5 units tall. Keep faces above y 1200 px; the big word sits at y 1290.
 
 ## What works (dated, with source)
 
