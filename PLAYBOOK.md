@@ -53,7 +53,7 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 5. **Build** in `studio2/` (see "Studio"). Look at stills BEFORE filming and at `build/contact.png` after. Fix: captions over faces,
    anything cut off, a joke that can't be understood without sound. Do not ship a weak or broken episode: post one good video rather than two poor ones.
 6. **Store.** Copy finished videos to branch `blockycky-videos` as `epNN.mp4` (new name every time). Keep only the newest 10 files
-   and never remove one whose status is "ready". That branch holds a single commit: amend and `git push --force-with-lease origin blockycky-videos`.
+   and never remove one whose status is "ready". That branch holds a single commit: amend, read the remote hash with `git ls-remote`, and `git push --force-with-lease=blockycky-videos:HASH origin blockycky-videos`.
    Force-push is allowed on that branch ONLY. Check the raw URL answers 200.
 7. **Queue** in `log.json`: status "ready", caption, YouTube title, tags.
 8. **Choose today's two times** and move the two posting tasks (see "Posting times").
