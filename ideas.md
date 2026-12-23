@@ -1,8 +1,9 @@
-# Episode ideas (best first)
+# Episode ideas (smooth narrated style; best first)
 
-1. **Never dig straight down.** Hook: "Rule #1: never dig straight down". Nib holds a DON'T DIG DOWN sign; Cky moves it: "Easy." He digs, drops into a gem cave ("I'm RICH!"), looks up: tiny dot of light, no ladder. Nib arrives by lift with lift music, takes one gem, goes back up. Cky digs sideways and pops up behind the sign (loop).
-2. **The worst pet.** Hook: "I tamed the wrong mob". Cookie, heart, "You're my pet now." Cky demonstrates "Sit!" and Nib gives HIM the cookie; Cky fetches the stick; he is wearing a collar: PROPERTY OF NIB. Wide shot: mobs walking their block-headed kids. Nib offers a cookie (loop).
-3. **Christmas present** (only 24 or 25 Dec 2026). Cky guards a present all night from the glowing eyes; the mobs only came to put presents down; the box he guarded holds Nib.
-4. **New Year countdown** (30 or 31 Dec). Cky builds a huge firework: "Easy." It fizzles; Nib's tiny one lights the whole sky.
-5. **The one-second nap.** He sleeps in the only bed; every time he blinks, one more mob is tucked in beside him.
-6. **Infinite chest.** Opening a small chest reveals a smaller one... the last holds Cky's own house, with a tiny Cky opening a chest (loop).
+1. **Part 2 of episode 2**: what happens with the block viewers picked most (read the real comments; if there are none, choose gold and say "I chose").
+2. **The door that opens at 3 AM.** "Imagine a new door appears in your bedroom..." Three rules on it; you break the third by accident. Mild, no horror.
+3. **Trade your birthday.** The Stranger buys one memory for any wish. Which memory do you sell?
+4. **Everyone forgot your name** except one person you were never kind to.
+5. **Christmas (24-25 Dec only):** "Imagine you find a present with no name..." Every time you give it away, it comes back bigger.
+6. **New Year (30-31 Dec only):** the clock stops at 23:59 and only you can move. You may fix one thing from this year.
+7. **The lift with 101 floors.** Each floor shows you one year older; you must choose where to get out.

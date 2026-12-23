@@ -18,14 +18,25 @@ and reels that keep improving by studying successful accounts in the niche.
 
 Instagram also lists tech.cky (17841445913742574): NEVER post there from here.
 
-## The show
+## The show (style chosen by the owner on 23 Dec 2026: the SMOOTH style, for ALL videos)
 
-- **Cky**: block-headed kid, teal beanie, yellow jacket, one tooth gap. Always confident, always wrong. Says "Easy." just before it goes wrong.
-- **Nib**: small purple one-eyed cube with horns. Only squeaks. Polite, silent, always wins.
-- Glowing-eyed dark mobs are the threat. The world is teal ground, purple soil, violet and coral trees.
-- 15-30 seconds, vertical 1080x1920. One simple joke, told by pictures, very few words, so it works in any language and muted.
-- Frame 1: Cky's face plus a 3-6 word hook on screen. Payoff and a twist at the end. The last shot runs into the first (loop).
-- Suitable for every age: no blood, weapons used on people, swearing, scares that linger, or anything sexual.
+The owner compared both looks and chose the smooth, rounded story-animation style over the square, pixel one. Never go back to the square style.
+
+**Look:** `studio2/` (NOT `studio/`, the retired square kit). Rounded toy-like people with jointed arms, knees and hands, detailed clothes, big expressive faces,
+detailed bright places (streets, shops, rooms, towers), characters filling the frame, a slow push-in on every shot, a new shot about every 2 seconds.
+
+**Format:** narrated story in the second person. A fast narrator starts with a strong "Imagine..." or an equally strong first line; ONE big word on screen at a time;
+high stakes a viewer feels at once; a turn (a stranger, a rule, a choice with a price); it ends on a question people answer in the comments, or a cliffhanger for part 2.
+22-40 seconds, vertical 1080x1920. When a choice story gets comments, make part 2 from what viewers really picked (never invent the result).
+
+**Cast (our own designs, always):**
+- **Cky**: the "you" of the stories. Brown skin, teal beanie with cream pom-pom, yellow varsity jacket with cream sleeves and teal trim, navy joggers.
+- **Nib**: his best friend, in a purple hoodie with two cream horns on the hood and a one-eye badge.
+- **The Stranger**: tall, dark violet hooded robe, gold mask with diamond eyes. Offers deals.
+- New people and places are welcome in the same style.
+
+Reference channels for the TYPE of video (study hooks, topics, pacing; never copy their characters, scripts, plots or footage): AD Story, Dreamverse, Blox boy (TikTok).
+Suitable for every age: danger is fine, no blood, gore, weapons used on people, swearing, or parents and children shown dying.
 
 ## Daily "make" run
 
@@ -39,7 +50,7 @@ Instagram also lists tech.cky (17841445913742574): NEVER post there from here.
 4. **Write** the next 2 episodes (keep 2 ready in stock as a buffer when possible). Choose from `ideas.md`, update it, keep at most 12 ideas.
    Vary set, situation and structure every time: YouTube refuses money to templated, repetitive channels.
    Change one big thing at a time and log what is being tested.
-5. **Build** in `studio/` (see "Studio"). Look at stills BEFORE filming and at `build/contact.png` after. Fix: captions over faces,
+5. **Build** in `studio2/` (see "Studio"). Look at stills BEFORE filming and at `build/contact.png` after. Fix: captions over faces,
    anything cut off, a joke that can't be understood without sound. Do not ship a weak or broken episode: post one good video rather than two poor ones.
 6. **Store.** Copy finished videos to branch `blockycky-videos` as `epNN.mp4` (new name every time). Keep only the newest 10 files
    and never remove one whose status is "ready". That branch holds a single commit: amend and `git push --force-with-lease origin blockycky-videos`.
@@ -99,7 +110,7 @@ Instagram also lists tech.cky (17841445913742574): NEVER post there from here.
 
 ## Fixed rules
 
-- No official Minecraft characters, mobs, textures, logo, music or sounds, and no other brand's or person's characters. "Minecraft" may appear in
+- No official Minecraft or Roblox characters, avatars, items, textures, logos, music or sounds, no real clothing brands, and no other person's characters. Those names may appear in
   hashtags or descriptive text, never as our name or as if official. No real people.
 - Honest: no fake numbers, fake giveaways, engagement bait promises, bought views, follow-for-follow, spam comments or mass messages.
 - No replies to comments or messages, no paid promotion, no profile or account changes: the owner has not asked for these.
