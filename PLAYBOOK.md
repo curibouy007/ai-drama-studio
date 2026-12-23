@@ -57,7 +57,7 @@ Instagram also lists tech.cky (17841445913742574): NEVER post there from here.
 - After that: compare views in the first 24 hours by slot; use the best two on most days and try another slot about one day in four.
 - Move the tasks with `update_trigger`, changing ONLY `cron_expression` (`CRON_TZ=Africa/Harare M H * * *`). Use odd minutes, not :00 or :30.
   Never move a task to a time earlier than now + 20 minutes, or past the other one, on the same day.
-- Task ids: POST_A = __POST_A__ (first post), POST_B = __POST_B__ (second post). Touch no other task.
+- Task ids: POST_A = trig_0184sLj2DGNy2gyups1TtPBh (first post), POST_B = trig_01XvVtfpuKDV4hatDxLt1YDo (second post). Touch no other task.
 
 ## "Post" run
 
