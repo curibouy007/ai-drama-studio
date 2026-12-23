@@ -1116,6 +1116,30 @@
      "note": "Grew late (10 -> 27 reach after 11 h) and the best avg watch % of any reel (8.2 s of 24.6 s = 33%), but still under a third of the ~100 norm. 24 h reach: Day 9 125, Day 10 45, Day 11 18, Day 12 27: first rise after three falls. cache_age empty."
     }
    }
+  },
+  {
+   "day": 13,
+   "file": "media/videos/day13.mp4",
+   "script": "media/studio/episodes/ep13.json",
+   "hook": "EVERYONE SAYS POST DAILY. MY REACH WENT DOWN.",
+   "topic": "controversy + mystery hook against common advice: real first-3 h reach of Days 9-12 (31, 19, 16, 10), 1 follower, 1 send in 12 reels and that reel had the best reach (125); 'guess, not proof'; tip: before posting ask who you'd send it to; no comment ask",
+   "length_s": 25.7,
+   "first_frame": "Byte close-up (worried) with caps hook text",
+   "change_tested": "controversy hook (mild honest disagreement with 'post daily' advice; Virlo 21 Dec: controversy 40.7%, up from 30.2%) with caps-Byte face; same tags as Days 9-12",
+   "posted": true,
+   "media_id": "18102416084674407",
+   "posted_at_utc": "2026-12-23T16:02:00",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#buildinpublic"
+   ],
+   "youtube_id": null,
+   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+   "metrics": {}
   }
  ],
  "follower_history": [
