@@ -1026,6 +1026,20 @@
      "skip_rate_raw": 0.6,
      "interactions": 0,
      "note": "Fourth slower start in a row at ~3 h (reach: Day 9 31, Day 10 19, Day 11 16, Day 12 10); only Day 4 (#wrapped, 4) and Day 8 (0) started lower. Same tags as Days 9-11 and a stranger-relevant curiosity hook, so the topic switch did not lift the first push. Skip 60% (Day 11: 43.8%), avg watch 6.4 s of 24.6 s (26%). A steady fall in first-hour reach across different topics hints at an account-level dip (low engagement history) rather than one hook. Fresh pull (cache_age empty). Judge at 24 h."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-23T02:38:00",
+     "hours_after_post": 10.8,
+     "views": 11,
+     "reach": 10,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 6377,
+     "skip_rate_raw": 0.6,
+     "interactions": 0,
+     "note": "Exactly the 3 h numbers (11/10). cache_age empty, but force_refresh is not on the plan, so it may be stale. If real, the weakest normal-tag reel at ~11 h (Day 11: 17, Day 10: 26). Fourth drop in a row; a hook/topic switch did not move it, so the next test should change the format, not the hook."
     }
    }
   }
@@ -1630,6 +1644,16 @@
     "ignix.social/trends/instagram (fetch permission not granted this run)",
     "digitalcreators.jp Claude Code YouTube trends",
     "akglobalconnect.com algorithm post"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "time_harare": "04:36",
+   "job": "episode_ideas",
+   "findings": [
+    "Day 12 at 10.8 h: 11 views, 10 reach, 0 interactions (unchanged from 3 h; may be a stale cache)",
+    "Added 3 ideas: 'Everyone says post daily' controversy hook with real falling reach; POST->COST->CAST->CASH word-ladder puzzle (a format change); 'Things Byte is leaving in 2026' for 30/31 Dec",
+    "Removed 'Claude got a new trick this week' (news a week old, never verified first-hand); 12 open ideas"
    ]
   }
  ]
