@@ -74,13 +74,15 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 
 1. Read `log.json`. Take the OLDEST episode with status "ready". None: stop and tell the owner.
 2. Check nobody posted it already: Windsor `get_action_history` for its `epNN.mp4`. Skip platforms that already have it.
-   If BlockyCky already got 2 different episodes today (Harare date), stop.
+   If BlockyCky already got 2 different episodes today (Harare date), stop. Episodes marked "extra": true in log.json do not count.
 3. Check the raw URL gives 200 and `get_connectors` still lists each account above by id. An account missing: skip it and tell the owner.
 4. Post to all four. URL: `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/blockycky-videos/epNN.mp4`
    - Instagram `create_video_post`: is_ai_generated true, share_to_feed true, at most 5 hashtags.
    - Facebook `create_reel`.
    - TikTok `create_video_post` (GitHub link worked on 23 Dec 2026).
    - YouTube `upload_video`: public, made_for_kids false (owner: general audience, all ages), category_id "1", title under 100 characters ending in #shorts.
+   **YouTube limit:** the Windsor trial allows 1 YouTube upload a day (resets at midnight Pacific, about 10:00 Harare). Upload the day's first episode there;
+   for the second one skip YouTube, note it in the log, and do not retry. If the owner upgrades Windsor, upload both.
 5. An error: read the action history before one single retry, so nothing is posted twice. Never delete or edit posts.
 6. Mark it "posted" with time, slot, ids and per-platform results; commit and push `blockycky`.
 
