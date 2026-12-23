@@ -1139,7 +1139,23 @@
    ],
    "youtube_id": null,
    "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {}
+   "metrics": {
+    "check_3h": {
+     "fetched_at_utc": "2026-12-23T18:37:00",
+     "hours_after_post": 2.5,
+     "views": 8,
+     "reach": 7,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 7314,
+     "total_watch_ms": 51201,
+     "skip_rate_raw": 0.286,
+     "interactions": 0,
+     "note": "Lowest ~3 h reach of any normal-tag reel yet (Days 9-13: 31, 19, 16, 10, 7): fifth fall in a row. But the best skip rate of all 13 reels (28.6%; Day 12 60%, previous best Day 9 44.5%) and 7.3 s avg watch of 25.7 s (28%). Tiny sample (7 people). The controversy hook holds the few who see it; the problem is distribution, not the hook. Real IG timestamp 16:07 UTC. Fresh pull (cache_age empty). Judge at 24 h."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -1328,6 +1344,12 @@
    "time_harare": "17:38",
    "followers": 1,
    "media_count_before_post": 12
+  },
+  {
+   "date": "2026-12-23",
+   "time_harare": "20:36",
+   "followers": 1,
+   "media_count": 13
   }
  ],
  "blockers": [
@@ -1758,6 +1780,16 @@
     "Day 12 at 10.8 h: 11 views, 10 reach, 0 interactions (unchanged from 3 h; may be a stale cache)",
     "Added 3 ideas: 'Everyone says post daily' controversy hook with real falling reach; POST->COST->CAST->CASH word-ladder puzzle (a format change); 'Things Byte is leaving in 2026' for 30/31 Dec",
     "Removed 'Claude got a new trick this week' (news a week old, never verified first-hand); 12 open ideas"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "time_harare": "20:36",
+   "job": "early_numbers",
+   "findings": [
+    "Day 13 at 2.5 h: 8 views, 7 reach, 0 interactions; skip 28.6% (best of 13 reels), avg watch 7.3 s of 25.7 s",
+    "Fifth falling 3 h reach in a row (31 -> 19 -> 16 -> 10 -> 7): the first push keeps shrinking whatever the hook; holding viewers is improving",
+    "Day 12 final-ish 32 views/27 reach; Day 9 still best (162/125, 1 share); followers still 1 after 13 reels"
    ]
   }
  ]
