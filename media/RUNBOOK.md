@@ -129,6 +129,9 @@ one of India's top 2026 Instagram trends), itsbaba83.official (TikTok "Unicorn t
 (checked 22 Dec 2026).
 reqdeca (TikTok, AI cartoon-onto-dancer "Wassup" edit, 4.8M in a week, Dec 2026), tmcandrewsphotography ("Things we're leaving in 2026" 1.2M),
 sea_atlas ("If you don't fail" 315K), juliesufi (Instagram story-tease hook 2.0M, 21-22 Dec) (checked 23 Dec 2026; countries not stated).
+accountant_she (TikTok, 45K, "day 9 of 30" value series 120x), techbyrena (TikTok, 16K, Claude Code hook 50x), theschoolofhardknockz (Instagram,
+question hook 4.46M on 22 Dec), carterpcs (TikTok, Tech/AI 1.55M on 21 Dec), dawn_flaherty (TikTok, ~858K, "turn 1 photo into a viral TikTok" 359x)
+(checked 24 Dec 2026; countries not stated).
 
 ## What works (research, keep updating)
 
@@ -373,6 +376,27 @@ sea_atlas ("If you don't fail" 315K), juliesufi (Instagram story-tease hook 2.0M
   Harare street/kiosk shot (owner-filmed, no people identifiable without consent) for a "Byte leaves the room" episode. Platform: no new Instagram
   ranking change found dated after 2 Dec (Metricool updated 18 Dec lists only product news: Edits cloud storage, Instagram TV in more countries).
   (meme.com/memes/jimmy-neutron-wassup-dance; metricool.com/instagram-news; countries not stated)
+
+- Night scan 24 Dec 2026 (00:36 Harare), 1/3: day-count series work when each day promises a useful answer to the viewer, not news about the
+  creator. Volume (17 and 23 Dec 2026): @accountant_she (TikTok, 45K) "day 9 of 30 answering the questions that your accountant won't" at 120x her
+  usual views; @techbyrena (TikTok, 16K) "i use claude code like they're gonna make AI illegal tomorrow" 50x; Volume's top Tech and AI format this
+  week is "Show the finished result in second one". Day-count hooks are rare (0.6% of 7,292 standout hooks) but still hit 8.8x. Pattern for us: keep
+  "Day N of 60" but make the day a promise to the viewer ("Day 14 of 60: the thing Claude does that your boss won't"), payoff shown at frame 1;
+  this matches our Lessons (self-focused reels sank, stranger-relevant ones held). (tryvolume.app/working/business-and-marketing/2026-12-17;
+  tryvolume.app/working/hooks, measured 23 Dec 2026; vendor data, multiples are vs each account's own usual views; countries not stated)
+- Night scan 24 Dec, 2/3: countdowns and "send it to the other person" lines are the high-multiple formats this week. Volume (23 Dec, 41,490
+  posts): "Countdown that saves the best for last" (money niche, 8 accounts, typically 28x) and "Speak to both sides so one shares to the other"
+  (relationships, 9 accounts, 49x). Virlo (updated 23 Dec): top new posts were a question hook (@theschoolofhardknockz, Instagram Reel, 4.46M in a
+  day: "How old were you when you became a millionaire?") and a Tech/AI question hook (@carterpcs, TikTok, 1.55M); "I got two boyfriends" lip-sync
+  +440% in creator posts; Instagram's top new sound "Christmas Cheer" (Mandy Madison). Pattern for us: "3 free AI tricks, #1 is the one Byte used
+  to make $0.00" counted down with the best last, and a two-sided line ("Send this to the friend who says AI will make them rich"), our own audio,
+  no trend tag (Day 4/8 lesson). (tryvolume.app/working; virlo.ai/trending-on-tiktok-this-week; countries not stated)
+- Night scan 24 Dec, 3/3: platform. No Instagram/Meta ranking announcement found dated after 2 Dec. Third-party only: Palverse (Kolkata, India, 9 Dec)
+  reports "tighter AI label enforcement" in early Dec (no details from Instagram) and, citing one outlet, that Reels ranking now scores a run of Reels
+  together and reads watch time in more detail, with ~45% of recommended Reels under a day old; Metricool (page dated 18 Dec, items undated) says
+  unlabelled AI content can be pulled from recommendations and Trial Reels are now capped per 30 days. Pattern: keep `is_ai_generated: true` on
+  every post; post daily at the same slot (fresh reels get the push); when Trial Reels unlock at 200 followers, budget them for hook A/B tests only.
+  (palversemedia.com/journal/instagram-new-features-december-2026; metricool.com/instagram-news; secondary sources, treat as direction not fact)
 
 ## Lessons (one line per learning, newest last)
 
