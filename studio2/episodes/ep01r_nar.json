@@ -1,0 +1,14 @@
+{"voice":"am_fenrir","speed":1.2,"start":0.05,"gap":0.06,"lines":[
+"Imagine you build the safest house in the world.",
+"Night comes, and something is outside.",
+"So you lock the door, and go to bed.",
+"But you forgot one thing.",
+["The entire back wall.",0.25],
+"And something just walked in.",
+["It wipes its feet, and sits on your bed.",0.1],
+"You scream, run outside, and build the wall in ten seconds.",
+"Perfect. The house is safe.",
+["But you are on the wrong side.",0.1],
+"And it just locked the door.",
+"So what do you do?",
+"Knock, hide, or run?"]}
