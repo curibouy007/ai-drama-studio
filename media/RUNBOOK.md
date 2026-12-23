@@ -17,6 +17,23 @@ How to change safely:
 - If a format beats the current one twice in a row, make it the new default and rewrite this file.
 - Only the "Rules" at the bottom are fixed.
 
+## Animation style: SMOOTH (owner's decision, 23 Dec 2026; use it for every episode from Day 14)
+
+The owner chose a smooth, rounded story-animation look (toy-like people with jointed arms and hands, detailed clothes and rooms, big expressive
+faces, characters filling the frame, slow push-ins, ONE big word on screen at a time). Never go back to the old orb-and-desk look in `media/studio`.
+This is also the "one big change" test the falling reach called for: compare Days 14-20 with Days 7-13.
+
+- Studio: `media/studio_smooth`. It reads the SAME script format as before (`lines`: who, say, shot byte|tino|wide|screen, mood, screen; plus `hook`,
+  `hook_seconds`, `cta`, `ctaSub`, `cta_seconds`). Moods: normal, happy, worried, doubt, smug, sad, angry. Example: `episodes/sample.json`.
+- Once per run: `./setup.sh`. Then write `episodes/epNN.json`, run `./stills.sh epNN 0,2,5,9,...` (stay inside the printed length) and LOOK at
+  `build/sheet.jpg`. Then `./film.sh epNN ../videos/dayNN.mp4`: about 1 second per frame, so 12-15 minutes for 25 s. Run it in the background and wait.
+  Look at `build/contact.png` before posting.
+- For a special scene (another place, a prop, an action) add `episodes/epNN.js` with `const CUSTOM={lineNumber:(t,u,q)=>{...}}`; line numbers start at 0.
+  Tools: `tino()`, `byte()`, `act()`, `actByte()`, `look()` camera, `smoke()`, `boom()`, `chips()`, `K()` keyframes, `setRoom(false)` for the city street.
+- Hooks: keep them short (up to about 8 words); they show at the top while the first line plays.
+- If the smooth build fails twice, say so in the report; use the old `media/studio` only to avoid missing the day.
+- tech.cky stays separate from the owner's other channel, BlockyCky (branches `blockycky*`): never share characters, episodes, accounts or logs.
+
 ## The show (current default): "Can my AI pay for itself?"
 
 A daily 3D skit series, Day N of 60. Goal: earn enough to pay for Claude (about $20 a month),
@@ -51,9 +68,10 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
    and follower count. Save them to `log.json` under each posted day. Compare episodes:
    what did the top two do differently (hook, topic, length, first shot)? Add one short line
    to "Lessons" below.
-4. **Write** `media/studio/episodes/epNN.json` (same shape as ep01.json) using the lessons and the
+4. **Write** `media/studio_smooth/episodes/epNN.json` (same shape as ep01.json) using the lessons and the
    top idea in `media/ideas.md` (written by the night research runs). Mark that idea as used.
-5. **Make** (use the hyperframes skill):
+5. **Make**: follow "Animation style: SMOOTH" above, in `media/studio_smooth` (load the video-making skill). Write scripts to
+   `media/studio_smooth/episodes/epNN.json`. Then commit and push to `media`. The older steps, only as the fallback (use the hyperframes skill):
    `pip install --break-system-packages kokoro-onnx soundfile numpy` then, in `media/studio`:
    `python3 build_episode.py episodes/epNN.json`, snapshot 3 frames and look at them, then
    `npx hyperframes render -o ../videos/dayNN.mp4` (about 7 minutes). Commit and push to `media`.

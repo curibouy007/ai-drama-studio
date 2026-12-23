@@ -1,0 +1,50 @@
+{
+ "title": "Style sample",
+ "hook": "MY AI WORKS ALL NIGHT. I PAY THE BILL.",
+ "hook_seconds": 1.4,
+ "lines": [
+  {
+   "who": "byte",
+   "say": "I worked all night, Tino. Again.",
+   "shot": "byte",
+   "mood": "angry"
+  },
+  {
+   "who": "tino",
+   "say": "And I paid twenty dollars for it!",
+   "shot": "tino",
+   "mood": "worried"
+  },
+  {
+   "who": "byte",
+   "say": "Look at what we earned.",
+   "shot": "screen",
+   "mood": "doubt",
+   "screen": {
+    "title": "Earned so far",
+    "sub": "Real numbers",
+    "rows": [
+     [
+      "Earned",
+      "$0.00",
+      "hot"
+     ],
+     [
+      "Goal",
+      "$20",
+      "gold"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "tino",
+   "say": "So who is the boss here?",
+   "shot": "wide",
+   "mood": "doubt"
+  }
+ ],
+ "cta": "STYLE SAMPLE",
+ "ctaSub": "Tino and Byte",
+ "cta_seconds": 1.6
+}
