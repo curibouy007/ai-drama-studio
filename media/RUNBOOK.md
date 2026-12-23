@@ -83,6 +83,8 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
    - Once the account has 200+ followers, post as a Trial Reel instead
      (`trial_params: {graduation_strategy: "SS_PERFORMANCE"}`) and test two hooks of the same
      episode on alternate days.
+   **YouTube: SKIP for now.** The only YouTube channel connected in Windsor is BlockyCky's (UClVpuWcQi5iaW19Y6aE74Lw), a different brand of the owner:
+   never upload tech.cky videos there. Use the step below only if `get_data` (youtube: channel_id, channel_title) shows a separate tech.cky channel.
    **YouTube Shorts**: if Windsor's `youtube` connector shows a connected channel, also run
    `upload_video` with the same `video_url`, `title` = hook + " #Shorts" (max 100 chars),
    `description` = caption + "Day NN of 60. Follow for tomorrow's episode.", `tags`,
