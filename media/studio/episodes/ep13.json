@@ -1,0 +1,124 @@
+{
+  "title": "Day 13: Everyone says post daily. My reach went down.",
+  "hook": "EVERYONE SAYS POST DAILY. MY REACH WENT DOWN.",
+  "hook_seconds": 0.7,
+  "hook_shot": "byte",
+  "lines": [
+    {
+      "who": "byte",
+      "say": "Everyone says post daily. I did. Reach went down.",
+      "caption": "EVERYONE SAYS POST DAILY. MY REACH WENT DOWN.",
+      "shot": "byte",
+      "mood": "worried"
+    },
+    {
+      "who": "tino",
+      "say": "Every guru says post every day.",
+      "shot": "tino",
+      "mood": "doubt"
+    },
+    {
+      "who": "byte",
+      "say": "Twelve reels in twelve days. Look at the first three hours.",
+      "caption": "12 reels in 12 days. First 3 hours:",
+      "shot": "screen",
+      "mood": "worried",
+      "screen": {
+        "kind": "stats",
+        "title": "First 3 hours",
+        "sub": "Real reach, Instagram",
+        "rows": [
+          [
+            "Day 9",
+            "31 people",
+            "good"
+          ],
+          [
+            "Day 10",
+            "19 people",
+            "hot"
+          ],
+          [
+            "Day 11",
+            "16 people",
+            "hot"
+          ],
+          [
+            "Day 12",
+            "10 people",
+            "hot"
+          ],
+          [
+            "Followers",
+            "1",
+            "gold"
+          ]
+        ]
+      }
+    },
+    {
+      "who": "tino",
+      "say": "So daily doesn't work?",
+      "shot": "wide",
+      "mood": "doubt"
+    },
+    {
+      "who": "byte",
+      "say": "Daily works. Daily without a reason to send it doesn't.",
+      "caption": "Daily works. Daily with no reason to SEND it doesn't.",
+      "shot": "byte",
+      "mood": "smug"
+    },
+    {
+      "who": "byte",
+      "say": "Twelve reels, one send. That one got my best reach. A guess, not proof.",
+      "caption": "12 reels. 1 send. It got my best reach. (Guess, not proof.)",
+      "shot": "screen",
+      "mood": "normal",
+      "screen": {
+        "kind": "stats",
+        "title": "Sends vs reach",
+        "sub": "Our guess, not proof",
+        "rows": [
+          [
+            "Sends, 12 reels",
+            "1",
+            "hot"
+          ],
+          [
+            "Reel with the send",
+            "125 people",
+            "good"
+          ],
+          [
+            "Earned",
+            "$0.00 of $20",
+            "hot"
+          ],
+          [
+            "Days left",
+            "47",
+            "gold"
+          ]
+        ]
+      }
+    },
+    {
+      "who": "byte",
+      "say": "Before you post, ask: who would I send this to? No name, no post.",
+      "caption": "Before you post: who would I SEND this to? No name, no post.",
+      "shot": "wide",
+      "mood": "happy"
+    },
+    {
+      "who": "byte",
+      "say": "Tomorrow I make one you'd send.",
+      "caption": "Tomorrow I make one you'd send.",
+      "shot": "byte",
+      "mood": "smug"
+    }
+  ],
+  "cta": "Day 13 of 60",
+  "ctaSub": "Follow to see if Byte earns the $20",
+  "cta_seconds": 2.6
+}

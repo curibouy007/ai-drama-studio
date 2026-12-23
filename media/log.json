@@ -603,6 +603,16 @@
      "likes": 2,
      "comments": 0,
      "skip_rate_raw": 0.67
+    },
+    "recheck_2026_12_23": {
+     "fetched_at_utc": "2026-12-23T15:38:00",
+     "views": 123,
+     "reach": 94,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "avg_watch_ms": 6497,
+     "skip_rate_raw": 0.67
     }
    }
   },
@@ -706,6 +716,16 @@
      "likes": 1,
      "comments": 2,
      "skip_rate_raw": 0.692
+    },
+    "recheck_2026_12_23": {
+     "fetched_at_utc": "2026-12-23T15:38:00",
+     "views": 118,
+     "reach": 105,
+     "likes": 1,
+     "comments": 2,
+     "shares": 0,
+     "avg_watch_ms": 4550,
+     "skip_rate_raw": 0.692
     }
    }
   },
@@ -782,6 +802,16 @@
      "likes": 0,
      "comments": 0,
      "skip_rate_raw": 0.667
+    },
+    "recheck_2026_12_23": {
+     "fetched_at_utc": "2026-12-23T15:38:00",
+     "views": 5,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "avg_watch_ms": 4688,
+     "skip_rate_raw": 0.667
     }
    }
   },
@@ -849,6 +879,16 @@
      "total_watch_ms": 1256795,
      "skip_rate_raw": 0.449,
      "note": "Windsor cache (no on-demand refresh). Best reel of 10 on reach, hold and shares. Likes shows 0 (earlier pull had none either)."
+    },
+    "recheck_2026_12_23": {
+     "fetched_at_utc": "2026-12-23T15:38:00",
+     "views": 162,
+     "reach": 125,
+     "likes": 0,
+     "comments": 0,
+     "shares": 1,
+     "avg_watch_ms": 9382,
+     "skip_rate_raw": 0.445
     }
    }
   },
@@ -917,6 +957,16 @@
      "total_watch_ms": 203148,
      "skip_rate_raw": 0.522,
      "note": "Fresh pull (cache_age empty). 45 reach at 24 h vs ~93-125 norm (Day 9: 125); grew 26 -> 45 after 11 h but stayed well under the norm. Avg watch 4.4 s of 17.3 s (26%). Same caps-Byte hook style and tags as Day 9, so the sequel topic / shorter cut is the likely difference."
+    },
+    "recheck_2026_12_23": {
+     "fetched_at_utc": "2026-12-23T15:38:00",
+     "views": 52,
+     "reach": 45,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "avg_watch_ms": 4416,
+     "skip_rate_raw": 0.522
     }
    }
   },
@@ -986,6 +1036,16 @@
      "skip_rate_raw": 0.5,
      "interactions": 0,
      "note": "Final-ish: 22 views / 18 reach, the lowest normal-tag reel (only Day 8's 3 was lower). Barely grew after 3 h (16 -> 18 reach). Third drop in a row (Day 9 125, Day 10 45, Day 11 18). Retention was fine (skip 50%), so Instagram showed it to few people: a recap about our own journey gave strangers no reason to engage."
+    },
+    "recheck_2026_12_23": {
+     "fetched_at_utc": "2026-12-23T15:38:00",
+     "views": 22,
+     "reach": 18,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "avg_watch_ms": 5226,
+     "skip_rate_raw": 0.5
     }
    }
   },
@@ -1040,6 +1100,20 @@
      "skip_rate_raw": 0.6,
      "interactions": 0,
      "note": "Exactly the 3 h numbers (11/10). cache_age empty, but force_refresh is not on the plan, so it may be stale. If real, the weakest normal-tag reel at ~11 h (Day 11: 17, Day 10: 26). Fourth drop in a row; a hook/topic switch did not move it, so the next test should change the format, not the hook."
+    },
+    "check_24h": {
+     "fetched_at_utc": "2026-12-23T15:38:00",
+     "hours_after_post": 23.8,
+     "views": 32,
+     "reach": 27,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 8216,
+     "skip_rate_raw": 0.607,
+     "interactions": 0,
+     "note": "Grew late (10 -> 27 reach after 11 h) and the best avg watch % of any reel (8.2 s of 24.6 s = 33%), but still under a third of the ~100 norm. 24 h reach: Day 9 125, Day 10 45, Day 11 18, Day 12 27: first rise after three falls. cache_age empty."
     }
    }
   }
@@ -1224,6 +1298,12 @@
    "time_harare": "20:36",
    "followers": 1,
    "media_count": 12
+  },
+  {
+   "date": "2026-12-23",
+   "time_harare": "17:38",
+   "followers": 1,
+   "media_count_before_post": 12
   }
  ],
  "blockers": [
@@ -1231,7 +1311,7 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-22T15:39:00",
+  "at_utc": "2026-12-23T15:38:00",
   "new_comments": 0,
   "replied": [],
   "note": "only comments are still on Day 7 (william__cool + our reply); nothing new"
