@@ -74,6 +74,13 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 - An episode should reach every platform within 3 days. YouTube may lag: 4 or more waiting there -> best performer elsewhere first; waiting over 21 days -> "skipped".
 - Plan today and tomorrow, so a failed "make" run never leaves a day empty. Keep past entries 14 days, then drop them.
 
+**Times are never fixed (owner's rule, 24 Dec 2026): decide them again EVERY day.** In every "make" run, for each platform separately:
+- Read the newest numbers first (views at 6 h and 24 h per slot, retention, audience hours when they exist), then choose today's and tomorrow's slots again.
+  Entries still "planned" from the day before are open too: move them if the new numbers point to a better slot.
+- Never copy yesterday's times without checking. Keeping a slot is fine when the numbers support it; no forced changes just to look different.
+- Write in each entry of `schedule.json` a "why": the number behind the slot, or "test" / "study" when there is no number yet. The "Starting slots" below are only for day one.
+- Name in the daily summary what moved on which platform and why.
+
 **Finding each platform's best times**
 - Record for every post: slot, weekday, views at about 6 h and 24 h, and retention. Compare a post only with other posts on the SAME platform.
 - First 2 weeks: explore. Give each platform its starting slots on most days and one different slot about every second day. Change the slot OR the kind of episode, not both, when possible.
