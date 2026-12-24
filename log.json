@@ -59,7 +59,33 @@
      "comments": 0
     }
    },
-   "youtube": "posted"
+   "youtube": "posted",
+   "metrics_history": [
+    {
+     "read_at": "2026-12-24T18:20+02:00",
+     "instagram": {
+      "views": 982,
+      "avg_watch_s": 11.8,
+      "skip_rate": 0.249,
+      "likes": 4,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 559,
+      "avg_watch_s": 7.7,
+      "reactions": 12
+     },
+     "tiktok": {
+      "views": 106,
+      "full_watch_rate": 0.237,
+      "likes": 6
+     },
+     "youtube": {
+      "views": 1031,
+      "likes": 5
+     }
+    }
+   ]
   },
   {
    "id": "ep01r",
@@ -124,7 +150,32 @@
     "storytime",
     "shorts"
    ],
-   "youtube_posted_at": "2026-12-24T14:53+02:00"
+   "youtube_posted_at": "2026-12-24T14:53+02:00",
+   "metrics_history": [
+    {
+     "read_at": "2026-12-24T18:20+02:00",
+     "instagram": {
+      "views": 1184,
+      "avg_watch_s": 9.9,
+      "skip_rate": 0.406,
+      "likes": 13
+     },
+     "facebook": {
+      "plays": 244,
+      "avg_watch_s": 4.8,
+      "reactions": 2
+     },
+     "tiktok": {
+      "views": 165,
+      "full_watch_rate": 0.22,
+      "likes": 4
+     },
+     "youtube": {
+      "views": 765,
+      "likes": 7
+     }
+    }
+   ]
   },
   {
    "id": "ep02",
@@ -158,7 +209,28 @@
     "facebook": "1972120513749087",
     "tiktok": "posted, no id returned",
     "youtube": "waiting in the YouTube queue"
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-24T18:20+02:00",
+     "instagram": {
+      "views": 246,
+      "avg_watch_s": 9.0,
+      "skip_rate": 0.374,
+      "likes": 2
+     },
+     "facebook": {
+      "plays": 215,
+      "avg_watch_s": 6.6,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 61,
+      "full_watch_rate": 0.135,
+      "likes": 1
+     }
+    }
+   ]
   },
   {
    "id": "ep03",
@@ -221,20 +293,6 @@
    "youtube_subscribers": 2,
    "instagram_followers": 0,
    "note": "audience countries not shown yet on TikTok"
-  }
- ],
- "posting_times": [
-  {
-   "date": "2026-12-24",
-   "current": [
-    "14:47",
-    "20:23"
-   ],
-   "wanted": [
-    "12:43",
-    "18:17"
-   ],
-   "note": "update_trigger refused in the scheduled run (needs owner's approval); times kept"
   }
  ]
 }

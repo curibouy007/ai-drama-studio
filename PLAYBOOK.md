@@ -55,43 +55,69 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 6. **Store.** Copy finished videos to branch `blockycky-videos` as `epNN.mp4` (new name every time). Keep only the newest 10 files
    and never remove one whose status is "ready" or whose `youtube` state is "waiting" (this may keep more than 10). That branch holds a single commit: amend, read the remote hash with `git ls-remote`, and `git push --force-with-lease=blockycky-videos:HASH origin blockycky-videos`.
    Force-push is allowed on that branch ONLY. Check the raw URL answers 200.
-7. **Queue** in `log.json`: status "ready", caption, YouTube title, tags.
-8. **Choose today's two times** and move the two posting tasks (see "Posting times").
+7. **Queue** in `log.json`: status "ready", hook, captions per platform, YouTube title, tags, "for", "testing".
+8. **Plan** each platform separately in `schedule.json` for today and tomorrow (see "Every platform on its own") and update the platform profiles.
 9. Commit and push `blockycky` (code, log, playbook; never force).
 
-## Posting times
+## Every platform on its own (owner's decision, 24 Dec 2026)
 
-- Two posts at least 5 hours apart, in Harare time (UTC+2). Not fixed: change them when the numbers say so.
-- Starting point (industry data, 2026): TikTok evenings 18:00-23:00; Shorts 16:00-19:00, best Friday and Saturday; Instagram around 09:00 and 18:00.
-  All in the AUDIENCE's local time. Use the audience countries when the platforms show them.
-- First 2 weeks: explore. Rotate slots across about 09, 12, 15, 18, 20 and 22 Harare, and log the slot of each post.
-- After that: compare views in the first 24 hours by slot; use the best two on most days and try another slot about one day in four.
-- Move the tasks with `update_trigger`, changing ONLY `cron_expression` (`CRON_TZ=Africa/Harare M H * * *`). Use odd minutes, not :00 or :30.
-  Never move a task to a time earlier than now + 20 minutes, or past the other one, on the same day.
-- 24 Dec 2026: `update_trigger` was refused inside the scheduled make run ("needs the user's approval ... only in a turn that answers a recent message from the user").
-  Try once each run; if refused, do not work around it: keep the current times, log the wanted times, and tell the owner.
-- Task ids: POST_A = trig_0184sLj2DGNy2gyups1TtPBh (first post), POST_B = trig_01XvVtfpuKDV4hatDxLt1YDo (second post). Touch no other task.
+Never post one video to all accounts at the same time. Each platform has its own viewers, best times, retention and episode order.
+The plan lives in `schedule.json`; the "make" run writes it, the "post" runs carry it out. Nothing else decides when something goes out.
+
+**Slots.** Two scheduled tasks check the plan 8 times a day, Harare time: 09:13, 13:13, 17:13, 21:13 (post 1) and 11:37, 15:37, 19:37, 23:37 (post 2).
+Plan only at these 8 times. Never change the tasks themselves (`update_trigger` is refused in scheduled runs, and is no longer needed).
+
+**Rules for the plan**
+- Instagram, Facebook, TikTok: 2 episodes a day each, at least 4 hours apart. YouTube: 1 a day (Windsor trial), after 11:00 Harare because the limit resets about 10:00.
+- Two platforms may share a slot only when both really need it, and never with the same episode. Leave at least one slot between an episode's posts on different platforms.
+- Every platform has its own episode order: give it the waiting episode that fits what ITS viewers stay for (see profiles). Seasonal ones first, on their day.
+- An episode should reach every platform within 3 days. YouTube may lag: 4 or more waiting there -> best performer elsewhere first; waiting over 21 days -> "skipped".
+- Plan today and tomorrow, so a failed "make" run never leaves a day empty. Keep past entries 14 days, then drop them.
+
+**Finding each platform's best times**
+- Record for every post: slot, weekday, views at about 6 h and 24 h, and retention. Compare a post only with other posts on the SAME platform.
+- First 2 weeks: explore. Give each platform its starting slots on most days and one different slot about every second day. Change the slot OR the kind of episode, not both, when possible.
+- After about 3 posts per slot: favour the best two by 24 h views, and keep testing one other slot about one day in four. Until then call it a guess.
+- Use real audience data as soon as it exists: TikTok `audience_activity_hour`, `video_audience_countries_*`; Facebook `page_fans_online` (Pacific time), `page_fans_country`;
+  Instagram `audience_country_*`; YouTube `country`, `views`. All were still empty on 24 Dec 2026. If most viewers are in another country, convert its evening to Harare time.
+
+**Using each platform's retention for the next episode** (do this in every "make" run, before writing)
+1. For each platform write in its profile: average watch / length, early skips, where people leave, best and worst episode, best slot so far.
+   Instagram: `media_reel_avg_watch_time` (ms), `media_reel_skip_rate`. Facebook: `post_video_avg_time_watched` (ms). TikTok: `video_full_watched_rate` and the
+   retention curve per second. YouTube: `average_view_percentage`, `average_view_duration`, `engaged_views` (arrive 2-3 days late).
+2. Find what they share (fix that in both new episodes) and where they differ (use that to choose which episode goes where, its caption, its first words).
+3. Study the niche per platform too: what works in animated stories on TikTok is not the same as on Facebook.
+4. Write in `log.json` for each new episode: "for" (platform it is made for first) and "testing" (the one retention problem it tries to fix).
+   At least one of the 2 daily episodes targets the platform with the biggest problem or the biggest chance. A platform cut (shorter, other opening) is allowed: `epNN_fb.mp4`.
+5. Captions, hashtags and titles are written per platform: YouTube a searchable title; TikTok short, 3-5 tags; Instagram up to 5 tags; Facebook a question people answer, 0-3 tags.
+
+**Platform profiles** (update every "make" run)
+
+| Platform | Starting slots (Harare) | Why these | Numbers on 24 Dec 2026, 18:20 (3 episodes: hints only) |
+|---|---|---|---|
+| Instagram | 15:37, 23:37 | 3 PM strongest (Postfast); evenings and late-night Reels (Metricool) | watch 44% ep01, 48% ep01r, 35% ep02; early skips 25%, 41%, 37%; best: ep01r 1,184 views |
+| Facebook | 13:13, 19:37 or 17:13 | 12-14 h (Metricool), 15-17 h (Postfast), 12-20 h (Sprout) | people leave soonest: watch 28% ep01, 23% ep01r, 26% ep02; best: ep01 559 plays. Needs the threat in second 1 and shorter episodes |
+| TikTok | 21:13, 11:37 | 18-23 h (Buffer); weekend mornings (Buffer); hour matters least (Postfast) | full watch 24% ep01, 22% ep01r, 13% ep02; people leave at 3-5 s; best: ep01r 165 views |
+| YouTube | 17:13 or 19:37, 1 a day | 16-18 h (Buffer), 18-21 h (Metricool), Friday and Saturday strong | most views: ep01 1,031; ep01r 765 in its first 5.5 h |
+
+Common so far: ep02 (long set-up, 25.8 s) holds worst on Instagram and TikTok; the visual joke ep01 has the fewest early skips. So: show the danger or the joke at once, 18-23 seconds.
 
 ## "Post" run
 
-1. Read `log.json`. Take the OLDEST episode with status "ready". None: stop and tell the owner.
-2. Check nobody posted it already: Windsor `get_action_history` for its `epNN.mp4`. Skip platforms that already have it.
-   If BlockyCky already got 2 different episodes today (Harare date), stop. Episodes marked "extra": true in log.json do not count.
-3. Check the raw URL gives 200 and `get_connectors` still lists each account above by id. An account missing: skip it and tell the owner.
-4. Post to Instagram, Facebook and TikTok, then handle YouTube through the queue below. URL: `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/blockycky-videos/epNN.mp4`
+1. `git pull`, read `schedule.json` and `log.json`. Take every entry with state "planned" and `at` not later than now + 20 minutes. None due: stop at once, change nothing,
+   and end with one short line. (Do not post early, do not fill gaps.)
+2. Overdue by up to 5 hours: post it now. Overdue by more: move it to that platform's next free slot and stop there for that entry.
+   If two entries are due for the same platform, post only the older one and move the other. Never more than 2 a day per platform (Harare date; "extra" episodes don't count).
+3. Check nobody posted it already: Windsor `get_action_history` for that file on that platform (for YouTube also the channel's video titles). Already there: mark it "posted".
+   Check the raw URL gives 200 and `get_connectors` still lists the account id. Missing: mark "blocked" and tell the owner.
+4. Post ONLY to the platform of the entry, with the entry's own text. URL: `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/blockycky-videos/FILE`
    - Instagram `create_video_post`: is_ai_generated true, share_to_feed true, at most 5 hashtags.
-   - Facebook `create_reel`.
-   - TikTok `create_video_post` (GitHub link worked on 23 Dec 2026).
+   - Facebook `create_reel`. TikTok `create_video_post`.
    - YouTube `upload_video`: public, made_for_kids false (owner: general audience, all ages), category_id "1", title under 100 characters ending in #shorts.
-   **YouTube queue (owner's decision, 24 Dec 2026: fully automatic, never ask the owner to upload by hand).** The Windsor trial allows 1 YouTube
-   upload a day (resets at midnight Pacific, about 10:00 Harare); `publish_at` does not get around it. So every episode has a `youtube` state in `log.json`:
-   "waiting", "posted" (with id) or "skipped". In EVERY post run, after the other three platforms, upload ONE waiting episode: the oldest first; once 4 or more
-   are waiting, the one with the most views on the other platforms. First read the channel's video titles (`get_data`, youtube: video_title, channel_id) and
-   never upload one that is already there (then mark it "posted"). If Windsor answers that the daily limit is reached, leave it "waiting", do not retry,
-   and the next run carries on. Any other error: note it in the report. A waiting episode older than 21 days becomes "skipped".
-   If the limit goes up, clear the queue with at most 3 uploads a day.
-5. An error: read the action history before one single retry, so nothing is posted twice. Never delete or edit posts.
-6. Mark it "posted" with time, slot, ids and per-platform results; commit and push `blockycky`.
+     Daily limit reached: leave it "planned", move it to the next day's YouTube slot, no retry. Never ask the owner to upload by hand.
+5. Another error: read the action history before one single retry, so nothing goes out twice. Never delete or edit posts.
+6. Mark the entry "posted" with the real time and id; copy the id and time to the episode in `log.json` under `posts.<platform>`; when Instagram, Facebook and TikTok
+   are all done set the episode's status to "posted". Commit, `git pull --rebase`, push `blockycky`.
 
 ## Studio (`studio2/`, smooth style)
 
