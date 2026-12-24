@@ -140,6 +140,9 @@ sea_atlas ("If you don't fail" 315K), juliesufi (Instagram story-tease hook 2.0M
 accountant_she (TikTok, 45K, "day 9 of 30" value series 120x), techbyrena (TikTok, 16K, Claude Code hook 50x), theschoolofhardknockz (Instagram,
 question hook 4.46M on 22 Dec), carterpcs (TikTok, Tech/AI 1.55M on 21 Dec), dawn_flaherty (TikTok, ~858K, "turn 1 photo into a viral TikTok" 359x)
 (checked 24 Dec 2026; countries not stated).
+igr_media (Instagram, Tech/AI, "AI agent was given one job..." story hook 7.7M, 21 Dec), ledblocks (TikTok, Roblox story skit "everything costs a dance"
+11M, US feed 21 Dec), antdacat (TikTok, top "Gojo Hollow Purple" example 15.7M), prime.brains (Instagram, 271K, "This is the power of branding" 140x)
+(checked 25 Dec 2026; countries not stated).
 
 ## What works (research, keep updating)
 
@@ -405,6 +408,27 @@ question hook 4.46M on 22 Dec), carterpcs (TikTok, Tech/AI 1.55M on 21 Dec), daw
   unlabelled AI content can be pulled from recommendations and Trial Reels are now capped per 30 days. Pattern: keep `is_ai_generated: true` on
   every post; post daily at the same slot (fresh reels get the push); when Trial Reels unlock at 200 followers, budget them for hook A/B tests only.
   (palversemedia.com/journal/instagram-new-features-december-2026; metricool.com/instagram-news; secondary sources, treat as direction not fact)
+
+- Night scan 25 Dec 2026 (00:36 Harare), 1/3: the "AI disobeys its one job" story hook is the top new Tech/AI reel of the week. Virlo (updated 24 Dec):
+  @igr_media, Instagram, 7.7M views posted 21 Dec, opens "An AI agent was given one job... Instead, it started writing poetry." Worldwide TikTok hook
+  snapshot (24 Dec, 2,304,598 TikToks): Curiosity/mystery 44.9% hit rate, Trend reference 43.1%, Cliffhanger 42.2%, Controversy 40.7%, Shock statement
+  37.4%, plain Question still last at 30.4%. Pattern for us: this is Byte's natural premise. Open on Byte's face with a one-job setup and a twist the
+  scene pays off ("Byte had ONE job: earn $20. Instead, he...") using a real thing Byte did; our own words, never the source's script.
+  (virlo.ai/trending-on-tiktok-this-week, updated 24 Dec 2026; vendor data, AI-made animated posts excluded from its niche ranks; country not stated)
+- Night scan 25 Dec, 2/3: rule-world character skits and single-photo character animation are the character formats of the week. Sosial's US TikTok
+  feed (21 Dec) has a Roblox story skit, "everything costs a dance" (@ledblocks, 11M views, 2.3M likes, third-party counts); Virlo lists "Lalala Pipipi
+  animation" (CapCut template that animates one photo of a character, 84 creators, Fresh) and ViralRemix (22 Dec) shows "Snowman Dance" +71% and "Can I
+  Ride Dance (AI guys)" +36% rising while "Pixar Snow Globe" tiny-figures has peaked. The biggest Fresh format, "Gojo Hollow Purple" (204 creators,
+  @antdacat 15.7M), is a borrowed anime character: never use it. Pattern for us: a strange house rule in Tino's room that drives the joke ("In Byte's
+  room, everything costs a follower. We have 1."), original world, real numbers. (sosial.app/resources/top-tiktok-videos-us-week-of-december-21-2026;
+  virlo.ai/trends, updated 24 Dec; viralremix.org/tiktok-trends/2026-12-22, a template seller listing only trends it sells; US feed for Sosial)
+- Night scan 25 Dec, 3/3: platform. Still no Instagram ranking change: Meta's "ReelTalk" series (Australia, mid-Dec) explains recommendations and,
+  per a 19 Dec write-up, "does not announce a universal algorithm change" (primary page not reachable this run). Standing signals stay watch time,
+  shares and topic fit; since June 2026 original posts get priority and aggregator accounts lost Explore (thepeopleargue.com, Sep 2026). In business
+  niches, Volume (21 Dec, 445 standout posts) finds "Coin a named concept for your take" at 7x and "Side-by-side bad vs good rewrites" at 4x usual views.
+  Pattern: keep everything original; give Byte a named concept viewers can repeat (e.g. "the $0.00 rule") and show a bad vs good prompt side by side
+  on the screen panel. (tuespecialistaweb.com/en/instagram-s-algorithm-in-december-2026-what-meta-just-explained, 19 Dec 2026;
+  tryvolume.app/working/business-and-marketing/2026-12-21; secondary sources, treat as direction)
 
 ## Lessons (one line per learning, newest last)
 
