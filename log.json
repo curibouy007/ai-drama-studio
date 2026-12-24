@@ -16,7 +16,49 @@
     "youtube": "3ypQiDZZS8U",
     "tiktok": "posted, no id returned"
    },
-   "metrics": {},
+   "metrics": {
+    "read_at": "2026-12-24T02:15+02:00",
+    "tiktok": {
+     "views": 68,
+     "avg_watch_s": 12.38,
+     "full_watch_rate": 0.2444,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "favorites": 1,
+     "new_followers": 1,
+     "retention": {
+      "1s": 0.88,
+      "3s": 0.69,
+      "5s": 0.57,
+      "10s": 0.38,
+      "end": 0.23
+     }
+    },
+    "instagram": {
+     "views": 315,
+     "reach": 224,
+     "avg_watch_s": 11.6,
+     "skip_rate": 0.338,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0
+    },
+    "facebook": {
+     "plays": 317,
+     "avg_watch_s": 6.5,
+     "reactions": 6,
+     "comments": 0,
+     "shares": 0,
+     "new_followers": 1
+    },
+    "youtube": {
+     "views": 1030,
+     "likes": 5,
+     "comments": 0
+    }
+   },
    "youtube": "posted"
   },
   {
@@ -37,7 +79,42 @@
     "tiktok": "posted, no id returned",
     "youtube": "waiting in the YouTube queue"
    },
-   "metrics": {},
+   "metrics": {
+    "read_at": "2026-12-24T02:15+02:00",
+    "tiktok": {
+     "views": 41,
+     "avg_watch_s": 8.9,
+     "full_watch_rate": 0.1452,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "favorites": 0,
+     "retention": {
+      "1s": 0.88,
+      "3s": 0.7,
+      "5s": 0.43,
+      "10s": 0.27,
+      "end": 0.14
+     }
+    },
+    "instagram": {
+     "views": 203,
+     "reach": 154,
+     "avg_watch_s": 9.7,
+     "skip_rate": 0.423,
+     "likes": 4,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0
+    },
+    "facebook": {
+     "plays": 279,
+     "avg_watch_s": 4.0,
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   },
    "youtube": "waiting",
    "youtube_title": "You forgot ONE thing in the safest house... 😱 Knock, hide or run? #shorts",
    "tags": [
@@ -73,6 +150,82 @@
    ],
    "metrics": {},
    "youtube": "waiting"
+  },
+  {
+   "id": "ep03",
+   "name": "The present that says DO NOT OPEN",
+   "seconds": 22.9,
+   "status": "ready",
+   "style": "smooth narrated",
+   "hook": "Imagine a present under your tree says, do not open",
+   "caption": "A present that says DO NOT OPEN... and it keeps coming back BIGGER 😱🎁 Would you open it, or let your best friend? Comment 👇",
+   "youtube_title": "This present says DO NOT OPEN... 😱 Would you open it? #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#christmas",
+    "#storytime",
+    "#whatwouldyoudo"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "christmas story",
+    "what would you do",
+    "shorts"
+   ],
+   "testing": "a visible threat before second 3, a thing that escalates, seasonal; post on 24 or 25 Dec",
+   "metrics": {},
+   "youtube": "waiting"
+  },
+  {
+   "id": "ep04",
+   "name": "The lift where every floor makes you older",
+   "seconds": 24.1,
+   "status": "ready",
+   "style": "smooth narrated",
+   "hook": "Imagine every floor in this lift makes you one year older",
+   "caption": "Every floor makes you ONE YEAR older... but floor 100 gives you anything you want 😱 Up, down or out? Comment 👇",
+   "youtube_title": "Every floor makes you ONE YEAR older... would you go to 100? 😱 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#wouldyourather",
+    "#whatwouldyoudo"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "would you rather",
+    "what would you do",
+    "shorts"
+   ],
+   "testing": "the whole idea shown in the first 2 s (he ages on screen), one set, emotional turn",
+   "metrics": {},
+   "youtube": "waiting"
+  }
+ ],
+ "account_totals": [
+  {
+   "read_at": "2026-12-24T02:15+02:00",
+   "youtube_subscribers": 2,
+   "instagram_followers": 0,
+   "note": "audience countries not shown yet on TikTok"
+  }
+ ],
+ "posting_times": [
+  {
+   "date": "2026-12-24",
+   "current": [
+    "14:47",
+    "20:23"
+   ],
+   "wanted": [
+    "12:43",
+    "18:17"
+   ],
+   "note": "update_trigger refused in the scheduled run (needs owner's approval); times kept"
   }
  ]
 }

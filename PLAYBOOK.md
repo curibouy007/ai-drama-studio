@@ -68,6 +68,8 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 - After that: compare views in the first 24 hours by slot; use the best two on most days and try another slot about one day in four.
 - Move the tasks with `update_trigger`, changing ONLY `cron_expression` (`CRON_TZ=Africa/Harare M H * * *`). Use odd minutes, not :00 or :30.
   Never move a task to a time earlier than now + 20 minutes, or past the other one, on the same day.
+- 24 Dec 2026: `update_trigger` was refused inside the scheduled make run ("needs the user's approval ... only in a turn that answers a recent message from the user").
+  Try once each run; if refused, do not work around it: keep the current times, log the wanted times, and tell the owner.
 - Task ids: POST_A = trig_0184sLj2DGNy2gyups1TtPBh (first post), POST_B = trig_01XvVtfpuKDV4hatDxLt1YDo (second post). Touch no other task.
 
 ## "Post" run
@@ -105,6 +107,7 @@ Kit (`kit.js`): `act(C|N|Z,{x,y,z,ry,rx, turn,lean,roll, squat, hx,hy,hz, aL:[ra
 the Stranger. Face: `eye,pupil,open,px,py,brow,tilt(-worried +angry),mouth(smile happy talk sad flat scared),talk,tear,soot`; ready-made `PANIC(t)` arms and `SCARED` face.
 Arms: raise -3.05 is straight up, -1.35 forward. `person({skin,jacket,trim,pants,shoe,closed})` makes new people; `mkHood` a hood. `look()` camera, `shake()`, `smoke()`,
 `boom()`, `chips()`, `K()` keyframes, `blink()`, `sunAt(x,y,z)` moves light and shadows to the scene, `setFire(true)` burns the bakery, `rb/cyl/sph/put/std/cv/spr` build props.
+Reusable sets in episode files: ep03.js Christmas living room, snow garden with house, snowman, giant present `pres()`; ep04.js lift cabin with floor display `led()`, sliding `doors()`, hallway, golden room, `age(n)`/`old()` for an old Cky.
 The city street, bakery, tower and skyline are in the kit; build new places inside the episode file (hide street objects you don't need) and move good ones into the kit.
 Everything is a function of `t`: no Math.random, no clocks. Characters are about 5 units tall. Keep faces above y 1200 px; the big word sits at y 1290.
 
@@ -115,11 +118,15 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 23 Dec 2026: Animator vs. Animation uses almost no dialogue (Wikipedia). Visual comedy travels across languages.
 - 23 Dec 2026: "In this town I was happy, until she left" blocky story with a fast narrator and one-word captions: 1.2M views, 32.5K shares on Instagram (storytoonai.com, a vendor's own claim). Emotional block stories get shared: worth one test.
 - 23 Dec 2026: YouTube denies monetisation to generic, repetitive or templated content (Tubefilter and TechCrunch, July 2026). Original stories and varied episodes are essential.
+- 24 Dec 2026: 46% of 507 creators (1,000+ subscribers) say Shorts under 30 seconds do best for views, shares and saves; they name 18:00-20:00 and Saturday as best (Adobe Express, June 2026, self-reported survey: https://www.adobe.com/express/learn/blog/youtube-shorts-length-study). Keep episodes at 20-28 s.
+- 24 Dec 2026: Shorts are 61% of measured YouTube views, but average Shorts view duration has "fallen dramatically" (Metricool, 799,718 videos, via Tubefilter 3 Aug 2026: https://www.tubefilter.com/2026/08/03/youtube-shorts-long-form-study-metricool/). The first seconds matter more.
+- 24 Dec 2026: Fruit Love Island, an animated micro-drama whose AUDIENCE VOTED on what happened next, passed 300M views in March 2026, and was also attacked as "AI slop" and partly removed by TikTok (https://en.wikipedia.org/wiki/Fruit_Love_Island). Take the voting, not the mass production.
 - Posting times: Buffer 2026 studies (see "Posting times").
 
 ## Lessons from our own numbers
 
-(none yet)
+- 24 Dec 2026 (only 2 posts, hours old: a hint, not a rule). On TikTok both videos keep about 70% of viewers at 3 s, then ep01r falls to 43% at 5 s and ep01 to 57%.
+  The 3-5 s stretch is where people leave: show the threat or the twist on screen BEFORE second 3. Testing this in ep03 and ep04.
 
 ## Fixed rules
 
