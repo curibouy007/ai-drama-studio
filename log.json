@@ -257,7 +257,13 @@
    ],
    "testing": "a visible threat before second 3, a thing that escalates, seasonal; post on 24 or 25 Dec",
    "metrics": {},
-   "youtube": "waiting"
+   "youtube": "waiting",
+   "posts": {
+    "facebook": {
+     "id": "1012369314887949",
+     "at": "2026-12-24T19:38+02:00"
+    }
+   }
   },
   {
    "id": "ep04",
