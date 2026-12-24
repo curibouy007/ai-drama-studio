@@ -53,7 +53,7 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 5. **Build** in `studio2/` (see "Studio"). Look at stills BEFORE filming and at `build/contact.png` after. Fix: captions over faces,
    anything cut off, a joke that can't be understood without sound. Do not ship a weak or broken episode: post one good video rather than two poor ones.
 6. **Store.** Copy finished videos to branch `blockycky-videos` as `epNN.mp4` (new name every time). Keep only the newest 10 files
-   and never remove one whose status is "ready". That branch holds a single commit: amend, read the remote hash with `git ls-remote`, and `git push --force-with-lease=blockycky-videos:HASH origin blockycky-videos`.
+   and never remove one whose status is "ready" or whose `youtube` state is "waiting" (this may keep more than 10). That branch holds a single commit: amend, read the remote hash with `git ls-remote`, and `git push --force-with-lease=blockycky-videos:HASH origin blockycky-videos`.
    Force-push is allowed on that branch ONLY. Check the raw URL answers 200.
 7. **Queue** in `log.json`: status "ready", caption, YouTube title, tags.
 8. **Choose today's two times** and move the two posting tasks (see "Posting times").
@@ -76,13 +76,18 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 2. Check nobody posted it already: Windsor `get_action_history` for its `epNN.mp4`. Skip platforms that already have it.
    If BlockyCky already got 2 different episodes today (Harare date), stop. Episodes marked "extra": true in log.json do not count.
 3. Check the raw URL gives 200 and `get_connectors` still lists each account above by id. An account missing: skip it and tell the owner.
-4. Post to all four. URL: `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/blockycky-videos/epNN.mp4`
+4. Post to Instagram, Facebook and TikTok, then handle YouTube through the queue below. URL: `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/blockycky-videos/epNN.mp4`
    - Instagram `create_video_post`: is_ai_generated true, share_to_feed true, at most 5 hashtags.
    - Facebook `create_reel`.
    - TikTok `create_video_post` (GitHub link worked on 23 Dec 2026).
    - YouTube `upload_video`: public, made_for_kids false (owner: general audience, all ages), category_id "1", title under 100 characters ending in #shorts.
-   **YouTube limit:** the Windsor trial allows 1 YouTube upload a day (resets at midnight Pacific, about 10:00 Harare). Upload the day's first episode there;
-   for the second one skip YouTube, note it in the log, and do not retry. If the owner upgrades Windsor, upload both.
+   **YouTube queue (owner's decision, 24 Dec 2026: fully automatic, never ask the owner to upload by hand).** The Windsor trial allows 1 YouTube
+   upload a day (resets at midnight Pacific, about 10:00 Harare); `publish_at` does not get around it. So every episode has a `youtube` state in `log.json`:
+   "waiting", "posted" (with id) or "skipped". In EVERY post run, after the other three platforms, upload ONE waiting episode: the oldest first; once 4 or more
+   are waiting, the one with the most views on the other platforms. First read the channel's video titles (`get_data`, youtube: video_title, channel_id) and
+   never upload one that is already there (then mark it "posted"). If Windsor answers that the daily limit is reached, leave it "waiting", do not retry,
+   and the next run carries on. Any other error: note it in the report. A waiting episode older than 21 days becomes "skipped".
+   If the limit goes up, clear the queue with at most 3 uploads a day.
 5. An error: read the action history before one single retry, so nothing is posted twice. Never delete or edit posts.
 6. Mark it "posted" with time, slot, ids and per-platform results; commit and push `blockycky`.
 

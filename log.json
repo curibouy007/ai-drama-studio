@@ -16,7 +16,8 @@
     "youtube": "3ypQiDZZS8U",
     "tiktok": "posted, no id returned"
    },
-   "metrics": {}
+   "metrics": {},
+   "youtube": "posted"
   },
   {
    "id": "ep01r",
@@ -34,9 +35,18 @@
     "instagram": "18111099008653030",
     "facebook": "1105307369187416",
     "tiktok": "posted, no id returned",
-    "youtube": "not posted: Windsor trial limit of 1 upload a day; owner may upload it by hand"
+    "youtube": "waiting in the YouTube queue"
    },
-   "metrics": {}
+   "metrics": {},
+   "youtube": "waiting",
+   "youtube_title": "You forgot ONE thing in the safest house... 😱 Knock, hide or run? #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "what would you do",
+    "storytime",
+    "shorts"
+   ]
   },
   {
    "id": "ep02",
@@ -61,7 +71,8 @@
     "choose your power",
     "shorts"
    ],
-   "metrics": {}
+   "metrics": {},
+   "youtube": "waiting"
   }
  ]
 }
