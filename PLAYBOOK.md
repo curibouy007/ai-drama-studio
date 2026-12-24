@@ -44,7 +44,7 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 2. **Learn.** Windsor: `get_fields`, then `get_data` per platform for the last 14 days: views, watch time / average view
    percentage, likes, comments, shares, saves, followers. Save under each episode in `log.json`. Never invent numbers.
    With fewer than about 6 posts, treat differences as noise.
-3. **Study the niche.** A few searches (at most 10 web calls; Sundays up to 25): what successful block-animation,
+3. **Study the big accounts.** Follow and update `ACCOUNTS.md` every night (owner asked for this, 24 Dec 2026); its checklist applies to both new episodes, and the summary says which account pattern was used. Also: A few searches (at most 10 web calls; Sundays up to 25): what successful block-animation,
    3D-skit and gaming-short accounts anywhere in the world posted lately, which hooks, lengths, topics and trends work.
    Add only useful, sourced lines to "What works". Take the pattern, never the characters, script, joke-for-joke plot, footage or audio.
 4. **Write** the next 2 episodes (keep 2 ready in stock as a buffer when possible). Choose from `ideas.md`, update it, keep at most 12 ideas.
