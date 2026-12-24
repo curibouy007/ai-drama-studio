@@ -1,6 +1,6 @@
 {
   "series": 3,
-  "episode": 6,
+  "episode": 7,
   "bible": {
     "title": "Inheritance of Shadows",
     "premise": "When Nairobi maritime magnate Silas Mtembei dies under suspicious circumstances in Geneva, his estranged daughter Nia discovers his vast logistics empire was built on an alias and a stolen family trust. To protect her naive younger brother from their ruthlessly ambitious stepmother, Nia must trace Silas's secret paper trail across Swiss private vaults and East African ports. In the process, she uncovers a long-buried sibling whose thirst for vengeance threatens to destroy what remains of the family legacy.",
@@ -55,6 +55,7 @@
     "E3 The Poisoned Trust: When Nia confronts Victoria about the forged signature, Victoria blackmails her with Kofi's inheritance, only for Kofi to reveal an unplayed voicemail Silas sent right before dying.",
     "E4 Episode 4: The Voice of the Dead: Listening to Silas's final voicemail, Nia and Kofi hear coordinates to a Swiss vault interrupted by Victoria's voice.",
     "E5 Inheritance of Shadows: The Geneva Ticket: When Victoria's security raids Silas's study to seize Nia's passport, Kofi stages a distraction and hands Nia her travel documents alongside a cryptic note from Geneva.",
-    "E6 The Dual Key: Arriving in Geneva, Nia discovers Banque Valmont requires dual biometric authorization from an unknown co-signatory to open Silas's vault."
+    "E6 The Dual Key: Arriving in Geneva, Nia discovers Banque Valmont requires dual biometric authorization from an unknown co-signatory to open Silas's vault.",
+    "E7 The Second Palm: Cornered by bank security at Banque Valmont, Nia is saved when archivist Luc Laurent provides the second biometric scan, unlocking the vault to reveal a photograph of Nia's late mother holding Luc as a child."
   ]
 }
