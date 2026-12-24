@@ -85,13 +85,21 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
      episode on alternate days.
    **YouTube: never.** The owner decided on 24 Dec 2026 that tech.cky does not post to YouTube, on any channel. Do not run
    any `youtube` action or read YouTube numbers in this routine.
-   TikTok via Windsor refuses GitHub links; leave TikTok to the owner (the video is in the repo).
+   TikTok: do not post it in this run. The separate daily task "tech.cky TikTok post" does it at 20:21 (see "TikTok").
 7. **Engage**: read new comments; reply to every genuine one in Byte's voice, short and warm.
    Hide spam. Reply to DMs within 24 hours (Windsor `reply_to_message`).
    Anyone who comments a keyword (e.g. PROMPT) gets a public reply with that episode's `prompt_reply` from log.json.
 8. Record the post (day, media id, time, hook, topic) in `log.json`, commit, push.
 9. **Weekly (Sundays)**: web-search what top AI/3D-character reel accounts worldwide are doing this
    week (hooks, lengths, topics, calls to action) and add 2-3 lines to "What works".
+
+## TikTok (owner's request, 24 Dec 2026)
+
+- Account: tech.cky, Windsor `tiktok_organic`, id `_000nlRM7dwiR5650zO_-TD7d_7vVLlQZfXb`. The other TikTok account in Windsor is BlockyCky: never use it.
+- One post a day at 20:21 Harare by its own task, after the Instagram post, with its own caption. GitHub raw links work (Day 14 went out on 24 Dec 2026). No post id comes back.
+- Not through Metricool: its free monthly posts are used by the owner's drama series.
+- TikTok has its own viewers: read its numbers separately and use its retention, together with Instagram's, for the next script.
+- Lessons: none yet.
 
 ## Research scope: worldwide
 
