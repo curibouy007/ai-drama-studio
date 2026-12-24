@@ -236,7 +236,7 @@
    "id": "ep03",
    "name": "The present that says DO NOT OPEN",
    "seconds": 22.9,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated",
    "hook": "Imagine a present under your tree says, do not open",
    "caption": "A present that says DO NOT OPEN... and it keeps coming back BIGGER 😱🎁 Would you open it, or let your best friend? Comment 👇",
@@ -266,6 +266,10 @@
     "tiktok": {
      "id": "posted, no id returned",
      "at": "2026-12-24T21:14+02:00"
+    },
+    "instagram": {
+     "id": "17951187618369725",
+     "at": "2026-12-24T23:38+02:00"
     }
    }
   },
