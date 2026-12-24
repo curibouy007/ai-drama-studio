@@ -1251,6 +1251,12 @@
      "interactions": 0,
      "note": "UNUSUAL: zero reach at 2.8 h. Every earlier reel had views by ~3 h (lowest Day 13: 7 reach). Windsor says this pull came from its cache and our plan cannot force a refresh, so it may simply be stale; re-check at the 11 h run before reading anything into it. First SMOOTH-style reel; if it is still 0 at 11 h, check the post is live and not held for review (AI label, Christmas song wording)."
     }
+   },
+   "tiktok": {
+    "account": "tech.cky",
+    "posted_at_utc": "2026-12-24T21:01:00",
+    "result": "posted via Windsor, no id returned",
+    "note": "first TikTok post, asked for by the owner in chat"
    }
   }
  ],
