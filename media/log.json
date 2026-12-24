@@ -1114,6 +1114,20 @@
      "skip_rate_raw": 0.607,
      "interactions": 0,
      "note": "Grew late (10 -> 27 reach after 11 h) and the best avg watch % of any reel (8.2 s of 24.6 s = 33%), but still under a third of the ~100 norm. 24 h reach: Day 9 125, Day 10 45, Day 11 18, Day 12 27: first rise after three falls. cache_age empty."
+    },
+    "check_48h": {
+     "fetched_at_utc": "2026-12-24T18:38:00",
+     "hours_after_post": 50.8,
+     "views": 32,
+     "reach": 27,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 8216,
+     "total_watch_ms": 230075,
+     "skip_rate_raw": 0.607,
+     "interactions": 0
     }
    }
   },
@@ -1183,6 +1197,21 @@
      "skip_rate_raw": 0.471,
      "interactions": 0,
      "note": "Big late jump: 21 -> 103 reach between 10.5 h and 24 h, back at the ~100 norm after four weak reels (45, 18, 27). Controversy hook ('post daily' advice) with best early hold. Fresh pull (cache_age empty)."
+    },
+    "check_26h": {
+     "fetched_at_utc": "2026-12-24T18:38:00",
+     "hours_after_post": 26.5,
+     "views": 116,
+     "reach": 104,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 7248,
+     "total_watch_ms": 761133,
+     "skip_rate_raw": 0.476,
+     "interactions": 0,
+     "note": "Flat since 24 h (115/103): growth has stopped."
     }
    }
   },
@@ -1205,7 +1234,24 @@
     "#automation",
     "#zimbabwe",
     "#buildinpublic"
-   ]
+   ],
+   "metrics": {
+    "check_3h": {
+     "fetched_at_utc": "2026-12-24T18:38:00",
+     "hours_after_post": 2.8,
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 0,
+     "total_watch_ms": 0,
+     "skip_rate_raw": 0,
+     "interactions": 0,
+     "note": "UNUSUAL: zero reach at 2.8 h. Every earlier reel had views by ~3 h (lowest Day 13: 7 reach). Windsor says this pull came from its cache and our plan cannot force a refresh, so it may simply be stale; re-check at the 11 h run before reading anything into it. First SMOOTH-style reel; if it is still 0 at 11 h, check the post is live and not held for review (AI label, Christmas song wording)."
+    }
+   }
   }
  ],
  "follower_history": [
@@ -1406,6 +1452,13 @@
    "time_harare": "17:40",
    "followers": 1,
    "media_count_before_post": 13
+  },
+  {
+   "date": "2026-12-24",
+   "time_harare": "20:36",
+   "followers": 0,
+   "media_count": 14,
+   "note": "Windsor reports 0 followers (was 1 since Day 7): the one follower may have unfollowed, or cached value; confirm next run."
   }
  ],
  "blockers": [
@@ -1867,6 +1920,16 @@
     "Two unlogged story reels on tech.cky (23 Dec, one Minecraft-style) reached 235 and 188 within 4.5-7 h, about 10x Day 13, with 'forgot ONE thing / what would you do' story hooks and #animation/#3danimation/#storytime tags",
     "3 new ideas added (story-first 'forgot ONE thing', countdown best-last, two-sided send line); 'Define aura' removed, 'Claude made them viral' merged; 12 open"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "time_harare": "20:36",
+   "job": "early_numbers",
+   "findings": [
+    "Day 14 (first SMOOTH reel) shows 0 views / 0 reach at 2.8 h from Windsor's cache; every earlier reel had views by now, so recheck at 11 h before judging",
+    "Day 13 stopped at 116 views / 104 reach (26 h); Day 12 final ~32 / 27; follower count now reads 0 (was 1)",
+    "Correction: the 'unlogged' story reels are on the BlockyCky account, not tech.cky (account_name field); the 'same account, 10x' signal behind the story-first idea was wrong. Future pulls must filter account_name = tech.cky"
+   ]
   }
  ],
  "unlogged_posts": [
@@ -1895,7 +1958,9 @@
     "skip_rate_raw": 0.342
    },
    "note": "Not posted by the tech.cky routine and not in this log. Blocky/Minecraft-style story reel: looks like BlockyCky content on the tech.cky account (runbook says the two must stay separate). Flagged to the owner; research runs do not delete posts.",
-   "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky"
+   "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky",
+   "correction_24_dec_2036": "Windsor's account_name field shows this reel is on the owner's separate BlockyCky Instagram account (connected to Windsor alongside tech.cky), not tech.cky. It was never on tech.cky; it only appeared mixed into the all-accounts media pull. Its numbers are another account's audience and must not be compared with tech.cky as 'same account'.",
+   "account": "blockycky"
   },
   {
    "media_id": "18111099008653030",
@@ -1922,7 +1987,9 @@
     "skip_rate_raw": 0.411
    },
    "note": "Not posted by the tech.cky routine and not in this log. 3D story reel with a 'what would you do' dilemma hook. With Day 13 that makes 3 posts on 23 Dec, the daily cap. Flagged to the owner.",
-   "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky"
+   "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky",
+   "correction_24_dec_2036": "Windsor's account_name field shows this reel is on the owner's separate BlockyCky Instagram account (connected to Windsor alongside tech.cky), not tech.cky. It was never on tech.cky; it only appeared mixed into the all-accounts media pull. Its numbers are another account's audience and must not be compared with tech.cky as 'same account'.",
+   "account": "blockycky"
   }
  ]
 }
