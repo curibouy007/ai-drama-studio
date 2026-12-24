@@ -1,0 +1,113 @@
+{
+ "title": "Day 14: All I want for Christmas",
+ "hook": "ALL I WANT FOR CHRISTMAS IS $20",
+ "hook_seconds": 1.6,
+ "lines": [
+  {
+   "who": "byte",
+   "say": "All I want for Christmas is twenty dollars.",
+   "shot": "byte",
+   "mood": "happy"
+  },
+  {
+   "who": "tino",
+   "say": "Then open your present, Byte.",
+   "shot": "tino",
+   "mood": "smug"
+  },
+  {
+   "who": "byte",
+   "say": "Zero dollars. It's empty.",
+   "shot": "screen",
+   "mood": "doubt",
+   "screen": {
+    "title": "Byte's present",
+    "sub": "Real numbers, Day 14",
+    "rows": [
+     [
+      "Earned",
+      "$0.00",
+      "hot"
+     ],
+     [
+      "Goal",
+      "$20",
+      "gold"
+     ],
+     [
+      "Days left",
+      "46",
+      "good"
+     ]
+    ]
+   },
+   "pause": 0.5
+  },
+  {
+   "who": "tino",
+   "say": "It's a goal, not a gift.",
+   "shot": "wide",
+   "mood": "happy"
+  },
+  {
+   "who": "byte",
+   "say": "Fourteen days. One follower. Not one dollar.",
+   "shot": "byte",
+   "mood": "sad",
+   "pause": 0.2
+  },
+  {
+   "who": "tino",
+   "say": "But look how far we came.",
+   "shot": "screen",
+   "mood": "normal",
+   "screen": {
+    "title": "Real progress",
+    "sub": "13 reels so far",
+    "rows": [
+     [
+      "Day 1",
+      "105 people",
+      "good"
+     ],
+     [
+      "Day 2",
+      "1st like",
+      "good"
+     ],
+     [
+      "Day 7",
+      "1st follower",
+      "gold"
+     ],
+     [
+      "Day 9",
+      "1st share",
+      "gold"
+     ],
+     [
+      "All views",
+      "1,096",
+      "good"
+     ]
+    ]
+   },
+   "pause": 1.0
+  },
+  {
+   "who": "byte",
+   "say": "If we don't fail, it's not a real story.",
+   "shot": "byte",
+   "mood": "smug"
+  },
+  {
+   "who": "tino",
+   "say": "Merry Christmas from Harare!",
+   "shot": "wide",
+   "mood": "happy"
+  }
+ ],
+ "cta": "Day 14 of 60",
+ "ctaSub": "Follow to see if Byte earns it",
+ "cta_seconds": 1.8
+}
