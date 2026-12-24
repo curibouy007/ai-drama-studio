@@ -1,31 +1,52 @@
-# Big accounts we study (update in every "make" run)
+# Big accounts we study
 
-Other accounts' retention is private. The public stand-in is **views compared with that channel's own average**: 15x or more means the idea held people.
-Never copy their characters, script, title wording, footage or audio. Take only the pattern.
+Owner's rule (24 Dec 2026): every night check **3 accounts on TikTok, 3 on YouTube, 3 on Facebook and 3 on Instagram**, never the same ones again and again, and
+combine what all four sides show into ONE video that fits all our accounts. Never build from YouTube alone or Facebook alone.
 
-| Account | Video | Views | x own average | Read on | Pattern |
+## How to do it every night
+1. **Pick 12 new accounts.** Successful in animated / 3D / block / story shorts, active in the last 30 days. None may appear in the history below from the last 14 days.
+   If a platform truly has no third new one, take the nearest niche (2D story, funny 3D, scary story) and say so. Never invent an account or a number; write "?" when unknown.
+2. **Where to look.** YouTube: tubestats.io/viral-youtube-niches?category=roblox&format=short, vidIQ, web search. Facebook: `facebook.com/PAGE/reels/` shows followers and plays without login
+   (cloud browser, or web search); hashtag pages lead to new pages. TikTok: the profile shows followers and likes, not videos; use reports and search. Instagram: closed without login; use reports and search.
+   Never sign in, never ask the owner for a password, leave CAPTCHAs alone. At most 25 web calls for the whole study.
+3. **Read per account:** followers, best recent video, how far it beats that account's normal, length, first line, first picture, ending. Retention of others is private, so
+   "views against its own normal" is the stand-in; average watch time only when the account published it.
+4. **Combine.** For each finding note on which platforms it was seen. Seen on 3-4 platforms = goes in BOTH new videos. On 2 = goes in one video as a test. On 1 = only a note.
+   Then compare with OUR retention per platform: when they disagree, our own numbers win once we have about 6 posts.
+5. Update "Formula now", add the night to the history (keep 30 days), name the pattern in `log.json` ("pattern"). Take patterns only: never characters, stories, titles, catchphrases, sounds or footage.
+
+## Formula now (24 Dec 2026)
+
+| Finding | TikTok | YouTube | Facebook | Instagram | Use |
 |---|---|---|---|---|---|
-| PurpleHat (YouTube) | The Pit Always Keeps One | 19.7M in 7 days | 21.8x | 24 Dec 2026 | short eerie rule as the title |
-| PurpleHat | The Invisible Red String | 19.4M | 14.8x | 24 Dec 2026 | one strange object, emotional |
-| PurpleHat | Everything's Fine (door emoji) | 15.3M in 11 days | 15.7x | 24 Dec 2026 | title says calm, picture says danger |
-| KitBen | I live in the well, a girl wished I was dead | 5.5M in 17 days | 41.5x | 24 Dec 2026 | told by the "monster": unusual narrator |
-| KitBen | Everyone has a hole | 3.7M in 11 days | 24.9x | 24 Dec 2026 | odd world fact stated flat |
-| TopRushBlox | Only 100 words a day | 4.5M | 36.8x | 24 Dec 2026 | one limit everybody understands |
-| Gelo Stories | Nobody steps on the ground | ~17M | ? | Nov 2026 | the rule is title AND first line |
-| narrow | POV: missing kid | ~134M | ? | Nov 2026 | one face, one situation |
+| One strange rule or idea, said at once and in the title | yes | yes | not seen | yes | both videos |
+| Same hero in every video, easy to recognise | yes | ? | yes (Jed, Fellman) | yes (Huss Hero, Leo) | both: Cky |
+| The ending turns the rule around on the hero | yes | ? | ? | yes (same stories) | both |
+| Big readable face, moving in the first second | ? | yes | yes (covers) | ? | both |
+| Little or no language needed, visual joke | ? | yes | yes (Fellman) | ? | understandable without sound |
+| About 60-90 seconds | yes (13 of 14 viral ones ran 62-92 s) | ? | weak (Brainrot Town 90 s: 140 plays) | ? | TEST: one long, one short |
 
-Sources: tubestats.io/viral-youtube-niches?category=roblox&format=short ; bloxdevguides.com/guides/viral-roblox-animations ; cleancapture.co.uk/animated-shorts-hook-study
+**Test for the next nights:** make one episode of 60-70 s and one of 20-25 s, both with this formula, both sent to all four accounts at their own times. Compare average seconds watched AND views
+per platform. Our Facebook viewers leave after 5-8 s, so the long one must also work as a complete joke in its first 8 seconds. After 3 pairs, keep the length that wins; if platforms disagree, prefer the
+length that loses least everywhere. Give Cky his OWN little repeated sound or move; "huss huss huss" belongs to others.
 
-**First 3 seconds of 13 creator story/joke Shorts with 60M+ views** (cleancapture, Nov 2026; winners only, so a pattern, not proof):
-11 of 13 move in the first second, 10 of 13 show a face in frame one, 8 of 13 cut within 6 seconds, median length 40 s.
+## History
 
-## Checklist from this for every new episode
-1. First line = the rule of the world, under 10 words, and the same rule in the title.
-2. Frame one: one big face with a clear emotion, already moving. First cut before second 6.
-3. A rule with a cost (a limit, a price, somebody gets taken), understood without sound.
-4. The last line leads back into the first (loop).
-5. Our own length stays 18-28 s until our numbers say otherwise; test one 35-40 s episode, since the big ones run longer.
-
-## Nightly study
-Re-read the tubestats list plus one other source. Add new outliers (5 or more at first, then what is new), drop rows older than 60 days, note new posts by the accounts above
-and which platform the pattern was seen on. Then name in `log.json` for each new episode which pattern it uses ("pattern") so our own retention can prove or reject it.
+### 24 Dec 2026
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| TikTok | larpniverse | 1.2M followers; one video 94M by 1 Dec | rule + "except me", ending flips it, 75 s |
+| TikTok | HUSS HERO (synelite1) | 737.8K followers; best 24M | same hero almost every day, just over a minute |
+| TikTok | neyroblox23 | 76.7K (early Dec); best 12.8M | one rule with a number in it, mystery twist |
+| YouTube | PurpleHat | 19.7M in 7 days, 21.8x its normal | short eerie title |
+| YouTube | KitBen | 5.5M, 41.5x | unusual narrator |
+| YouTube | TopRushBlox | 4.5M, 36.8x | one limit everybody understands |
+| Facebook | Jake Fellman | 370K followers; last 10 reels 16K-225K | silent 3D visual jokes |
+| Facebook | Jed Animation Story | 428K; most reels 1.6K-74K, one 284K ("part 1", 234 shares) | relatable story, parts |
+| Facebook | Animated Stories (animatedstoriesbd) | 165K; reels 8.6K-40K | scary stories, one steady host |
+| Instagram | huss.hero | 68.7K; 36 reels since 20 Nov | hero series |
+| Instagram | goopie | 69.7K; 68.4M views in under 6 weeks (own claim) | fast cuts, colourful worlds; people watch 30-44 s on its TikTok |
+| Instagram | tiktokstory (Leo) | best reel about 3M (own claim) | adventure with one magic object |
+Warning seen on Facebook: Brainrot Town, 123K followers, copies the "in this town" trend at 90 s and gets 64-1,300 plays. The trend alone does not carry on Facebook.
+Sources: makeviral.ai/tools/in-this-town-ai-video-generator, blockstorydojo.com, inthistowncourse.com, tubestats.io, the public Facebook and TikTok pages.
+First 3 seconds of 13 creator story/joke Shorts above 60M views (cleancapture.co.uk): 11 move in second 1, 10 show a face in frame one, 8 cut before second 6, median 40 s.

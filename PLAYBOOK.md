@@ -44,7 +44,7 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 2. **Learn.** Windsor: `get_fields`, then `get_data` per platform for the last 14 days: views, watch time / average view
    percentage, likes, comments, shares, saves, followers. Save under each episode in `log.json`. Never invent numbers.
    With fewer than about 6 posts, treat differences as noise.
-3. **Study the big accounts.** Follow and update `ACCOUNTS.md` every night (owner asked for this, 24 Dec 2026); its checklist applies to both new episodes, and the summary says which account pattern was used. Also: A few searches (at most 10 web calls; Sundays up to 25): what successful block-animation,
+3. **Study the big accounts.** Follow and update `ACCOUNTS.md` every night (owner asked for this, 24 Dec 2026); 12 NEW accounts each night, 3 per platform; its combined formula applies to both new episodes, and every episode must fit all four platforms, and the summary says which account pattern was used. Also: Searches (web calls: limit in `ACCOUNTS.md`): what successful block-animation,
    3D-skit and gaming-short accounts anywhere in the world posted lately, which hooks, lengths, topics and trends work.
    Add only useful, sourced lines to "What works". Take the pattern, never the characters, script, joke-for-joke plot, footage or audio.
 4. **Write** the next 2 episodes (keep 2 ready in stock as a buffer when possible). Choose from `ideas.md`, update it, keep at most 12 ideas.
@@ -55,7 +55,7 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 6. **Store.** Copy finished videos to branch `blockycky-videos` as `epNN.mp4` (new name every time). Keep only the newest 10 files
    and never remove one whose status is "ready" or whose `youtube` state is "waiting" (this may keep more than 10). That branch holds a single commit: amend, read the remote hash with `git ls-remote`, and `git push --force-with-lease=blockycky-videos:HASH origin blockycky-videos`.
    Force-push is allowed on that branch ONLY. Check the raw URL answers 200.
-7. **Queue** in `log.json`: status "ready", hook, captions per platform, YouTube title, tags, "for", "testing".
+7. **Queue** in `log.json`: status "ready", hook, captions per platform, YouTube title, tags, "testing", "pattern".
 8. **Plan** each platform separately in `schedule.json` for today and tomorrow (see "Every platform on its own") and update the platform profiles.
 9. Commit and push `blockycky` (code, log, playbook; never force).
 
@@ -94,8 +94,8 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
    retention curve per second. YouTube: `average_view_percentage`, `average_view_duration`, `engaged_views` (arrive 2-3 days late).
 2. Find what they share (fix that in both new episodes) and where they differ (use that to choose which episode goes where, its caption, its first words).
 3. Study the niche per platform too: what works in animated stories on TikTok is not the same as on Facebook.
-4. Write in `log.json` for each new episode: "for" (platform it is made for first) and "testing" (the one retention problem it tries to fix).
-   At least one of the 2 daily episodes targets the platform with the biggest problem or the biggest chance. A platform cut (shorter, other opening) is allowed: `epNN_fb.mp4`.
+4. One video serves all four accounts (owner, 24 Dec 2026): combine the retention of all four and fix the shared weak second in both videos. Only times, order, captions and titles differ per platform.
+   Write in `log.json` for each new episode "testing" (the retention problem it tries to fix) and "pattern". No separate platform cuts.
 5. Captions, hashtags and titles are written per platform: YouTube a searchable title; TikTok short, 3-5 tags; Instagram up to 5 tags; Facebook a question people answer, 0-3 tags.
 
 **Platform profiles** (update every "make" run)
@@ -103,11 +103,11 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 | Platform | Starting slots (Harare) | Why these | Numbers on 24 Dec 2026, 18:20 (3 episodes: hints only) |
 |---|---|---|---|
 | Instagram | 15:37, 23:37 | 3 PM strongest (Postfast); evenings and late-night Reels (Metricool) | watch 44% ep01, 48% ep01r, 35% ep02; early skips 25%, 41%, 37%; best: ep01r 1,184 views |
-| Facebook | 13:13, 19:37 or 17:13 | 12-14 h (Metricool), 15-17 h (Postfast), 12-20 h (Sprout) | people leave soonest: watch 28% ep01, 23% ep01r, 26% ep02; best: ep01 559 plays. Needs the threat in second 1 and shorter episodes |
+| Facebook | 13:13, 19:37 or 17:13 | 12-14 h (Metricool), 15-17 h (Postfast), 12-20 h (Sprout) | people leave soonest: watch 28% ep01, 23% ep01r, 26% ep02; best: ep01 559 plays. Needs the threat or joke in second 1 |
 | TikTok | 21:13, 11:37 | 18-23 h (Buffer); weekend mornings (Buffer); hour matters least (Postfast) | full watch 24% ep01, 22% ep01r, 13% ep02; people leave at 3-5 s; best: ep01r 165 views |
 | YouTube | 17:13 or 19:37, 1 a day | 16-18 h (Buffer), 18-21 h (Metricool), Friday and Saturday strong | most views: ep01 1,031; ep01r 765 in its first 5.5 h |
 
-Common so far: ep02 (long set-up, 25.8 s) holds worst on Instagram and TikTok; the visual joke ep01 has the fewest early skips. So: show the danger or the joke at once, 18-23 seconds.
+Common so far: ep02 (long set-up, 25.8 s) holds worst on Instagram and TikTok; the visual joke ep01 has the fewest early skips. So: show the danger or the joke at once. Length is being tested (one of 60-70 s and one of 20-25 s, see `ACCOUNTS.md`).
 
 ## "Post" run
 
@@ -151,7 +151,7 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 23 Dec 2026: Animator vs. Animation uses almost no dialogue (Wikipedia). Visual comedy travels across languages.
 - 23 Dec 2026: "In this town I was happy, until she left" blocky story with a fast narrator and one-word captions: 1.2M views, 32.5K shares on Instagram (storytoonai.com, a vendor's own claim). Emotional block stories get shared: worth one test.
 - 23 Dec 2026: YouTube denies monetisation to generic, repetitive or templated content (Tubefilter and TechCrunch, July 2026). Original stories and varied episodes are essential.
-- 24 Dec 2026: 46% of 507 creators (1,000+ subscribers) say Shorts under 30 seconds do best for views, shares and saves; they name 18:00-20:00 and Saturday as best (Adobe Express, June 2026, self-reported survey: https://www.adobe.com/express/learn/blog/youtube-shorts-length-study). Keep episodes at 20-28 s.
+- 24 Dec 2026: 46% of 507 creators (1,000+ subscribers) say Shorts under 30 seconds do best for views, shares and saves; they name 18:00-20:00 and Saturday as best (Adobe Express, June 2026, self-reported survey: https://www.adobe.com/express/learn/blog/youtube-shorts-length-study). Conflicts with the 62-92 s of the big TikTok stories: test both lengths, see `ACCOUNTS.md`.
 - 24 Dec 2026: Shorts are 61% of measured YouTube views, but average Shorts view duration has "fallen dramatically" (Metricool, 799,718 videos, via Tubefilter 3 Aug 2026: https://www.tubefilter.com/2026/08/03/youtube-shorts-long-form-study-metricool/). The first seconds matter more.
 - 24 Dec 2026: Fruit Love Island, an animated micro-drama whose AUDIENCE VOTED on what happened next, passed 300M views in March 2026, and was also attacked as "AI slop" and partly removed by TikTok (https://en.wikipedia.org/wiki/Fruit_Love_Island). Take the voting, not the mass production.
 - Posting times: Buffer 2026 studies (see "Posting times").
