@@ -1154,6 +1154,20 @@
      "skip_rate_raw": 0.286,
      "interactions": 0,
      "note": "Lowest ~3 h reach of any normal-tag reel yet (Days 9-13: 31, 19, 16, 10, 7): fifth fall in a row. But the best skip rate of all 13 reels (28.6%; Day 12 60%, previous best Day 9 44.5%) and 7.3 s avg watch of 25.7 s (28%). Tiny sample (7 people). The controversy hook holds the few who see it; the problem is distribution, not the hook. Real IG timestamp 16:07 UTC. Fresh pull (cache_age empty). Judge at 24 h."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-24T02:38:00",
+     "hours_after_post": 10.5,
+     "views": 24,
+     "reach": 21,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 8964,
+     "skip_rate_raw": 0.429,
+     "interactions": 0,
+     "note": "Up from 7 to 21 reach since 2.5 h; avg watch 9.0 s of 25.7 s (35%, best share yet), skip 42.9%. Still far under the ~100 norm (Day 12 at 11 h: 10, Day 11: 17). Fresh pull (cache_age empty). Same night, two non-series story reels on this account reached 188 and 235 (see unlogged_posts)."
     }
    }
   }
@@ -1354,7 +1368,8 @@
  ],
  "blockers": [
   "Instagram DMs: Windsor lacks messaging permission; cannot read/reply to DMs",
-  "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
+  "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted",
+  "24 Dec: two reels not made by this routine were posted to tech.cky on 23 Dec (19:40 and 22:06 UTC; one Minecraft/blocky). Owner should confirm whether they belong here or on BlockyCky; daily run should not count them as episodes."
  ],
  "comments_checked": {
   "at_utc": "2026-12-23T15:38:00",
@@ -1801,6 +1816,70 @@
     "Countdown-best-last (28x) and 'speak to both sides so one shares' (49x) are this week's high-multiple formats; Virlo top new posts were question hooks (4.46M, 1.55M Tech/AI)",
     "No Instagram ranking announcement after 2 Dec; third-party reports of tighter AI-label enforcement and fresher-Reel ranking: keep the AI label, post daily"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "time_harare": "04:36",
+   "job": "episode_ideas",
+   "findings": [
+    "Day 13 at 10.5 h: 24 views, 21 reach, skip 42.9%, avg watch 9.0 s of 25.7 s (best watch share), 0 interactions",
+    "Two unlogged story reels on tech.cky (23 Dec, one Minecraft-style) reached 235 and 188 within 4.5-7 h, about 10x Day 13, with 'forgot ONE thing / what would you do' story hooks and #animation/#3danimation/#storytime tags",
+    "3 new ideas added (story-first 'forgot ONE thing', countdown best-last, two-sided send line); 'Define aura' removed, 'Claude made them viral' merged; 12 open"
+   ]
+  }
+ ],
+ "unlogged_posts": [
+  {
+   "media_id": "18105112820410192",
+   "posted_at_utc": "2026-12-23T19:40:10",
+   "permalink": "https://www.instagram.com/reel/DhTZkX8o2O1/",
+   "caption_start": "He checked everything. Except the wall.",
+   "tags": [
+    "#minecraft",
+    "#minecraftanimation",
+    "#blockyanimation",
+    "#funnyanimation",
+    "#shorts"
+   ],
+   "at_check": {
+    "fetched_at_utc": "2026-12-24T02:38:00",
+    "hours_after_post": 7.0,
+    "views": 332,
+    "reach": 235,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_ms": 11916,
+    "skip_rate_raw": 0.342
+   },
+   "note": "Not posted by the tech.cky routine and not in this log. Blocky/Minecraft-style story reel: looks like BlockyCky content on the tech.cky account (runbook says the two must stay separate). Flagged to the owner; research runs do not delete posts."
+  },
+  {
+   "media_id": "18111099008653030",
+   "posted_at_utc": "2026-12-23T22:06:30",
+   "permalink": "https://www.instagram.com/reel/DhTqTxHuOhM/",
+   "caption_start": "You built the safest house in the world... but you forgot ONE thing",
+   "tags": [
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#whatwouldyoudo",
+    "#animatedstory"
+   ],
+   "at_check": {
+    "fetched_at_utc": "2026-12-24T02:38:00",
+    "hours_after_post": 4.5,
+    "views": 243,
+    "reach": 188,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_ms": 10209,
+    "skip_rate_raw": 0.411
+   },
+   "note": "Not posted by the tech.cky routine and not in this log. 3D story reel with a 'what would you do' dilemma hook. With Day 13 that makes 3 posts on 23 Dec, the daily cap. Flagged to the owner."
   }
  ]
 }
