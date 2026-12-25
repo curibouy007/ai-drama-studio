@@ -423,7 +423,13 @@
    "metrics": {},
    "youtube": "waiting",
    "ending": "payoff",
-   "loop": false
+   "loop": false,
+   "posts": {
+    "tiktok": {
+     "id": "posted, no id returned",
+     "at": "2026-12-25T11:38+02:00"
+    }
+   }
   },
   {
    "id": "ep05",
