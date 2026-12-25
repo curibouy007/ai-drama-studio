@@ -393,17 +393,18 @@
       }
      }
     }
-   ]
+   ],
+   "youtube_version": "ep03b.mp4: new looping ending without a question (25 Dec)"
   },
   {
    "id": "ep04",
    "name": "The lift where every floor makes you older",
-   "seconds": 24.1,
+   "seconds": 24.4,
    "status": "ready",
    "style": "smooth narrated",
    "hook": "Imagine every floor in this lift makes you one year older",
-   "caption": "Every floor makes you ONE YEAR older... but floor 100 gives you anything you want 😱 Up, down or out? Comment 👇",
-   "youtube_title": "Every floor makes you ONE YEAR older... would you go to 100? 😱 #shorts",
+   "caption": "Every floor makes you ONE YEAR older... but some friends always know you 🥹",
+   "youtube_title": "Every floor makes you ONE YEAR older... 😱 #shorts",
    "hashtags": [
     "#animation",
     "#3danimation",
@@ -420,17 +421,19 @@
    ],
    "testing": "the whole idea shown in the first 2 s (he ages on screen), one set, emotional turn",
    "metrics": {},
-   "youtube": "waiting"
+   "youtube": "waiting",
+   "ending": "payoff",
+   "loop": false
   },
   {
    "id": "ep05",
    "name": "Every lie makes you smaller",
-   "seconds": 60.7,
+   "seconds": 56.2,
    "status": "ready",
    "style": "smooth narrated, LONG test (about one minute)",
    "made_for": "Instagram and YouTube first (viewers there stay longest)",
    "hook": "Every lie you tell makes you smaller",
-   "caption": "Every lie makes you SMALLER... and the last one hurts the most 😢 Which lie do you tell the most? Comment 👇",
+   "caption": "Every lie makes you SMALLER... and the last one hurts the most 😢",
    "youtube_title": "Every lie you tell makes you SMALLER 😱 #shorts",
    "hashtags": [
     "#animation",
@@ -450,17 +453,19 @@
    "testing": "LENGTH: 60.7 s against ep06 (21 s). First 3-5 s, where people leave everywhere: three shrinks on screen before 1.6 s, no 'Imagine', complete joke by second 8. Slower voice: about 208 words a minute instead of about 280",
    "pattern": "one strange rule said at once (blocktowns, larpniverse) + same hero (all platforms) + a new shot about every 1.9 s (Zack D. Films, Low Poly Shorts: 2.5 s) + the ending turns the rule on the hero",
    "metrics": {},
-   "youtube": "waiting"
+   "youtube": "waiting",
+   "ending": "comeback",
+   "loop": true
   },
   {
    "id": "ep06",
    "name": "Your shadow is one second late",
-   "seconds": 21.1,
+   "seconds": 17.6,
    "status": "ready",
    "style": "smooth narrated, SHORT test",
    "made_for": "Facebook and TikTok first (viewers there leave soonest)",
    "hook": "Your shadow is one second late",
-   "caption": "Your shadow is one second late... then it waves FIRST 😱 Light ON or OFF? Comment 👇",
+   "caption": "Your shadow is one second late... then it waves FIRST 😱",
    "youtube_title": "Your shadow is one second late... then it waves FIRST 😱 #shorts",
    "hashtags": [
     "#animation",
@@ -480,7 +485,9 @@
    "testing": "LENGTH: 21 s against ep05 (60.7 s). A visual joke that works without sound from frame one, no 'Imagine', slower voice (about 219 words a minute); aimed at the early skips on Instagram and the 5-8 s exits on Facebook",
    "pattern": "visual surprise in the first second (Low Poly Shorts) + one rule + same hero + the rule flips on the hero",
    "metrics": {},
-   "youtube": "waiting"
+   "youtube": "waiting",
+   "ending": "twist",
+   "loop": true
   }
  ],
  "account_totals": [

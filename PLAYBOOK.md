@@ -26,7 +26,7 @@ The owner compared both looks and chose the smooth, rounded story-animation styl
 detailed bright places (streets, shops, rooms, towers), characters filling the frame, a slow push-in on every shot, a new shot about every 2 seconds.
 
 **Format:** narrated story in the second person. A fast narrator starts with a strong "Imagine..." or an equally strong first line; ONE big word on screen at a time;
-high stakes a viewer feels at once; a turn (a stranger, a rule, a choice with a price); it ends on a question people answer in the comments, or a cliffhanger for part 2.
+high stakes a viewer feels at once; a turn (a stranger, a rule, a choice with a price); it ends on a satisfying ending (see "Endings").
 22-40 seconds, vertical 1080x1920. When a choice story gets comments, make part 2 from what viewers really picked (never invent the result).
 
 **Cast (our own designs, always):**
@@ -58,6 +58,21 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 7. **Queue** in `log.json`: status "ready", hook, captions per platform, YouTube title, tags, "testing", "pattern".
 8. **Plan** each platform separately in `schedule.json` for today and tomorrow (see "Every platform on its own") and update the platform profiles.
 9. Commit and push `blockycky` (code, log, playbook; never force).
+
+## Endings (owner's decision, 25 Dec 2026)
+
+**No question at the end for now**: not in the narration, not on screen, not as the last line of a caption. Bring questions back only when the owner says so (he said: later, when we have grown).
+Every episode ends so well that people like it, save it, send it and watch again. Use one of these, and vary them:
+1. **The rule comes back on Cky** (ep05: after a whole story about honesty he says "I'm fine" and shrinks again).
+2. **A warm payoff**: a friend, a small detail from the start returns (ep04: the friend who forgot him says "I know that hat").
+3. **A last twist** (ep06: "And now, you are the shadow").
+- **Loop**: the last line should lead straight into the first line, so the replay feels like the next part (ep03b: "But there's a new present under your tree" -> "Imagine a present under your tree").
+- Stop within 1 second after the last word. No end card, no "like and follow", no begging: the story has to earn it.
+- Captions tell the hook or the feeling as a statement. A title may still be a hook ("Every floor makes you ONE YEAR older").
+- Log the kind of ending ("ending": "comeback" | "payoff" | "twist", "loop": true/false) and compare likes, saves, shares and full-watch rate with ep01r-ep03, which ended on questions.
+- ep02 still ends on a question: before it goes to YouTube, give it a new ending like ep03b (new last lines, new last shots), or skip it.
+
+**Long or short: keep testing (owner, 25 Dec 2026).** One long and one short episode every day. In every daily summary give the score so far per platform: views, seconds watched, share watched, likes, saves and shares.
 
 ## Every platform on its own (owner's decision, 24 Dec 2026)
 
@@ -96,7 +111,7 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 3. Study the niche per platform too: what works in animated stories on TikTok is not the same as on Facebook.
 4. One video serves all four accounts (owner, 24 Dec 2026): combine the retention of all four and fix the shared weak second in both videos. Only times, order, captions and titles differ per platform.
    Write in `log.json` for each new episode "testing" (the retention problem it tries to fix) and "pattern". No separate platform cuts.
-5. Captions, hashtags and titles are written per platform: YouTube a searchable title; TikTok short, 3-5 tags; Instagram up to 5 tags; Facebook a question people answer, 0-3 tags.
+5. Captions, hashtags and titles are written per platform: YouTube a searchable title; TikTok short, 3-5 tags; Instagram up to 5 tags; Facebook a short statement with feeling, 0-3 tags.
 
 **Platform profiles** (update every "make" run)
 
@@ -170,7 +185,7 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
   The 3-5 s stretch is where people leave: show the threat or the twist on screen BEFORE second 3. Testing this in ep03 and ep04.
 
 - 25 Dec 2026 (4 posts, still a hint). Our narrator spoke about 280 words a minute in ep02-ep04; four big animated TikTok channels were measured at 159-213 (see below). ep05 and ep06 run at about 210-220.
-- 25 Dec 2026. Nobody has commented yet on any platform, so no part 2 from viewers' choices is possible. Endings now ask something that takes one or two words.
+- 25 Dec 2026. Nobody has commented yet on any platform, so no part 2 from viewers' choices is possible. Since 25 Dec the endings are payoffs instead of questions (see "Endings").
 
 ## Fixed rules
 

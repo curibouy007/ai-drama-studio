@@ -1,7 +1,7 @@
 // EPISODE 6 (short): your shadow is one second late, then it waves first
 const G={WCOL:{LATE:'#ff5a4a',JUMPS:'#ffc22e',STOPS:'#ff5a4a',FIRST:'#ff5a4a',COPYING:'#ffc22e',SHADOW:'#c9a4ff',ON:'#ffc22e',OFF:'#5ab8ff'}};setFire(false);
 {const keep=new Set([C.G,N.G,Z.G,...SM,...FB,...CH]);S.children.forEach(o=>{if((o.isMesh||o.isSprite||o.isGroup)&&!keep.has(o))o.visible=false})}
-const D=Math.round((NEND+2.4)*10)/10;const CUT=[0,...ST.slice(1),D];window.CUT=CUT;
+const D=Math.round((NEND+.9)*10)/10;const CUT=[0,...ST.slice(1),D];window.CUT=CUT;
 const hemi=S.children.find(o=>o.isHemisphereLight);const lamp=new THREE.PointLight('#ffd9a0',0,26,1.2);S.add(lamp);
 const em=(c,i=1)=>new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:i,roughness:.35});const sw=(t,f=9)=>Math.sin(t*f);
 // ---- bedroom: wall z=-3
@@ -55,5 +55,4 @@ function setup(t){[TB,SWT,SMI,...EY.map(e=>e.g),...BLB,Q.G].forEach(o=>o.visible
  if(s==9||s==10){LP.visible=false;let sp=s==9?cl((u-.38)/.05):1;const fl=s==9?(u>.2&&u<.4?.12:1):1;if(fl<1){R.toneMappingExposure=.1}
   if(sp<1){shadow({aL:[0,2.4,0,-.2],aR:REST},{eyes:1});cky({x:1.0,z:1.0,aL:[0,2.4,0,-.2],aR:REST,f:SCARED});look(0,4.6,14.4,-.05,4.2,-1,36)}
   else{const g=s==9?.28*sw(u,11):.12*sw(t,5);look(.1-.1*q,4.6,s==9?14.4-1.6*q:13.4-1.0*cl(u/3.2),-.05,4.2,-1,36);shadow({aL:[0,2.3+g,0,-.3],aR:[0,.7,0,-1.9],hz:.1*sw(t,5)},{x:-1.1,f:{eye:1.05,brow:-6,px:.4,mouth:'happy',open:blink(t,[t0+1.1,t0+2.7])}});dark(C,2,DK3);cky({x:1.05,z:1.0,aL:[0,2.3+g,0,-.3],aR:s==9?[0,.7,0,-1.9]:[0,.7,0,-1.9],hz:.1*sw(t,5),f:{eye:1.2,pupil:.65,px:s==9?-.6:0,py:0,mouth:'x',open:blink(t,[t0+1.6])}});if(s==9)boom(t,t0+.4,1.0,3.5,1.6,1.6);if(s==10){const b=Math.sin(t*2.1*Math.PI*2/2)>.93;if(b)R.toneMappingExposure=.3}}}
- if(t>NEND+.05){const p=E.back(cl((t-NEND-.05)/.18));G.BIG=[['LIGHT ON',504,1300,104,'#ffc22e',p],['OR OFF?',504,1415,104,'#5ab8ff',p]]}
 }

@@ -25,8 +25,7 @@ add(fx,boom(1.0),ST[8]+.1,.8);add(fx,shim(1.2,440),ST[8]+.12,.7)
 add(fx,hum(1.9,170,70),ST[9],1);ticks(ST[9],ST[9]+1.8,16)
 for i in range(3):add(fx,pop([784,659,523][i]),ST[9]+.62+i*.42,.8,[-.4,.4,0][i]);add(fx,shim(.6,[784,659,523][i]),ST[9]+.62+i*.42,.6)
 add(fx,whoosh(.9,200,1400),ST[10],.8);add(fx,slam(),ST[10]+.9,.5)
-for i in range(2):add(fx,pop([523,784][i]),NE+.08+i*.35,.6,[-.4,.4][i])
-add(fx,rise(1.1),D-1.2,.5);add(fx,ding(84,.3),D-.25,.8)
+add(fx,whoosh(.5,200,1400),ST[11]-.02,.8);add(fx,boom(.5),ST[11]+.55,.6);add(fx,rub(),ST[11]+.85,.6);add(fx,shim(1.5,784),NE-.45,1.1);add(fx,ding(88,1.4),NE-.35,.6)
 def pulse(t0,t1,bpm,ch,g=1):
     s=60/bpm/2;t=t0;i=0
     while t<t1-.05:
@@ -37,4 +36,4 @@ def pulse(t0,t1,bpm,ch,g=1):
 dm,bf,f_,c_,a_=(62,65,69),(58,62,65),(53,57,60),(60,64,67),(57,61,64)
 pulse(0,ST[1],150,[dm,bf],.95);pulse(ST[1],ST[2],150,[f_,c_],1.0);pulse(ST[2],ST[6],150,[dm,bf,f_,c_],.9)
 for i,n in enumerate((77,76,74,69,70,69,65,64,62,65,69)):add(mu,pl(n,1.4),ST[6]+.2+i*.37,.36,.3*(-1)**i)
-pulse(ST[8],ST[9],130,[dm,a_],.8);pulse(ST[9],NE,156,[dm,bf,f_,a_],1.0);pulse(NE,D-.1,156,[dm,a_],.7)
+pulse(ST[8],ST[9],130,[dm,a_],.8);pulse(ST[9],ST[11],156,[dm,bf,f_,a_],1.0);pulse(ST[11],D-.1,120,[f_,c_,bf,f_],.85)

@@ -10,4 +10,5 @@
 "A stranger says you can go back down.",
 ["But every floor down, deletes one memory.",0.1],
 "The doors are closing.",
-"So do you go up, go down, or get out?"]}
+["So you jump out, and hug him anyway.",0.25],
+"He looks up and says, I know that hat."]}

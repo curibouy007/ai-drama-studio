@@ -33,6 +33,4 @@ add(fx,rise(.6),ST[5],.6);add(fx,squeak(.3,400,900),ST[5]+.15,.6);add(fx,boom(.6
 for i in range(6):add(fx,step(),ST[6]+i*.383*.5,.9,.3*(-1)**i);
 add(fx,whoosh(.6,200,1400),ST[7]+.3,.7);add(fx,rise(1.6),ST[7]+.2,.6);add(fx,click(),ST[8]+.5,.6);add(fx,boom(.5),ST[8]+.72,.7)
 add(fx,click(),ST[9]+.2,1.4);add(fx,click(),ST[9]+.4,1.4);add(fx,boom(1.1),ST[9]+.42,1.1);add(fx,shim(1.4,330),ST[9]+.44,1.0)
-for i in range(2):add(fx,pop([523,784][i]),NE+.08+i*.35,.6,[-.4,.4][i])
-add(fx,rise(1.2),D-1.3,.5);add(fx,click(),D-.12,1.2)
 pulse(0,ST[3],150,[dm,bf],.95);pulse(ST[4],ST[6],132,[dm,gm],.8);pulse(ST[6],ST[7]-.05,157,[dm,a_],1.25);pulse(ST[7],ST[9],140,[gm,a_],.8);pulse(ST[9]+.45,D-.1,150,[dm,bf,gm,a_],1.0)
