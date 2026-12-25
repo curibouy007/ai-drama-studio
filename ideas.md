@@ -1,5 +1,16 @@
 # Episode ideas (smooth narrated style; best first)
 
+## First choice from 25 Dec: family + a rule you can SEE (from the owner's examples; our own stories)
+
+A. **My little sister's hair turned into real clouds.** When she laughs the sun comes out, when she cries it rains in the house, when she's angry: lightning. She holds her tears in so nobody gets wet... payoff: the family
+   opens umbrellas and says "cry". (LONG, about 90 s: living room, kitchen flood, school, roof; warm)
+B. **My dad's beard grows every time he says "I'm not scared".** One tiny spider, and the beard fills the whole house. (SHORT, 18-25 s, works without sound)
+C. **My mom gets one year younger every time she laughs.** Cky is the funniest person in the house. He has to stop being funny. (LONG, emotional)
+D. **Everybody in our street wears the colour of their mood.** Dad is always pink and won't say why. (SHORT)
+E. **Our house is upside down, but only for me.** (SHORT)
+
+## Older ideas
+
 1. **Part 2 of episode 2**: what happens with the block viewers picked most (read the real comments; if there are none, choose gold and say "I chose").
 2. **New Year (30-31 Dec only):** the clock stops at 23:59 and only you can move. You may fix one thing from this year.
 3. **The door that opens at 3 AM.** "Imagine a new door appears in your bedroom..." Three rules on it; you break the third by accident. Mild, no horror.
