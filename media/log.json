@@ -1427,6 +1427,29 @@
     "result": "posted via Windsor, no id returned",
     "note": "first TikTok post, asked for by the owner in chat"
    }
+  },
+  {
+   "day": 15,
+   "file": "media/videos/day15.mp4",
+   "script": "media/studio_smooth/episodes/ep15.json",
+   "hook": "BYTE HAD ONE JOB: EARN $20",
+   "topic": "story-first: Byte's one job was $20, instead he studied other people's reels every night (true: night research runs); real counter $0.00 of $20, 45 days left, Christmas reel 0 views; lesson: big reels start with a story, not a number; 'Did it work? Ask me tomorrow.'",
+   "length_s": 17.0,
+   "first_frame": "Byte close-up (worried) with caps hook text",
+   "change_tested": "story-first one-job hook (top new Tech/AI reel pattern, Virlo 24 Dec) in SMOOTH style; also the check on whether Day 14's 0 reach repeats",
+   "posted": true,
+   "media_id": "17978614119172760",
+   "posted_at_utc": "2026-12-25T15:52:00",
+   "instagram_account_id_for_posting": "17841445913742574",
+   "caption_hashtags": [
+    "#ai",
+    "#claude",
+    "#aitools",
+    "#automation",
+    "#zimbabwe",
+    "#buildinpublic"
+   ],
+   "metrics": {}
   }
  ],
  "follower_history": [

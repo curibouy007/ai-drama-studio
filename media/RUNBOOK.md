@@ -75,7 +75,7 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
    `pip install --break-system-packages kokoro-onnx soundfile numpy` then, in `media/studio`:
    `python3 build_episode.py episodes/epNN.json`, snapshot 3 frames and look at them, then
    `npx hyperframes render -o ../videos/dayNN.mp4` (about 7 minutes). Commit and push to `media`.
-6. **Post** to Instagram with Windsor `create_video_post`:
+6. **Post** to Instagram with Windsor `create_video_post`: account id `17841445913742574` (tech.cky; get_data shows a different id, 30017686761169083, which the post action rejects).
    - `video_url`: `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/media/media/videos/dayNN.mp4`
    - `caption`: hook line + one line of context + "Day NN of 60." + 3-5 hashtags
      (#ai #claude #aitools #automation #zimbabwe and one topical tag)
