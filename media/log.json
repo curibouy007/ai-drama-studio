@@ -1212,6 +1212,17 @@
      "skip_rate_raw": 0.476,
      "interactions": 0,
      "note": "Flat since 24 h (115/103): growth has stopped."
+    },
+    "check_35h": {
+     "fetched_at_utc": "2026-12-25T02:40:00",
+     "views": 116,
+     "reach": 104,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 7248,
+     "skip_rate_raw": 0.476
     }
    }
   },
@@ -1250,6 +1261,19 @@
      "skip_rate_raw": 0,
      "interactions": 0,
      "note": "UNUSUAL: zero reach at 2.8 h. Every earlier reel had views by ~3 h (lowest Day 13: 7 reach). Windsor says this pull came from its cache and our plan cannot force a refresh, so it may simply be stale; re-check at the 11 h run before reading anything into it. First SMOOTH-style reel; if it is still 0 at 11 h, check the post is live and not held for review (AI label, Christmas song wording)."
+    },
+    "check_11h": {
+     "fetched_at_utc": "2026-12-25T02:40:00",
+     "hours_after_post": 10.8,
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 0,
+     "skip_rate_raw": 0,
+     "note": "Still 0 / 0 (Windsor, filtered account_name = tech.cky; force_refresh not on our plan, but Day 13 updated to 116 / 104 in the same pull). Account-level non-follower views read 3 / reach 2 for the last 2 days. day14.mp4 matches day13.mp4 (h264 High 1080x1920 30 fps, AAC 48 kHz stereo), so the file is not the cause. Only Day 8 (1 reach) did this before. Daily run: open the reel in-app and check it is live and not held."
     }
    },
    "tiktok": {
@@ -1935,6 +1959,16 @@
     "Day 14 (first SMOOTH reel) shows 0 views / 0 reach at 2.8 h from Windsor's cache; every earlier reel had views by now, so recheck at 11 h before judging",
     "Day 13 stopped at 116 views / 104 reach (26 h); Day 12 final ~32 / 27; follower count now reads 0 (was 1)",
     "Correction: the 'unlogged' story reels are on the BlockyCky account, not tech.cky (account_name field); the 'same account, 10x' signal behind the story-first idea was wrong. Future pulls must filter account_name = tech.cky"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "time_harare": "04:36",
+   "job": "episode_ideas",
+   "findings": [
+    "Day 14 (Christmas, first SMOOTH reel) still 0 views / 0 reach at ~10.8 h; video file identical in format to Day 13, so likely held back or lagging, not a file fault; Day 13 final 116 / 104",
+    "3 new ideas: 'BYTE HAD ONE JOB' one-job story hook (top Tech/AI reel 7.7M), conditional '0 VIEWS ON CHRISTMAS' Day-9-style sequel, rule-world 'everything costs a follower' (11M skit pattern)",
+    "Removed 'forgot ONE thing' (merged, evidence was BlockyCky's), 'Where did my AI's money go?' (old trend), villain POV (old trend); 11 open"
    ]
   }
  ],
