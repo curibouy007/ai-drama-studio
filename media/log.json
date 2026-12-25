@@ -1426,6 +1426,30 @@
     "posted_at_utc": "2026-12-24T21:01:00",
     "result": "posted via Windsor, no id returned",
     "note": "first TikTok post, asked for by the owner in chat"
+   },
+   "tiktok_metrics": {
+    "check_21h": {
+     "fetched_at_utc": "2026-12-25T18:22:00",
+     "hours_after_post": 21.4,
+     "video_id": "7722978445348605202",
+     "views": 172,
+     "avg_watch_s": 5.81,
+     "duration_s": 16.8,
+     "full_watch_rate": 0.0541,
+     "likes": 7,
+     "comments": 0,
+     "shares": 0,
+     "new_followers": 1,
+     "account_followers": 7,
+     "retention": {
+      "1s": 0.81,
+      "3s": 0.54,
+      "5s": 0.4,
+      "9s": 0.25,
+      "10s": 0.15,
+      "16s": 0.05
+     }
+    }
    }
   },
   {
@@ -1449,7 +1473,13 @@
     "#zimbabwe",
     "#buildinpublic"
    ],
-   "metrics": {}
+   "metrics": {},
+   "tiktok": {
+    "account": "tech.cky",
+    "posted_at_utc": "2026-12-25T18:22:34",
+    "caption": "My AI had ONE job. It watched other people's videos instead 😭 Would you fire it? Day 15 of 60\n\n#ai #claude #aitools #buildinpublic",
+    "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
+   }
   }
  ],
  "follower_history": [

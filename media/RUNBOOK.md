@@ -99,7 +99,10 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
 - One post a day at 20:21 Harare by its own task, after the Instagram post, with its own caption. GitHub raw links work (Day 14 went out on 24 Dec 2026). No post id comes back.
 - Not through Metricool: its free monthly posts are used by the owner's drama series.
 - TikTok has its own viewers: read its numbers separately and use its retention, together with Instagram's, for the next script.
-- Lessons: none yet.
+- Set `is_ai_generated: true` on every post (Day 14 went out without it; Day 15 on have it).
+- Lessons:
+  - Day 14 at 21 h (one video, so a first clue only): 172 views, 7 likes, 1 new follower on TikTok while the same file had 0 reach on Instagram.
+    Retention: 54% still watching at 3 s, 25% at 9 s, 15% at 10 s, 5% at the end. Bring the payoff forward and cut dead time in the first 3 s.
 
 ## Research scope: worldwide
 
