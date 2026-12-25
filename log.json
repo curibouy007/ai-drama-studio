@@ -349,7 +349,7 @@
    ],
    "testing": "a visible threat before second 3, a thing that escalates, seasonal; post on 24 or 25 Dec",
    "metrics": {},
-   "youtube": "waiting",
+   "youtube": "posted",
    "posts": {
     "facebook": {
      "id": "1012369314887949",
@@ -362,6 +362,10 @@
     "instagram": {
      "id": "17951187618369725",
      "at": "2026-12-24T23:38+02:00"
+    },
+    "youtube": {
+     "id": "2lLM8jPVytA",
+     "at": "2026-12-25T15:38+02:00"
     }
    },
    "metrics_history": [
