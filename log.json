@@ -469,7 +469,13 @@
    "metrics": {},
    "youtube": "waiting",
    "ending": "comeback",
-   "loop": true
+   "loop": true,
+   "posts": {
+    "facebook": {
+     "id": "1890862528927495",
+     "at": "2026-12-25T19:38+02:00"
+    }
+   }
   },
   {
    "id": "ep06",
