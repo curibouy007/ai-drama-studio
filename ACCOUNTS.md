@@ -49,6 +49,12 @@ length that loses least everywhere. Give Cky his OWN little repeated sound or mo
   Same place every time, so viewers know the world. Videos themselves not seen (TikTok's list does not load without login). He also sells a course: nobody should buy it.
   **Lesson: a rule must be a picture.** Test every idea: can you draw it in one frame, without words, and does it change the whole street? If not, choose another.
 
+- 25 Dec 2026: TikTok @midnightbloz (MidnightBloz), https://www.tiktok.com/@midnightbloz/video/7721573894884265230 . 2 min 8 s, **591.4K likes, 71.1K saves (1 per 8 likes), 34.5K shares, 5,575 comments**: the biggest example so far.
+  Seen: seconds 0-3 and glimpses. A love story in a cosy evening bedroom. First line gives one person a reputation (the coldest girl in school) while the picture shows the opposite: she leans on his shoulder.
+  That gap between what everybody says and what we SEE is the hook. Look: messy layered hair, half-closed calm eyes, dark cosy room, fairy lights, photos on the wall, blurred background, 2-5 words of subtitle at a time.
+  **Take:** (1) reputation + opposite picture in second 1; (2) quiet, warm evening light instead of always bright; (3) background slightly out of focus (draw the room once, blur it at quarter size, characters sharp on top);
+  (4) feelings, not only jokes. **Don't take:** the romance. Cky and his friends are children and the channel is for all ages: friendship and family only, no crushes, no girlfriend/boyfriend stories.
+
 **What both examples share -> test in the next long episode (night of 25-26 Dec)**: about 90 s instead of 60 (both are about 2 minutes), a FAMILY member of Cky (mom, dad, sister, grandma: our own designs)
 with one impossible change said in the first line, a new place every few seconds, warm or funny payoff. Title like "My mom got one year younger every day". Never use their stories, titles or characters. Combine with Jexario's lesson: the change must be visible in frame one (big, glowing, growing, wrong colour, wrong place), and it should happen in Cky's own home and street, so the place becomes familiar.
 `narr.py` holds at most 90 s of sound: raise the 90 in `np.zeros(int(90*sr))` first. Filming takes about 1 s per frame, so start it early; if time runs short, make it 60-70 s.

@@ -8,6 +8,8 @@ B. **My dad's beard grows every time he says "I'm not scared".** One tiny spider
 C. **My mom gets one year younger every time she laughs.** Cky is the funniest person in the house. He has to stop being funny. (LONG, emotional)
 D. **Everybody in our street wears the colour of their mood.** Dad is always pink and won't say why. (SHORT)
 E. **Our house is upside down, but only for me.** (SHORT)
+F. **"My dad was known as the scariest man in our street."** Picture: he is asleep with a kitten on his beard. Every night he sneaks out... to feed every stray cat. (LONG, evening light, warm ending; cats fill the house)
+G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
 
 ## Older ideas
 
