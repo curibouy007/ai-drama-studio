@@ -146,6 +146,10 @@ question hook 4.46M on 22 Dec), carterpcs (TikTok, Tech/AI 1.55M on 21 Dec), daw
 igr_media (Instagram, Tech/AI, "AI agent was given one job..." story hook 7.7M, 21 Dec), ledblocks (TikTok, Roblox story skit "everything costs a dance"
 11M, US feed 21 Dec), antdacat (TikTok, top "Gojo Hollow Purple" example 15.7M), prime.brains (Instagram, 271K, "This is the power of branding" 140x)
 (checked 25 Dec 2026; countries not stated).
+silkwaylex (Instagram, AI-labelled "2027: a new me!!" split-line pet reel, 37.3M plays per a template seller, 16 Dec), will.ai.m (TikTok, 13K,
+"Claude just launched widgets" photo post 276x), huawei (TikTok brand account, China-based company; year-recap story tease 8.9M, 23 Dec), reneelouisetech
+(TikTok, 16K, 192x), drtechcto ("call out the group at risk" 27x), itricksmark (hidden-feature 42x), theaiimpact (43x) (checked 26 Dec 2026; countries not
+stated unless noted).
 
 ## What works (research, keep updating)
 
@@ -432,6 +436,27 @@ igr_media (Instagram, Tech/AI, "AI agent was given one job..." story hook 7.7M, 
   Pattern: keep everything original; give Byte a named concept viewers can repeat (e.g. "the $0.00 rule") and show a bad vs good prompt side by side
   on the screen panel. (tuespecialistaweb.com/en/instagram-s-algorithm-in-december-2026-what-meta-just-explained, 19 Dec 2026;
   tryvolume.app/working/business-and-marketing/2026-12-21; secondary sources, treat as direction)
+
+- Night scan 26 Dec 2026 (00:36 Harare), 1/3: "new year, same me" is the AI meme heading into 31 Dec. An AI-labelled Instagram reel by @silkwaylex
+  (16 Dec, "2027: a new me!!"): a pet on a sofa split by a dashed "2026 | 2027" line crawls across at the countdown, then flops back in the same pose;
+  37.3M plays and 1.58M likes by 19 Dec, cartoon versions from 17 Dec, 52.5K TikToks on #newyearsameme (figures from a template seller's page, not
+  checked against Instagram). Pattern for us, for the 31 Dec / 1 Jan episode: a dashed "2026 | 2027" line across Tino's room; Byte crosses it at
+  midnight with big plans, and the real counter on screen doesn't move ("$0.00 -> $0.00"). Our own scene and audio, no meme tag (Day 4/8 lesson).
+  (makeviral.ai/templates/new-year-same-me-ai-trend, retrieved 25 Dec; vendor claims; creator country not stated)
+- Night scan 26 Dec, 2/3: in Tech/AI, "just-launched AI feature, many examples" and "finished result in second one" are the winning formats, and the
+  hottest launch is Claude's own. Volume (Tech and AI, measured 24 Dec, 244 posts/117 accounts): "Just-launched AI feature, many examples in one post"
+  typically 38x (@will.ai.m, TikTok, 13K, "Claude just launched widgets..." at 276x), "Show the finished result in second one" 18x (@maverickgpt 34x,
+  @custom_adventurist 49x), "Call out the exact group at risk" 10x. Anthropic shipped Claude-built home-screen widgets around 15 Dec (Pro/Max/Ultra;
+  Android 12+, iOS/iPadOS 26.4) (AI Insider, 16 Dec). Pattern for us: open on the finished widget on Tino's phone showing the real "$0.00 of $20,
+  N days left" counter, then Byte shows 2-3 widgets anyone could build; only claim what the widget actually does, and only if the owner's plan has it.
+  (tryvolume.app/working/tech-and-ai; theaiinsider.tech/2026/12/16/anthropic-brings-ai-built-custom-widgets-to-claude-on-ios-and-android; countries not stated)
+- Night scan 26 Dec, 3/3: curiosity and controversy keep rising; the year-end story tease is the top new Tech/AI post. Virlo worldwide TikTok snapshot
+  (24 Dec, 2.30M TikToks): Curiosity/mystery 44.9% hit rate (39.3% a week earlier), Trend reference 43.1%, Cliffhanger 42.2%, Controversy 40.7% (33.3%,
+  biggest riser), POV 40.3%; Story tease 32.9% and plain Question 30.4% near the bottom; "Bold claim" 23.6%. Top new Tech/AI post Dec 21-25: @huawei
+  (TikTok, 8.9M, 23 Dec), a year-recap story tease ("2026 has been busy..."); rising creator format "What's your wish for 2027?" (195 posts, new).
+  Platform: still no Instagram ranking change found sourced to Instagram after 2 Dec (one Dec "algorithm update" page failed to load). Pattern: a
+  year-end mystery hook rather than a recap list ("Byte made ONE wish for 2027. Tino said no.") and keep everything original. (virlo.ai/trending-on-tiktok-this-week,
+  updated 25 Dec 2026; vendor data, AI-made/animated posts excluded from its niche list)
 
 ## Lessons (one line per learning, newest last)
 
