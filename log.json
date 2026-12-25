@@ -84,6 +84,39 @@
       "views": 1031,
       "likes": 5
      }
+    },
+    {
+     "read_at": "2026-12-25T02:15+02:00",
+     "instagram": {
+      "views": 1274,
+      "avg_watch_s": 12.0,
+      "skip_rate": 0.241,
+      "likes": 8,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 689,
+      "avg_watch_s": 7.7,
+      "reactions": 12,
+      "new_followers": 1
+     },
+     "tiktok": {
+      "views": 107,
+      "avg_watch_s": 12.36,
+      "full_watch_rate": 0.2396,
+      "likes": 6,
+      "retention": {
+       "1s": 0.85,
+       "3s": 0.65,
+       "5s": 0.57,
+       "10s": 0.4,
+       "end": 0.22
+      }
+     },
+     "youtube": {
+      "views": 1032,
+      "likes": 5
+     }
     }
    ]
   },
@@ -174,6 +207,37 @@
       "views": 765,
       "likes": 7
      }
+    },
+    {
+     "read_at": "2026-12-25T02:15+02:00",
+     "instagram": {
+      "views": 1268,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.405,
+      "likes": 14
+     },
+     "facebook": {
+      "plays": 299,
+      "avg_watch_s": 4.8,
+      "reactions": 2
+     },
+     "tiktok": {
+      "views": 166,
+      "avg_watch_s": 9.75,
+      "full_watch_rate": 0.2193,
+      "likes": 4,
+      "retention": {
+       "1s": 0.84,
+       "3s": 0.63,
+       "5s": 0.44,
+       "10s": 0.35,
+       "end": 0.21
+      }
+     },
+     "youtube": {
+      "views": 1020,
+      "likes": 6
+     }
     }
    ]
   },
@@ -229,6 +293,34 @@
       "full_watch_rate": 0.135,
       "likes": 1
      }
+    },
+    {
+     "read_at": "2026-12-25T02:15+02:00",
+     "instagram": {
+      "views": 261,
+      "avg_watch_s": 9.1,
+      "skip_rate": 0.389,
+      "likes": 3
+     },
+     "facebook": {
+      "plays": 275,
+      "avg_watch_s": 6.5,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 65,
+      "avg_watch_s": 7.73,
+      "full_watch_rate": 0.1159,
+      "likes": 1,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.83,
+       "3s": 0.59,
+       "5s": 0.35,
+       "10s": 0.2,
+       "end": 0.1
+      }
+     }
     }
    ]
   },
@@ -271,7 +363,37 @@
      "id": "17951187618369725",
      "at": "2026-12-24T23:38+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-25T02:15+02:00",
+     "note": "hours after posting: Facebook 6.6, TikTok 5, Instagram 2.6",
+     "instagram": {
+      "views": 151,
+      "avg_watch_s": 8.5,
+      "skip_rate": 0.358,
+      "likes": 1
+     },
+     "facebook": {
+      "plays": 284,
+      "avg_watch_s": 6.9,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 50,
+      "avg_watch_s": 10.2,
+      "full_watch_rate": 0.1709,
+      "likes": 1,
+      "retention": {
+       "1s": 0.83,
+       "3s": 0.58,
+       "5s": 0.46,
+       "10s": 0.35,
+       "end": 0.2
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ep04",
@@ -299,6 +421,66 @@
    "testing": "the whole idea shown in the first 2 s (he ages on screen), one set, emotional turn",
    "metrics": {},
    "youtube": "waiting"
+  },
+  {
+   "id": "ep05",
+   "name": "Every lie makes you smaller",
+   "seconds": 60.7,
+   "status": "ready",
+   "style": "smooth narrated, LONG test (about one minute)",
+   "made_for": "Instagram and YouTube first (viewers there stay longest)",
+   "hook": "Every lie you tell makes you smaller",
+   "caption": "Every lie makes you SMALLER... and the last one hurts the most 😢 Which lie do you tell the most? Comment 👇",
+   "youtube_title": "Every lie you tell makes you SMALLER 😱 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#friendship",
+    "#animatedstory"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "what would you do",
+    "storytime",
+    "shorts",
+    "friendship story"
+   ],
+   "testing": "LENGTH: 60.7 s against ep06 (21 s). First 3-5 s, where people leave everywhere: three shrinks on screen before 1.6 s, no 'Imagine', complete joke by second 8. Slower voice: about 208 words a minute instead of about 280",
+   "pattern": "one strange rule said at once (blocktowns, larpniverse) + same hero (all platforms) + a new shot about every 1.9 s (Zack D. Films, Low Poly Shorts: 2.5 s) + the ending turns the rule on the hero",
+   "metrics": {},
+   "youtube": "waiting"
+  },
+  {
+   "id": "ep06",
+   "name": "Your shadow is one second late",
+   "seconds": 21.1,
+   "status": "ready",
+   "style": "smooth narrated, SHORT test",
+   "made_for": "Facebook and TikTok first (viewers there leave soonest)",
+   "hook": "Your shadow is one second late",
+   "caption": "Your shadow is one second late... then it waves FIRST 😱 Light ON or OFF? Comment 👇",
+   "youtube_title": "Your shadow is one second late... then it waves FIRST 😱 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#spooky",
+    "#whatwouldyoudo"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "what would you do",
+    "storytime",
+    "shorts",
+    "shadow story"
+   ],
+   "testing": "LENGTH: 21 s against ep05 (60.7 s). A visual joke that works without sound from frame one, no 'Imagine', slower voice (about 219 words a minute); aimed at the early skips on Instagram and the 5-8 s exits on Facebook",
+   "pattern": "visual surprise in the first second (Low Poly Shorts) + one rule + same hero + the rule flips on the hero",
+   "metrics": {},
+   "youtube": "waiting"
   }
  ],
  "account_totals": [
@@ -307,6 +489,14 @@
    "youtube_subscribers": 2,
    "instagram_followers": 0,
    "note": "audience countries not shown yet on TikTok"
+  },
+  {
+   "read_at": "2026-12-25T02:15+02:00",
+   "youtube_subscribers": 1,
+   "instagram_followers": 0,
+   "tiktok_followers": 2,
+   "facebook_followers": 2,
+   "note": "no comments anywhere yet; audience countries still empty; YouTube watch time not available yet"
   }
  ]
 }

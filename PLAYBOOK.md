@@ -145,7 +145,7 @@ Arms: raise -3.05 is straight up, -1.35 forward. `person({skin,jacket,trim,pants
 Reusable sets in episode files: ep03.js Christmas living room, snow garden with house, snowman, giant present `pres()`; ep04.js lift cabin with floor display `led()`, sliding `doors()`, hallway, golden room, `age(n)`/`old()` for an old Cky.
 ep05.js classroom, grandma's kitchen, giant door, bench, toy car, chicken, robot (whole, broken, taped), teacher `TC`, grandma `GR`, sweater, `size()` shrink/grow with a stamp, sitting pose `sit()`, shot list `SHOTS` (easiest model for long episodes); ep06.js bedroom, a living shadow `shadow(pose)`, `dark(P,k)` turns a person into a shadow.
 Our own repeated sound: `lie()` in ep05_sound.py (falling slide and pop) whenever Cky shrinks.
-Do not run narr.py while a film is being made in the first minute (it needs nar.wav), and set the first CUT to 0. A one-minute film takes about 20-25 minutes.
+Do not run narr.py while a film is being made in the first minute (it needs nar.wav), and set the first CUT to 0. A one-minute film takes about 27 minutes, and its build/contact.png shows only the first 34 s: make a fuller sheet with fps=1.6,tile=14x7.
 The city street, bakery, tower and skyline are in the kit; build new places inside the episode file (hide street objects you don't need) and move good ones into the kit.
 Everything is a function of `t`: no Math.random, no clocks. Characters are about 5 units tall. Keep faces above y 1200 px; the big word sits at y 1290.
 

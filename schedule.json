@@ -47,31 +47,26 @@
    "episode": "ep04",
    "file": "ep04.mp4",
    "text": "Every floor = ONE YEAR older 😱 Up, down or out?\n\n#animation #3danimation #storytime #wouldyourather",
-   "state": "planned"
+   "state": "planned",
+   "why": "study: Buffer names late mornings; no number of ours yet for the morning"
   },
   {
    "at": "2026-12-25T13:13+02:00",
    "platform": "facebook",
-   "episode": "ep04",
-   "file": "ep04.mp4",
-   "text": "Every floor makes you ONE YEAR older... but floor 100 gives you anything you want 😱 Would you ride to the top, or get out?\n\n#animation #wouldyourather",
-   "state": "planned"
+   "episode": "ep06",
+   "file": "ep06.mp4",
+   "text": "Your shadow is one second late... and then it waves FIRST 😱 Would you leave the light ON or turn it OFF?\n\n#animation",
+   "state": "planned",
+   "why": "test: Metricool names 12-14 h; shortest video for the platform where people leave soonest"
   },
   {
    "at": "2026-12-25T15:37+02:00",
-   "platform": "instagram",
-   "episode": "ep04",
-   "file": "ep04.mp4",
-   "text": "Every floor makes you ONE YEAR older... but floor 100 gives you anything you want 😱 Up, down or out? Comment 👇\n\n#animation #3danimation #storytime #wouldyourather #whatwouldyoudo",
-   "state": "planned"
-  },
-  {
-   "at": "2026-12-25T17:13+02:00",
    "platform": "youtube",
    "episode": "ep03",
    "file": "ep03.mp4",
    "text": "A present that says DO NOT OPEN... and it keeps coming back BIGGER 😱🎁 Would you open it, or let your best friend? Comment 👇\n\n#animation #3danimation #christmas #storytime #shorts",
    "state": "planned",
+   "why": "number: ep01r posted at 14:53 got 765 views in 5.5 h; moved from 17:13 so the Christmas story runs while it is still Christmas",
    "title": "This present says DO NOT OPEN... 😱 Would you open it? #shorts",
    "tags": [
     "3d animation",
@@ -82,20 +77,85 @@
    ]
   },
   {
-   "at": "2026-12-26T19:37+02:00",
-   "platform": "youtube",
-   "episode": "ep02",
-   "file": "ep02.mp4",
-   "text": "RED, BLUE or GOLD: which block would you choose to save your best friend? 😱 Comment your block!\n\n#animation #3danimation #storytime #wouldyourather #shorts",
+   "at": "2026-12-25T17:13+02:00",
+   "platform": "instagram",
+   "episode": "ep04",
+   "file": "ep04.mp4",
+   "text": "Every floor makes you ONE YEAR older... but floor 100 gives you anything you want 😱 Up, down or out? Comment 👇\n\n#animation #3danimation #storytime #wouldyourather #whatwouldyoudo",
    "state": "planned",
-   "title": "Which block would you choose to save your best friend? 😱 #shorts",
+   "why": "test: moved from 15:37, because ep02 at 14:53 is our weakest there (261 views after 11 h)"
+  },
+  {
+   "at": "2026-12-25T19:37+02:00",
+   "platform": "facebook",
+   "episode": "ep05",
+   "file": "ep05.mp4",
+   "text": "Every lie you tell makes you smaller... and the last one hurts the most 😢 Which little lie do you tell the most?\n\n#animation #friendship",
+   "state": "planned",
+   "why": "number: ep03 at 19:38 got 284 plays in 6.6 h, as many as ep02 (14:53) got in 11 h; ep04 moves to tomorrow"
+  },
+  {
+   "at": "2026-12-25T21:13+02:00",
+   "platform": "instagram",
+   "episode": "ep06",
+   "file": "ep06.mp4",
+   "text": "Your shadow is one second late... then it waves FIRST 😱 Light ON or OFF? Comment 👇\n\n#animation #3danimation #storytime #spooky #whatwouldyoudo",
+   "state": "planned",
+   "why": "number: ep01 posted at 21:40 is our best there (1,274 views, fewest early skips); moved from 23:37 (ep03: 151 views in 2.6 h)"
+  },
+  {
+   "at": "2026-12-25T23:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep05",
+   "file": "ep05.mp4",
+   "text": "Every lie makes you SMALLER 😢 Which lie do you tell the most?\n\n#animation #3danimation #storytime #friendship",
+   "state": "planned",
+   "why": "number: ep01r at 00:08 is our best there (166 views), ep03 at 21:14 slow (50 in 5 h); moved from 21:13"
+  },
+  {
+   "at": "2026-12-26T11:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep06",
+   "file": "ep06.mp4",
+   "text": "My shadow waved FIRST 😱 Light on or off?\n\n#animation #3danimation #storytime #spooky",
+   "state": "planned",
+   "why": "study: weekend mornings (Buffer)"
+  },
+  {
+   "at": "2026-12-26T15:37+02:00",
+   "platform": "youtube",
+   "episode": "ep06",
+   "file": "ep06.mp4",
+   "text": "Your shadow is one second late... and then it waves FIRST 😱 Would you leave the light on, or turn it off? Comment 👇\n\n#animation #3danimation #storytime #whatwouldyoudo #shorts",
+   "state": "planned",
+   "why": "number: same afternoon window as ep01r (1,020 views). ep02 waits: 4 videos wait for YouTube and it holds worst",
+   "title": "Your shadow is one second late... then it waves FIRST 😱 #shorts",
    "tags": [
     "3d animation",
     "animated story",
-    "would you rather",
-    "choose your power",
-    "shorts"
+    "what would you do",
+    "storytime",
+    "shorts",
+    "shadow story"
    ]
+  },
+  {
+   "at": "2026-12-26T19:37+02:00",
+   "platform": "facebook",
+   "episode": "ep04",
+   "file": "ep04.mp4",
+   "text": "Every floor makes you ONE YEAR older... but floor 100 gives you anything you want 😱 Would you ride to the top, or get out?\n\n#animation #wouldyourather",
+   "state": "planned",
+   "why": "number: best starting slot so far, see 25 Dec"
+  },
+  {
+   "at": "2026-12-26T21:13+02:00",
+   "platform": "instagram",
+   "episode": "ep05",
+   "file": "ep05.mp4",
+   "text": "Every lie makes you SMALLER... wait for the last one 😢 Which lie do you tell the most? Comment 👇\n\n#animation #3danimation #storytime #friendship #animatedstory",
+   "state": "planned",
+   "why": "number: ep01 at 21:40 is the best there"
   }
  ]
 }
