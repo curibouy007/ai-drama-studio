@@ -1,2239 +1,2260 @@
 {
- "account": "tech.cky (Instagram)",
- "series": "Can my AI pay for itself? Day N of 60",
- "start_date": "2026-12-11",
- "money_earned_usd": 0,
- "followers": 1,
- "episodes": [
-  {
-   "day": 1,
-   "file": "media/videos/day01.mp4",
-   "script": "media/studio/episodes/ep01.json",
-   "hook": "I told my AI to pay for itself",
-   "topic": "the challenge begins",
-   "posted": true,
-   "media_id": "18126482456075382",
-   "metrics": {
-    "early_check": {
-     "fetched_at_utc": "2026-12-11T18:36:57",
-     "hours_after_post": 3.0,
-     "posted_at_utc": "2026-12-11T15:38:55",
-     "views": 28,
-     "reach": 21,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5642,
-     "total_watch_ms": 129777,
-     "skip_rate_raw": 0.56,
-     "note": "skip_rate returned as 0.56 (field type PERCENT; most likely 56% skipped in first 3 s). Avg watch 5.6 s of a 21 s reel (~27%). Zero interactions. reposts metric unavailable with Instagram Login."
+  "account": "tech.cky (Instagram)",
+  "series": "Can my AI pay for itself? Day N of 60",
+  "start_date": "2026-12-11",
+  "money_earned_usd": 0,
+  "followers": 1,
+  "episodes": [
+    {
+      "day": 1,
+      "file": "media/videos/day01.mp4",
+      "script": "media/studio/episodes/ep01.json",
+      "hook": "I told my AI to pay for itself",
+      "topic": "the challenge begins",
+      "posted": true,
+      "media_id": "18126482456075382",
+      "metrics": {
+        "early_check": {
+          "fetched_at_utc": "2026-12-11T18:36:57",
+          "hours_after_post": 3.0,
+          "posted_at_utc": "2026-12-11T15:38:55",
+          "views": 28,
+          "reach": 21,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5642,
+          "total_watch_ms": 129777,
+          "skip_rate_raw": 0.56,
+          "note": "skip_rate returned as 0.56 (field type PERCENT; most likely 56% skipped in first 3 s). Avg watch 5.6 s of a 21 s reel (~27%). Zero interactions. reposts metric unavailable with Instagram Login."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-12T02:37:00",
+          "hours_after_post": 11.0,
+          "views": 31,
+          "reach": 26,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5439,
+          "skip_rate_raw": 0.571,
+          "note": "Windsor cached copy (plan has no on-demand refresh). Reach stalled after the 3 h check (+3 views, +5 reach)."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-12T15:38:12",
+          "hours_after_post": 24.0,
+          "views": 125,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6573,
+          "total_watch_ms": 703363,
+          "skip_rate_raw": 0.509,
+          "note": "Reach grew 4x between 11 h and 24 h (26 -> 104) with zero interactions; skip fell to 51%, avg watch rose to 6.6 s (31% of 21 s)."
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-13T15:38:00",
+          "hours_after_post": 48.0,
+          "views": 125,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6517,
+          "total_watch_ms": 703889,
+          "skip_rate_raw": 0.509,
+          "note": "Flat since 24 h."
+        },
+        "check_72h": {
+          "fetched_at_utc": "2026-12-14T15:38:01",
+          "hours_after_post": 72.0,
+          "views": 125,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "avg_watch_ms": 6517,
+          "skip_rate_raw": 0.509,
+          "note": "Flat since 24 h."
+        },
+        "check_96h": {
+          "fetched_at_utc": "2026-12-15T15:38:03",
+          "hours_after_post": 96.0,
+          "views": 125,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "avg_watch_ms": 6517,
+          "skip_rate_raw": 0.509,
+          "note": "Flat since 24 h."
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 126,
+          "reach": 105,
+          "likes": 0,
+          "comments": 0,
+          "skip_rate_raw": 0.514
+        }
+      },
+      "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#sidehustle"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube channel is 'Curious Kudakwashe Goza', not tech.cky"
     },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-12T02:37:00",
-     "hours_after_post": 11.0,
-     "views": 31,
-     "reach": 26,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5439,
-     "skip_rate_raw": 0.571,
-     "note": "Windsor cached copy (plan has no on-demand refresh). Reach stalled after the 3 h check (+3 views, +5 reach)."
+    {
+      "day": 2,
+      "file": "media/videos/day02.mp4",
+      "script": "media/studio/episodes/ep02.json",
+      "hook": "Half of you swiped me away in 3 seconds",
+      "topic": "Day 1 numbers reveal + the 3-second hook fix (tip)",
+      "length_s": 23.3,
+      "first_frame": "stats panel with real Day 1 numbers (125 views, 51%, 0, $0.00 of $20) + hook text",
+      "posted": true,
+      "media_id": "18134736850868411",
+      "posted_at_utc": "2026-12-12T15:48:58",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#contentcreator"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "change_tested": "frame 1 = real number on screen (vs Day 1 frame 1 = setup line over the room)",
+      "metrics": {
+        "early_check": {
+          "fetched_at_utc": "2026-12-12T18:36:49",
+          "hours_after_post": 2.8,
+          "posted_at_utc": "2026-12-12T15:48:31",
+          "views": 124,
+          "reach": 109,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4137,
+          "total_watch_ms": 459246,
+          "skip_rate_raw": 0.718,
+          "interactions": 1,
+          "note": "FAST START: ~4x Day 1 at the same age (Day 1 3 h: 28 views/21 reach). First like on the account. But skip rate ROSE to 72% (Day 1 3 h: 56%) and avg watch fell to 4.1 s of 23.3 s (18%). The stats-panel frame 1 may read as a slide/data screen and get swiped, or the bigger, colder non-follower audience skips more. Judge at 24 h vs Day 1's 51% skip before changing the frame-1 rule. Windsor cache (no on-demand refresh)."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-13T02:37:00",
+          "hours_after_post": 10.8,
+          "views": 124,
+          "reach": 109,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4137,
+          "skip_rate_raw": 0.718,
+          "note": "Unchanged since the 2.8 h check (Windsor copy, cache_age empty). Same stall Day 1 showed at 11 h before growing 4x by 24 h; judge at 24 h."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-13T15:38:00",
+          "hours_after_post": 23.8,
+          "views": 124,
+          "reach": 109,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4137,
+          "total_watch_ms": 459246,
+          "skip_rate_raw": 0.718,
+          "note": "Identical to the 2.8 h and 11 h checks. Windsor plan has no on-demand refresh (force_refresh refused), so this may be a stale cached copy; Day 1 at the same age had grown 4x. Re-check on the next run."
+        },
+        "check_27h": {
+          "fetched_at_utc": "2026-12-13T18:37:00",
+          "hours_after_post": 26.8,
+          "views": 124,
+          "reach": 109,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4137,
+          "skip_rate_raw": 0.718,
+          "note": "Still identical to the 2.8 h numbers with cache_age empty, so this now looks real, not stale: Day 2 got no late growth (Day 1 grew 4x between 11 h and 24 h)."
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-14T15:38:01",
+          "hours_after_post": 47.8,
+          "views": 124,
+          "reach": 109,
+          "likes": 1,
+          "comments": 0,
+          "avg_watch_ms": 4137,
+          "skip_rate_raw": 0.718,
+          "note": "Flat since 2.8 h."
+        },
+        "check_72h": {
+          "fetched_at_utc": "2026-12-15T15:38:03",
+          "hours_after_post": 71.8,
+          "views": 124,
+          "reach": 109,
+          "likes": 1,
+          "comments": 0,
+          "avg_watch_ms": 4137,
+          "skip_rate_raw": 0.718,
+          "note": "Flat since 2.8 h."
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 125,
+          "reach": 110,
+          "likes": 1,
+          "comments": 0,
+          "skip_rate_raw": 0.721
+        },
+        "recheck_2026_12_25": {
+          "views": 125,
+          "reach": 110,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4112,
+          "skip_rate_raw": 0.721,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
     },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-12T15:38:12",
-     "hours_after_post": 24.0,
-     "views": 125,
-     "reach": 104,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6573,
-     "total_watch_ms": 703363,
-     "skip_rate_raw": 0.509,
-     "note": "Reach grew 4x between 11 h and 24 h (26 -> 104) with zero interactions; skip fell to 51%, avg watch rose to 6.6 s (31% of 21 s)."
+    {
+      "day": 3,
+      "file": "media/videos/day03.mp4",
+      "script": "media/studio/episodes/ep03.json",
+      "hook": "This prompt could earn my AI his first $1",
+      "topic": "free kiosk WhatsApp-catalog prompt + Comment PROMPT CTA",
+      "length_s": 23.3,
+      "first_frame": "Byte close-up (face) with hook text over him; no stats slide",
+      "change_tested": "face-first frame 1 (vs Day 2 stats slide) + keyword-comment CTA 'Comment PROMPT'",
+      "posted": true,
+      "media_id": "18096530276199676",
+      "posted_at_utc": "2026-12-13T15:48:04",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#smallbusiness"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "prompt_reply": "Here's the full prompt 👇 You are a friendly copywriter for a small kiosk in [your town]. Write 5 short WhatsApp catalog descriptions for these items: [item - price, item - price...]. Each under 20 words, warm and simple, include the price and one emoji, and end with 'Order on WhatsApp'. Tell me if it works for your shop! – Byte 🤖",
+      "metrics": {
+        "early_check": {
+          "fetched_at_utc": "2026-12-13T18:37:00",
+          "hours_after_post": 2.8,
+          "posted_at_utc": "2026-12-13T15:48:04",
+          "views": 42,
+          "reach": 37,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6050,
+          "skip_rate_raw": 0.564,
+          "note": "Face-first frame 1 held better than Day 2 (skip 56% vs 72%, avg watch 6.1 s vs 4.1 s of 23.3 s, 26% vs 18%) and matches Day 1 at 3 h (56%). Reach is 1/3 of Day 2 at the same age (37 vs 109) but above Day 1 (21). No likes, comments or PROMPT keywords yet. Windsor cache_age empty."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-14T02:38:00",
+          "hours_after_post": 10.8,
+          "views": 55,
+          "reach": 51,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5643,
+          "skip_rate_raw": 0.549,
+          "note": "Up from 42/37 at 2.8 h (Day 2 was flat over the same window). Skip 55% still matches Day 1 (51% at 24 h), far better than Day 2 (72%). No PROMPT comments yet. cache_age empty."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-14T15:38:01",
+          "hours_after_post": 23.8,
+          "views": 120,
+          "reach": 109,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5413,
+          "total_watch_ms": 600856,
+          "skip_rate_raw": 0.55,
+          "note": "Grew 55 -> 120 views between 11 h and 24 h. Reach 109 = Day 2's 24 h reach exactly, with skip 55% vs 72%. Still zero interactions. cache_age empty."
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-15T15:38:03",
+          "hours_after_post": 47.8,
+          "views": 120,
+          "reach": 109,
+          "likes": 0,
+          "comments": 0,
+          "avg_watch_ms": 5413,
+          "skip_rate_raw": 0.55,
+          "note": "Flat since 24 h."
+        },
+        "check_51h": {
+          "fetched_at_utc": "2026-12-15T18:36:45",
+          "hours_after_post": 50.8,
+          "views": 121,
+          "reach": 110,
+          "skip_rate_raw": 0.554,
+          "interactions": 0,
+          "note": "Flat after 24 h, like Days 1-2."
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 122,
+          "reach": 111,
+          "likes": 0,
+          "comments": 0,
+          "skip_rate_raw": 0.549
+        },
+        "recheck_2026_12_25": {
+          "views": 122,
+          "reach": 111,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5425,
+          "skip_rate_raw": 0.549,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
     },
-    "check_48h": {
-     "fetched_at_utc": "2026-12-13T15:38:00",
-     "hours_after_post": 48.0,
-     "views": 125,
-     "reach": 104,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6517,
-     "total_watch_ms": 703889,
-     "skip_rate_raw": 0.509,
-     "note": "Flat since 24 h."
+    {
+      "day": 4,
+      "file": "media/videos/day04.mp4",
+      "script": "media/studio/episodes/ep04.json",
+      "hook": "My AI's 2026 Wrapped is rough",
+      "topic": "Byte's 2026 Wrapped from real totals + 'don't open on a data slide' lesson + comment-your-worst-number CTA",
+      "length_s": 24.0,
+      "first_frame": "Byte close-up (face) with hook text",
+      "change_tested": "trend frame (Wrapped) + low-effort comment prompt ('Comment your worst number this year'), keeping face-first frame 1",
+      "posted": true,
+      "media_id": "17912141769599235",
+      "posted_at_utc": "2026-12-14T15:50:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#wrapped"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-14T18:36:48",
+          "hours_after_post": 2.8,
+          "views": 6,
+          "reach": 4,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 3568,
+          "total_watch_ms": 17841,
+          "skip_rate_raw": 0.5,
+          "note": "UNUSUAL: very slow start. Day 1-3 at ~3 h: 28/21, 124/109, 42/37 views/reach. Day 4 only 6/4. Skip 50% (best yet, tiny sample), avg watch 3.6 s of 24 s. Possible causes: distribution delay, #wrapped/trend frame classified differently, or AI-label/originality check. Re-check at 11 h and 24 h before drawing conclusions. data_fetched_at is this run, cache_age empty."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-15T02:40:00",
+          "hours_after_post": 10.8,
+          "views": 13,
+          "reach": 11,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5375,
+          "skip_rate_raw": 0.615,
+          "note": "Still far behind Days 1-3 at ~11 h (31/26, 124/109, 55/51 views/reach). Windsor cache (plan has no on-demand refresh), cache_age empty. Skip 61.5% on a face-first open (Day 3: 55%). Judge at 24 h; if <30 reach, suspect the trend frame/#wrapped tag or a hold-back, not just the hook."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-15T15:38:03",
+          "hours_after_post": 23.8,
+          "views": 17,
+          "reach": 14,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5136,
+          "total_watch_ms": 87319,
+          "skip_rate_raw": 0.588,
+          "interactions": 0,
+          "note": "Weakest reel by far: 14 reach at 24 h vs 104-109 for Days 1-3. Unlike Days 1 and 3 it got no late push between 11 h and 24 h. Skip 59% is not worse than Day 3 (55%), so the reel was barely shown rather than rejected by viewers: suspect the Wrapped trend frame/#wrapped tag or a distribution hold. cache_age empty."
+        },
+        "check_27h": {
+          "fetched_at_utc": "2026-12-15T18:36:45",
+          "hours_after_post": 26.8,
+          "views": 17,
+          "reach": 15,
+          "skip_rate_raw": 0.588,
+          "interactions": 0,
+          "note": "Flat since 24 h (14 -> 15 reach). No late push."
+        },
+        "check_51h": {
+          "fetched_at_utc": "2026-12-16T18:37:00",
+          "views": 17,
+          "reach": 15,
+          "likes": 0,
+          "skip_rate_raw": 0.588,
+          "note": "Flat."
+        },
+        "recheck_d4": {
+          "fetched_at_utc": "2026-12-17T18:37:00",
+          "views": 17,
+          "reach": 15,
+          "note": "Still held back."
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 18,
+          "reach": 16,
+          "likes": 0,
+          "comments": 0,
+          "skip_rate_raw": 0.611
+        },
+        "recheck_2026_12_25": {
+          "views": 18,
+          "reach": 16,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4888,
+          "skip_rate_raw": 0.611,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
     },
-    "check_72h": {
-     "fetched_at_utc": "2026-12-14T15:38:01",
-     "hours_after_post": 72.0,
-     "views": 125,
-     "reach": 104,
-     "likes": 0,
-     "comments": 0,
-     "avg_watch_ms": 6517,
-     "skip_rate_raw": 0.509,
-     "note": "Flat since 24 h."
+    {
+      "day": 5,
+      "file": "media/videos/day05.mp4",
+      "script": "media/studio/episodes/ep05.json",
+      "hook": "I let Claude run my Instagram",
+      "topic": "Claude runs tech.cky: the real workflow (research -> script -> render -> post) + real totals + Comment CLAUDE",
+      "length_s": 22.4,
+      "first_frame": "Tino close-up (face) with hook text",
+      "change_tested": "'Claude' named in the hook (this week's proven topic), back to a non-trend frame after Day 4's Wrapped flop; keyword CTA CLAUDE",
+      "posted": true,
+      "media_id": "17911298997655933",
+      "posted_at_utc": "2026-12-15T15:51:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#claudeai"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "prompt_reply_keyword": "CLAUDE",
+      "prompt_reply": "Here's the setup 👇 tech.cky runs on Claude with scheduled tasks: a night run searches what AI reels are working and writes episode ideas to a file; a daily run picks the best idea, writes a short script, builds the 3D scene in code (HyperFrames) with an AI voice, renders the video, and posts it through a social-media connector. Every number in the show is real, pulled from Instagram Insights. No paid ads. – Byte 🤖",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-15T18:36:45",
+          "hours_after_post": 2.8,
+          "views": 41,
+          "reach": 30,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6659,
+          "total_watch_ms": 226423,
+          "skip_rate_raw": 0.514,
+          "interactions": 0,
+          "note": "Normal start again after Day 4's held-back reel (4 reach at 3 h): 41/30 is in the Day 1/3 range at ~3 h (28/21, 42/37). Best hold yet at 3 h: skip 51% (Days 1-4 at 3 h: 50-72%) and avg watch 6.7 s of 22.4 s (30%; Day 3 was 26%). Still 0 likes/comments, no CLAUDE keyword comments. data_fetched_at = this run, cache_age empty."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-16T02:37:02",
+          "hours_after_post": 10.8,
+          "views": 50,
+          "reach": 36,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6609,
+          "total_watch_ms": 277592,
+          "skip_rate_raw": 0.512,
+          "interactions": 0,
+          "note": "Growing slowly (41/30 at 3 h -> 50/36). Behind Day 3 at ~11 h (55/51) but best hold of any reel: skip 51%, avg watch 6.6 s of 22.4 s (29%). Still 0 likes/comments, no CLAUDE keyword comments. cache_age empty."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-16T15:40:00",
+          "hours_after_post": 23.8,
+          "views": 72,
+          "reach": 55,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7486,
+          "skip_rate_raw": 0.475,
+          "interactions": 0,
+          "note": "Best hold of any reel (skip 47.5%, avg watch 7.5 s of 22.4 s = 33%) but reach 55, about half the 104-110 of Days 1-3. Better hold has not bought more reach; zero likes/comments/shares on every reel except Day 2's single like. cache_age empty."
+        },
+        "check_27h": {
+          "fetched_at_utc": "2026-12-16T18:37:00",
+          "hours_after_post": 26.8,
+          "views": 76,
+          "reach": 59,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7281,
+          "skip_rate_raw": 0.477,
+          "interactions": 1,
+          "note": "First like arrived after 24 h; +4 views since 24 h."
+        },
+        "recheck_d3": {
+          "fetched_at_utc": "2026-12-17T18:37:00",
+          "views": 76,
+          "reach": 59,
+          "likes": 1,
+          "skip_rate_raw": 0.477,
+          "avg_watch_ms": 7174,
+          "note": "Unchanged since the previous recheck."
+        },
+        "recheck_d4": {
+          "fetched_at_utc": "2026-12-18T15:38:00",
+          "views": 76,
+          "reach": 60,
+          "likes": 1,
+          "note": "Flat."
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 76,
+          "reach": 61,
+          "likes": 1,
+          "comments": 0,
+          "skip_rate_raw": 0.477
+        },
+        "recheck_2026_12_25": {
+          "views": 76,
+          "reach": 61,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7174,
+          "skip_rate_raw": 0.477,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
     },
-    "check_96h": {
-     "fetched_at_utc": "2026-12-15T15:38:03",
-     "hours_after_post": 96.0,
-     "views": 125,
-     "reach": 104,
-     "likes": 0,
-     "comments": 0,
-     "avg_watch_ms": 6517,
-     "skip_rate_raw": 0.509,
-     "note": "Flat since 24 h."
+    {
+      "day": 6,
+      "file": "media/videos/day06.mp4",
+      "script": "media/studio/episodes/ep06.json",
+      "hook": "Claude ran my Instagram for 6 days",
+      "topic": "sequel to Day 5: real 6-day totals, Tino takes back hook approval, A/B hook vote for Day 7",
+      "length_s": 22.4,
+      "first_frame": "Tino close-up (face) with hook text",
+      "change_tested": "one-letter vote CTA ('Comment A or B', winner opens tomorrow) instead of keyword CTAs (PROMPT/CLAUDE, 0 comments); keeps Claude hook + face-first",
+      "posted": true,
+      "media_id": "18088818308354515",
+      "posted_at_utc": "2026-12-16T15:52:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#instagramgrowth"
+      ],
+      "vote_options": {
+        "A": "Tino: My AI is broke. So am I.",
+        "B": "Claude: 6 days. 459 views. $0."
+      },
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-16T18:37:00",
+          "hours_after_post": 2.8,
+          "views": 88,
+          "reach": 72,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6367,
+          "total_watch_ms": 464810,
+          "skip_rate_raw": 0.603,
+          "interactions": 2,
+          "note": "Second-best 3 h start (Day 2: 124/109; Days 1,3,5: 21-37 reach) and the most likes any reel has had (2; all 5 earlier reels together had 2). Skip 60% is worse than Day 5's 51% at 3 h, avg watch 6.4 s of 22.4 s (28%). No A/B vote comments yet. cache_age empty."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-17T02:37:00",
+          "hours_after_post": 10.8,
+          "views": 122,
+          "reach": 93,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6295,
+          "skip_rate_raw": 0.676,
+          "interactions": 2,
+          "note": "Up from 88/72 at 2.8 h; at ~11 h this is the second-best reel (Day 2: 124/109) and already beats Day 5's 24 h reach (55). Skip worsened to 67.6% (Day 5: 51%), avg watch 6.3 s of 22.4 s. 0 comments, so no A/B votes: Day 7 opens with B and says honestly nobody voted. cache_age empty."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-17T15:40:00",
+          "hours_after_post": 23.8,
+          "views": 122,
+          "reach": 93,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6463,
+          "skip_rate_raw": 0.676,
+          "interactions": 2,
+          "note": "Identical to 11 h (122/93) on a fresh pull (cache_age empty): no growth after 11 h, like Day 2. 2nd-best 24 h reach after Days 1-3 (104-110). 0 A/B votes."
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 123,
+          "reach": 94,
+          "likes": 2,
+          "comments": 0,
+          "skip_rate_raw": 0.67
+        },
+        "recheck_2026_12_23": {
+          "fetched_at_utc": "2026-12-23T15:38:00",
+          "views": 123,
+          "reach": 94,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "avg_watch_ms": 6497,
+          "skip_rate_raw": 0.67
+        },
+        "recheck_2026_12_25": {
+          "views": 123,
+          "reach": 94,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6497,
+          "skip_rate_raw": 0.67,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
     },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 126,
-     "reach": 105,
-     "likes": 0,
-     "comments": 0,
-     "skip_rate_raw": 0.514
+    {
+      "day": 7,
+      "file": "media/videos/day07.mp4",
+      "script": "media/studio/episodes/ep07.json",
+      "hook": "6 days. 0 votes. $0.",
+      "topic": "honest no-vote sequel: nobody voted A/B so Claude picked B, real 6-reel totals (585 views, 4 likes, 0 followers, $0.00), kombi-conductor line, 'tomorrow the human picks'",
+      "length_s": 21.4,
+      "first_frame": "Byte close-up (face) with hook text",
+      "change_tested": "no comment ask at all (3 comment CTAs drew 0); result-first hook with real numbers + familiar-thing (kombi) line; tomorrow-hook ending",
+      "posted": true,
+      "media_id": "18360705829170545",
+      "posted_at_utc": "2026-12-17T15:52:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-17T18:37:00",
+          "hours_after_post": 2.7,
+          "views": 57,
+          "reach": 52,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4238,
+          "total_watch_ms": 228905,
+          "skip_rate_raw": 0.618,
+          "interactions": 0,
+          "note": "Mid-pack 3 h start (Day 6: 88/72, Day 2: 124/109; Days 3,5: 42/37, 41/30). Weak hold: avg watch 4.2 s of 21.4 s (20%), the lowest since Day 2's stats slide (4.1 s); skip 61.8%. No interactions. cache_age empty (fresh)."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-18T02:37:00",
+          "hours_after_post": 10.8,
+          "views": 57,
+          "reach": 54,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4207,
+          "skip_rate_raw": 0.636,
+          "interactions": 0,
+          "note": "Almost flat since 2.7 h (57/52 -> 57/54); skip worsened to 63.6%, avg watch 4.2 s of 21.4 s (20%). Same stall as the other weak-hold reels (Days 2, 6). Numbers-in-the-hook opening cost hold again. cache_age empty (Windsor plan has no on-request refresh)."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-18T15:38:00",
+          "hours_after_post": 23.8,
+          "views": 117,
+          "reach": 104,
+          "likes": 1,
+          "comments": 1,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4578,
+          "skip_rate_raw": 0.689,
+          "interactions": 2,
+          "note": "Grew 57/54 at 11 h -> 117/104 at 24 h (late push like Days 1 and 3) despite weak hold (skip 68.9%, avg watch 4.6 s of 21.4 s). First comment on the account ('Im your first follower remember me', 13:53 UTC); account reached 1 follower. cache_age empty."
+        },
+        "check_27h": {
+          "fetched_at_utc": "2026-12-18T18:37:00",
+          "hours_after_post": 26.8,
+          "views": 117,
+          "reach": 104,
+          "likes": 1,
+          "comments": 2,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4578,
+          "skip_rate_raw": 0.689,
+          "interactions": 3,
+          "note": "Flat since 24 h except a second comment (2 total). cache_age empty."
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-19T15:38:00",
+          "hours_after_post": 47.8,
+          "views": 118,
+          "reach": 105,
+          "likes": 1,
+          "comments": 2,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4550,
+          "skip_rate_raw": 0.692,
+          "interactions": 3
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 118,
+          "reach": 105,
+          "likes": 1,
+          "comments": 2,
+          "skip_rate_raw": 0.692
+        },
+        "recheck_2026_12_23": {
+          "fetched_at_utc": "2026-12-23T15:38:00",
+          "views": 118,
+          "reach": 105,
+          "likes": 1,
+          "comments": 2,
+          "shares": 0,
+          "avg_watch_ms": 4550,
+          "skip_rate_raw": 0.692
+        },
+        "recheck_2026_12_25": {
+          "views": 118,
+          "reach": 105,
+          "likes": 1,
+          "comments": 2,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4550,
+          "skip_rate_raw": 0.692,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
+    },
+    {
+      "day": 8,
+      "file": "media/videos/day08.mp4",
+      "script": "media/studio/episodes/ep08.json",
+      "hook": "New plan: I start Monday",
+      "topic": "Tino's pick (keeps Day 7's promise): 'I'll start Monday' everyday moment, real $0.00 of $20 / 52 days left panel, tag-a-friend CTA",
+      "length_s": 9.8,
+      "first_frame": "Tino close-up (face) with hook text, no numbers",
+      "change_tested": "length ~10 s (vs 21-24 s), everyday relatable moment, tag-a-friend CTA instead of comment ask; face-first kept",
+      "posted": true,
+      "media_id": "18122023901324310",
+      "posted_at_utc": "2026-12-18T15:47:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#procrastination"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-18T18:37:00",
+          "hours_after_post": 2.8,
+          "views": 0,
+          "reach": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 0,
+          "total_watch_ms": 0,
+          "skip_rate_raw": 0,
+          "interactions": 0,
+          "note": "0 views, 0 reach at 2.8 h: the first reel with no reach at all (previous slowest: Day 4, 6 views / 4 reach at 2.8 h). Windsor returns the media id, so the post exists; force_refresh is not on this plan and cache_age is empty, so it is either a slow Instagram/Windsor insights update for a 9.8 s reel or the post is being held back. Re-check at 11 h; if still 0, check the reel in-app (AI label, caption, #procrastination tag, audio)."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-19T02:37:00",
+          "hours_after_post": 10.8,
+          "views": 0,
+          "reach": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 0,
+          "skip_rate_raw": 0,
+          "interactions": 0,
+          "note": "Still 0 views / 0 reach at 10.8 h (Day 4, the previous low, had 11 reach at 11 h). Older reels updated in the same pull (Day 7 118/105, Day 5 76/60), so Windsor is refreshing; Day 8 is not being shown or its insights are stuck. Day 8 changed 3 things (9.8 s, tag CTA, #procrastination). Check the reel in-app before blaming length; Day 9 should go back to ~20 s face-first with the normal tag set."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-19T15:38:00",
+          "hours_after_post": 23.9,
+          "views": 3,
+          "reach": 1,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 3124,
+          "skip_rate_raw": 1.0,
+          "interactions": 0,
+          "note": "3 views / 1 reach at 24 h (Day 7 at 24 h: 117/104). Fresh pull (cache_age empty). Every viewer skipped (skip 100%). Instagram effectively did not distribute it; cause still unknown among 9.8 s length, tag-a-friend CTA, #procrastination."
+        },
+        "recheck_2026_12_20": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "views": 5,
+          "reach": 3,
+          "likes": 0,
+          "comments": 0,
+          "skip_rate_raw": 0.667
+        },
+        "recheck_2026_12_23": {
+          "fetched_at_utc": "2026-12-23T15:38:00",
+          "views": 5,
+          "reach": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "avg_watch_ms": 4688,
+          "skip_rate_raw": 0.667
+        },
+        "recheck_2026_12_25": {
+          "views": 5,
+          "reach": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4688,
+          "skip_rate_raw": 0.667,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
+    },
+    {
+      "day": 9,
+      "file": "media/videos/day09.mp4",
+      "script": "media/studio/episodes/ep09.json",
+      "hook": "WHY DID ONLY 1 PERSON SEE MY REEL?!",
+      "topic": "Byte's outraged overreaction to Day 8's real reach (1 person vs Day 7's 105), honest suspects, back to normal length and tags",
+      "length_s": 22.3,
+      "first_frame": "Byte close-up (face) with outraged caps hook text",
+      "change_tested": "control after Day 8's 0-reach: back to ~22 s, face-first, normal tag set; new element is the outraged-character hook (gecko.aiart.studio pattern)",
+      "posted": true,
+      "media_id": "17915835105307221",
+      "posted_at_utc": "2026-12-19T16:04:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-19T18:37:00",
+          "hours_after_post": 2.5,
+          "views": 37,
+          "reach": 31,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4850,
+          "total_watch_ms": 174623,
+          "skip_rate_raw": 0.444,
+          "interactions": 0,
+          "note": "Reach is back after Day 8's 1 reach (3 views / 1 reach at 24 h): 37/31 at 2.5 h, a normal start (Days 3/5 at ~3 h: 37/30 reach; Day 7: 52). Lowest skip rate of all 9 reels (44.4%; previous best Day 5 47.5% at 24 h) with the outraged-caps Byte hook, but avg watch is only 4.9 s of 22.3 s, so people stay past the hook and drop mid-reel. 0 interactions so far. Media cache_age empty (fresh); the followers/media_count row was cached ~3 h (still shows 8 media)."
+        },
+        "check_12h": {
+          "fetched_at_utc": "2026-12-20T02:37:00",
+          "hours_after_post": 12.5,
+          "views": 157,
+          "reach": 122,
+          "likes": 0,
+          "comments": 0,
+          "shares": 1,
+          "saves": 0,
+          "avg_watch_ms": 9271,
+          "skip_rate_raw": 0.448,
+          "note": "Best reel of 9 at 12.5 h: highest reach (122; previous best at 24 h was Day 3's 111), first share ever, longest avg watch (9.3 s of 22.3 s, previous best Day 5 7.2 s), skip 44.8% (lowest). Outraged-caps Byte hook + ~22 s + normal tags. Windsor cache_age empty. Day 8 now 4 views / 2 reach."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-20T15:37:00",
+          "hours_after_post": 23.6,
+          "views": 160,
+          "reach": 125,
+          "likes": 0,
+          "comments": 0,
+          "shares": 1,
+          "saves": 0,
+          "avg_watch_ms": 9241,
+          "total_watch_ms": 1256795,
+          "skip_rate_raw": 0.449,
+          "note": "Windsor cache (no on-demand refresh). Best reel of 10 on reach, hold and shares. Likes shows 0 (earlier pull had none either)."
+        },
+        "recheck_2026_12_23": {
+          "fetched_at_utc": "2026-12-23T15:38:00",
+          "views": 162,
+          "reach": 125,
+          "likes": 0,
+          "comments": 0,
+          "shares": 1,
+          "avg_watch_ms": 9382,
+          "skip_rate_raw": 0.445
+        },
+        "recheck_2026_12_25": {
+          "views": 162,
+          "reach": 125,
+          "likes": 0,
+          "comments": 0,
+          "shares": 1,
+          "saves": 0,
+          "avg_watch_ms": 9382,
+          "skip_rate_raw": 0.445,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
+    },
+    {
+      "day": 10,
+      "file": "media/videos/day10.mp4",
+      "script": "media/studio/episodes/ep10.json",
+      "hook": "WHO SHARED MY REEL?!",
+      "topic": "sequel to Day 9's first-ever share: real Day 8 vs Day 9 reach (3 vs 125), 'only the hook changed', 'share #2 is yours'",
+      "length_s": 17.3,
+      "first_frame": "Byte close-up (happy) with caps hook text",
+      "change_tested": "keeps Day 9's outraged/overjoyed-Byte caps hook, tighter pacing (8 short lines, 17.3 s vs 22.3 s) to fix the mid-reel drop",
+      "posted": true,
+      "media_id": "18144169468554922",
+      "posted_at_utc": "2026-12-20T16:00:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-20T18:37:00",
+          "hours_after_post": 2.6,
+          "views": 24,
+          "reach": 19,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4220,
+          "total_watch_ms": 84406,
+          "skip_rate_raw": 0.429,
+          "interactions": 1,
+          "note": "Slower start than Day 9 (37 views / 31 reach at 2.5 h) but a normal-range start, not a Day 8-style stall. Lowest skip rate of all 10 reels (42.9%; Day 9 44.4% at 2.5 h), so the caps Byte hook still holds the first seconds. Avg watch 4.2 s of 17.3 s (24% of length; Day 9 at 2.5 h was 4.9 s of 22.3 s, 22%), so the shorter cut has not yet fixed the mid-reel drop. First like in the first 3 h since Day 7. Windsor cache_age empty (fresh)."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-21T02:37:00",
+          "hours_after_post": 10.6,
+          "views": 30,
+          "reach": 26,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4146,
+          "skip_rate_raw": 0.481,
+          "interactions": 1,
+          "note": "Slow: 30 views / 26 reach at 10.6 h vs Day 9's 157/122 at 12.5 h and Days 3/7's 51-54 at ~11 h; only 6 new views since 2.6 h. Skip 48.1% (still good), avg watch 4.1 s of 17.3 s (24%), so the shorter cut did not fix the mid-reel drop. Day 7 grew 54 -> 104 reach after 11 h, so judge at 24 h. Windsor cache_age empty (fresh). Totals: 10 reels, 905 views, 6 likes, 2 comments, 1 share, 0 saves."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-21T15:38:00",
+          "hours_after_post": 23.9,
+          "views": 52,
+          "reach": 45,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4416,
+          "total_watch_ms": 203148,
+          "skip_rate_raw": 0.522,
+          "note": "Fresh pull (cache_age empty). 45 reach at 24 h vs ~93-125 norm (Day 9: 125); grew 26 -> 45 after 11 h but stayed well under the norm. Avg watch 4.4 s of 17.3 s (26%). Same caps-Byte hook style and tags as Day 9, so the sequel topic / shorter cut is the likely difference."
+        },
+        "recheck_2026_12_23": {
+          "fetched_at_utc": "2026-12-23T15:38:00",
+          "views": 52,
+          "reach": 45,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "avg_watch_ms": 4416,
+          "skip_rate_raw": 0.522
+        },
+        "recheck_2026_12_25": {
+          "views": 52,
+          "reach": 45,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4416,
+          "skip_rate_raw": 0.522,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
+    },
+    {
+      "day": 11,
+      "file": "media/videos/day11.mp4",
+      "script": "media/studio/episodes/ep11.json",
+      "hook": "MY AI HASN'T DONE MUCH IN 10 DAYS",
+      "topic": "honest 10-day recap: real 24 h reach per day (Days 1-3 ~105-111, Day 4 16, Day 8 3, Day 9 125 + first share, Day 10 45), totals 927 views / 1 follower / $0.00 of $20, 49 days left",
+      "length_s": 22.5,
+      "first_frame": "Byte close-up (worried) with caps hook text",
+      "change_tested": "recap format ('haven't done much this year' trend pattern, own audio, no trend tag) at the proven ~22 s with caps-Byte face hook; gives newcomers the whole story as a follow reason",
+      "posted": true,
+      "media_id": "18123439937088371",
+      "posted_at_utc": "2026-12-21T15:50:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-21T18:37:00",
+          "hours_after_post": 2.8,
+          "views": 17,
+          "reach": 16,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5969,
+          "total_watch_ms": 95511,
+          "skip_rate_raw": 0.438,
+          "interactions": 0,
+          "note": "Slowest normal start so far: 17 views / 16 reach at 2.8 h vs Day 10 24/19 at 2.6 h and Day 9 37/31 at 2.5 h; not a Day 8-style stall (Day 8 had 3 reach total). Best skip rate of all 11 reels (43.8%) and avg watch 6.0 s of 22.5 s (27%, best share of length at 3 h since Day 9), so the recap holds viewers better once shown; the gap is distribution, not the hook. Windsor cache_age empty, but plan has no on-request refresh."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-22T02:37:00",
+          "hours_after_post": 10.8,
+          "views": 20,
+          "reach": 17,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5479,
+          "skip_rate_raw": 0.474,
+          "interactions": 0,
+          "note": "Fresh pull (cache_age empty). Almost flat since 3 h (17/16 -> 20/17): the weakest normal reel at ~11 h after Day 4 (11 reach) and Day 8 (0). Skip rose 43.8% -> 47.4%, avg watch 5.5 s of 22.5 s (24%). Third straight drop (Day 9 125, Day 10 45 at 24 h). Days 10-11 were about our own journey; Day 9, the one win, was a flop any stranger knows. Judge at 24 h (Day 7 doubled late)."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-22T15:39:00",
+          "hours_after_post": 23.8,
+          "views": 22,
+          "reach": 18,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5226,
+          "total_watch_ms": 104536,
+          "skip_rate_raw": 0.5,
+          "interactions": 0,
+          "note": "Final-ish: 22 views / 18 reach, the lowest normal-tag reel (only Day 8's 3 was lower). Barely grew after 3 h (16 -> 18 reach). Third drop in a row (Day 9 125, Day 10 45, Day 11 18). Retention was fine (skip 50%), so Instagram showed it to few people: a recap about our own journey gave strangers no reason to engage."
+        },
+        "recheck_2026_12_23": {
+          "fetched_at_utc": "2026-12-23T15:38:00",
+          "views": 22,
+          "reach": 18,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "avg_watch_ms": 5226,
+          "skip_rate_raw": 0.5
+        },
+        "recheck_2026_12_25": {
+          "views": 22,
+          "reach": 18,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5226,
+          "skip_rate_raw": 0.5,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
+    },
+    {
+      "day": 12,
+      "file": "media/videos/day12.mp4",
+      "script": "media/studio/episodes/ep12.json",
+      "hook": "3 OF MY REELS DIED. SAME REASON?",
+      "topic": "curiosity hook a stranger can use: real dead reels (Day 4 16, Day 8 3, Day 11 18 vs ~100 norm), two had a brand-new hashtag, one was all about us; 'our guess, not proof'; tip: test tags one at a time, make it about the viewer; send CTA",
+      "length_s": 24.6,
+      "first_frame": "Byte close-up (worried) with caps hook text",
+      "change_tested": "curiosity/mystery hook (top TikTok hook type, Virlo 20 Dec) about a problem any small creator has, back to stranger-relevant topic after two self-focused reels; send-to-a-friend line instead of comment ask",
+      "posted": true,
+      "media_id": "18119325923119323",
+      "posted_at_utc": "2026-12-22T15:51:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-22T18:38:00",
+          "hours_after_post": 2.8,
+          "views": 11,
+          "reach": 10,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6377,
+          "total_watch_ms": 63771,
+          "skip_rate_raw": 0.6,
+          "interactions": 0,
+          "note": "Fourth slower start in a row at ~3 h (reach: Day 9 31, Day 10 19, Day 11 16, Day 12 10); only Day 4 (#wrapped, 4) and Day 8 (0) started lower. Same tags as Days 9-11 and a stranger-relevant curiosity hook, so the topic switch did not lift the first push. Skip 60% (Day 11: 43.8%), avg watch 6.4 s of 24.6 s (26%). A steady fall in first-hour reach across different topics hints at an account-level dip (low engagement history) rather than one hook. Fresh pull (cache_age empty). Judge at 24 h."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-23T02:38:00",
+          "hours_after_post": 10.8,
+          "views": 11,
+          "reach": 10,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6377,
+          "skip_rate_raw": 0.6,
+          "interactions": 0,
+          "note": "Exactly the 3 h numbers (11/10). cache_age empty, but force_refresh is not on the plan, so it may be stale. If real, the weakest normal-tag reel at ~11 h (Day 11: 17, Day 10: 26). Fourth drop in a row; a hook/topic switch did not move it, so the next test should change the format, not the hook."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-23T15:38:00",
+          "hours_after_post": 23.8,
+          "views": 32,
+          "reach": 27,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8216,
+          "skip_rate_raw": 0.607,
+          "interactions": 0,
+          "note": "Grew late (10 -> 27 reach after 11 h) and the best avg watch % of any reel (8.2 s of 24.6 s = 33%), but still under a third of the ~100 norm. 24 h reach: Day 9 125, Day 10 45, Day 11 18, Day 12 27: first rise after three falls. cache_age empty."
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-24T18:38:00",
+          "hours_after_post": 50.8,
+          "views": 32,
+          "reach": 27,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8216,
+          "total_watch_ms": 230075,
+          "skip_rate_raw": 0.607,
+          "interactions": 0
+        },
+        "recheck_2026_12_25": {
+          "views": 32,
+          "reach": 27,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8216,
+          "skip_rate_raw": 0.607,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
+    },
+    {
+      "day": 13,
+      "file": "media/videos/day13.mp4",
+      "script": "media/studio/episodes/ep13.json",
+      "hook": "EVERYONE SAYS POST DAILY. MY REACH WENT DOWN.",
+      "topic": "controversy + mystery hook against common advice: real first-3 h reach of Days 9-12 (31, 19, 16, 10), 1 follower, 1 send in 12 reels and that reel had the best reach (125); 'guess, not proof'; tip: before posting ask who you'd send it to; no comment ask",
+      "length_s": 25.7,
+      "first_frame": "Byte close-up (worried) with caps hook text",
+      "change_tested": "controversy hook (mild honest disagreement with 'post daily' advice; Virlo 21 Dec: controversy 40.7%, up from 30.2%) with caps-Byte face; same tags as Days 9-12",
+      "posted": true,
+      "media_id": "18102416084674407",
+      "posted_at_utc": "2026-12-23T16:02:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "youtube_id": null,
+      "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-23T18:37:00",
+          "hours_after_post": 2.5,
+          "views": 8,
+          "reach": 7,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7314,
+          "total_watch_ms": 51201,
+          "skip_rate_raw": 0.286,
+          "interactions": 0,
+          "note": "Lowest ~3 h reach of any normal-tag reel yet (Days 9-13: 31, 19, 16, 10, 7): fifth fall in a row. But the best skip rate of all 13 reels (28.6%; Day 12 60%, previous best Day 9 44.5%) and 7.3 s avg watch of 25.7 s (28%). Tiny sample (7 people). The controversy hook holds the few who see it; the problem is distribution, not the hook. Real IG timestamp 16:07 UTC. Fresh pull (cache_age empty). Judge at 24 h."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-24T02:38:00",
+          "hours_after_post": 10.5,
+          "views": 24,
+          "reach": 21,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8964,
+          "skip_rate_raw": 0.429,
+          "interactions": 0,
+          "note": "Up from 7 to 21 reach since 2.5 h; avg watch 9.0 s of 25.7 s (35%, best share yet), skip 42.9%. Still far under the ~100 norm (Day 12 at 11 h: 10, Day 11: 17). Fresh pull (cache_age empty). Same night, two non-series story reels on this account reached 188 and 235 (see unlogged_posts)."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-24T15:44:00",
+          "hours_after_post": 23.6,
+          "views": 115,
+          "reach": 103,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7313,
+          "total_watch_ms": 760637,
+          "skip_rate_raw": 0.471,
+          "interactions": 0,
+          "note": "Big late jump: 21 -> 103 reach between 10.5 h and 24 h, back at the ~100 norm after four weak reels (45, 18, 27). Controversy hook ('post daily' advice) with best early hold. Fresh pull (cache_age empty)."
+        },
+        "check_26h": {
+          "fetched_at_utc": "2026-12-24T18:38:00",
+          "hours_after_post": 26.5,
+          "views": 116,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7248,
+          "total_watch_ms": 761133,
+          "skip_rate_raw": 0.476,
+          "interactions": 0,
+          "note": "Flat since 24 h (115/103): growth has stopped."
+        },
+        "check_35h": {
+          "fetched_at_utc": "2026-12-25T02:40:00",
+          "views": 116,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7248,
+          "skip_rate_raw": 0.476
+        },
+        "recheck_2026_12_25": {
+          "views": 116,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7248,
+          "skip_rate_raw": 0.476,
+          "fetched_at_utc": "2026-12-25T15:40:00"
+        }
+      }
+    },
+    {
+      "day": 14,
+      "file": "media/videos/day14.mp4",
+      "script": "media/studio_smooth/episodes/ep14.json",
+      "hook": "ALL I WANT FOR CHRISTMAS IS $20",
+      "topic": "Christmas Eve: Byte wants $20, opens his 'present' = real counter $0.00 of $20, 46 days left; 'a goal, not a gift'; real progress montage (Day 1 105 people, Day 2 first like, Day 7 first follower, Day 9 first share, 1,096 views); 'If we don't fail, it's not a real story'",
+      "length_s": 16.81,
+      "first_frame": "Byte close-up (happy) with caps hook text",
+      "change_tested": "first SMOOTH-style episode (owner's decision; compare Days 14-20 vs 7-13); timely Christmas frame, spoken line only, no trend tag or song",
+      "posted": true,
+      "media_id": "18136757755690392",
+      "posted_at_utc": "2026-12-24T15:51:00",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-24T18:38:00",
+          "hours_after_post": 2.8,
+          "views": 0,
+          "reach": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 0,
+          "total_watch_ms": 0,
+          "skip_rate_raw": 0,
+          "interactions": 0,
+          "note": "UNUSUAL: zero reach at 2.8 h. Every earlier reel had views by ~3 h (lowest Day 13: 7 reach). Windsor says this pull came from its cache and our plan cannot force a refresh, so it may simply be stale; re-check at the 11 h run before reading anything into it. First SMOOTH-style reel; if it is still 0 at 11 h, check the post is live and not held for review (AI label, Christmas song wording)."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-25T02:40:00",
+          "hours_after_post": 10.8,
+          "views": 0,
+          "reach": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 0,
+          "skip_rate_raw": 0,
+          "note": "Still 0 / 0 (Windsor, filtered account_name = tech.cky; force_refresh not on our plan, but Day 13 updated to 116 / 104 in the same pull). Account-level non-follower views read 3 / reach 2 for the last 2 days. day14.mp4 matches day13.mp4 (h264 High 1080x1920 30 fps, AAC 48 kHz stereo), so the file is not the cause. Only Day 8 (1 reach) did this before. Daily run: open the reel in-app and check it is live and not held."
+        },
+        "check_24h": {
+          "views": 0,
+          "reach": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 0,
+          "skip_rate_raw": 0,
+          "fetched_at_utc": "2026-12-25T15:40:00",
+          "hours_after_post": 23.8,
+          "note": "Still 0 / 0 at ~24 h (Windsor, account_name tech.cky). Reel is live: permalink https://www.instagram.com/reel/DhVkLVyIhvA/, product type REELS, comments on; media_plays and reel_video_views also 0. force_refresh refused (plan). Day 13 updated in the same pulls, so not a stale-cache artefact. Second near-zero reel (Day 8: 3 views/1 reach)."
+        }
+      },
+      "tiktok": {
+        "account": "tech.cky",
+        "posted_at_utc": "2026-12-24T21:01:00",
+        "result": "posted via Windsor, no id returned",
+        "note": "first TikTok post, asked for by the owner in chat"
+      },
+      "tiktok_metrics": {
+        "check_21h": {
+          "fetched_at_utc": "2026-12-25T18:22:00",
+          "hours_after_post": 21.4,
+          "video_id": "7722978445348605202",
+          "views": 172,
+          "avg_watch_s": 5.81,
+          "duration_s": 16.8,
+          "full_watch_rate": 0.0541,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "new_followers": 1,
+          "account_followers": 7,
+          "retention": {
+            "1s": 0.81,
+            "3s": 0.54,
+            "5s": 0.4,
+            "9s": 0.25,
+            "10s": 0.15,
+            "16s": 0.05
+          }
+        }
+      }
+    },
+    {
+      "day": 15,
+      "file": "media/videos/day15.mp4",
+      "script": "media/studio_smooth/episodes/ep15.json",
+      "hook": "BYTE HAD ONE JOB: EARN $20",
+      "topic": "story-first: Byte's one job was $20, instead he studied other people's reels every night (true: night research runs); real counter $0.00 of $20, 45 days left, Christmas reel 0 views; lesson: big reels start with a story, not a number; 'Did it work? Ask me tomorrow.'",
+      "length_s": 17.0,
+      "first_frame": "Byte close-up (worried) with caps hook text",
+      "change_tested": "story-first one-job hook (top new Tech/AI reel pattern, Virlo 24 Dec) in SMOOTH style; also the check on whether Day 14's 0 reach repeats",
+      "posted": true,
+      "media_id": "17978614119172760",
+      "posted_at_utc": "2026-12-25T15:52:00",
+      "instagram_account_id_for_posting": "17841445913742574",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-25T18:37:00",
+          "hours_after_post": 2.7,
+          "views": 32,
+          "reach": 24,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5463,
+          "skip_rate_raw": 0.4,
+          "interactions": 0,
+          "note": "Normal start after Day 14's 0 reach: the SMOOTH render is NOT blocked (same style, same tags). Mid-pack 3 h reach (Days 3/5/9: 30-37; Day 13: 7). Skip 40% is the second-best 3 h hold (Day 13 28.6%); avg watch 5.5 s of 17 s = 32% of the reel. Story-first 'one job' hook holds. Day 14's 0 now points at the Christmas-song wording/frame, like Day 4's trend frame and Day 8's new tag. Fresh pull (cache_age empty). 0 interactions; judge at 24 h vs ~100 norm."
+        }
+      },
+      "tiktok": {
+        "account": "tech.cky",
+        "posted_at_utc": "2026-12-25T18:22:34",
+        "caption": "My AI had ONE job. It watched other people's videos instead 😭 Would you fire it? Day 15 of 60\n\n#ai #claude #aitools #buildinpublic",
+        "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
+      }
     }
-   },
-   "posted_at": "2026-12-11 (scheduled run, ~17:40 Harare)",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#sidehustle"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube channel is 'Curious Kudakwashe Goza', not tech.cky"
-  },
-  {
-   "day": 2,
-   "file": "media/videos/day02.mp4",
-   "script": "media/studio/episodes/ep02.json",
-   "hook": "Half of you swiped me away in 3 seconds",
-   "topic": "Day 1 numbers reveal + the 3-second hook fix (tip)",
-   "length_s": 23.3,
-   "first_frame": "stats panel with real Day 1 numbers (125 views, 51%, 0, $0.00 of $20) + hook text",
-   "posted": true,
-   "media_id": "18134736850868411",
-   "posted_at_utc": "2026-12-12T15:48:58",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#contentcreator"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "change_tested": "frame 1 = real number on screen (vs Day 1 frame 1 = setup line over the room)",
-   "metrics": {
-    "early_check": {
-     "fetched_at_utc": "2026-12-12T18:36:49",
-     "hours_after_post": 2.8,
-     "posted_at_utc": "2026-12-12T15:48:31",
-     "views": 124,
-     "reach": 109,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4137,
-     "total_watch_ms": 459246,
-     "skip_rate_raw": 0.718,
-     "interactions": 1,
-     "note": "FAST START: ~4x Day 1 at the same age (Day 1 3 h: 28 views/21 reach). First like on the account. But skip rate ROSE to 72% (Day 1 3 h: 56%) and avg watch fell to 4.1 s of 23.3 s (18%). The stats-panel frame 1 may read as a slide/data screen and get swiped, or the bigger, colder non-follower audience skips more. Judge at 24 h vs Day 1's 51% skip before changing the frame-1 rule. Windsor cache (no on-demand refresh)."
+  ],
+  "follower_history": [
+    {
+      "date": "2026-12-11",
+      "followers": 0,
+      "media_count_before_post": 0
     },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-13T02:37:00",
-     "hours_after_post": 10.8,
-     "views": 124,
-     "reach": 109,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4137,
-     "skip_rate_raw": 0.718,
-     "note": "Unchanged since the 2.8 h check (Windsor copy, cache_age empty). Same stall Day 1 showed at 11 h before growing 4x by 24 h; judge at 24 h."
+    {
+      "date": "2026-12-11",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 1
     },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-13T15:38:00",
-     "hours_after_post": 23.8,
-     "views": 124,
-     "reach": 109,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4137,
-     "total_watch_ms": 459246,
-     "skip_rate_raw": 0.718,
-     "note": "Identical to the 2.8 h and 11 h checks. Windsor plan has no on-demand refresh (force_refresh refused), so this may be a stale cached copy; Day 1 at the same age had grown 4x. Re-check on the next run."
+    {
+      "date": "2026-12-12",
+      "time_harare": "04:36",
+      "followers": 0,
+      "media_count": 1
     },
-    "check_27h": {
-     "fetched_at_utc": "2026-12-13T18:37:00",
-     "hours_after_post": 26.8,
-     "views": 124,
-     "reach": 109,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4137,
-     "skip_rate_raw": 0.718,
-     "note": "Still identical to the 2.8 h numbers with cache_age empty, so this now looks real, not stale: Day 2 got no late growth (Day 1 grew 4x between 11 h and 24 h)."
+    {
+      "date": "2026-12-12",
+      "time_harare": "17:40",
+      "followers": 0,
+      "media_count_before_post": 1
     },
-    "check_48h": {
-     "fetched_at_utc": "2026-12-14T15:38:01",
-     "hours_after_post": 47.8,
-     "views": 124,
-     "reach": 109,
-     "likes": 1,
-     "comments": 0,
-     "avg_watch_ms": 4137,
-     "skip_rate_raw": 0.718,
-     "note": "Flat since 2.8 h."
+    {
+      "date": "2026-12-12",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 2
     },
-    "check_72h": {
-     "fetched_at_utc": "2026-12-15T15:38:03",
-     "hours_after_post": 71.8,
-     "views": 124,
-     "reach": 109,
-     "likes": 1,
-     "comments": 0,
-     "avg_watch_ms": 4137,
-     "skip_rate_raw": 0.718,
-     "note": "Flat since 2.8 h."
+    {
+      "date": "2026-12-13",
+      "time_harare": "04:36",
+      "followers": 0,
+      "media_count": 2
     },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 125,
-     "reach": 110,
-     "likes": 1,
-     "comments": 0,
-     "skip_rate_raw": 0.721
+    {
+      "date": "2026-12-13",
+      "time_harare": "17:40",
+      "followers": 0,
+      "media_count_before_post": 2
     },
-    "recheck_2026_12_25": {
-     "views": 125,
-     "reach": 110,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4112,
-     "skip_rate_raw": 0.721,
-     "fetched_at_utc": "2026-12-25T15:40:00"
+    {
+      "date": "2026-12-13",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 3
+    },
+    {
+      "date": "2026-12-14",
+      "time_harare": "04:36",
+      "followers": 0,
+      "media_count": 3
+    },
+    {
+      "date": "2026-12-14",
+      "time_harare": "17:40",
+      "followers": 0,
+      "media_count_before_post": 3
+    },
+    {
+      "date": "2026-12-14",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 4
+    },
+    {
+      "date": "2026-12-15",
+      "time_harare": "04:36",
+      "followers": 0,
+      "media_count": 4
+    },
+    {
+      "date": "2026-12-15",
+      "time_harare": "17:40",
+      "followers": 0,
+      "media_count_before_post": 4
+    },
+    {
+      "date": "2026-12-15",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 5
+    },
+    {
+      "date": "2026-12-16",
+      "time_harare": "04:36",
+      "followers": 0,
+      "media_count": 5
+    },
+    {
+      "date": "2026-12-16",
+      "time_harare": "17:40",
+      "followers": 0,
+      "media_count_before_post": 5
+    },
+    {
+      "date": "2026-12-16",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 6
+    },
+    {
+      "date": "2026-12-17",
+      "time_harare": "04:36",
+      "followers": 0,
+      "media_count": 6
+    },
+    {
+      "date": "2026-12-17",
+      "time_harare": "17:40",
+      "followers": 0,
+      "media_count_before_post": 6
+    },
+    {
+      "date": "2026-12-17",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 7
+    },
+    {
+      "date": "2026-12-18",
+      "time_harare": "17:40",
+      "followers": 1,
+      "media_count_before_post": 7
+    },
+    {
+      "date": "2026-12-18",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 8
+    },
+    {
+      "date": "2026-12-19",
+      "time_harare": "17:38",
+      "followers": 1,
+      "media_count_before_post": 8
+    },
+    {
+      "date": "2026-12-19",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 8,
+      "note": "account row cached ~3 h (Windsor cache_age 10717 s); Day 9 media row exists, so real count is 9"
+    },
+    {
+      "date": "2026-12-20",
+      "time_harare": "17:38",
+      "followers": 1,
+      "media_count_before_post": 9
+    },
+    {
+      "date": "2026-12-20",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 10
+    },
+    {
+      "date": "2026-12-21",
+      "time_harare": "17:38",
+      "followers": 1,
+      "media_count_before_post": 10
+    },
+    {
+      "date": "2026-12-21",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 11
+    },
+    {
+      "date": "2026-12-22",
+      "time_harare": "17:39",
+      "followers": 1,
+      "media_count_before_post": 11
+    },
+    {
+      "date": "2026-12-22",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 12
+    },
+    {
+      "date": "2026-12-23",
+      "time_harare": "17:38",
+      "followers": 1,
+      "media_count_before_post": 12
+    },
+    {
+      "date": "2026-12-23",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 13
+    },
+    {
+      "date": "2026-12-24",
+      "time_harare": "17:40",
+      "followers": 1,
+      "media_count_before_post": 13
+    },
+    {
+      "date": "2026-12-24",
+      "time_harare": "20:36",
+      "followers": 0,
+      "media_count": 14,
+      "note": "Windsor reports 0 followers (was 1 since Day 7): the one follower may have unfollowed, or cached value; confirm next run."
+    },
+    {
+      "date": "2026-12-25",
+      "time_harare": "17:40",
+      "followers": 1,
+      "media_count_before_post": 14
+    },
+    {
+      "date": "2026-12-25",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 15
     }
-   }
+  ],
+  "blockers": [
+    "Instagram DMs: Windsor lacks messaging permission; cannot read/reply to DMs",
+    "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
+  ],
+  "comments_checked": {
+    "at_utc": "2026-12-25T15:41:00",
+    "new_comments": 0,
+    "replied": [],
+    "note": "only comments are still on Day 7 (william__cool + our reply); nothing new"
   },
-  {
-   "day": 3,
-   "file": "media/videos/day03.mp4",
-   "script": "media/studio/episodes/ep03.json",
-   "hook": "This prompt could earn my AI his first $1",
-   "topic": "free kiosk WhatsApp-catalog prompt + Comment PROMPT CTA",
-   "length_s": 23.3,
-   "first_frame": "Byte close-up (face) with hook text over him; no stats slide",
-   "change_tested": "face-first frame 1 (vs Day 2 stats slide) + keyword-comment CTA 'Comment PROMPT'",
-   "posted": true,
-   "media_id": "18096530276199676",
-   "posted_at_utc": "2026-12-13T15:48:04",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#smallbusiness"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "prompt_reply": "Here's the full prompt 👇 You are a friendly copywriter for a small kiosk in [your town]. Write 5 short WhatsApp catalog descriptions for these items: [item - price, item - price...]. Each under 20 words, warm and simple, include the price and one emoji, and end with 'Order on WhatsApp'. Tell me if it works for your shop! – Byte 🤖",
-   "metrics": {
-    "early_check": {
-     "fetched_at_utc": "2026-12-13T18:37:00",
-     "hours_after_post": 2.8,
-     "posted_at_utc": "2026-12-13T15:48:04",
-     "views": 42,
-     "reach": 37,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6050,
-     "skip_rate_raw": 0.564,
-     "note": "Face-first frame 1 held better than Day 2 (skip 56% vs 72%, avg watch 6.1 s vs 4.1 s of 23.3 s, 26% vs 18%) and matches Day 1 at 3 h (56%). Reach is 1/3 of Day 2 at the same age (37 vs 109) but above Day 1 (21). No likes, comments or PROMPT keywords yet. Windsor cache_age empty."
+  "research_runs": [
+    {
+      "date": "2026-12-14",
+      "time_harare": "00:36",
+      "added_to_what_works": [
+        "Wrapped season (ChatGPT Wrapped, Later 11 Dec)",
+        "Story beats beat AI slop (TechCrunch 13 Dec; @xmliisu 3.6M)",
+        "December TikTok formats: Elf-on-the-Shelf proof, steering-wheel AI transition (Virlo 13 Dec)"
+      ],
+      "unread": "lindseygamble.com creator-economy 8 Dec 2026 (Instagram AI-label change details) - fetch refused, retry next run"
     },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-14T02:38:00",
-     "hours_after_post": 10.8,
-     "views": 55,
-     "reach": 51,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5643,
-     "skip_rate_raw": 0.549,
-     "note": "Up from 42/37 at 2.8 h (Day 2 was flat over the same window). Skip 55% still matches Day 1 (51% at 24 h), far better than Day 2 (72%). No PROMPT comments yet. cache_age empty."
+    {
+      "date": "2026-12-14",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "Byte's 2026 Wrapped (real totals)",
+        "Caught on camera: what my AI does at 3am",
+        "Instagram's skip-rate number (send-to-a-creator tip)"
+      ],
+      "removed_ideas": [
+        "My AI wants a salary now (thin, unsourced)",
+        "Me explaining to my AI why 1 like is a win (merged into Wrapped)"
+      ],
+      "totals_at_run": {
+        "posts": 3,
+        "views": 304,
+        "reach_sum": 264,
+        "likes": 1,
+        "comments": 0,
+        "followers": 0,
+        "money_usd": 0
+      }
     },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-14T15:38:01",
-     "hours_after_post": 23.8,
-     "views": 120,
-     "reach": 109,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5413,
-     "total_watch_ms": 600856,
-     "skip_rate_raw": 0.55,
-     "note": "Grew 55 -> 120 views between 11 h and 24 h. Reach 109 = Day 2's 24 h reach exactly, with skip 55% vs 72%. Still zero interactions. cache_age empty."
+    {
+      "date": "2026-12-15",
+      "time_harare": "00:36",
+      "job": "research",
+      "added_to_what_works": [
+        "Claude-named reels winning (Ignix 14 Dec: @ai.with.hemant 3M, @youhadmeatllm 2.2M, ~60 s)",
+        "Short recurring animated characters (@oddlumeai 15M at 0:10; aijourn 15 s dog series 97.2% non-follower views)",
+        "Sounds/formats 14 Dec: VOGUE #1 IG audio, Panem lip-sync +7425%, 'commit to a format' (mock news/game show)"
+      ],
+      "watchlist_added": [
+        "ai.with.hemant",
+        "youhadmeatllm",
+        "oddlumeai"
+      ],
+      "unread": "world-today-journal.com China AI short-drama 1.6B views article - fetch refused, don't retry"
     },
-    "check_48h": {
-     "fetched_at_utc": "2026-12-15T15:38:03",
-     "hours_after_post": 47.8,
-     "views": 120,
-     "reach": 109,
-     "likes": 0,
-     "comments": 0,
-     "avg_watch_ms": 5413,
-     "skip_rate_raw": 0.55,
-     "note": "Flat since 24 h."
+    {
+      "date": "2026-12-15",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "I let Claude run my Instagram (real numbers, one real step)",
+        "Byte News at 9 (mock nightly news, ~12 s)",
+        "POV: your AI hears a payment notification (10 s everyday situation)"
+      ],
+      "removed_ideas": [
+        "Instagram just changed the rules for AIs like me (stale, 2 Dec rule)",
+        "My AI is flexing money he doesn't have (use-with-caution meme, aging)"
+      ],
+      "totals_at_run": {
+        "posts": 4,
+        "views": 382,
+        "reach_sum": 333,
+        "likes": 1,
+        "comments": 0,
+        "followers": 0,
+        "money_usd": 0
+      }
     },
-    "check_51h": {
-     "fetched_at_utc": "2026-12-15T18:36:45",
-     "hours_after_post": 50.8,
-     "views": 121,
-     "reach": 110,
-     "skip_rate_raw": 0.554,
-     "interactions": 0,
-     "note": "Flat after 24 h, like Days 1-2."
+    {
+      "date": "2026-12-16",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "Claude has run my Instagram for 6 days (real totals, Tino takes back one decision, tomorrow-hook)",
+        "Name one job AI can't do (opinion comment prompt)",
+        "Claude audited my 5 reels (one number per reel, honest guess)"
+      ],
+      "removed_ideas": [
+        "POV: your AI has 60 days to pay its own rent (stale; POV is tested by the payment-ping idea)",
+        "Send this to a creator friend: 55% left in 3 s (merged into the audit idea)"
+      ],
+      "totals_at_run": {
+        "posts": 5,
+        "views": 437,
+        "reach_sum": 374,
+        "likes": 1,
+        "comments": 0,
+        "followers": 0,
+        "money_usd": 0
+      }
     },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 122,
-     "reach": 111,
-     "likes": 0,
-     "comments": 0,
-     "skip_rate_raw": 0.549
+    {
+      "date": "2026-12-17",
+      "time_harare": "00:36",
+      "job": "research",
+      "findings": [
+        "Claude-runs-my-X keeps winning: @pedrambuilds 1.4M on 15.4K ('Claude can run your YouTube channel', 1:02) (ignix, 16 Dec)",
+        "Tech/AI formats 2x+ usual reach: result in second one (15x), explain via familiar thing (22x), daily annoyance first (13x) (tryvolume, 16 Dec)",
+        "No ranking change 10-17 Dec; 45% of recommended Reels <1 day old; Trial Reels capped per 30 days; new TikTok AI meme 'Theater going insane Gemini AI' (virlo, 16 Dec)"
+      ],
+      "sources": [
+        "ignix.social/trends/instagram",
+        "tryvolume.app/working/tech-and-ai",
+        "keywordseverywhere.com/news/instagram-algorithm-updates",
+        "metricool.com/instagram-news",
+        "virlo.ai/trends"
+      ],
+      "watchlist_added": [
+        "pedrambuilds",
+        "maverickgpt",
+        "custom_adventurist",
+        "jaestech",
+        "marcinteodoru"
+      ]
     },
-    "recheck_2026_12_25": {
-     "views": 122,
-     "reach": 111,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5425,
-     "skip_rate_raw": 0.549,
-     "fetched_at_utc": "2026-12-25T15:40:00"
+    {
+      "date": "2026-12-17",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "Day 7: 0 votes, so Claude picked B (honest no-vote sequel, real totals, kombi-conductor line, tomorrow-hook)",
+        "Messy kiosk price list -> clean WhatsApp menu in one prompt (result at frame 1, daily annoyance)",
+        "Instagram's algorithm explained with a kombi (familiar-thing explainer, our real per-reel reach)"
+      ],
+      "removed_ideas": [
+        "Claude audited my 5 reels (merged into the kombi explainer)",
+        "Send this to the friend who still types receipts (merged into the kiosk price-list idea)"
+      ],
+      "totals_at_run": {
+        "posts": 6,
+        "views": 585,
+        "reach_sum": 490,
+        "likes": 4,
+        "comments": 0,
+        "followers": 0,
+        "money_usd": 0
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "time_harare": "00:36",
+      "job": "research",
+      "findings": [
+        "No Claude reels in Ignix top 30 this week; cute 3D/AI-animated characters lead (@mymaplemimi 26.4M on 34.9K, 0:30, 'Tag your dancing buddy'; @oddlumeai 15.5M; @shiivi_arts0 'Day 8/100' 9.8M)",
+        "TikTok AI templates: 'Goodbye 2026 Welcome 2027' top AI trend (6.2M top, 82% AI), 'Theater Going Insane' AI reaction peaking (819.6K); avoid trend tags after Day 4",
+        "tryvolume 17 Dec: wordless hack demo 38x, countdown best-last 25x, named concept 10x; no IG ranking change since 2 Dec"
+      ],
+      "sources": [
+        "ignix.social/trends/instagram",
+        "trendtemplate.com/tiktok-ai-trends",
+        "virlo.ai/trends",
+        "tryvolume.app/working",
+        "keywordseverywhere.com/news/instagram-algorithm-updates",
+        "blog.chatplace.io/en/instagram-update-what-changed",
+        "socialbee.com/blog/instagram-updates-news-features"
+      ],
+      "watchlist_added": [
+        "mymaplemimi",
+        "mannygnotes",
+        "shiivi_arts0",
+        "bir_obje",
+        "theecommguy",
+        "heydin.ai",
+        "cctemplatessz"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "Tag the friend who says 'I'll start Monday' (Day 8, Tino's pick, ~12 s everyday moment, tag CTA)",
+        "3 things Claude learned running my Instagram (#1 hurts) (countdown, best last, real log.json lessons)",
+        "The $20 test: does your AI pay its own rent? (named concept)"
+      ],
+      "removed_ideas": [
+        "Name one job AI will never do (comment ask; 0 comments in 4 tries)",
+        "You pick my AI's first hustle: A or B? (Day 6 vote got 0 votes)"
+      ],
+      "totals_at_run": {
+        "posts": 7,
+        "views": 642,
+        "reach_sum": 544,
+        "likes": 4,
+        "comments": 0,
+        "followers": 0,
+        "money_usd": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "WHY DID INSTAGRAM SHOW MY REEL TO ZERO PEOPLE?! (Byte's outraged one-liner over Day 8's real 0 reach, back to ~20 s)",
+        "Where did my AI's money go? (card-tap money reveal, $0.00, original chime)",
+        "Byte's acting challenge: 5 moods, 5 real numbers (5 quick cuts)"
+      ],
+      "removed_ideas": [
+        "I gave my AI 10 seconds to earn $1 (oldest, overlaps the $20 test and countdown; 10 s length unproven after Day 8's 0 reach)",
+        "Byte News at 9 (built to test a ~12 s length; on hold after Day 8's 9.8 s reel got 0 reach; the mock-news frame can come back at normal length)"
+      ],
+      "totals_at_run": {
+        "posts": 8,
+        "views": 703,
+        "reach_sum": 601,
+        "likes": 5,
+        "comments": 2,
+        "followers": 1,
+        "money_usd": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "time_harare": "20:36",
+      "job": "early_numbers",
+      "findings": [
+        "Day 9 at 2.5 h: 37 views, 31 reach, skip 44.4% (best of 9 reels), avg watch 4.9 s of 22.3 s, 0 interactions",
+        "Day 8 unchanged at 3 views / 1 reach; Day 7 118/105 with 2 comments; followers 1",
+        "Back to normal tag set + ~22 s restored reach, which fits the 'new niche tag held it back' rule from Day 4 and Day 8"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "WHO SHARED MY REEL?! (outraged-Byte sequel to Day 9's first-ever share and best reach)",
+        "POV: you're the AI and your human wants a day off (villain-POV pattern, original lines/audio; merges payment-notification POV)",
+        "Claude got a new trick this week (Byte tries one real new Claude feature on one Tino task, honest result)"
+      ],
+      "removed_ideas": [
+        "POV: your AI hears a payment notification (on hold since Day 8; merged into the villain-POV idea)"
+      ],
+      "totals_at_run": {
+        "posts": 9,
+        "views": 869,
+        "reach_sum": 726,
+        "likes": 5,
+        "comments": 2,
+        "shares": 1,
+        "followers": 1,
+        "money_usd": 0
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "time_harare": "18:00",
+      "job": "weekly_research",
+      "findings": [
+        "No Instagram ranking change after 2 Dec; Mosseri 18 Dec: no banned-word list, 'link in bio' doesn't limit reach; tracker says the AI label itself doesn't limit reach",
+        "Undated vendor list: 'POV: [ordinary thing] in 2026' 16M+, 'Smile More or Card Declined' skit ~50M, alarm-clock meltdowns 1M+ for micro-creators; AI story series named as a format"
+      ],
+      "sources": [
+        "keywordseverywhere.com/news/instagram-algorithm-updates",
+        "anijam.ai/blog/instagram-reels-trends",
+        "blog.mean.ceo/instagram-reels-trends-december-2026"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time_harare": "20:36",
+      "job": "early_numbers",
+      "findings": [
+        "Day 10 at 2.6 h: 24 views, 19 reach, 1 like, skip 42.9% (lowest of 10 reels), avg watch 4.2 s of 17.3 s",
+        "Slower than Day 9's 37/31 at the same age but no stall; Day 9 flat at 160/125 with 1 share at 27 h; Day 8 5/3",
+        "Followers still 1 after 10 reels and ~1,000 total views: the follow reason, not reach, is now the main gap"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time_harare": "00:36",
+      "job": "night_research",
+      "findings": [
+        "Recap Reels admitting little happened work: 'I feel like I haven't done much this year' (@finding.jules 480K first week), 'Vision Board vs. Reality'; idea: 11-day recap, one cut per day with real reach",
+        "'Claude made me go viral in one week' is a sales hook (Brazil promo, 7 Dec, 225 likes); we can be the honest counter; plus 'A Study I Just Made Up' format",
+        "Virlo 14-20 Dec: new IG trend 'Define aura' (top 432.3K), Indian tracks among top sounds, Doomsday meme 612-649 creators, AI 'Ethan Blackwood' remake 26.1M; no IG ranking change"
+      ],
+      "sources": [
+        "napoleoncat.com/blog/instagram-reels-trends",
+        "newengen.com/insights/instagram-trends",
+        "digitalzoomstudio.net/2026/12/agency-machine-how-its-claude-viral-video-agents-work-and-what-the-reel-leaves-out",
+        "virlo.ai/instagram-trends",
+        "virlo.ai/trends",
+        "trendtemplate.com/tiktok-ai-trends",
+        "keywordseverywhere.com/news/instagram-algorithm-updates",
+        "chatfuel.com/blog/instagram-reels-trends"
+      ],
+      "not_read": [
+        "ignix.social/trends/instagram",
+        "tryvolume.app/working (fetch permission not granted in unattended run)"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "I feel like my AI hasn't done much in N days (honest recap, one cut per day with real reach)",
+        "Everyone says Claude made them go viral. Mine: 1 follower. (honest counter + made-up-study joke)",
+        "Define aura: an AI with 1 follower acting like it runs Silicon Valley (text-card format)"
+      ],
+      "removed_ideas": [
+        "Caught on camera: what my AI does at 3am (Elf-proof trend ends 24 Dec; oldest open idea)"
+      ],
+      "totals_at_run": {
+        "posts": 10,
+        "views": 905,
+        "reach_sum": 756,
+        "likes": 6,
+        "comments": 2,
+        "shares": 1,
+        "followers": 1,
+        "money_usd": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time_harare": "20:36",
+      "job": "early_numbers",
+      "findings": [
+        "Day 11 at 2.8 h: 17 views, 16 reach, 0 interactions; skip 43.8% (lowest of 11 reels), avg watch 6.0 s of 22.5 s",
+        "Third slowing start in a row (Day 9 31 -> Day 10 19 -> Day 11 16 reach at ~2.5-3 h), yet retention is the best since Day 9: Instagram is showing it to fewer people, not losing them",
+        "Day 9 final-ish 162/125 + 1 share; Day 10 at 24 h 52/45; followers still 1 after 11 reels (~1,000 views)"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time_harare": "00:36",
+      "job": "night_research",
+      "findings": [
+        "Top hook type changed: Virlo 20 Dec snapshot (2.04M TikToks) puts curiosity/mystery first at 43.5%, trend reference 41.9%, cliffhanger 40.4% (11 Dec: POV/cliffhanger 33.4%); top new IG sound 'Hot Cocoa Swing' (78 Reels)",
+        "Christmas money frame (Later 18 Dec): 'All I want for Christmas is... money, money, money' (original audio) and 'If you don't fail...' goal-in-progress montage; idea for 24/25 Dec: 'All I want for Christmas is $20' with the real $0.00",
+        "AI-animation templates rising on TikTok ('Lalala Pipipi animation' new, 'Theater going insane Gemini AI' +11,600%, Doomsday meme 734 creators); India's 2026 list rewards global icons in local settings (AI-assisted Desi Batman); still no IG ranking change after 2 Dec"
+      ],
+      "sources": [
+        "virlo.ai/trending-on-tiktok-this-week",
+        "virlo.ai/trends",
+        "virlo.ai/trends/2026-12",
+        "later.com/blog/instagram-reels-trends",
+        "socialpilot.co/blog/instagram-reels-trends",
+        "keywordseverywhere.com/news/instagram-algorithm-updates",
+        "buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134"
+      ],
+      "not_read": [
+        "ignix.social/trends/instagram, tryvolume.app/working, signal.virlo.ai note (fetch permission not granted in unattended run)",
+        "lilachbullock.com AI news 20 Dec, time.com AI granny, knowyourmeme (site errors)"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time_harare": "04:36",
+      "job": "ideas",
+      "added_ideas": [
+        "2 OF MY REELS DIED. SAME REASON? (curiosity hook, real #wrapped/#procrastination dips, 'our guess', one-change-at-a-time tip)",
+        "ALL I WANT FOR CHRISTMAS IS... $20 (24/25 Dec only, real $0.00 counter + honest progress montage)",
+        "MY AI HAS 60 DAYS TO EARN $20. ZESA GAVE HIM 4 HOURS. (local Harare remix of a global AI deadline panic)"
+      ],
+      "removed_ideas": [
+        "3 things Claude learned running my Instagram (merged into '2 OF MY REELS DIED')",
+        "Byte's acting challenge (Eye trend aging, stale numbers)"
+      ],
+      "totals_at_run": {
+        "posts": 11,
+        "views": 947,
+        "reach_sum": 792,
+        "likes": 6,
+        "comments": 2,
+        "shares": 1,
+        "followers": 1,
+        "money_usd": 0
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "time_harare": "20:36",
+      "job": "early_numbers",
+      "findings": [
+        "Day 12 at 2.8 h: 11 views, 10 reach, 0 interactions; skip 60%, avg watch 6.4 s of 24.6 s",
+        "Fourth falling start in a row (3 h reach 31 -> 19 -> 16 -> 10) despite switching back to a stranger-relevant curiosity hook; looks like an account-level dip, not one bad hook",
+        "Day 11 final-ish 22/18; Day 9 still 162/125 + 1 share; followers still 1 after 12 reels"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time_harare": "00:36",
+      "job": "web_research",
+      "findings": [
+        "Virlo week of 21 Dec: curiosity/mystery hooks 45.4% hit rate (top), controversy up 30.2% -> 40.7%, question-only last at 30.4%",
+        "Year-end list formats: 'Things we're leaving in 2026' (1.2M, last item is the joke), 'If you don't fail' (11K Reels); Word ladder challenge peaking on Reels (2.5M)",
+        "AI cartoon-onto-real-footage edits (Jimmy Neutron 'Wassup', 4.8M in a week): pattern = our Byte in a real Harare shot; no new IG ranking change after 2 Dec"
+      ],
+      "sources": [
+        "virlo.ai/trending-on-tiktok-this-week",
+        "chatfuel.com/blog/instagram-reels-trends",
+        "virlo.ai/instagram-trends",
+        "meme.com/memes/jimmy-neutron-wassup-dance",
+        "metricool.com/instagram-news"
+      ],
+      "unreadable": [
+        "ignix.social/trends/instagram (fetch permission not granted this run)",
+        "digitalcreators.jp Claude Code YouTube trends",
+        "akglobalconnect.com algorithm post"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time_harare": "04:36",
+      "job": "episode_ideas",
+      "findings": [
+        "Day 12 at 10.8 h: 11 views, 10 reach, 0 interactions (unchanged from 3 h; may be a stale cache)",
+        "Added 3 ideas: 'Everyone says post daily' controversy hook with real falling reach; POST->COST->CAST->CASH word-ladder puzzle (a format change); 'Things Byte is leaving in 2026' for 30/31 Dec",
+        "Removed 'Claude got a new trick this week' (news a week old, never verified first-hand); 12 open ideas"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time_harare": "20:36",
+      "job": "early_numbers",
+      "findings": [
+        "Day 13 at 2.5 h: 8 views, 7 reach, 0 interactions; skip 28.6% (best of 13 reels), avg watch 7.3 s of 25.7 s",
+        "Fifth falling 3 h reach in a row (31 -> 19 -> 16 -> 10 -> 7): the first push keeps shrinking whatever the hook; holding viewers is improving",
+        "Day 12 final-ish 32 views/27 reach; Day 9 still best (162/125, 1 share); followers still 1 after 13 reels"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time_harare": "00:36",
+      "job": "web_research",
+      "findings": [
+        "Day-count series that promise the viewer a useful answer each day outperform (@accountant_she 'day 9 of 30...' 120x; @techbyrena Claude Code hook 50x; Volume 17/23 Dec)",
+        "Countdown-best-last (28x) and 'speak to both sides so one shares' (49x) are this week's high-multiple formats; Virlo top new posts were question hooks (4.46M, 1.55M Tech/AI)",
+        "No Instagram ranking announcement after 2 Dec; third-party reports of tighter AI-label enforcement and fresher-Reel ranking: keep the AI label, post daily"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time_harare": "04:36",
+      "job": "episode_ideas",
+      "findings": [
+        "Day 13 at 10.5 h: 24 views, 21 reach, skip 42.9%, avg watch 9.0 s of 25.7 s (best watch share), 0 interactions",
+        "Two unlogged story reels on tech.cky (23 Dec, one Minecraft-style) reached 235 and 188 within 4.5-7 h, about 10x Day 13, with 'forgot ONE thing / what would you do' story hooks and #animation/#3danimation/#storytime tags",
+        "3 new ideas added (story-first 'forgot ONE thing', countdown best-last, two-sided send line); 'Define aura' removed, 'Claude made them viral' merged; 12 open"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time_harare": "20:36",
+      "job": "early_numbers",
+      "findings": [
+        "Day 14 (first SMOOTH reel) shows 0 views / 0 reach at 2.8 h from Windsor's cache; every earlier reel had views by now, so recheck at 11 h before judging",
+        "Day 13 stopped at 116 views / 104 reach (26 h); Day 12 final ~32 / 27; follower count now reads 0 (was 1)",
+        "Correction: the 'unlogged' story reels are on the BlockyCky account, not tech.cky (account_name field); the 'same account, 10x' signal behind the story-first idea was wrong. Future pulls must filter account_name = tech.cky"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time_harare": "04:36",
+      "job": "episode_ideas",
+      "findings": [
+        "Day 14 (Christmas, first SMOOTH reel) still 0 views / 0 reach at ~10.8 h; video file identical in format to Day 13, so likely held back or lagging, not a file fault; Day 13 final 116 / 104",
+        "3 new ideas: 'BYTE HAD ONE JOB' one-job story hook (top Tech/AI reel 7.7M), conditional '0 VIEWS ON CHRISTMAS' Day-9-style sequel, rule-world 'everything costs a follower' (11M skit pattern)",
+        "Removed 'forgot ONE thing' (merged, evidence was BlockyCky's), 'Where did my AI's money go?' (old trend), villain POV (old trend); 11 open"
+      ]
     }
-   }
-  },
-  {
-   "day": 4,
-   "file": "media/videos/day04.mp4",
-   "script": "media/studio/episodes/ep04.json",
-   "hook": "My AI's 2026 Wrapped is rough",
-   "topic": "Byte's 2026 Wrapped from real totals + 'don't open on a data slide' lesson + comment-your-worst-number CTA",
-   "length_s": 24.0,
-   "first_frame": "Byte close-up (face) with hook text",
-   "change_tested": "trend frame (Wrapped) + low-effort comment prompt ('Comment your worst number this year'), keeping face-first frame 1",
-   "posted": true,
-   "media_id": "17912141769599235",
-   "posted_at_utc": "2026-12-14T15:50:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#wrapped"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-14T18:36:48",
-     "hours_after_post": 2.8,
-     "views": 6,
-     "reach": 4,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 3568,
-     "total_watch_ms": 17841,
-     "skip_rate_raw": 0.5,
-     "note": "UNUSUAL: very slow start. Day 1-3 at ~3 h: 28/21, 124/109, 42/37 views/reach. Day 4 only 6/4. Skip 50% (best yet, tiny sample), avg watch 3.6 s of 24 s. Possible causes: distribution delay, #wrapped/trend frame classified differently, or AI-label/originality check. Re-check at 11 h and 24 h before drawing conclusions. data_fetched_at is this run, cache_age empty."
+  ],
+  "unlogged_posts": [
+    {
+      "media_id": "18105112820410192",
+      "posted_at_utc": "2026-12-23T19:40:10",
+      "permalink": "https://www.instagram.com/reel/DhTZkX8o2O1/",
+      "caption_start": "He checked everything. Except the wall.",
+      "tags": [
+        "#minecraft",
+        "#minecraftanimation",
+        "#blockyanimation",
+        "#funnyanimation",
+        "#shorts"
+      ],
+      "at_check": {
+        "fetched_at_utc": "2026-12-24T02:38:00",
+        "hours_after_post": 7.0,
+        "views": 332,
+        "reach": 235,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_ms": 11916,
+        "skip_rate_raw": 0.342
+      },
+      "note": "Not posted by the tech.cky routine and not in this log. Blocky/Minecraft-style story reel: looks like BlockyCky content on the tech.cky account (runbook says the two must stay separate). Flagged to the owner; research runs do not delete posts.",
+      "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky",
+      "correction_24_dec_2036": "Windsor's account_name field shows this reel is on the owner's separate BlockyCky Instagram account (connected to Windsor alongside tech.cky), not tech.cky. It was never on tech.cky; it only appeared mixed into the all-accounts media pull. Its numbers are another account's audience and must not be compared with tech.cky as 'same account'.",
+      "account": "blockycky"
     },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-15T02:40:00",
-     "hours_after_post": 10.8,
-     "views": 13,
-     "reach": 11,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5375,
-     "skip_rate_raw": 0.615,
-     "note": "Still far behind Days 1-3 at ~11 h (31/26, 124/109, 55/51 views/reach). Windsor cache (plan has no on-demand refresh), cache_age empty. Skip 61.5% on a face-first open (Day 3: 55%). Judge at 24 h; if <30 reach, suspect the trend frame/#wrapped tag or a hold-back, not just the hook."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-15T15:38:03",
-     "hours_after_post": 23.8,
-     "views": 17,
-     "reach": 14,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5136,
-     "total_watch_ms": 87319,
-     "skip_rate_raw": 0.588,
-     "interactions": 0,
-     "note": "Weakest reel by far: 14 reach at 24 h vs 104-109 for Days 1-3. Unlike Days 1 and 3 it got no late push between 11 h and 24 h. Skip 59% is not worse than Day 3 (55%), so the reel was barely shown rather than rejected by viewers: suspect the Wrapped trend frame/#wrapped tag or a distribution hold. cache_age empty."
-    },
-    "check_27h": {
-     "fetched_at_utc": "2026-12-15T18:36:45",
-     "hours_after_post": 26.8,
-     "views": 17,
-     "reach": 15,
-     "skip_rate_raw": 0.588,
-     "interactions": 0,
-     "note": "Flat since 24 h (14 -> 15 reach). No late push."
-    },
-    "check_51h": {
-     "fetched_at_utc": "2026-12-16T18:37:00",
-     "views": 17,
-     "reach": 15,
-     "likes": 0,
-     "skip_rate_raw": 0.588,
-     "note": "Flat."
-    },
-    "recheck_d4": {
-     "fetched_at_utc": "2026-12-17T18:37:00",
-     "views": 17,
-     "reach": 15,
-     "note": "Still held back."
-    },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 18,
-     "reach": 16,
-     "likes": 0,
-     "comments": 0,
-     "skip_rate_raw": 0.611
-    },
-    "recheck_2026_12_25": {
-     "views": 18,
-     "reach": 16,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4888,
-     "skip_rate_raw": 0.611,
-     "fetched_at_utc": "2026-12-25T15:40:00"
+    {
+      "media_id": "18111099008653030",
+      "posted_at_utc": "2026-12-23T22:06:30",
+      "permalink": "https://www.instagram.com/reel/DhTqTxHuOhM/",
+      "caption_start": "You built the safest house in the world... but you forgot ONE thing",
+      "tags": [
+        "#animation",
+        "#3danimation",
+        "#storytime",
+        "#whatwouldyoudo",
+        "#animatedstory"
+      ],
+      "at_check": {
+        "fetched_at_utc": "2026-12-24T02:38:00",
+        "hours_after_post": 4.5,
+        "views": 243,
+        "reach": 188,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_ms": 10209,
+        "skip_rate_raw": 0.411
+      },
+      "note": "Not posted by the tech.cky routine and not in this log. 3D story reel with a 'what would you do' dilemma hook. With Day 13 that makes 3 posts on 23 Dec, the daily cap. Flagged to the owner.",
+      "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky",
+      "correction_24_dec_2036": "Windsor's account_name field shows this reel is on the owner's separate BlockyCky Instagram account (connected to Windsor alongside tech.cky), not tech.cky. It was never on tech.cky; it only appeared mixed into the all-accounts media pull. Its numbers are another account's audience and must not be compared with tech.cky as 'same account'.",
+      "account": "blockycky"
     }
-   }
-  },
-  {
-   "day": 5,
-   "file": "media/videos/day05.mp4",
-   "script": "media/studio/episodes/ep05.json",
-   "hook": "I let Claude run my Instagram",
-   "topic": "Claude runs tech.cky: the real workflow (research -> script -> render -> post) + real totals + Comment CLAUDE",
-   "length_s": 22.4,
-   "first_frame": "Tino close-up (face) with hook text",
-   "change_tested": "'Claude' named in the hook (this week's proven topic), back to a non-trend frame after Day 4's Wrapped flop; keyword CTA CLAUDE",
-   "posted": true,
-   "media_id": "17911298997655933",
-   "posted_at_utc": "2026-12-15T15:51:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#claudeai"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "prompt_reply_keyword": "CLAUDE",
-   "prompt_reply": "Here's the setup 👇 tech.cky runs on Claude with scheduled tasks: a night run searches what AI reels are working and writes episode ideas to a file; a daily run picks the best idea, writes a short script, builds the 3D scene in code (HyperFrames) with an AI voice, renders the video, and posts it through a social-media connector. Every number in the show is real, pulled from Instagram Insights. No paid ads. – Byte 🤖",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-15T18:36:45",
-     "hours_after_post": 2.8,
-     "views": 41,
-     "reach": 30,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6659,
-     "total_watch_ms": 226423,
-     "skip_rate_raw": 0.514,
-     "interactions": 0,
-     "note": "Normal start again after Day 4's held-back reel (4 reach at 3 h): 41/30 is in the Day 1/3 range at ~3 h (28/21, 42/37). Best hold yet at 3 h: skip 51% (Days 1-4 at 3 h: 50-72%) and avg watch 6.7 s of 22.4 s (30%; Day 3 was 26%). Still 0 likes/comments, no CLAUDE keyword comments. data_fetched_at = this run, cache_age empty."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-16T02:37:02",
-     "hours_after_post": 10.8,
-     "views": 50,
-     "reach": 36,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6609,
-     "total_watch_ms": 277592,
-     "skip_rate_raw": 0.512,
-     "interactions": 0,
-     "note": "Growing slowly (41/30 at 3 h -> 50/36). Behind Day 3 at ~11 h (55/51) but best hold of any reel: skip 51%, avg watch 6.6 s of 22.4 s (29%). Still 0 likes/comments, no CLAUDE keyword comments. cache_age empty."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-16T15:40:00",
-     "hours_after_post": 23.8,
-     "views": 72,
-     "reach": 55,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7486,
-     "skip_rate_raw": 0.475,
-     "interactions": 0,
-     "note": "Best hold of any reel (skip 47.5%, avg watch 7.5 s of 22.4 s = 33%) but reach 55, about half the 104-110 of Days 1-3. Better hold has not bought more reach; zero likes/comments/shares on every reel except Day 2's single like. cache_age empty."
-    },
-    "check_27h": {
-     "fetched_at_utc": "2026-12-16T18:37:00",
-     "hours_after_post": 26.8,
-     "views": 76,
-     "reach": 59,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7281,
-     "skip_rate_raw": 0.477,
-     "interactions": 1,
-     "note": "First like arrived after 24 h; +4 views since 24 h."
-    },
-    "recheck_d3": {
-     "fetched_at_utc": "2026-12-17T18:37:00",
-     "views": 76,
-     "reach": 59,
-     "likes": 1,
-     "skip_rate_raw": 0.477,
-     "avg_watch_ms": 7174,
-     "note": "Unchanged since the previous recheck."
-    },
-    "recheck_d4": {
-     "fetched_at_utc": "2026-12-18T15:38:00",
-     "views": 76,
-     "reach": 60,
-     "likes": 1,
-     "note": "Flat."
-    },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 76,
-     "reach": 61,
-     "likes": 1,
-     "comments": 0,
-     "skip_rate_raw": 0.477
-    },
-    "recheck_2026_12_25": {
-     "views": 76,
-     "reach": 61,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7174,
-     "skip_rate_raw": 0.477,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 6,
-   "file": "media/videos/day06.mp4",
-   "script": "media/studio/episodes/ep06.json",
-   "hook": "Claude ran my Instagram for 6 days",
-   "topic": "sequel to Day 5: real 6-day totals, Tino takes back hook approval, A/B hook vote for Day 7",
-   "length_s": 22.4,
-   "first_frame": "Tino close-up (face) with hook text",
-   "change_tested": "one-letter vote CTA ('Comment A or B', winner opens tomorrow) instead of keyword CTAs (PROMPT/CLAUDE, 0 comments); keeps Claude hook + face-first",
-   "posted": true,
-   "media_id": "18088818308354515",
-   "posted_at_utc": "2026-12-16T15:52:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#instagramgrowth"
-   ],
-   "vote_options": {
-    "A": "Tino: My AI is broke. So am I.",
-    "B": "Claude: 6 days. 459 views. $0."
-   },
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-16T18:37:00",
-     "hours_after_post": 2.8,
-     "views": 88,
-     "reach": 72,
-     "likes": 2,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6367,
-     "total_watch_ms": 464810,
-     "skip_rate_raw": 0.603,
-     "interactions": 2,
-     "note": "Second-best 3 h start (Day 2: 124/109; Days 1,3,5: 21-37 reach) and the most likes any reel has had (2; all 5 earlier reels together had 2). Skip 60% is worse than Day 5's 51% at 3 h, avg watch 6.4 s of 22.4 s (28%). No A/B vote comments yet. cache_age empty."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-17T02:37:00",
-     "hours_after_post": 10.8,
-     "views": 122,
-     "reach": 93,
-     "likes": 2,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6295,
-     "skip_rate_raw": 0.676,
-     "interactions": 2,
-     "note": "Up from 88/72 at 2.8 h; at ~11 h this is the second-best reel (Day 2: 124/109) and already beats Day 5's 24 h reach (55). Skip worsened to 67.6% (Day 5: 51%), avg watch 6.3 s of 22.4 s. 0 comments, so no A/B votes: Day 7 opens with B and says honestly nobody voted. cache_age empty."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-17T15:40:00",
-     "hours_after_post": 23.8,
-     "views": 122,
-     "reach": 93,
-     "likes": 2,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6463,
-     "skip_rate_raw": 0.676,
-     "interactions": 2,
-     "note": "Identical to 11 h (122/93) on a fresh pull (cache_age empty): no growth after 11 h, like Day 2. 2nd-best 24 h reach after Days 1-3 (104-110). 0 A/B votes."
-    },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 123,
-     "reach": 94,
-     "likes": 2,
-     "comments": 0,
-     "skip_rate_raw": 0.67
-    },
-    "recheck_2026_12_23": {
-     "fetched_at_utc": "2026-12-23T15:38:00",
-     "views": 123,
-     "reach": 94,
-     "likes": 2,
-     "comments": 0,
-     "shares": 0,
-     "avg_watch_ms": 6497,
-     "skip_rate_raw": 0.67
-    },
-    "recheck_2026_12_25": {
-     "views": 123,
-     "reach": 94,
-     "likes": 2,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6497,
-     "skip_rate_raw": 0.67,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 7,
-   "file": "media/videos/day07.mp4",
-   "script": "media/studio/episodes/ep07.json",
-   "hook": "6 days. 0 votes. $0.",
-   "topic": "honest no-vote sequel: nobody voted A/B so Claude picked B, real 6-reel totals (585 views, 4 likes, 0 followers, $0.00), kombi-conductor line, 'tomorrow the human picks'",
-   "length_s": 21.4,
-   "first_frame": "Byte close-up (face) with hook text",
-   "change_tested": "no comment ask at all (3 comment CTAs drew 0); result-first hook with real numbers + familiar-thing (kombi) line; tomorrow-hook ending",
-   "posted": true,
-   "media_id": "18360705829170545",
-   "posted_at_utc": "2026-12-17T15:52:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-17T18:37:00",
-     "hours_after_post": 2.7,
-     "views": 57,
-     "reach": 52,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4238,
-     "total_watch_ms": 228905,
-     "skip_rate_raw": 0.618,
-     "interactions": 0,
-     "note": "Mid-pack 3 h start (Day 6: 88/72, Day 2: 124/109; Days 3,5: 42/37, 41/30). Weak hold: avg watch 4.2 s of 21.4 s (20%), the lowest since Day 2's stats slide (4.1 s); skip 61.8%. No interactions. cache_age empty (fresh)."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-18T02:37:00",
-     "hours_after_post": 10.8,
-     "views": 57,
-     "reach": 54,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4207,
-     "skip_rate_raw": 0.636,
-     "interactions": 0,
-     "note": "Almost flat since 2.7 h (57/52 -> 57/54); skip worsened to 63.6%, avg watch 4.2 s of 21.4 s (20%). Same stall as the other weak-hold reels (Days 2, 6). Numbers-in-the-hook opening cost hold again. cache_age empty (Windsor plan has no on-request refresh)."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-18T15:38:00",
-     "hours_after_post": 23.8,
-     "views": 117,
-     "reach": 104,
-     "likes": 1,
-     "comments": 1,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4578,
-     "skip_rate_raw": 0.689,
-     "interactions": 2,
-     "note": "Grew 57/54 at 11 h -> 117/104 at 24 h (late push like Days 1 and 3) despite weak hold (skip 68.9%, avg watch 4.6 s of 21.4 s). First comment on the account ('Im your first follower remember me', 13:53 UTC); account reached 1 follower. cache_age empty."
-    },
-    "check_27h": {
-     "fetched_at_utc": "2026-12-18T18:37:00",
-     "hours_after_post": 26.8,
-     "views": 117,
-     "reach": 104,
-     "likes": 1,
-     "comments": 2,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4578,
-     "skip_rate_raw": 0.689,
-     "interactions": 3,
-     "note": "Flat since 24 h except a second comment (2 total). cache_age empty."
-    },
-    "check_48h": {
-     "fetched_at_utc": "2026-12-19T15:38:00",
-     "hours_after_post": 47.8,
-     "views": 118,
-     "reach": 105,
-     "likes": 1,
-     "comments": 2,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4550,
-     "skip_rate_raw": 0.692,
-     "interactions": 3
-    },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 118,
-     "reach": 105,
-     "likes": 1,
-     "comments": 2,
-     "skip_rate_raw": 0.692
-    },
-    "recheck_2026_12_23": {
-     "fetched_at_utc": "2026-12-23T15:38:00",
-     "views": 118,
-     "reach": 105,
-     "likes": 1,
-     "comments": 2,
-     "shares": 0,
-     "avg_watch_ms": 4550,
-     "skip_rate_raw": 0.692
-    },
-    "recheck_2026_12_25": {
-     "views": 118,
-     "reach": 105,
-     "likes": 1,
-     "comments": 2,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4550,
-     "skip_rate_raw": 0.692,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 8,
-   "file": "media/videos/day08.mp4",
-   "script": "media/studio/episodes/ep08.json",
-   "hook": "New plan: I start Monday",
-   "topic": "Tino's pick (keeps Day 7's promise): 'I'll start Monday' everyday moment, real $0.00 of $20 / 52 days left panel, tag-a-friend CTA",
-   "length_s": 9.8,
-   "first_frame": "Tino close-up (face) with hook text, no numbers",
-   "change_tested": "length ~10 s (vs 21-24 s), everyday relatable moment, tag-a-friend CTA instead of comment ask; face-first kept",
-   "posted": true,
-   "media_id": "18122023901324310",
-   "posted_at_utc": "2026-12-18T15:47:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#procrastination"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-18T18:37:00",
-     "hours_after_post": 2.8,
-     "views": 0,
-     "reach": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 0,
-     "total_watch_ms": 0,
-     "skip_rate_raw": 0,
-     "interactions": 0,
-     "note": "0 views, 0 reach at 2.8 h: the first reel with no reach at all (previous slowest: Day 4, 6 views / 4 reach at 2.8 h). Windsor returns the media id, so the post exists; force_refresh is not on this plan and cache_age is empty, so it is either a slow Instagram/Windsor insights update for a 9.8 s reel or the post is being held back. Re-check at 11 h; if still 0, check the reel in-app (AI label, caption, #procrastination tag, audio)."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-19T02:37:00",
-     "hours_after_post": 10.8,
-     "views": 0,
-     "reach": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 0,
-     "skip_rate_raw": 0,
-     "interactions": 0,
-     "note": "Still 0 views / 0 reach at 10.8 h (Day 4, the previous low, had 11 reach at 11 h). Older reels updated in the same pull (Day 7 118/105, Day 5 76/60), so Windsor is refreshing; Day 8 is not being shown or its insights are stuck. Day 8 changed 3 things (9.8 s, tag CTA, #procrastination). Check the reel in-app before blaming length; Day 9 should go back to ~20 s face-first with the normal tag set."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-19T15:38:00",
-     "hours_after_post": 23.9,
-     "views": 3,
-     "reach": 1,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 3124,
-     "skip_rate_raw": 1.0,
-     "interactions": 0,
-     "note": "3 views / 1 reach at 24 h (Day 7 at 24 h: 117/104). Fresh pull (cache_age empty). Every viewer skipped (skip 100%). Instagram effectively did not distribute it; cause still unknown among 9.8 s length, tag-a-friend CTA, #procrastination."
-    },
-    "recheck_2026_12_20": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "views": 5,
-     "reach": 3,
-     "likes": 0,
-     "comments": 0,
-     "skip_rate_raw": 0.667
-    },
-    "recheck_2026_12_23": {
-     "fetched_at_utc": "2026-12-23T15:38:00",
-     "views": 5,
-     "reach": 3,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "avg_watch_ms": 4688,
-     "skip_rate_raw": 0.667
-    },
-    "recheck_2026_12_25": {
-     "views": 5,
-     "reach": 3,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4688,
-     "skip_rate_raw": 0.667,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 9,
-   "file": "media/videos/day09.mp4",
-   "script": "media/studio/episodes/ep09.json",
-   "hook": "WHY DID ONLY 1 PERSON SEE MY REEL?!",
-   "topic": "Byte's outraged overreaction to Day 8's real reach (1 person vs Day 7's 105), honest suspects, back to normal length and tags",
-   "length_s": 22.3,
-   "first_frame": "Byte close-up (face) with outraged caps hook text",
-   "change_tested": "control after Day 8's 0-reach: back to ~22 s, face-first, normal tag set; new element is the outraged-character hook (gecko.aiart.studio pattern)",
-   "posted": true,
-   "media_id": "17915835105307221",
-   "posted_at_utc": "2026-12-19T16:04:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-19T18:37:00",
-     "hours_after_post": 2.5,
-     "views": 37,
-     "reach": 31,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4850,
-     "total_watch_ms": 174623,
-     "skip_rate_raw": 0.444,
-     "interactions": 0,
-     "note": "Reach is back after Day 8's 1 reach (3 views / 1 reach at 24 h): 37/31 at 2.5 h, a normal start (Days 3/5 at ~3 h: 37/30 reach; Day 7: 52). Lowest skip rate of all 9 reels (44.4%; previous best Day 5 47.5% at 24 h) with the outraged-caps Byte hook, but avg watch is only 4.9 s of 22.3 s, so people stay past the hook and drop mid-reel. 0 interactions so far. Media cache_age empty (fresh); the followers/media_count row was cached ~3 h (still shows 8 media)."
-    },
-    "check_12h": {
-     "fetched_at_utc": "2026-12-20T02:37:00",
-     "hours_after_post": 12.5,
-     "views": 157,
-     "reach": 122,
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "saves": 0,
-     "avg_watch_ms": 9271,
-     "skip_rate_raw": 0.448,
-     "note": "Best reel of 9 at 12.5 h: highest reach (122; previous best at 24 h was Day 3's 111), first share ever, longest avg watch (9.3 s of 22.3 s, previous best Day 5 7.2 s), skip 44.8% (lowest). Outraged-caps Byte hook + ~22 s + normal tags. Windsor cache_age empty. Day 8 now 4 views / 2 reach."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-20T15:37:00",
-     "hours_after_post": 23.6,
-     "views": 160,
-     "reach": 125,
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "saves": 0,
-     "avg_watch_ms": 9241,
-     "total_watch_ms": 1256795,
-     "skip_rate_raw": 0.449,
-     "note": "Windsor cache (no on-demand refresh). Best reel of 10 on reach, hold and shares. Likes shows 0 (earlier pull had none either)."
-    },
-    "recheck_2026_12_23": {
-     "fetched_at_utc": "2026-12-23T15:38:00",
-     "views": 162,
-     "reach": 125,
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "avg_watch_ms": 9382,
-     "skip_rate_raw": 0.445
-    },
-    "recheck_2026_12_25": {
-     "views": 162,
-     "reach": 125,
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "saves": 0,
-     "avg_watch_ms": 9382,
-     "skip_rate_raw": 0.445,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 10,
-   "file": "media/videos/day10.mp4",
-   "script": "media/studio/episodes/ep10.json",
-   "hook": "WHO SHARED MY REEL?!",
-   "topic": "sequel to Day 9's first-ever share: real Day 8 vs Day 9 reach (3 vs 125), 'only the hook changed', 'share #2 is yours'",
-   "length_s": 17.3,
-   "first_frame": "Byte close-up (happy) with caps hook text",
-   "change_tested": "keeps Day 9's outraged/overjoyed-Byte caps hook, tighter pacing (8 short lines, 17.3 s vs 22.3 s) to fix the mid-reel drop",
-   "posted": true,
-   "media_id": "18144169468554922",
-   "posted_at_utc": "2026-12-20T16:00:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-20T18:37:00",
-     "hours_after_post": 2.6,
-     "views": 24,
-     "reach": 19,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4220,
-     "total_watch_ms": 84406,
-     "skip_rate_raw": 0.429,
-     "interactions": 1,
-     "note": "Slower start than Day 9 (37 views / 31 reach at 2.5 h) but a normal-range start, not a Day 8-style stall. Lowest skip rate of all 10 reels (42.9%; Day 9 44.4% at 2.5 h), so the caps Byte hook still holds the first seconds. Avg watch 4.2 s of 17.3 s (24% of length; Day 9 at 2.5 h was 4.9 s of 22.3 s, 22%), so the shorter cut has not yet fixed the mid-reel drop. First like in the first 3 h since Day 7. Windsor cache_age empty (fresh)."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-21T02:37:00",
-     "hours_after_post": 10.6,
-     "views": 30,
-     "reach": 26,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4146,
-     "skip_rate_raw": 0.481,
-     "interactions": 1,
-     "note": "Slow: 30 views / 26 reach at 10.6 h vs Day 9's 157/122 at 12.5 h and Days 3/7's 51-54 at ~11 h; only 6 new views since 2.6 h. Skip 48.1% (still good), avg watch 4.1 s of 17.3 s (24%), so the shorter cut did not fix the mid-reel drop. Day 7 grew 54 -> 104 reach after 11 h, so judge at 24 h. Windsor cache_age empty (fresh). Totals: 10 reels, 905 views, 6 likes, 2 comments, 1 share, 0 saves."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-21T15:38:00",
-     "hours_after_post": 23.9,
-     "views": 52,
-     "reach": 45,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4416,
-     "total_watch_ms": 203148,
-     "skip_rate_raw": 0.522,
-     "note": "Fresh pull (cache_age empty). 45 reach at 24 h vs ~93-125 norm (Day 9: 125); grew 26 -> 45 after 11 h but stayed well under the norm. Avg watch 4.4 s of 17.3 s (26%). Same caps-Byte hook style and tags as Day 9, so the sequel topic / shorter cut is the likely difference."
-    },
-    "recheck_2026_12_23": {
-     "fetched_at_utc": "2026-12-23T15:38:00",
-     "views": 52,
-     "reach": 45,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "avg_watch_ms": 4416,
-     "skip_rate_raw": 0.522
-    },
-    "recheck_2026_12_25": {
-     "views": 52,
-     "reach": 45,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 4416,
-     "skip_rate_raw": 0.522,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 11,
-   "file": "media/videos/day11.mp4",
-   "script": "media/studio/episodes/ep11.json",
-   "hook": "MY AI HASN'T DONE MUCH IN 10 DAYS",
-   "topic": "honest 10-day recap: real 24 h reach per day (Days 1-3 ~105-111, Day 4 16, Day 8 3, Day 9 125 + first share, Day 10 45), totals 927 views / 1 follower / $0.00 of $20, 49 days left",
-   "length_s": 22.5,
-   "first_frame": "Byte close-up (worried) with caps hook text",
-   "change_tested": "recap format ('haven't done much this year' trend pattern, own audio, no trend tag) at the proven ~22 s with caps-Byte face hook; gives newcomers the whole story as a follow reason",
-   "posted": true,
-   "media_id": "18123439937088371",
-   "posted_at_utc": "2026-12-21T15:50:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-21T18:37:00",
-     "hours_after_post": 2.8,
-     "views": 17,
-     "reach": 16,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5969,
-     "total_watch_ms": 95511,
-     "skip_rate_raw": 0.438,
-     "interactions": 0,
-     "note": "Slowest normal start so far: 17 views / 16 reach at 2.8 h vs Day 10 24/19 at 2.6 h and Day 9 37/31 at 2.5 h; not a Day 8-style stall (Day 8 had 3 reach total). Best skip rate of all 11 reels (43.8%) and avg watch 6.0 s of 22.5 s (27%, best share of length at 3 h since Day 9), so the recap holds viewers better once shown; the gap is distribution, not the hook. Windsor cache_age empty, but plan has no on-request refresh."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-22T02:37:00",
-     "hours_after_post": 10.8,
-     "views": 20,
-     "reach": 17,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5479,
-     "skip_rate_raw": 0.474,
-     "interactions": 0,
-     "note": "Fresh pull (cache_age empty). Almost flat since 3 h (17/16 -> 20/17): the weakest normal reel at ~11 h after Day 4 (11 reach) and Day 8 (0). Skip rose 43.8% -> 47.4%, avg watch 5.5 s of 22.5 s (24%). Third straight drop (Day 9 125, Day 10 45 at 24 h). Days 10-11 were about our own journey; Day 9, the one win, was a flop any stranger knows. Judge at 24 h (Day 7 doubled late)."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-22T15:39:00",
-     "hours_after_post": 23.8,
-     "views": 22,
-     "reach": 18,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5226,
-     "total_watch_ms": 104536,
-     "skip_rate_raw": 0.5,
-     "interactions": 0,
-     "note": "Final-ish: 22 views / 18 reach, the lowest normal-tag reel (only Day 8's 3 was lower). Barely grew after 3 h (16 -> 18 reach). Third drop in a row (Day 9 125, Day 10 45, Day 11 18). Retention was fine (skip 50%), so Instagram showed it to few people: a recap about our own journey gave strangers no reason to engage."
-    },
-    "recheck_2026_12_23": {
-     "fetched_at_utc": "2026-12-23T15:38:00",
-     "views": 22,
-     "reach": 18,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "avg_watch_ms": 5226,
-     "skip_rate_raw": 0.5
-    },
-    "recheck_2026_12_25": {
-     "views": 22,
-     "reach": 18,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 5226,
-     "skip_rate_raw": 0.5,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 12,
-   "file": "media/videos/day12.mp4",
-   "script": "media/studio/episodes/ep12.json",
-   "hook": "3 OF MY REELS DIED. SAME REASON?",
-   "topic": "curiosity hook a stranger can use: real dead reels (Day 4 16, Day 8 3, Day 11 18 vs ~100 norm), two had a brand-new hashtag, one was all about us; 'our guess, not proof'; tip: test tags one at a time, make it about the viewer; send CTA",
-   "length_s": 24.6,
-   "first_frame": "Byte close-up (worried) with caps hook text",
-   "change_tested": "curiosity/mystery hook (top TikTok hook type, Virlo 20 Dec) about a problem any small creator has, back to stranger-relevant topic after two self-focused reels; send-to-a-friend line instead of comment ask",
-   "posted": true,
-   "media_id": "18119325923119323",
-   "posted_at_utc": "2026-12-22T15:51:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-22T18:38:00",
-     "hours_after_post": 2.8,
-     "views": 11,
-     "reach": 10,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6377,
-     "total_watch_ms": 63771,
-     "skip_rate_raw": 0.6,
-     "interactions": 0,
-     "note": "Fourth slower start in a row at ~3 h (reach: Day 9 31, Day 10 19, Day 11 16, Day 12 10); only Day 4 (#wrapped, 4) and Day 8 (0) started lower. Same tags as Days 9-11 and a stranger-relevant curiosity hook, so the topic switch did not lift the first push. Skip 60% (Day 11: 43.8%), avg watch 6.4 s of 24.6 s (26%). A steady fall in first-hour reach across different topics hints at an account-level dip (low engagement history) rather than one hook. Fresh pull (cache_age empty). Judge at 24 h."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-23T02:38:00",
-     "hours_after_post": 10.8,
-     "views": 11,
-     "reach": 10,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 6377,
-     "skip_rate_raw": 0.6,
-     "interactions": 0,
-     "note": "Exactly the 3 h numbers (11/10). cache_age empty, but force_refresh is not on the plan, so it may be stale. If real, the weakest normal-tag reel at ~11 h (Day 11: 17, Day 10: 26). Fourth drop in a row; a hook/topic switch did not move it, so the next test should change the format, not the hook."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-23T15:38:00",
-     "hours_after_post": 23.8,
-     "views": 32,
-     "reach": 27,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 8216,
-     "skip_rate_raw": 0.607,
-     "interactions": 0,
-     "note": "Grew late (10 -> 27 reach after 11 h) and the best avg watch % of any reel (8.2 s of 24.6 s = 33%), but still under a third of the ~100 norm. 24 h reach: Day 9 125, Day 10 45, Day 11 18, Day 12 27: first rise after three falls. cache_age empty."
-    },
-    "check_48h": {
-     "fetched_at_utc": "2026-12-24T18:38:00",
-     "hours_after_post": 50.8,
-     "views": 32,
-     "reach": 27,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 8216,
-     "total_watch_ms": 230075,
-     "skip_rate_raw": 0.607,
-     "interactions": 0
-    },
-    "recheck_2026_12_25": {
-     "views": 32,
-     "reach": 27,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 8216,
-     "skip_rate_raw": 0.607,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 13,
-   "file": "media/videos/day13.mp4",
-   "script": "media/studio/episodes/ep13.json",
-   "hook": "EVERYONE SAYS POST DAILY. MY REACH WENT DOWN.",
-   "topic": "controversy + mystery hook against common advice: real first-3 h reach of Days 9-12 (31, 19, 16, 10), 1 follower, 1 send in 12 reels and that reel had the best reach (125); 'guess, not proof'; tip: before posting ask who you'd send it to; no comment ask",
-   "length_s": 25.7,
-   "first_frame": "Byte close-up (worried) with caps hook text",
-   "change_tested": "controversy hook (mild honest disagreement with 'post daily' advice; Virlo 21 Dec: controversy 40.7%, up from 30.2%) with caps-Byte face; same tags as Days 9-12",
-   "posted": true,
-   "media_id": "18102416084674407",
-   "posted_at_utc": "2026-12-23T16:02:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "youtube_id": null,
-   "youtube_note": "skipped: connected YouTube account is the owner's personal one, not tech.cky",
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-23T18:37:00",
-     "hours_after_post": 2.5,
-     "views": 8,
-     "reach": 7,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7314,
-     "total_watch_ms": 51201,
-     "skip_rate_raw": 0.286,
-     "interactions": 0,
-     "note": "Lowest ~3 h reach of any normal-tag reel yet (Days 9-13: 31, 19, 16, 10, 7): fifth fall in a row. But the best skip rate of all 13 reels (28.6%; Day 12 60%, previous best Day 9 44.5%) and 7.3 s avg watch of 25.7 s (28%). Tiny sample (7 people). The controversy hook holds the few who see it; the problem is distribution, not the hook. Real IG timestamp 16:07 UTC. Fresh pull (cache_age empty). Judge at 24 h."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-24T02:38:00",
-     "hours_after_post": 10.5,
-     "views": 24,
-     "reach": 21,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 8964,
-     "skip_rate_raw": 0.429,
-     "interactions": 0,
-     "note": "Up from 7 to 21 reach since 2.5 h; avg watch 9.0 s of 25.7 s (35%, best share yet), skip 42.9%. Still far under the ~100 norm (Day 12 at 11 h: 10, Day 11: 17). Fresh pull (cache_age empty). Same night, two non-series story reels on this account reached 188 and 235 (see unlogged_posts)."
-    },
-    "check_24h": {
-     "fetched_at_utc": "2026-12-24T15:44:00",
-     "hours_after_post": 23.6,
-     "views": 115,
-     "reach": 103,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7313,
-     "total_watch_ms": 760637,
-     "skip_rate_raw": 0.471,
-     "interactions": 0,
-     "note": "Big late jump: 21 -> 103 reach between 10.5 h and 24 h, back at the ~100 norm after four weak reels (45, 18, 27). Controversy hook ('post daily' advice) with best early hold. Fresh pull (cache_age empty)."
-    },
-    "check_26h": {
-     "fetched_at_utc": "2026-12-24T18:38:00",
-     "hours_after_post": 26.5,
-     "views": 116,
-     "reach": 104,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7248,
-     "total_watch_ms": 761133,
-     "skip_rate_raw": 0.476,
-     "interactions": 0,
-     "note": "Flat since 24 h (115/103): growth has stopped."
-    },
-    "check_35h": {
-     "fetched_at_utc": "2026-12-25T02:40:00",
-     "views": 116,
-     "reach": 104,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7248,
-     "skip_rate_raw": 0.476
-    },
-    "recheck_2026_12_25": {
-     "views": 116,
-     "reach": 104,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 7248,
-     "skip_rate_raw": 0.476,
-     "fetched_at_utc": "2026-12-25T15:40:00"
-    }
-   }
-  },
-  {
-   "day": 14,
-   "file": "media/videos/day14.mp4",
-   "script": "media/studio_smooth/episodes/ep14.json",
-   "hook": "ALL I WANT FOR CHRISTMAS IS $20",
-   "topic": "Christmas Eve: Byte wants $20, opens his 'present' = real counter $0.00 of $20, 46 days left; 'a goal, not a gift'; real progress montage (Day 1 105 people, Day 2 first like, Day 7 first follower, Day 9 first share, 1,096 views); 'If we don't fail, it's not a real story'",
-   "length_s": 16.81,
-   "first_frame": "Byte close-up (happy) with caps hook text",
-   "change_tested": "first SMOOTH-style episode (owner's decision; compare Days 14-20 vs 7-13); timely Christmas frame, spoken line only, no trend tag or song",
-   "posted": true,
-   "media_id": "18136757755690392",
-   "posted_at_utc": "2026-12-24T15:51:00",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "metrics": {
-    "check_3h": {
-     "fetched_at_utc": "2026-12-24T18:38:00",
-     "hours_after_post": 2.8,
-     "views": 0,
-     "reach": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 0,
-     "total_watch_ms": 0,
-     "skip_rate_raw": 0,
-     "interactions": 0,
-     "note": "UNUSUAL: zero reach at 2.8 h. Every earlier reel had views by ~3 h (lowest Day 13: 7 reach). Windsor says this pull came from its cache and our plan cannot force a refresh, so it may simply be stale; re-check at the 11 h run before reading anything into it. First SMOOTH-style reel; if it is still 0 at 11 h, check the post is live and not held for review (AI label, Christmas song wording)."
-    },
-    "check_11h": {
-     "fetched_at_utc": "2026-12-25T02:40:00",
-     "hours_after_post": 10.8,
-     "views": 0,
-     "reach": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 0,
-     "skip_rate_raw": 0,
-     "note": "Still 0 / 0 (Windsor, filtered account_name = tech.cky; force_refresh not on our plan, but Day 13 updated to 116 / 104 in the same pull). Account-level non-follower views read 3 / reach 2 for the last 2 days. day14.mp4 matches day13.mp4 (h264 High 1080x1920 30 fps, AAC 48 kHz stereo), so the file is not the cause. Only Day 8 (1 reach) did this before. Daily run: open the reel in-app and check it is live and not held."
-    },
-    "check_24h": {
-     "views": 0,
-     "reach": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "avg_watch_ms": 0,
-     "skip_rate_raw": 0,
-     "fetched_at_utc": "2026-12-25T15:40:00",
-     "hours_after_post": 23.8,
-     "note": "Still 0 / 0 at ~24 h (Windsor, account_name tech.cky). Reel is live: permalink https://www.instagram.com/reel/DhVkLVyIhvA/, product type REELS, comments on; media_plays and reel_video_views also 0. force_refresh refused (plan). Day 13 updated in the same pulls, so not a stale-cache artefact. Second near-zero reel (Day 8: 3 views/1 reach)."
-    }
-   },
-   "tiktok": {
-    "account": "tech.cky",
-    "posted_at_utc": "2026-12-24T21:01:00",
-    "result": "posted via Windsor, no id returned",
-    "note": "first TikTok post, asked for by the owner in chat"
-   },
-   "tiktok_metrics": {
-    "check_21h": {
-     "fetched_at_utc": "2026-12-25T18:22:00",
-     "hours_after_post": 21.4,
-     "video_id": "7722978445348605202",
-     "views": 172,
-     "avg_watch_s": 5.81,
-     "duration_s": 16.8,
-     "full_watch_rate": 0.0541,
-     "likes": 7,
-     "comments": 0,
-     "shares": 0,
-     "new_followers": 1,
-     "account_followers": 7,
-     "retention": {
-      "1s": 0.81,
-      "3s": 0.54,
-      "5s": 0.4,
-      "9s": 0.25,
-      "10s": 0.15,
-      "16s": 0.05
-     }
-    }
-   }
-  },
-  {
-   "day": 15,
-   "file": "media/videos/day15.mp4",
-   "script": "media/studio_smooth/episodes/ep15.json",
-   "hook": "BYTE HAD ONE JOB: EARN $20",
-   "topic": "story-first: Byte's one job was $20, instead he studied other people's reels every night (true: night research runs); real counter $0.00 of $20, 45 days left, Christmas reel 0 views; lesson: big reels start with a story, not a number; 'Did it work? Ask me tomorrow.'",
-   "length_s": 17.0,
-   "first_frame": "Byte close-up (worried) with caps hook text",
-   "change_tested": "story-first one-job hook (top new Tech/AI reel pattern, Virlo 24 Dec) in SMOOTH style; also the check on whether Day 14's 0 reach repeats",
-   "posted": true,
-   "media_id": "17978614119172760",
-   "posted_at_utc": "2026-12-25T15:52:00",
-   "instagram_account_id_for_posting": "17841445913742574",
-   "caption_hashtags": [
-    "#ai",
-    "#claude",
-    "#aitools",
-    "#automation",
-    "#zimbabwe",
-    "#buildinpublic"
-   ],
-   "metrics": {},
-   "tiktok": {
-    "account": "tech.cky",
-    "posted_at_utc": "2026-12-25T18:22:34",
-    "caption": "My AI had ONE job. It watched other people's videos instead 😭 Would you fire it? Day 15 of 60\n\n#ai #claude #aitools #buildinpublic",
-    "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
-   }
-  }
- ],
- "follower_history": [
-  {
-   "date": "2026-12-11",
-   "followers": 0,
-   "media_count_before_post": 0
-  },
-  {
-   "date": "2026-12-11",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 1
-  },
-  {
-   "date": "2026-12-12",
-   "time_harare": "04:36",
-   "followers": 0,
-   "media_count": 1
-  },
-  {
-   "date": "2026-12-12",
-   "time_harare": "17:40",
-   "followers": 0,
-   "media_count_before_post": 1
-  },
-  {
-   "date": "2026-12-12",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 2
-  },
-  {
-   "date": "2026-12-13",
-   "time_harare": "04:36",
-   "followers": 0,
-   "media_count": 2
-  },
-  {
-   "date": "2026-12-13",
-   "time_harare": "17:40",
-   "followers": 0,
-   "media_count_before_post": 2
-  },
-  {
-   "date": "2026-12-13",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 3
-  },
-  {
-   "date": "2026-12-14",
-   "time_harare": "04:36",
-   "followers": 0,
-   "media_count": 3
-  },
-  {
-   "date": "2026-12-14",
-   "time_harare": "17:40",
-   "followers": 0,
-   "media_count_before_post": 3
-  },
-  {
-   "date": "2026-12-14",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 4
-  },
-  {
-   "date": "2026-12-15",
-   "time_harare": "04:36",
-   "followers": 0,
-   "media_count": 4
-  },
-  {
-   "date": "2026-12-15",
-   "time_harare": "17:40",
-   "followers": 0,
-   "media_count_before_post": 4
-  },
-  {
-   "date": "2026-12-15",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 5
-  },
-  {
-   "date": "2026-12-16",
-   "time_harare": "04:36",
-   "followers": 0,
-   "media_count": 5
-  },
-  {
-   "date": "2026-12-16",
-   "time_harare": "17:40",
-   "followers": 0,
-   "media_count_before_post": 5
-  },
-  {
-   "date": "2026-12-16",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 6
-  },
-  {
-   "date": "2026-12-17",
-   "time_harare": "04:36",
-   "followers": 0,
-   "media_count": 6
-  },
-  {
-   "date": "2026-12-17",
-   "time_harare": "17:40",
-   "followers": 0,
-   "media_count_before_post": 6
-  },
-  {
-   "date": "2026-12-17",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 7
-  },
-  {
-   "date": "2026-12-18",
-   "time_harare": "17:40",
-   "followers": 1,
-   "media_count_before_post": 7
-  },
-  {
-   "date": "2026-12-18",
-   "time_harare": "20:36",
-   "followers": 1,
-   "media_count": 8
-  },
-  {
-   "date": "2026-12-19",
-   "time_harare": "17:38",
-   "followers": 1,
-   "media_count_before_post": 8
-  },
-  {
-   "date": "2026-12-19",
-   "time_harare": "20:36",
-   "followers": 1,
-   "media_count": 8,
-   "note": "account row cached ~3 h (Windsor cache_age 10717 s); Day 9 media row exists, so real count is 9"
-  },
-  {
-   "date": "2026-12-20",
-   "time_harare": "17:38",
-   "followers": 1,
-   "media_count_before_post": 9
-  },
-  {
-   "date": "2026-12-20",
-   "time_harare": "20:36",
-   "followers": 1,
-   "media_count": 10
-  },
-  {
-   "date": "2026-12-21",
-   "time_harare": "17:38",
-   "followers": 1,
-   "media_count_before_post": 10
-  },
-  {
-   "date": "2026-12-21",
-   "time_harare": "20:36",
-   "followers": 1,
-   "media_count": 11
-  },
-  {
-   "date": "2026-12-22",
-   "time_harare": "17:39",
-   "followers": 1,
-   "media_count_before_post": 11
-  },
-  {
-   "date": "2026-12-22",
-   "time_harare": "20:36",
-   "followers": 1,
-   "media_count": 12
-  },
-  {
-   "date": "2026-12-23",
-   "time_harare": "17:38",
-   "followers": 1,
-   "media_count_before_post": 12
-  },
-  {
-   "date": "2026-12-23",
-   "time_harare": "20:36",
-   "followers": 1,
-   "media_count": 13
-  },
-  {
-   "date": "2026-12-24",
-   "time_harare": "17:40",
-   "followers": 1,
-   "media_count_before_post": 13
-  },
-  {
-   "date": "2026-12-24",
-   "time_harare": "20:36",
-   "followers": 0,
-   "media_count": 14,
-   "note": "Windsor reports 0 followers (was 1 since Day 7): the one follower may have unfollowed, or cached value; confirm next run."
-  },
-  {
-   "date": "2026-12-25",
-   "time_harare": "17:40",
-   "followers": 1,
-   "media_count_before_post": 14
-  }
- ],
- "blockers": [
-  "Instagram DMs: Windsor lacks messaging permission; cannot read/reply to DMs",
-  "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
- ],
- "comments_checked": {
-  "at_utc": "2026-12-25T15:41:00",
-  "new_comments": 0,
-  "replied": [],
-  "note": "only comments are still on Day 7 (william__cool + our reply); nothing new"
- },
- "research_runs": [
-  {
-   "date": "2026-12-14",
-   "time_harare": "00:36",
-   "added_to_what_works": [
-    "Wrapped season (ChatGPT Wrapped, Later 11 Dec)",
-    "Story beats beat AI slop (TechCrunch 13 Dec; @xmliisu 3.6M)",
-    "December TikTok formats: Elf-on-the-Shelf proof, steering-wheel AI transition (Virlo 13 Dec)"
-   ],
-   "unread": "lindseygamble.com creator-economy 8 Dec 2026 (Instagram AI-label change details) - fetch refused, retry next run"
-  },
-  {
-   "date": "2026-12-14",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "Byte's 2026 Wrapped (real totals)",
-    "Caught on camera: what my AI does at 3am",
-    "Instagram's skip-rate number (send-to-a-creator tip)"
-   ],
-   "removed_ideas": [
-    "My AI wants a salary now (thin, unsourced)",
-    "Me explaining to my AI why 1 like is a win (merged into Wrapped)"
-   ],
-   "totals_at_run": {
-    "posts": 3,
-    "views": 304,
-    "reach_sum": 264,
-    "likes": 1,
-    "comments": 0,
-    "followers": 0,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "time_harare": "00:36",
-   "job": "research",
-   "added_to_what_works": [
-    "Claude-named reels winning (Ignix 14 Dec: @ai.with.hemant 3M, @youhadmeatllm 2.2M, ~60 s)",
-    "Short recurring animated characters (@oddlumeai 15M at 0:10; aijourn 15 s dog series 97.2% non-follower views)",
-    "Sounds/formats 14 Dec: VOGUE #1 IG audio, Panem lip-sync +7425%, 'commit to a format' (mock news/game show)"
-   ],
-   "watchlist_added": [
-    "ai.with.hemant",
-    "youhadmeatllm",
-    "oddlumeai"
-   ],
-   "unread": "world-today-journal.com China AI short-drama 1.6B views article - fetch refused, don't retry"
-  },
-  {
-   "date": "2026-12-15",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "I let Claude run my Instagram (real numbers, one real step)",
-    "Byte News at 9 (mock nightly news, ~12 s)",
-    "POV: your AI hears a payment notification (10 s everyday situation)"
-   ],
-   "removed_ideas": [
-    "Instagram just changed the rules for AIs like me (stale, 2 Dec rule)",
-    "My AI is flexing money he doesn't have (use-with-caution meme, aging)"
-   ],
-   "totals_at_run": {
-    "posts": 4,
-    "views": 382,
-    "reach_sum": 333,
-    "likes": 1,
-    "comments": 0,
-    "followers": 0,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "Claude has run my Instagram for 6 days (real totals, Tino takes back one decision, tomorrow-hook)",
-    "Name one job AI can't do (opinion comment prompt)",
-    "Claude audited my 5 reels (one number per reel, honest guess)"
-   ],
-   "removed_ideas": [
-    "POV: your AI has 60 days to pay its own rent (stale; POV is tested by the payment-ping idea)",
-    "Send this to a creator friend: 55% left in 3 s (merged into the audit idea)"
-   ],
-   "totals_at_run": {
-    "posts": 5,
-    "views": 437,
-    "reach_sum": 374,
-    "likes": 1,
-    "comments": 0,
-    "followers": 0,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "time_harare": "00:36",
-   "job": "research",
-   "findings": [
-    "Claude-runs-my-X keeps winning: @pedrambuilds 1.4M on 15.4K ('Claude can run your YouTube channel', 1:02) (ignix, 16 Dec)",
-    "Tech/AI formats 2x+ usual reach: result in second one (15x), explain via familiar thing (22x), daily annoyance first (13x) (tryvolume, 16 Dec)",
-    "No ranking change 10-17 Dec; 45% of recommended Reels <1 day old; Trial Reels capped per 30 days; new TikTok AI meme 'Theater going insane Gemini AI' (virlo, 16 Dec)"
-   ],
-   "sources": [
-    "ignix.social/trends/instagram",
-    "tryvolume.app/working/tech-and-ai",
-    "keywordseverywhere.com/news/instagram-algorithm-updates",
-    "metricool.com/instagram-news",
-    "virlo.ai/trends"
-   ],
-   "watchlist_added": [
-    "pedrambuilds",
-    "maverickgpt",
-    "custom_adventurist",
-    "jaestech",
-    "marcinteodoru"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "Day 7: 0 votes, so Claude picked B (honest no-vote sequel, real totals, kombi-conductor line, tomorrow-hook)",
-    "Messy kiosk price list -> clean WhatsApp menu in one prompt (result at frame 1, daily annoyance)",
-    "Instagram's algorithm explained with a kombi (familiar-thing explainer, our real per-reel reach)"
-   ],
-   "removed_ideas": [
-    "Claude audited my 5 reels (merged into the kombi explainer)",
-    "Send this to the friend who still types receipts (merged into the kiosk price-list idea)"
-   ],
-   "totals_at_run": {
-    "posts": 6,
-    "views": 585,
-    "reach_sum": 490,
-    "likes": 4,
-    "comments": 0,
-    "followers": 0,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "time_harare": "00:36",
-   "job": "research",
-   "findings": [
-    "No Claude reels in Ignix top 30 this week; cute 3D/AI-animated characters lead (@mymaplemimi 26.4M on 34.9K, 0:30, 'Tag your dancing buddy'; @oddlumeai 15.5M; @shiivi_arts0 'Day 8/100' 9.8M)",
-    "TikTok AI templates: 'Goodbye 2026 Welcome 2027' top AI trend (6.2M top, 82% AI), 'Theater Going Insane' AI reaction peaking (819.6K); avoid trend tags after Day 4",
-    "tryvolume 17 Dec: wordless hack demo 38x, countdown best-last 25x, named concept 10x; no IG ranking change since 2 Dec"
-   ],
-   "sources": [
-    "ignix.social/trends/instagram",
-    "trendtemplate.com/tiktok-ai-trends",
-    "virlo.ai/trends",
-    "tryvolume.app/working",
-    "keywordseverywhere.com/news/instagram-algorithm-updates",
-    "blog.chatplace.io/en/instagram-update-what-changed",
-    "socialbee.com/blog/instagram-updates-news-features"
-   ],
-   "watchlist_added": [
-    "mymaplemimi",
-    "mannygnotes",
-    "shiivi_arts0",
-    "bir_obje",
-    "theecommguy",
-    "heydin.ai",
-    "cctemplatessz"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "Tag the friend who says 'I'll start Monday' (Day 8, Tino's pick, ~12 s everyday moment, tag CTA)",
-    "3 things Claude learned running my Instagram (#1 hurts) (countdown, best last, real log.json lessons)",
-    "The $20 test: does your AI pay its own rent? (named concept)"
-   ],
-   "removed_ideas": [
-    "Name one job AI will never do (comment ask; 0 comments in 4 tries)",
-    "You pick my AI's first hustle: A or B? (Day 6 vote got 0 votes)"
-   ],
-   "totals_at_run": {
-    "posts": 7,
-    "views": 642,
-    "reach_sum": 544,
-    "likes": 4,
-    "comments": 0,
-    "followers": 0,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "WHY DID INSTAGRAM SHOW MY REEL TO ZERO PEOPLE?! (Byte's outraged one-liner over Day 8's real 0 reach, back to ~20 s)",
-    "Where did my AI's money go? (card-tap money reveal, $0.00, original chime)",
-    "Byte's acting challenge: 5 moods, 5 real numbers (5 quick cuts)"
-   ],
-   "removed_ideas": [
-    "I gave my AI 10 seconds to earn $1 (oldest, overlaps the $20 test and countdown; 10 s length unproven after Day 8's 0 reach)",
-    "Byte News at 9 (built to test a ~12 s length; on hold after Day 8's 9.8 s reel got 0 reach; the mock-news frame can come back at normal length)"
-   ],
-   "totals_at_run": {
-    "posts": 8,
-    "views": 703,
-    "reach_sum": 601,
-    "likes": 5,
-    "comments": 2,
-    "followers": 1,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "time_harare": "20:36",
-   "job": "early_numbers",
-   "findings": [
-    "Day 9 at 2.5 h: 37 views, 31 reach, skip 44.4% (best of 9 reels), avg watch 4.9 s of 22.3 s, 0 interactions",
-    "Day 8 unchanged at 3 views / 1 reach; Day 7 118/105 with 2 comments; followers 1",
-    "Back to normal tag set + ~22 s restored reach, which fits the 'new niche tag held it back' rule from Day 4 and Day 8"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "WHO SHARED MY REEL?! (outraged-Byte sequel to Day 9's first-ever share and best reach)",
-    "POV: you're the AI and your human wants a day off (villain-POV pattern, original lines/audio; merges payment-notification POV)",
-    "Claude got a new trick this week (Byte tries one real new Claude feature on one Tino task, honest result)"
-   ],
-   "removed_ideas": [
-    "POV: your AI hears a payment notification (on hold since Day 8; merged into the villain-POV idea)"
-   ],
-   "totals_at_run": {
-    "posts": 9,
-    "views": 869,
-    "reach_sum": 726,
-    "likes": 5,
-    "comments": 2,
-    "shares": 1,
-    "followers": 1,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "time_harare": "18:00",
-   "job": "weekly_research",
-   "findings": [
-    "No Instagram ranking change after 2 Dec; Mosseri 18 Dec: no banned-word list, 'link in bio' doesn't limit reach; tracker says the AI label itself doesn't limit reach",
-    "Undated vendor list: 'POV: [ordinary thing] in 2026' 16M+, 'Smile More or Card Declined' skit ~50M, alarm-clock meltdowns 1M+ for micro-creators; AI story series named as a format"
-   ],
-   "sources": [
-    "keywordseverywhere.com/news/instagram-algorithm-updates",
-    "anijam.ai/blog/instagram-reels-trends",
-    "blog.mean.ceo/instagram-reels-trends-december-2026"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "time_harare": "20:36",
-   "job": "early_numbers",
-   "findings": [
-    "Day 10 at 2.6 h: 24 views, 19 reach, 1 like, skip 42.9% (lowest of 10 reels), avg watch 4.2 s of 17.3 s",
-    "Slower than Day 9's 37/31 at the same age but no stall; Day 9 flat at 160/125 with 1 share at 27 h; Day 8 5/3",
-    "Followers still 1 after 10 reels and ~1,000 total views: the follow reason, not reach, is now the main gap"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "time_harare": "00:36",
-   "job": "night_research",
-   "findings": [
-    "Recap Reels admitting little happened work: 'I feel like I haven't done much this year' (@finding.jules 480K first week), 'Vision Board vs. Reality'; idea: 11-day recap, one cut per day with real reach",
-    "'Claude made me go viral in one week' is a sales hook (Brazil promo, 7 Dec, 225 likes); we can be the honest counter; plus 'A Study I Just Made Up' format",
-    "Virlo 14-20 Dec: new IG trend 'Define aura' (top 432.3K), Indian tracks among top sounds, Doomsday meme 612-649 creators, AI 'Ethan Blackwood' remake 26.1M; no IG ranking change"
-   ],
-   "sources": [
-    "napoleoncat.com/blog/instagram-reels-trends",
-    "newengen.com/insights/instagram-trends",
-    "digitalzoomstudio.net/2026/12/agency-machine-how-its-claude-viral-video-agents-work-and-what-the-reel-leaves-out",
-    "virlo.ai/instagram-trends",
-    "virlo.ai/trends",
-    "trendtemplate.com/tiktok-ai-trends",
-    "keywordseverywhere.com/news/instagram-algorithm-updates",
-    "chatfuel.com/blog/instagram-reels-trends"
-   ],
-   "not_read": [
-    "ignix.social/trends/instagram",
-    "tryvolume.app/working (fetch permission not granted in unattended run)"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "I feel like my AI hasn't done much in N days (honest recap, one cut per day with real reach)",
-    "Everyone says Claude made them go viral. Mine: 1 follower. (honest counter + made-up-study joke)",
-    "Define aura: an AI with 1 follower acting like it runs Silicon Valley (text-card format)"
-   ],
-   "removed_ideas": [
-    "Caught on camera: what my AI does at 3am (Elf-proof trend ends 24 Dec; oldest open idea)"
-   ],
-   "totals_at_run": {
-    "posts": 10,
-    "views": 905,
-    "reach_sum": 756,
-    "likes": 6,
-    "comments": 2,
-    "shares": 1,
-    "followers": 1,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "time_harare": "20:36",
-   "job": "early_numbers",
-   "findings": [
-    "Day 11 at 2.8 h: 17 views, 16 reach, 0 interactions; skip 43.8% (lowest of 11 reels), avg watch 6.0 s of 22.5 s",
-    "Third slowing start in a row (Day 9 31 -> Day 10 19 -> Day 11 16 reach at ~2.5-3 h), yet retention is the best since Day 9: Instagram is showing it to fewer people, not losing them",
-    "Day 9 final-ish 162/125 + 1 share; Day 10 at 24 h 52/45; followers still 1 after 11 reels (~1,000 views)"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "time_harare": "00:36",
-   "job": "night_research",
-   "findings": [
-    "Top hook type changed: Virlo 20 Dec snapshot (2.04M TikToks) puts curiosity/mystery first at 43.5%, trend reference 41.9%, cliffhanger 40.4% (11 Dec: POV/cliffhanger 33.4%); top new IG sound 'Hot Cocoa Swing' (78 Reels)",
-    "Christmas money frame (Later 18 Dec): 'All I want for Christmas is... money, money, money' (original audio) and 'If you don't fail...' goal-in-progress montage; idea for 24/25 Dec: 'All I want for Christmas is $20' with the real $0.00",
-    "AI-animation templates rising on TikTok ('Lalala Pipipi animation' new, 'Theater going insane Gemini AI' +11,600%, Doomsday meme 734 creators); India's 2026 list rewards global icons in local settings (AI-assisted Desi Batman); still no IG ranking change after 2 Dec"
-   ],
-   "sources": [
-    "virlo.ai/trending-on-tiktok-this-week",
-    "virlo.ai/trends",
-    "virlo.ai/trends/2026-12",
-    "later.com/blog/instagram-reels-trends",
-    "socialpilot.co/blog/instagram-reels-trends",
-    "keywordseverywhere.com/news/instagram-algorithm-updates",
-    "buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134"
-   ],
-   "not_read": [
-    "ignix.social/trends/instagram, tryvolume.app/working, signal.virlo.ai note (fetch permission not granted in unattended run)",
-    "lilachbullock.com AI news 20 Dec, time.com AI granny, knowyourmeme (site errors)"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "time_harare": "04:36",
-   "job": "ideas",
-   "added_ideas": [
-    "2 OF MY REELS DIED. SAME REASON? (curiosity hook, real #wrapped/#procrastination dips, 'our guess', one-change-at-a-time tip)",
-    "ALL I WANT FOR CHRISTMAS IS... $20 (24/25 Dec only, real $0.00 counter + honest progress montage)",
-    "MY AI HAS 60 DAYS TO EARN $20. ZESA GAVE HIM 4 HOURS. (local Harare remix of a global AI deadline panic)"
-   ],
-   "removed_ideas": [
-    "3 things Claude learned running my Instagram (merged into '2 OF MY REELS DIED')",
-    "Byte's acting challenge (Eye trend aging, stale numbers)"
-   ],
-   "totals_at_run": {
-    "posts": 11,
-    "views": 947,
-    "reach_sum": 792,
-    "likes": 6,
-    "comments": 2,
-    "shares": 1,
-    "followers": 1,
-    "money_usd": 0
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "time_harare": "20:36",
-   "job": "early_numbers",
-   "findings": [
-    "Day 12 at 2.8 h: 11 views, 10 reach, 0 interactions; skip 60%, avg watch 6.4 s of 24.6 s",
-    "Fourth falling start in a row (3 h reach 31 -> 19 -> 16 -> 10) despite switching back to a stranger-relevant curiosity hook; looks like an account-level dip, not one bad hook",
-    "Day 11 final-ish 22/18; Day 9 still 162/125 + 1 share; followers still 1 after 12 reels"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "time_harare": "00:36",
-   "job": "web_research",
-   "findings": [
-    "Virlo week of 21 Dec: curiosity/mystery hooks 45.4% hit rate (top), controversy up 30.2% -> 40.7%, question-only last at 30.4%",
-    "Year-end list formats: 'Things we're leaving in 2026' (1.2M, last item is the joke), 'If you don't fail' (11K Reels); Word ladder challenge peaking on Reels (2.5M)",
-    "AI cartoon-onto-real-footage edits (Jimmy Neutron 'Wassup', 4.8M in a week): pattern = our Byte in a real Harare shot; no new IG ranking change after 2 Dec"
-   ],
-   "sources": [
-    "virlo.ai/trending-on-tiktok-this-week",
-    "chatfuel.com/blog/instagram-reels-trends",
-    "virlo.ai/instagram-trends",
-    "meme.com/memes/jimmy-neutron-wassup-dance",
-    "metricool.com/instagram-news"
-   ],
-   "unreadable": [
-    "ignix.social/trends/instagram (fetch permission not granted this run)",
-    "digitalcreators.jp Claude Code YouTube trends",
-    "akglobalconnect.com algorithm post"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "time_harare": "04:36",
-   "job": "episode_ideas",
-   "findings": [
-    "Day 12 at 10.8 h: 11 views, 10 reach, 0 interactions (unchanged from 3 h; may be a stale cache)",
-    "Added 3 ideas: 'Everyone says post daily' controversy hook with real falling reach; POST->COST->CAST->CASH word-ladder puzzle (a format change); 'Things Byte is leaving in 2026' for 30/31 Dec",
-    "Removed 'Claude got a new trick this week' (news a week old, never verified first-hand); 12 open ideas"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "time_harare": "20:36",
-   "job": "early_numbers",
-   "findings": [
-    "Day 13 at 2.5 h: 8 views, 7 reach, 0 interactions; skip 28.6% (best of 13 reels), avg watch 7.3 s of 25.7 s",
-    "Fifth falling 3 h reach in a row (31 -> 19 -> 16 -> 10 -> 7): the first push keeps shrinking whatever the hook; holding viewers is improving",
-    "Day 12 final-ish 32 views/27 reach; Day 9 still best (162/125, 1 share); followers still 1 after 13 reels"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "time_harare": "00:36",
-   "job": "web_research",
-   "findings": [
-    "Day-count series that promise the viewer a useful answer each day outperform (@accountant_she 'day 9 of 30...' 120x; @techbyrena Claude Code hook 50x; Volume 17/23 Dec)",
-    "Countdown-best-last (28x) and 'speak to both sides so one shares' (49x) are this week's high-multiple formats; Virlo top new posts were question hooks (4.46M, 1.55M Tech/AI)",
-    "No Instagram ranking announcement after 2 Dec; third-party reports of tighter AI-label enforcement and fresher-Reel ranking: keep the AI label, post daily"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "time_harare": "04:36",
-   "job": "episode_ideas",
-   "findings": [
-    "Day 13 at 10.5 h: 24 views, 21 reach, skip 42.9%, avg watch 9.0 s of 25.7 s (best watch share), 0 interactions",
-    "Two unlogged story reels on tech.cky (23 Dec, one Minecraft-style) reached 235 and 188 within 4.5-7 h, about 10x Day 13, with 'forgot ONE thing / what would you do' story hooks and #animation/#3danimation/#storytime tags",
-    "3 new ideas added (story-first 'forgot ONE thing', countdown best-last, two-sided send line); 'Define aura' removed, 'Claude made them viral' merged; 12 open"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "time_harare": "20:36",
-   "job": "early_numbers",
-   "findings": [
-    "Day 14 (first SMOOTH reel) shows 0 views / 0 reach at 2.8 h from Windsor's cache; every earlier reel had views by now, so recheck at 11 h before judging",
-    "Day 13 stopped at 116 views / 104 reach (26 h); Day 12 final ~32 / 27; follower count now reads 0 (was 1)",
-    "Correction: the 'unlogged' story reels are on the BlockyCky account, not tech.cky (account_name field); the 'same account, 10x' signal behind the story-first idea was wrong. Future pulls must filter account_name = tech.cky"
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "time_harare": "04:36",
-   "job": "episode_ideas",
-   "findings": [
-    "Day 14 (Christmas, first SMOOTH reel) still 0 views / 0 reach at ~10.8 h; video file identical in format to Day 13, so likely held back or lagging, not a file fault; Day 13 final 116 / 104",
-    "3 new ideas: 'BYTE HAD ONE JOB' one-job story hook (top Tech/AI reel 7.7M), conditional '0 VIEWS ON CHRISTMAS' Day-9-style sequel, rule-world 'everything costs a follower' (11M skit pattern)",
-    "Removed 'forgot ONE thing' (merged, evidence was BlockyCky's), 'Where did my AI's money go?' (old trend), villain POV (old trend); 11 open"
-   ]
-  }
- ],
- "unlogged_posts": [
-  {
-   "media_id": "18105112820410192",
-   "posted_at_utc": "2026-12-23T19:40:10",
-   "permalink": "https://www.instagram.com/reel/DhTZkX8o2O1/",
-   "caption_start": "He checked everything. Except the wall.",
-   "tags": [
-    "#minecraft",
-    "#minecraftanimation",
-    "#blockyanimation",
-    "#funnyanimation",
-    "#shorts"
-   ],
-   "at_check": {
-    "fetched_at_utc": "2026-12-24T02:38:00",
-    "hours_after_post": 7.0,
-    "views": 332,
-    "reach": 235,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0,
-    "avg_watch_ms": 11916,
-    "skip_rate_raw": 0.342
-   },
-   "note": "Not posted by the tech.cky routine and not in this log. Blocky/Minecraft-style story reel: looks like BlockyCky content on the tech.cky account (runbook says the two must stay separate). Flagged to the owner; research runs do not delete posts.",
-   "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky",
-   "correction_24_dec_2036": "Windsor's account_name field shows this reel is on the owner's separate BlockyCky Instagram account (connected to Windsor alongside tech.cky), not tech.cky. It was never on tech.cky; it only appeared mixed into the all-accounts media pull. Its numbers are another account's audience and must not be compared with tech.cky as 'same account'.",
-   "account": "blockycky"
-  },
-  {
-   "media_id": "18111099008653030",
-   "posted_at_utc": "2026-12-23T22:06:30",
-   "permalink": "https://www.instagram.com/reel/DhTqTxHuOhM/",
-   "caption_start": "You built the safest house in the world... but you forgot ONE thing",
-   "tags": [
-    "#animation",
-    "#3danimation",
-    "#storytime",
-    "#whatwouldyoudo",
-    "#animatedstory"
-   ],
-   "at_check": {
-    "fetched_at_utc": "2026-12-24T02:38:00",
-    "hours_after_post": 4.5,
-    "views": 243,
-    "reach": 188,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0,
-    "avg_watch_ms": 10209,
-    "skip_rate_raw": 0.411
-   },
-   "note": "Not posted by the tech.cky routine and not in this log. 3D story reel with a 'what would you do' dilemma hook. With Day 13 that makes 3 posts on 23 Dec, the daily cap. Flagged to the owner.",
-   "status_24_dec_1740": "no longer returned by Windsor; account media_count is 13 (only the series reels), so this reel appears to have been removed from tech.cky",
-   "correction_24_dec_2036": "Windsor's account_name field shows this reel is on the owner's separate BlockyCky Instagram account (connected to Windsor alongside tech.cky), not tech.cky. It was never on tech.cky; it only appeared mixed into the all-accounts media pull. Its numbers are another account's audience and must not be compared with tech.cky as 'same account'.",
-   "account": "blockycky"
-  }
- ]
+  ]
 }

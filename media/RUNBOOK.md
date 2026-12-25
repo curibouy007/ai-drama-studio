@@ -478,6 +478,8 @@ igr_media (Instagram, Tech/AI, "AI agent was given one job..." story hook 7.7M, 
 - Day 14 at ~10.8 h (04:36 Harare): still 0 views / 0 reach while Day 13 updated in the same pull (116 / 104 final); day14.mp4 has the same format as day13.mp4. Second near-zero reel after Day 8 (1 reach), this time with no new tag: the new SMOOTH look and the Christmas-song wording in the hook are the changes. Not a verdict (could be lag); check the reel in-app. Day 8's flop was followed by our best reel, an outraged sequel about it.
 - Day 14 at 24 h: 0 views, 0 reach, 0 plays, while the reel is live (REELS permalink, comments on) and Day 13 updated in the same pull (116 / 104). First SMOOTH reel = worst result of 14 (Day 8 had 1 reach). One SMOOTH reel is not a verdict on the style (owner's decision; compare Days 14-20), but the Christmas wording + new look both changed. Day 15 (SMOOTH, story-first 'BYTE HAD ONE JOB', 17 s, normal tags) is the check: if it also reads ~0 at 24 h, suspect the SMOOTH render or account-level hold, not the hook.
 
+- Day 15 early check (2.7 h, 20:36 Harare): 32 views, 24 reach, 0 interactions, skip 40% (second-best hold after Day 13), avg watch 5.5 s of 17 s (32%). Normal start right after Day 14's 0 reach, with the same SMOOTH style and tags, so the SMOOTH render is not what blocked Day 14; the Christmas-song hook/frame is the likelier cause (like Day 4's trend frame). Story-first 'one job' hook holds well; judge reach at 24 h vs the ~100 norm. Followers 1, Day 14 still 0.
+
 ## Money plan (once there is an audience)
 
 1. "Comment SETUP" endings that lead to a free guide in DMs, then a paid guide or studio kit.
