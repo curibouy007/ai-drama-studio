@@ -59,6 +59,21 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 8. **Plan** each platform separately in `schedule.json` for today and tomorrow (see "Every platform on its own") and update the platform profiles.
 9. Commit and push `blockycky` (code, log, playbook; never force).
 
+## The cast from ep07 on: Cky and his family (owner's request, 25 Dec 2026)
+
+The owner likes the character type of XDJame's stories (soft layered hair, big shiny eyes, real clothes, very different body shapes). We took the TYPE and made our OWN people. They live in `studio2/family.js`
+(loaded by itself after the kit); model scene and living room: `studio2/episodes/cast.js` (`./stills.sh cast 0.1,0.6,1.1,1.6,2.1,2.6`). Use them in EVERY new episode.
+- `const FM=mkFamily()` once, `FM.hide()` first in `setup(t)`, then `act(FM.K,{...})` etc. Same poses and faces as before; new mouths `wave`, `o`, plus happy closed eyes with `open:.1`.
+- **FM.K Cky**: same teal beanie and yellow jacket, now soft brown twists with beads, honey eyes, freckles, tooth gap, coral headphones. Never use the old `C` in new episodes.
+- **FM.M Mom**: green headwrap with a knot, gold hoops, red flower dress, apron. Warm, quick, sees everything.
+- **FM.D Dad**: huge shoulders, big beard, small flat cap, green football shirt number 1. Looks tough, scared of tiny things.
+- **FM.L little sister**: two giant puffs with star clips, mint dungarees, violet eyes. Loud, fearless, causes most of the trouble.
+- **N Nib**: same purple horned hoodie, gets the new green eyes when `mkFamily()` runs. The Stranger `Z` stays.
+- They have no names yet: say "my mom", "my dad", "my little sister". New people (grandma, teacher) get the same care: `lockG` hair, `drawFace2` through `v2()`, printed clothes with `print_`.
+- Never copy another creator's avatar: no white wolf-ear hair, no blue round sunglasses on the head, no other channel's outfits or catchphrases.
+- Rooms deserve the same detail: patterned walls, pictures, plants, lamps, props that belong to the story.
+- Compare episodes with the new cast against ep01r-ep06 on the same platform (early skips, seconds watched, saves) and report it.
+
 ## Endings (owner's decision, 25 Dec 2026)
 
 **No question at the end for now**: not in the narration, not on screen, not as the last line of a caption. Bring questions back only when the owner says so (he said: later, when we have grown).

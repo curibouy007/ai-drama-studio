@@ -1,6 +1,6 @@
 #!/bin/bash
 # ./film.sh ep02 27.2   -> build/ep02.mp4. About 7-8 minutes for 27 s: run in the background and wait
-set -e; E=$1; D=$2; python3 narr.py $E; cat kit.js $(ls episodes/${E}_words.js 2>/dev/null) episodes/$E.js tail.js > scene.js; rm -f build/p?.mp4
+set -e; E=$1; D=$2; python3 narr.py $E; cat kit.js family.js $(ls episodes/${E}_words.js 2>/dev/null) episodes/$E.js tail.js > scene.js; rm -f build/p?.mp4
 N=$(python3 -c "print(round($D*30))"); H=$((N/2))
 node film.mjs film 0 $H build/p1.mp4 & A=$!; node film.mjs film $H $N build/p2.mp4 & B=$!
 cat soundlib.py episodes/${E}_sound.py soundend.py > sound.py; python3 sound.py $D
