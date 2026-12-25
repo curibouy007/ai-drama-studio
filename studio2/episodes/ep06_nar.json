@@ -1,0 +1,12 @@
+{"voice":"am_fenrir","speed":1.1,"start":0.05,"gap":0.08,"lines":[
+["Your shadow is one second late.",0.5],
+["You jump. Then it jumps.",0.35],
+["At dinner, it's three seconds late.",0.15],
+["At midnight, it stops copying you.",0.35],
+["And then, it waves first.",0.4],
+["Your arm goes up. You didn't do that.",0.15],
+["Now you are copying it.",0.7],
+"Your best friend reaches for the light switch.",
+["No light, no shadow.",0.15],
+["But which one of you is the shadow now?",0.2],
+"So, light on, or light off?"]}

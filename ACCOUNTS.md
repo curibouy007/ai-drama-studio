@@ -15,22 +15,41 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
    Then compare with OUR retention per platform: when they disagree, our own numbers win once we have about 6 posts.
 5. Update "Formula now", add the night to the history (keep 30 days), name the pattern in `log.json` ("pattern"). Take patterns only: never characters, stories, titles, catchphrases, sounds or footage.
 
-## Formula now (24 Dec 2026)
+## Formula now (25 Dec 2026)
 
 | Finding | TikTok | YouTube | Facebook | Instagram | Use |
 |---|---|---|---|---|---|
 | One strange rule or idea, said at once and in the title | yes | yes | not seen | yes | both videos |
-| Same hero in every video, easy to recognise | yes | ? | yes (Jed, Fellman) | yes (Huss Hero, Leo) | both: Cky |
-| The ending turns the rule around on the hero | yes | ? | ? | yes (same stories) | both |
-| Big readable face, moving in the first second | ? | yes | yes (covers) | ? | both |
+| Same hero in every video, easy to recognise | yes | ? | yes (Jed, Fellman, the cartoon golfer) | yes (Huss Hero, Leo, a recurring bunny couple) | both: Cky and Nib |
+| The ending turns the rule around on the hero | yes (blocktowns' format too) | ? | ? | yes (same stories) | both |
+| Big readable face, moving in the first second | yes (Low Poly Shorts: visual surprise first) | yes | yes (covers) | yes (zoviz: fast opening) | both |
+| A new shot every 2.5 s or faster | yes (Zack D. Films 2.5, Low Poly 2.45) | ? | ? | yes (goopie: fast cuts) | both |
 | Little or no language needed, visual joke | ? | yes | yes (Fellman) | ? | understandable without sound |
-| About 60-90 seconds | yes (13 of 14 viral ones ran 62-92 s) | ? | weak (Brainrot Town 90 s: 140 plays) | ? | TEST: one long, one short |
+| A feeling people send to a friend | ? | yes (Animal Verse: lost and found family) | yes (Jed) | yes (bunny couple) | long one: friendship |
+| Calm voice, 159-213 words a minute | yes (4 channels measured) | ? | ? | ? | test in both |
+| About 60-90 seconds | yes (11 of 14 viral ones ran 62-91 s; blocktowns 132 s) | mixed: 35 s median | weak | mixed: 14 s | TEST: ep05 60.7 s, ep06 21.1 s |
 
 **Test for the next nights:** make one episode of 60-70 s and one of 20-25 s, both with this formula, both sent to all four accounts at their own times. Compare average seconds watched AND views
 per platform. Our Facebook viewers leave after 5-8 s, so the long one must also work as a complete joke in its first 8 seconds. After 3 pairs, keep the length that wins; if platforms disagree, prefer the
 length that loses least everywhere. Give Cky his OWN little repeated sound or move; "huss huss huss" belongs to others.
 
 ## History
+
+### 25 Dec 2026
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| TikTok | Zack D. Films (zackdfilms92) | 8.0M followers; median 35 s, a shot every 2.5 s | opens in the middle of the story, calm voice (168 words/min) |
+| TikTok | Low Poly Shorts | 1.1M; median 44 s, a shot every 2.45 s | a visual surprise before any explanation |
+| TikTok | blocktowns | followers ?; 5.2M views, 132 s, 17 Nov | long rule story with a flip can work |
+| YouTube | Animal Verse | 24.4M views, over 100x its normal | loss and new family: a clear feeling in the title |
+| YouTube | Mati dance | 8.4M, over 100x | "X vs Y", understood at once |
+| YouTube | Mr. Smirk | 3.0M in 3 days, over 100x | "doesn't even exist": curiosity title |
+| Instagram | ai.creator.yu | 55.4K followers on 19 Dec, 37.6K on 2 Nov | polished 3D cartoon look; reels not visible |
+| Instagram | unnamed bunny-couple account (AdAnt, vendor's own claim) | 10.5K followers in 30 days, 47 reels; bunny reel 5.4M | same small characters again and again, moments people send to a friend |
+| Instagram | Before the Relationship (zoviz, own claim) | 5,101 views on day one, 14 s, watched 7 s | small account: quick question at the start |
+| Facebook | unnamed cartoon golfer (Postiz, own claim; Facebook and Instagram together) | 904K views in 2 weeks, one reel a day | one life-size hero drawn by code, like ours |
+Only ONE Facebook account tonight: search gave no others with numbers, and no browser was available in this run. Next night start with Facebook.
+Sources: reelpantry.com, makeviral.ai/blog/in-this-town-script, tubestats.io, instastatistics.com/ai.creator.yu, adant.ai, zoviz.com, postiz.com/blog/gemini-4-neon-animation. 25 web calls used.
 
 ### 24 Dec 2026
 | Platform | Account | Numbers | What we take |

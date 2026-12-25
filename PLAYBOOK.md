@@ -100,14 +100,16 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 
 **Platform profiles** (update every "make" run)
 
-| Platform | Starting slots (Harare) | Why these | Numbers on 24 Dec 2026, 18:20 (3 episodes: hints only) |
+| Platform | Slots now (Harare) | Why these | Numbers on 25 Dec 2026, 02:15 (4 episodes: hints only) |
 |---|---|---|---|
-| Instagram | 15:37, 23:37 | 3 PM strongest (Postfast); evenings and late-night Reels (Metricool) | watch 44% ep01, 48% ep01r, 35% ep02; early skips 25%, 41%, 37%; best: ep01r 1,184 views |
-| Facebook | 13:13, 19:37 or 17:13 | 12-14 h (Metricool), 15-17 h (Postfast), 12-20 h (Sprout) | people leave soonest: watch 28% ep01, 23% ep01r, 26% ep02; best: ep01 559 plays. Needs the threat or joke in second 1 |
-| TikTok | 21:13, 11:37 | 18-23 h (Buffer); weekend mornings (Buffer); hour matters least (Postfast) | full watch 24% ep01, 22% ep01r, 13% ep02; people leave at 3-5 s; best: ep01r 165 views |
-| YouTube | 17:13 or 19:37, 1 a day | 16-18 h (Buffer), 18-21 h (Metricool), Friday and Saturday strong | most views: ep01 1,031; ep01r 765 in its first 5.5 h |
+| Instagram | 21:13 + one test (17:13 on 25 Dec) | our two posts at 21:40 and 00:08 passed 1,260 views each; 14:53 got 261 in 11 h | average watch 12.0 s of 27 (44%) ep01, 9.8 of 21 (48%) ep01r, 9.1 of 26 (35%) ep02, 8.5 of 23 (37%) ep03; early skips 24%, 41%, 39%, 36%; best ep01 1,274 views |
+| Facebook | 19:37 + one test (13:13 on 25 Dec) | ep03 at 19:38: 284 plays in 6.6 h, ep02 at 14:53: 275 in 11 h | average watch 7.7 s (28%) ep01, 4.8 (23%) ep01r, 6.5 (25%) ep02, 6.9 (30%) ep03; best ep01 689 plays. Leaves soonest: the joke must be complete by second 8 |
+| TikTok | 23:37 and 11:37 | ep01r at 00:08 is best (166 views); 21:14 slow (50 in 5 h) | full watch 24%, 22%, 12%, 17%; still there at 5 s: 57% ep01, 44% ep01r, 35% ep02, 46% ep03; views 50-166 |
+| YouTube | 15:37, 1 a day | ep01r at 14:53: 765 views in 5.5 h | ep01 1,032 views, ep01r 1,020; watch time not published yet |
 
-Common so far: ep02 (long set-up, 25.8 s) holds worst on Instagram and TikTok; the visual joke ep01 has the fewest early skips. So: show the danger or the joke at once. Length is being tested (one of 60-70 s and one of 20-25 s, see `ACCOUNTS.md`).
+Common so far: 15-17% are gone after 1 second and 35-42% after 3 seconds in EVERY episode, whatever the topic. ep01, which starts in the middle of a visual joke, has the fewest early skips (24% on Instagram)
+and holds best at 5 s on TikTok; the three that open with "Imagine..." skip 36-41%. ep03 showed its threat early and still lost people, so an early threat alone is not enough.
+Now testing: no "Imagine", action already going in frame one, slower voice (ep05, ep06), and length (ep05 60.7 s against ep06 21.1 s).
 
 ## "Post" run
 
@@ -141,6 +143,9 @@ the Stranger. Face: `eye,pupil,open,px,py,brow,tilt(-worried +angry),mouth(smile
 Arms: raise -3.05 is straight up, -1.35 forward. `person({skin,jacket,trim,pants,shoe,closed})` makes new people; `mkHood` a hood. `look()` camera, `shake()`, `smoke()`,
 `boom()`, `chips()`, `K()` keyframes, `blink()`, `sunAt(x,y,z)` moves light and shadows to the scene, `setFire(true)` burns the bakery, `rb/cyl/sph/put/std/cv/spr` build props.
 Reusable sets in episode files: ep03.js Christmas living room, snow garden with house, snowman, giant present `pres()`; ep04.js lift cabin with floor display `led()`, sliding `doors()`, hallway, golden room, `age(n)`/`old()` for an old Cky.
+ep05.js classroom, grandma's kitchen, giant door, bench, toy car, chicken, robot (whole, broken, taped), teacher `TC`, grandma `GR`, sweater, `size()` shrink/grow with a stamp, sitting pose `sit()`, shot list `SHOTS` (easiest model for long episodes); ep06.js bedroom, a living shadow `shadow(pose)`, `dark(P,k)` turns a person into a shadow.
+Our own repeated sound: `lie()` in ep05_sound.py (falling slide and pop) whenever Cky shrinks.
+Do not run narr.py while a film is being made in the first minute (it needs nar.wav), and set the first CUT to 0. A one-minute film takes about 20-25 minutes.
 The city street, bakery, tower and skyline are in the kit; build new places inside the episode file (hide street objects you don't need) and move good ones into the kit.
 Everything is a function of `t`: no Math.random, no clocks. Characters are about 5 units tall. Keep faces above y 1200 px; the big word sits at y 1290.
 
@@ -154,12 +159,18 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 24 Dec 2026: 46% of 507 creators (1,000+ subscribers) say Shorts under 30 seconds do best for views, shares and saves; they name 18:00-20:00 and Saturday as best (Adobe Express, June 2026, self-reported survey: https://www.adobe.com/express/learn/blog/youtube-shorts-length-study). Conflicts with the 62-92 s of the big TikTok stories: test both lengths, see `ACCOUNTS.md`.
 - 24 Dec 2026: Shorts are 61% of measured YouTube views, but average Shorts view duration has "fallen dramatically" (Metricool, 799,718 videos, via Tubefilter 3 Aug 2026: https://www.tubefilter.com/2026/08/03/youtube-shorts-long-form-study-metricool/). The first seconds matter more.
 - 24 Dec 2026: Fruit Love Island, an animated micro-drama whose AUDIENCE VOTED on what happened next, passed 300M views in March 2026, and was also attacked as "AI slop" and partly removed by TikTok (https://en.wikipedia.org/wiki/Fruit_Love_Island). Take the voting, not the mass production.
+- 25 Dec 2026: medians over 8 TikTok videos per channel: Zack D. Films 35 s, a shot every 2.5 s, 168 words/min; Low Poly Shorts 44 s, 2.45 s, 213 words/min; Infographics Show 34 s, 3 s, 205; Kurzgesagt 71 s, 3.5 s, 159 (https://www.reelpantry.com/guides/how-to-make-animated-explainer-videos-like-zack-d-films). Speak slower than we did.
+- 25 Dec 2026: the "in this town" trend: one page says it is fading (growthcurve.co, 9 Dec), another still rising but slower (makeviral.ai). Keep the rule-then-flip structure, never the opening words. TikTok's Creator Rewards pays only videos over one minute (same pages).
+- 25 Dec 2026: among viral Roblox Shorts, titles average 8.5 words, 76% use an emoji, 44% an ALL-CAPS word (tubestats.io).
 - Posting times: Buffer 2026 studies (see "Posting times").
 
 ## Lessons from our own numbers
 
 - 24 Dec 2026 (only 2 posts, hours old: a hint, not a rule). On TikTok both videos keep about 70% of viewers at 3 s, then ep01r falls to 43% at 5 s and ep01 to 57%.
   The 3-5 s stretch is where people leave: show the threat or the twist on screen BEFORE second 3. Testing this in ep03 and ep04.
+
+- 25 Dec 2026 (4 posts, still a hint). Our narrator spoke about 280 words a minute in ep02-ep04; four big animated TikTok channels were measured at 159-213 (see below). ep05 and ep06 run at about 210-220.
+- 25 Dec 2026. Nobody has commented yet on any platform, so no part 2 from viewers' choices is possible. Endings now ask something that takes one or two words.
 
 ## Fixed rules
 

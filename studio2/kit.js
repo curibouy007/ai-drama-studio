@@ -1,5 +1,6 @@
 import * as THREE from './node_modules/three/build/three.module.js';
 import {RoundedBoxGeometry} from './node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js';
+await document.fonts.load('80px Bungee');
 const W=1080,H=1920,FPS=30;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const E={io:x=>x*x*(3-2*x),out:x=>1-(1-x)**3,in:x=>x*x*x,lin:x=>x,back:x=>1+2.7*(x-1)**3+1.7*(x-1)**2};
 // keyframes: K(t,[[time,value,ease?],...]), values are numbers or arrays
