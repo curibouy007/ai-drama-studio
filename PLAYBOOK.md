@@ -74,6 +74,12 @@ The owner likes the character type of XDJame's stories (soft layered hair, big s
 - Rooms deserve the same detail: patterned walls, pictures, plants, lamps, props that belong to the story.
 - Compare episodes with the new cast against ep01r-ep06 on the same platform (early skips, seconds watched, saves) and report it.
 
+## YouTube tips the owner sent (25 Dec 2026)
+
+Creative Blessing, "3 strategies" (a coach selling sessions; one person's experience, not proof): (1) newest video as the channel trailer, (2) share each upload as a post on the channel, (3) YouTube Studio > Analytics > Audience >
+"what your audience watches" shows which videos our viewers like. No. 3 is the useful one: when the owner sends that list, use it as the first source for ideas. 1 and 2 can only be done by hand in YouTube; Windsor can't. Don't ask for them daily.
+Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
+
 ## Endings (owner's decision, 25 Dec 2026)
 
 **No question at the end for now**: not in the narration, not on screen, not as the last line of a caption. Bring questions back only when the owner says so (he said: later, when we have grown).
