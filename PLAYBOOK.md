@@ -72,7 +72,7 @@ Every episode ends so well that people like it, save it, send it and watch again
 - Log the kind of ending ("ending": "comeback" | "payoff" | "twist", "loop": true/false) and compare likes, saves, shares and full-watch rate with ep01r-ep03, which ended on questions.
 - ep02 still ends on a question: before it goes to YouTube, give it a new ending like ep03b (new last lines, new last shots), or skip it.
 
-**Long or short: keep testing (owner, 25 Dec 2026).** One long and one short episode every day. In every daily summary give the score so far per platform: views, seconds watched, share watched, likes, saves and shares.
+**Long or short: keep testing (owner, 25 Dec 2026).** One long and one short episode every day. Study "Owner's own examples" in `ACCOUNTS.md` first: they decide the next long episode. In every daily summary give the score so far per platform: views, seconds watched, share watched, likes, saves and shares.
 
 ## Every platform on its own (owner's decision, 24 Dec 2026)
 

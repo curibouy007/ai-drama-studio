@@ -39,6 +39,16 @@ length that loses least everywhere. Give Cky his OWN little repeated sound or mo
   Seen so far only through a prompt, 0-19 s: blocky 3D, wide picture with bars above and below, a new place every few seconds (dark spider-web room, sunny street, gold, a big door).
   About 1 save for every 10 likes: people keep long stories. Story and ending not seen (TikTok asks for a login and birthday). Ask nothing; add details if the owner sends the video.
 
+- 25 Dec 2026: TikTok @minejame (XDJame), "Infinity magic power", https://www.tiktok.com/@minejame/video/7722085515603741965 . 1 min 57 s, 41K likes, 5,780 saves (1 per 7 likes), 1,708 shares, 122 comments.
+  Its 16 newest posts were all under 2 days old (so 8 or more a day). Likes: 18.1K "My Mom Is PREGNANT" (6 h), 12.3K "The weakest mom" (4 h), 3.0K "My sister deleted me" (1 day);
+  the other 13 had 3-594. So most posts stay small and a few carry the account; the three biggest are all about MOM or SISTER plus one impossible or emotional change.
+  Look: Roblox-like people in very detailed rooms and streets, one word on screen at a time, a prop or problem filling the cover. Only seconds 0-7 seen.
+
+**What both examples share -> test in the next long episode (night of 25-26 Dec)**: about 90 s instead of 60 (both are about 2 minutes), a FAMILY member of Cky (mom, dad, sister, grandma: our own designs)
+with one impossible change said in the first line, a new place every few seconds, warm or funny payoff. Title like "My mom got one year younger every day". Never use their stories, titles or characters.
+`narr.py` holds at most 90 s of sound: raise the 90 in `np.zeros(int(90*sr))` first. Filming takes about 1 s per frame, so start it early; if time runs short, make it 60-70 s.
+Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the second episode short (18-25 s) so long against short stays a fair test.
+
 ## History
 
 ### 25 Dec 2026
