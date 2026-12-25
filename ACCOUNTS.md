@@ -44,8 +44,13 @@ length that loses least everywhere. Give Cky his OWN little repeated sound or mo
   the other 13 had 3-594. So most posts stay small and a few carry the account; the three biggest are all about MOM or SISTER plus one impossible or emotional change.
   Look: Roblox-like people in very detailed rooms and streets, one word on screen at a time, a prop or problem filling the cover. Only seconds 0-7 seen.
 
+- 25 Dec 2026: TikTok @jexario (Jexario), 393.6K followers, 15.7M likes; also a small YouTube channel with a new rule every day. Every title is ONE rule you can SEE:
+  "your age changes every day" (40.1K likes by 17 Nov), "we pretend to be a GIANT shark" (24.3K likes), "everyone's footprints GLOW at night", "we live in FOUR different seasons at once" (got a part 2).
+  Same place every time, so viewers know the world. Videos themselves not seen (TikTok's list does not load without login). He also sells a course: nobody should buy it.
+  **Lesson: a rule must be a picture.** Test every idea: can you draw it in one frame, without words, and does it change the whole street? If not, choose another.
+
 **What both examples share -> test in the next long episode (night of 25-26 Dec)**: about 90 s instead of 60 (both are about 2 minutes), a FAMILY member of Cky (mom, dad, sister, grandma: our own designs)
-with one impossible change said in the first line, a new place every few seconds, warm or funny payoff. Title like "My mom got one year younger every day". Never use their stories, titles or characters.
+with one impossible change said in the first line, a new place every few seconds, warm or funny payoff. Title like "My mom got one year younger every day". Never use their stories, titles or characters. Combine with Jexario's lesson: the change must be visible in frame one (big, glowing, growing, wrong colour, wrong place), and it should happen in Cky's own home and street, so the place becomes familiar.
 `narr.py` holds at most 90 s of sound: raise the 90 in `np.zeros(int(90*sr))` first. Filming takes about 1 s per frame, so start it early; if time runs short, make it 60-70 s.
 Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the second episode short (18-25 s) so long against short stays a fair test.
 
