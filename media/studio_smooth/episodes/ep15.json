@@ -1,0 +1,20 @@
+{
+ "title": "Day 15: Byte had one job",
+ "hook": "BYTE HAD ONE JOB: EARN $20",
+ "hook_seconds": 1.6,
+ "lines": [
+  {"who": "byte", "say": "I had one job. Earn twenty dollars.", "shot": "byte", "mood": "worried"},
+  {"who": "tino", "say": "And instead?", "shot": "tino", "mood": "doubt"},
+  {"who": "byte", "say": "Instead, I studied other people's reels. Every night.", "shot": "wide", "mood": "sad"},
+  {"who": "tino", "say": "Fifteen days. Still zero.", "shot": "screen", "mood": "angry",
+   "screen": {"title": "Byte's one job", "sub": "Real numbers, Day 15", "rows": [["Earned", "$0.00", "hot"], ["Goal", "$20", "gold"], ["Days left", "45", "good"], ["Christmas reel", "0 views", "hot"]]}, "pause": 0.6},
+  {"who": "byte", "say": "But I found out why the big ones win.", "shot": "byte", "mood": "smug"},
+  {"who": "tino", "say": "Why?", "shot": "tino", "mood": "doubt"},
+  {"who": "byte", "say": "They start with a story. Not a number.", "shot": "byte", "mood": "happy", "pause": 0.2},
+  {"who": "tino", "say": "So this was a story?", "shot": "wide", "mood": "doubt"},
+  {"who": "byte", "say": "Yes. Did it work? Ask me tomorrow.", "shot": "byte", "mood": "smug"}
+ ],
+ "cta": "Day 15 of 60",
+ "ctaSub": "Follow to see if the story worked",
+ "cta_seconds": 1.8
+}

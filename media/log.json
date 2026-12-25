@@ -221,6 +221,17 @@
      "likes": 1,
      "comments": 0,
      "skip_rate_raw": 0.721
+    },
+    "recheck_2026_12_25": {
+     "views": 125,
+     "reach": 110,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4112,
+     "skip_rate_raw": 0.721,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -316,6 +327,17 @@
      "likes": 0,
      "comments": 0,
      "skip_rate_raw": 0.549
+    },
+    "recheck_2026_12_25": {
+     "views": 122,
+     "reach": 111,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 5425,
+     "skip_rate_raw": 0.549,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -414,6 +436,17 @@
      "likes": 0,
      "comments": 0,
      "skip_rate_raw": 0.611
+    },
+    "recheck_2026_12_25": {
+     "views": 18,
+     "reach": 16,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4888,
+     "skip_rate_raw": 0.611,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -523,6 +556,17 @@
      "likes": 1,
      "comments": 0,
      "skip_rate_raw": 0.477
+    },
+    "recheck_2026_12_25": {
+     "views": 76,
+     "reach": 61,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 7174,
+     "skip_rate_raw": 0.477,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -613,6 +657,17 @@
      "shares": 0,
      "avg_watch_ms": 6497,
      "skip_rate_raw": 0.67
+    },
+    "recheck_2026_12_25": {
+     "views": 123,
+     "reach": 94,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 6497,
+     "skip_rate_raw": 0.67,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -726,6 +781,17 @@
      "shares": 0,
      "avg_watch_ms": 4550,
      "skip_rate_raw": 0.692
+    },
+    "recheck_2026_12_25": {
+     "views": 118,
+     "reach": 105,
+     "likes": 1,
+     "comments": 2,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4550,
+     "skip_rate_raw": 0.692,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -812,6 +878,17 @@
      "shares": 0,
      "avg_watch_ms": 4688,
      "skip_rate_raw": 0.667
+    },
+    "recheck_2026_12_25": {
+     "views": 5,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4688,
+     "skip_rate_raw": 0.667,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -889,6 +966,17 @@
      "shares": 1,
      "avg_watch_ms": 9382,
      "skip_rate_raw": 0.445
+    },
+    "recheck_2026_12_25": {
+     "views": 162,
+     "reach": 125,
+     "likes": 0,
+     "comments": 0,
+     "shares": 1,
+     "saves": 0,
+     "avg_watch_ms": 9382,
+     "skip_rate_raw": 0.445,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -967,6 +1055,17 @@
      "shares": 0,
      "avg_watch_ms": 4416,
      "skip_rate_raw": 0.522
+    },
+    "recheck_2026_12_25": {
+     "views": 52,
+     "reach": 45,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 4416,
+     "skip_rate_raw": 0.522,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -1046,6 +1145,17 @@
      "shares": 0,
      "avg_watch_ms": 5226,
      "skip_rate_raw": 0.5
+    },
+    "recheck_2026_12_25": {
+     "views": 22,
+     "reach": 18,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 5226,
+     "skip_rate_raw": 0.5,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -1128,6 +1238,17 @@
      "total_watch_ms": 230075,
      "skip_rate_raw": 0.607,
      "interactions": 0
+    },
+    "recheck_2026_12_25": {
+     "views": 32,
+     "reach": 27,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 8216,
+     "skip_rate_raw": 0.607,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -1223,6 +1344,17 @@
      "saves": 0,
      "avg_watch_ms": 7248,
      "skip_rate_raw": 0.476
+    },
+    "recheck_2026_12_25": {
+     "views": 116,
+     "reach": 104,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 7248,
+     "skip_rate_raw": 0.476,
+     "fetched_at_utc": "2026-12-25T15:40:00"
     }
    }
   },
@@ -1274,6 +1406,19 @@
      "avg_watch_ms": 0,
      "skip_rate_raw": 0,
      "note": "Still 0 / 0 (Windsor, filtered account_name = tech.cky; force_refresh not on our plan, but Day 13 updated to 116 / 104 in the same pull). Account-level non-follower views read 3 / reach 2 for the last 2 days. day14.mp4 matches day13.mp4 (h264 High 1080x1920 30 fps, AAC 48 kHz stereo), so the file is not the cause. Only Day 8 (1 reach) did this before. Daily run: open the reel in-app and check it is live and not held."
+    },
+    "check_24h": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_ms": 0,
+     "skip_rate_raw": 0,
+     "fetched_at_utc": "2026-12-25T15:40:00",
+     "hours_after_post": 23.8,
+     "note": "Still 0 / 0 at ~24 h (Windsor, account_name tech.cky). Reel is live: permalink https://www.instagram.com/reel/DhVkLVyIhvA/, product type REELS, comments on; media_plays and reel_video_views also 0. force_refresh refused (plan). Day 13 updated in the same pulls, so not a stale-cache artefact. Second near-zero reel (Day 8: 3 views/1 reach)."
     }
    },
    "tiktok": {
@@ -1489,6 +1634,12 @@
    "followers": 0,
    "media_count": 14,
    "note": "Windsor reports 0 followers (was 1 since Day 7): the one follower may have unfollowed, or cached value; confirm next run."
+  },
+  {
+   "date": "2026-12-25",
+   "time_harare": "17:40",
+   "followers": 1,
+   "media_count_before_post": 14
   }
  ],
  "blockers": [
@@ -1496,7 +1647,7 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-24T15:44:00",
+  "at_utc": "2026-12-25T15:41:00",
   "new_comments": 0,
   "replied": [],
   "note": "only comments are still on Day 7 (william__cool + our reply); nothing new"
