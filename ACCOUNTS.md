@@ -33,6 +33,12 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 per platform. Our Facebook viewers leave after 5-8 s, so the long one must also work as a complete joke in its first 8 seconds. After 3 pairs, keep the length that wins; if platforms disagree, prefer the
 length that loses least everywhere. Give Cky his OWN little repeated sound or move; "huss huss huss" belongs to others.
 
+## Owner's own examples (study these first)
+
+- 25 Dec 2026: TikTok @rex_animation4 (shown as "plotter"), https://www.tiktok.com/@rex_animation4/video/7722106454995586356 . 2 min 20 s, 11K likes, 1,099 saves, 56 comments, 242 shares.
+  Seen so far only through a prompt, 0-19 s: blocky 3D, wide picture with bars above and below, a new place every few seconds (dark spider-web room, sunny street, gold, a big door).
+  About 1 save for every 10 likes: people keep long stories. Story and ending not seen (TikTok asks for a login and birthday). Ask nothing; add details if the owner sends the video.
+
 ## History
 
 ### 25 Dec 2026
