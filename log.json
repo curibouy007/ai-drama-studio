@@ -493,7 +493,13 @@
    "metrics": {},
    "youtube": "waiting",
    "ending": "twist",
-   "loop": true
+   "loop": true,
+   "posts": {
+    "facebook": {
+     "id": "1055398167618539",
+     "at": "2026-12-25T13:14+02:00"
+    }
+   }
   }
  ],
  "account_totals": [

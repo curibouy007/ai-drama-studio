@@ -58,8 +58,10 @@
    "episode": "ep06",
    "file": "ep06.mp4",
    "text": "His shadow was one second late... and then it waved FIRST 😱\n\n#animation",
-   "state": "planned",
-   "why": "test: Metricool names 12-14 h; shortest video for the platform where people leave soonest"
+   "state": "posted",
+   "why": "test: Metricool names 12-14 h; shortest video for the platform where people leave soonest",
+   "posted_at": "2026-12-25T13:14+02:00",
+   "id": "1055398167618539"
   },
   {
    "at": "2026-12-25T15:37+02:00",
