@@ -103,6 +103,9 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
 - Lessons:
   - Day 14 at 21 h (one video, so a first clue only): 172 views, 7 likes, 1 new follower on TikTok while the same file had 0 reach on Instagram.
     Retention: 54% still watching at 3 s, 25% at 9 s, 15% at 10 s, 5% at the end. Bring the payoff forward and cut dead time in the first 3 s.
+  - Day 15 at 24 h (two videos, still early): 160 views, 7 likes, about level with Day 14 (172 at 21 h; 243 at 45 h). Two different hooks
+    lose viewers the same way: 52-56% left at 3 s, 6-7% watch to the end. Day 15 fell faster in the middle (25% left at 7 s, Day 14 35%).
+    Next test: a new turn or the payoff by 5-7 s.
 
 ## Research scope: worldwide
 

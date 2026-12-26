@@ -1462,6 +1462,32 @@
             "10s": 0.15,
             "16s": 0.05
           }
+        },
+        "check_45h": {
+          "fetched_at_utc": "2026-12-26T18:23:00",
+          "hours_after_post": 45.4,
+          "video_id": "7722978445348605202",
+          "views": 243,
+          "reach": 73,
+          "avg_watch_s": 6.27,
+          "duration_s": 16.8,
+          "full_watch_rate": 0.0652,
+          "likes": 9,
+          "comments": 0,
+          "shares": 0,
+          "favorites": null,
+          "new_followers": 1,
+          "account_followers": 8,
+          "retention": {
+            "1s": 0.81,
+            "3s": 0.56,
+            "5s": 0.43,
+            "7s": 0.35,
+            "9s": 0.26,
+            "10s": 0.18,
+            "16s": 0.07
+          },
+          "note": "Windsor served this from its cache; the exact age of the numbers is not stated"
         }
       }
     },
@@ -1535,6 +1561,34 @@
         "posted_at_utc": "2026-12-25T18:22:34",
         "caption": "My AI had ONE job. It watched other people's videos instead 😭 Would you fire it? Day 15 of 60\n\n#ai #claude #aitools #buildinpublic",
         "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
+      },
+      "tiktok_metrics": {
+        "check_24h": {
+          "fetched_at_utc": "2026-12-26T18:23:00",
+          "hours_after_post": 24.0,
+          "video_id": "7723308704967249170",
+          "views": 160,
+          "reach": null,
+          "avg_watch_s": 5.9,
+          "duration_s": 17.003,
+          "full_watch_rate": 0.0591,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "favorites": 1,
+          "new_followers": 0,
+          "account_followers": 8,
+          "retention": {
+            "1s": 0.84,
+            "3s": 0.52,
+            "5s": 0.37,
+            "7s": 0.25,
+            "9s": 0.18,
+            "10s": 0.17,
+            "16s": 0.08
+          },
+          "note": "Windsor served this from its cache; the exact age of the numbers is not stated"
+        }
       }
     },
     {
@@ -1558,7 +1612,13 @@
         "#automation",
         "#zimbabwe",
         "#buildinpublic"
-      ]
+      ],
+      "tiktok": {
+        "account": "tech.cky",
+        "posted_at_utc": "2026-12-26T18:27:34",
+        "caption": "My AI made one wish. Not money. Not followers. I still said no 😅 Would you say yes? Day 16 of 60\n\n#ai #claude #aitools #buildinpublic",
+        "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
+      }
     }
   ],
   "follower_history": [
