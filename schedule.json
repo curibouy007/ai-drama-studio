@@ -186,10 +186,12 @@
    "episode": "ep06",
    "file": "ep06ig.mp4",
    "text": "Your shadow is one second late... then it waves FIRST 😱\n\n#animation #3danimation #storytime #spooky #animatedstory",
-   "state": "planned",
+   "state": "posted",
    "why": "number: ep01 at 21:40 got 1,282 views; ep06 moved here from 17:13",
    "failed": "2026-12-25 21:15 and one retry: Instagram error 2207077 (media upload failed), nothing was published. File is fine: same format as ep04, which went out at 17:14. If it fails again, mark blocked and tell the owner",
-   "note": "freshly encoded copy, in case Instagram disliked the first file"
+   "note": "freshly encoded copy, in case Instagram disliked the first file",
+   "posted_at": "2026-12-26T21:15+02:00",
+   "id": "17935485957431653"
   },
   {
    "at": "2026-12-26T23:37+02:00",
