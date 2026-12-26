@@ -555,7 +555,7 @@
    "id": "ep04",
    "name": "The lift where every floor makes you older",
    "seconds": 24.4,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated",
    "hook": "Imagine every floor in this lift makes you one year older",
    "caption": "Every floor makes you ONE YEAR older... but some friends always know you 🥹",
@@ -591,6 +591,10 @@
     "youtube": {
      "id": "JeTt6kjDcVQ",
      "at": "2026-12-26T15:38+02:00"
+    },
+    "facebook": {
+     "id": "1498650329081390",
+     "at": "2026-12-26T19:39+02:00"
     }
    },
    "metrics_history": [
