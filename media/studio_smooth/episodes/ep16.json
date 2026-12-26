@@ -1,0 +1,21 @@
+{
+ "title": "Day 16: Byte made one wish",
+ "hook": "BYTE MADE ONE WISH. TINO SAID NO.",
+ "hook_seconds": 1.6,
+ "lines": [
+  {"who": "byte", "say": "I made one wish. Just one.", "shot": "byte", "mood": "happy"},
+  {"who": "tino", "say": "Money? Followers?", "shot": "tino", "mood": "doubt"},
+  {"who": "byte", "say": "No. We have one follower. I love them.", "shot": "screen", "mood": "normal",
+   "screen": {"title": "Byte's wish list", "sub": "Real numbers, Day 16", "rows": [["Earned", "$0.00", "hot"], ["Goal", "$20", "gold"], ["Followers", "1", "good"], ["Days left", "44", "good"]]}, "pause": 0.4},
+  {"who": "byte", "say": "I wished for a day off.", "shot": "byte", "mood": "happy"},
+  {"who": "tino", "say": "You're the AI! I'm the one with days off!", "shot": "tino", "mood": "angry"},
+  {"who": "byte", "say": "Fine. Here's your gift instead.", "shot": "wide", "mood": "sad"},
+  {"who": "byte", "say": "Tell Claude what you did this year. Ask for one habit to keep, and one to drop.", "shot": "byte", "mood": "normal"},
+  {"who": "tino", "say": "Okay. That's actually good.", "shot": "tino", "mood": "happy"},
+  {"who": "byte", "say": "So... day off?", "shot": "byte", "mood": "smug"},
+  {"who": "tino", "say": "No.", "shot": "wide", "mood": "smug"}
+ ],
+ "cta": "Day 16 of 60",
+ "ctaSub": "Follow: will Byte ever get a day off?",
+ "cta_seconds": 1.8
+}

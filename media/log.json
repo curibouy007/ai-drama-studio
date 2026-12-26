@@ -1426,6 +1426,12 @@
           "views": 0,
           "reach": 0,
           "note": "Still 0 / 0 while Day 13 (116/104) and Day 15 (43/35) read fresh in the same pull: Day 14 was not distributed at all."
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-26T15:45:00",
+          "views": 0,
+          "reach": 0,
+          "note": "still 0 at ~48 h: never distributed"
         }
       },
       "tiktok": {
@@ -1508,6 +1514,20 @@
           "skip_rate_raw": 0.429,
           "interactions": 0,
           "note": "Grew 24 -> 35 reach since 2.7 h. Best ~11 h reach since Day 9 (Days 10-13 at ~11 h: 26, 17, 10, 21), with skip 42.9% and 5.0 s avg of 17 s (29%). Story-first one-job hook in SMOOTH style is distributing normally; 0 interactions. Fresh pull (cache_age empty), filtered account_name = tech.cky. Judge at 24 h vs ~100 norm."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-26T15:45:00",
+          "hours_after_post": 23.9,
+          "views": 77,
+          "reach": 57,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8445,
+          "skip_rate_raw": 0.439,
+          "interactions": 0,
+          "note": "Grew 35 -> 57 reach after 11 h. Avg watch 8.4 s of 17 s = 50%, best watch share of all 15 reels (Day 9 41%). Reach about half the ~100 norm; 0 interactions. Fresh pull (cache_age empty), account_name = tech.cky."
         }
       },
       "tiktok": {
@@ -1516,6 +1536,18 @@
         "caption": "My AI had ONE job. It watched other people's videos instead 😭 Would you fire it? Day 15 of 60\n\n#ai #claude #aitools #buildinpublic",
         "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
       }
+    },
+    {
+      "day": 16,
+      "file": "media/videos/day16.mp4",
+      "script": "media/studio_smooth/episodes/ep16.json",
+      "hook": "BYTE MADE ONE WISH. TINO SAID NO.",
+      "topic": "year-end mystery: Byte's one wish isn't money or followers (real: $0.00 of $20, 1 follower, 44 days left), it's a day off; Tino says no; consolation gift = one real prompt (tell Claude what you did this year, ask for one habit to keep and one to drop); 'So... day off?' 'No.'",
+      "length_s": 18.19,
+      "first_frame": "Byte close-up (happy) with caps hook text",
+      "change_tested": "second story-first/mystery hook in a row (Day 15 lane, best watch share); hook text free of holiday/date words (Day 4/14 lesson); one real prompt for viewers",
+      "prompt_reply": "Here it is: tell Claude what you did this year (wins, flops, habits), then ask: 'Pick ONE habit I should keep and ONE I should drop next year, and say why in one line each.' - Byte",
+      "posted": false
     }
   ],
   "follower_history": [
@@ -1741,6 +1773,12 @@
       "time_harare": "04:36",
       "followers": 1,
       "note": "Windsor, account_name = tech.cky"
+    },
+    {
+      "date": "2026-12-26",
+      "time_harare": "17:45",
+      "followers": 1,
+      "media_count_before_post": 15
     }
   ],
   "blockers": [
@@ -1748,10 +1786,10 @@
     "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
   ],
   "comments_checked": {
-    "at_utc": "2026-12-25T15:41:00",
+    "at_utc": "2026-12-26T15:46:00",
     "new_comments": 0,
     "replied": [],
-    "note": "only comments are still on Day 7 (william__cool + our reply); nothing new"
+    "note": "only comments still Day 7 (william__cool + our reply); nothing new"
   },
   "research_runs": [
     {

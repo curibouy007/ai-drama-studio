@@ -505,6 +505,7 @@ stated unless noted).
 
 - Day 15 early check (2.7 h, 20:36 Harare): 32 views, 24 reach, 0 interactions, skip 40% (second-best hold after Day 13), avg watch 5.5 s of 17 s (32%). Normal start right after Day 14's 0 reach, with the same SMOOTH style and tags, so the SMOOTH render is not what blocked Day 14; the Christmas-song hook/frame is the likelier cause (like Day 4's trend frame). Story-first 'one job' hook holds well; judge reach at 24 h vs the ~100 norm. Followers 1, Day 14 still 0.
 - Day 15 at ~10.8 h (04:36 Harare): 43 views, 35 reach, skip 42.9%, avg watch 5.0 s of 17 s (29%), 0 interactions; grew from 24 at 2.7 h and the best ~11 h reach since Day 9 (Days 10-13: 26, 17, 10, 21). The story-first 'one job' hook in SMOOTH style distributes normally, so Day 14's 0 (still 0 at 35 h) points at the Christmas frame, not the style. Next ideas keep story/mystery hooks and keep holiday words out of hook text.
+- Day 15 at 24 h: 77 views, 57 reach, skip 43.9%, avg watch 8.4 s of 17 s (50%, best watch share of all 15 reels), 0 interactions. Grew late (35 -> 57) but stayed near half the ~100 norm. Story-first hooks now hold best (Day 13 controversy, Day 15 one-job) while reach still lacks a send; Day 14 still 0 at 48 h. Day 16 repeats the story/mystery lane ('ONE WISH') with no holiday words in the hook to confirm it.
 
 ## Money plan (once there is an audience)
 
