@@ -117,8 +117,50 @@
       "views": 1032,
       "likes": 5
      }
+    },
+    {
+     "read_at": "2026-12-26T02:15+02:00",
+     "instagram": {
+      "views": 1282,
+      "reach": 906,
+      "avg_watch_s": 12.0,
+      "skip_rate": 0.243,
+      "likes": 8,
+      "saves": 1,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 563,
+      "avg_watch_s": 7.7,
+      "reactions": 12,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 108,
+      "avg_watch_s": 12.59,
+      "full_watch_rate": 0.2532,
+      "likes": 6,
+      "retention": {
+       "1s": 0.84,
+       "3s": 0.66,
+       "5s": 0.56,
+       "10s": 0.4,
+       "end": 0.23
+      }
+     },
+     "youtube": {
+      "views": 1364,
+      "likes": 5,
+      "engaged_views": 472,
+      "average_view_duration_s": 25.4,
+      "average_view_percentage": 70.6,
+      "note": "watch numbers cover 23 Dec, 1,039 views; 1,016 of them from the Shorts feed"
+     }
     }
-   ]
+   ],
+   "note": "file removed from the videos branch on 26 Dec (posted everywhere, only the newest 10 stay)"
   },
   {
    "id": "ep01r",
@@ -238,6 +280,43 @@
       "views": 1020,
       "likes": 6
      }
+    },
+    {
+     "read_at": "2026-12-26T02:15+02:00",
+     "instagram": {
+      "views": 1274,
+      "reach": 974,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.404,
+      "likes": 14,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 245,
+      "avg_watch_s": 4.8,
+      "reactions": 2,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 166,
+      "avg_watch_s": 9.79,
+      "full_watch_rate": 0.2214,
+      "likes": 4,
+      "retention": {
+       "1s": 0.84,
+       "3s": 0.63,
+       "5s": 0.44,
+       "10s": 0.35,
+       "end": 0.22
+      }
+     },
+     "youtube": {
+      "views": 1020,
+      "likes": 7
+     }
     }
    ]
   },
@@ -265,7 +344,7 @@
     "shorts"
    ],
    "metrics": {},
-   "youtube": "waiting",
+   "youtube": "skipped",
    "posted_at": "2026-12-24T14:53+02:00",
    "slot": "14:53",
    "ids": {
@@ -321,8 +400,42 @@
        "end": 0.1
       }
      }
+    },
+    {
+     "read_at": "2026-12-26T02:15+02:00",
+     "instagram": {
+      "views": 292,
+      "reach": 234,
+      "avg_watch_s": 8.9,
+      "skip_rate": 0.379,
+      "likes": 3,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 220,
+      "avg_watch_s": 6.4,
+      "reactions": 1,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 65,
+      "avg_watch_s": 7.92,
+      "full_watch_rate": 0.1214,
+      "likes": 1,
+      "retention": {
+       "1s": 0.82,
+       "3s": 0.59,
+       "5s": 0.35,
+       "10s": 0.2,
+       "end": 0.11
+      }
+     }
     }
-   ]
+   ],
+   "youtube_note": "ends on a question and holds worst on TikTok, Facebook and Instagram; 5 better videos wait"
   },
   {
    "id": "ep03",
@@ -396,6 +509,44 @@
        "end": 0.2
       }
      }
+    },
+    {
+     "read_at": "2026-12-26T02:15+02:00",
+     "instagram": {
+      "views": 152,
+      "reach": 136,
+      "avg_watch_s": 8.4,
+      "skip_rate": 0.363,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 246,
+      "avg_watch_s": 6.9,
+      "reactions": 1,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 56,
+      "avg_watch_s": 10.63,
+      "full_watch_rate": 0.1556,
+      "likes": 2,
+      "retention": {
+       "1s": 0.84,
+       "3s": 0.6,
+       "5s": 0.47,
+       "10s": 0.37,
+       "end": 0.2
+      }
+     },
+     "youtube": {
+      "views": 1055,
+      "likes": 9,
+      "note": "ep03b, 10.6 h after posting"
+     }
     }
    ],
    "youtube_version": "ep03b.mp4: new looping ending without a question (25 Dec)"
@@ -437,7 +588,36 @@
      "id": "17898809415438689",
      "at": "2026-12-25T17:14+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-26T02:15+02:00",
+     "note": "hours after posting: Instagram 9, TikTok 14.6",
+     "instagram": {
+      "views": 1970,
+      "reach": 1267,
+      "avg_watch_s": 16.2,
+      "skip_rate": 0.241,
+      "likes": 11,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 275,
+      "avg_watch_s": 14.4,
+      "full_watch_rate": 0.3222,
+      "likes": 6,
+      "retention": {
+       "1s": 0.86,
+       "3s": 0.7,
+       "5s": 0.6,
+       "10s": 0.45,
+       "end": 0.3
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ep05",
@@ -479,7 +659,34 @@
      "id": "posted, no id returned",
      "at": "2026-12-25T23:38+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-26T02:15+02:00",
+     "note": "hours after posting: Facebook 6.6, TikTok 2.6",
+     "facebook": {
+      "video_views": 197,
+      "avg_watch_s": 15.4,
+      "reactions": 1,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 32,
+      "avg_watch_s": 22.86,
+      "full_watch_rate": 0.1935,
+      "likes": 3,
+      "retention": {
+       "1s": 0.89,
+       "3s": 0.69,
+       "5s": 0.65,
+       "10s": 0.51,
+       "end": 0.15
+      },
+      "new_followers": 2
+     }
+    }
+   ]
   },
   {
    "id": "ep06",
@@ -518,7 +725,86 @@
      "at": "2026-12-25T13:14+02:00"
     }
    },
-   "notes_posting": "Instagram 25 Dec 21:15: error 2207077 twice, not published; moved to 26 Dec 17:13"
+   "notes_posting": "Instagram 25 Dec 21:15: error 2207077 twice, not published; moved to 26 Dec 17:13",
+   "metrics_history": [
+    {
+     "read_at": "2026-12-26T02:15+02:00",
+     "note": "13 h after posting",
+     "facebook": {
+      "video_views": 225,
+      "avg_watch_s": 8.2,
+      "reactions": 1,
+      "shares": 0,
+      "comments": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "ep07",
+   "name": "My little sister's hair turned into real clouds",
+   "seconds": 59.2,
+   "status": "ready",
+   "style": "smooth narrated, NEW CAST, LONG (about one minute)",
+   "made_for": "Instagram and YouTube first (long, warm; viewers there stay longest)",
+   "hook": "My little sister woke up with real clouds for hair",
+   "caption": "Her hair is made of REAL clouds... and when she cries, it rains in our house 🌧️",
+   "youtube_title": "My little sister woke up with REAL CLOUDS for hair ☁️😱 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#family",
+    "#animatedstory"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "little sister",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "RETENTION: (1) 30-40% leave between 1 s and 5 s everywhere: the impossible thing is on screen in frame one, big and growing, and changes colour or weather every 1.5-3 s; (2) long stories lose people late (ep05 falls from 28% to 15% between 44 s and the end on TikTok): the big emotional turn (umbrellas, cry) sits at 42-50 s, a new picture (rainbow) at 53 s, the twist in the last 2 s. Also the new family cast against ep05",
+   "pattern": "a rule you can SEE in one frame (Jexario) + a family member and one impossible change (XDJame) + storm shot in quiet evening light, feelings first (MidnightBloz) + same hero again (all platforms)",
+   "metrics": {},
+   "youtube": "waiting",
+   "ending": "twist",
+   "loop": true,
+   "cast": "family"
+  },
+  {
+   "id": "ep08",
+   "name": "Dad's beard grows every time he says I'm not scared",
+   "seconds": 24.1,
+   "status": "ready",
+   "style": "smooth narrated, NEW CAST, SHORT",
+   "made_for": "Facebook and TikTok first (viewers there leave soonest)",
+   "hook": "Every time dad says, I'm not scared, his beard grows",
+   "caption": "Every time dad says \"I'm not scared\", his beard GROWS 😂",
+   "youtube_title": "Dad's beard GROWS every time he says \"I'm not scared\" 😂 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#funny",
+    "#family",
+    "#storytime"
+   ],
+   "tags": [
+    "3d animation",
+    "funny animation",
+    "animated story",
+    "dad joke",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "RETENTION: Facebook viewers leave after 5-8 s: the whole joke is complete by second 5 (spider, 'I'm not scared', beard) and then gets bigger every 2 s (four sizes by second 11). Works without sound. LENGTH: short against ep07",
+   "pattern": "one rule said at once + the same thing escalating (ep04, our best) + silent visual joke (Jake Fellman type) + the rule jumps to somebody else at the end",
+   "metrics": {},
+   "youtube": "waiting",
+   "ending": "twist",
+   "loop": true,
+   "cast": "family"
   }
  ],
  "account_totals": [
@@ -535,6 +821,23 @@
    "tiktok_followers": 2,
    "facebook_followers": 2,
    "note": "no comments anywhere yet; audience countries still empty; YouTube watch time not available yet"
+  },
+  {
+   "read_at": "2026-12-26T02:15+02:00",
+   "youtube_subscribers": 3,
+   "instagram_followers": 0,
+   "tiktok_followers": 3,
+   "facebook_followers": 2,
+   "youtube_countries_23_dec": {
+    "Germany": 339,
+    "Brazil": 96,
+    "United States": 80,
+    "Mexico": 60,
+    "Indonesia": 39,
+    "Colombia": 28,
+    "Philippines": 24
+   },
+   "note": "no comments anywhere yet; first YouTube watch time and countries (23 Dec only, 666 of 1,039 views have a country). Facebook 'plays' field came back 0 this time, so Facebook views are total_video_views from now on (a little lower than the old plays)"
   }
  ]
 }

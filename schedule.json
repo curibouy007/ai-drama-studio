@@ -122,36 +122,43 @@
    "file": "ep06.mp4",
    "text": "Your shadow is one second late... then it waves FIRST 😱\n\n#animation #3danimation #storytime #spooky",
    "state": "planned",
-   "why": "study: weekend mornings (Buffer)"
+   "why": "number: ep04 at 11:38 is our best TikTok (275 views in 14.6 h, 32% watched it all); slot kept"
+  },
+  {
+   "at": "2026-12-26T13:13+02:00",
+   "platform": "facebook",
+   "episode": "ep08",
+   "file": "ep08.mp4",
+   "text": "Every time dad says \"I'm not scared\", his beard GROWS 😂\n\n#animation #family",
+   "state": "planned",
+   "why": "number: at 13:14 ep06 got 225 views in 13 h, as many as the evening posts; added because the joke is complete by second 5, for the viewers who leave soonest"
   },
   {
    "at": "2026-12-26T15:37+02:00",
    "platform": "youtube",
-   "episode": "ep06",
-   "file": "ep06.mp4",
-   "text": "Your shadow is one second late... then it waves first 😱\n\n#animation #3danimation #storytime #spooky #shorts",
+   "episode": "ep04",
+   "file": "ep04.mp4",
+   "text": "Every floor makes you ONE YEAR older... but some friends always know you 🥹\n\n#animation #3danimation #storytime #friendship #shorts",
    "state": "planned",
-   "why": "number: same afternoon window as ep01r (1,020 views). ep02 waits: 4 videos wait for YouTube and it holds worst",
-   "title": "Your shadow is one second late... then it waves FIRST 😱 #shorts",
+   "why": "number: ep03b at 15:38 got 1,055 views in 10.6 h, slot kept. ep04 instead of ep06: it is the best on Instagram and TikTok",
+   "title": "Every floor makes you ONE YEAR older... 😱 #shorts",
    "tags": [
     "3d animation",
     "animated story",
-    "what would you do",
+    "would you rather",
+    "friendship story",
     "storytime",
-    "shorts",
-    "shadow story"
+    "shorts"
    ]
   },
   {
    "at": "2026-12-26T17:13+02:00",
    "platform": "instagram",
-   "episode": "ep06",
-   "file": "ep06ig.mp4",
-   "text": "Your shadow is one second late... then it waves FIRST 😱\n\n#animation #3danimation #storytime #spooky #animatedstory",
+   "episode": "ep07",
+   "file": "ep07.mp4",
+   "text": "Her hair is made of REAL clouds... and when she cries, it rains in our house 🌧️\n\n#animation #3danimation #storytime #family #animatedstory",
    "state": "planned",
-   "why": "number: ep01 posted at 21:40 is our best there (1,274 views, fewest early skips); moved from 23:37 (ep03: 151 views in 2.6 h). Moved from 25 Dec 21:13: Instagram refused the upload twice",
-   "failed": "2026-12-25 21:15 and one retry: Instagram error 2207077 (media upload failed), nothing was published. File is fine: same format as ep04, which went out at 17:14. If it fails again, mark blocked and tell the owner",
-   "note": "freshly encoded copy, in case Instagram disliked the first file"
+   "why": "number: ep04 at 17:14 got 1,970 views in 9 h, the best of all our posts, so the strongest new story goes here; ep06 moves to 21:13"
   },
   {
    "at": "2026-12-26T19:37+02:00",
@@ -160,16 +167,81 @@
    "file": "ep04.mp4",
    "text": "Every floor made him one year older... and his best friend still knew him 🥹\n\n#animation #friendship",
    "state": "planned",
-   "why": "number: best starting slot so far, see 25 Dec"
+   "why": "number: ep05 at 19:38 held 15.4 s, our longest on Facebook; views are the same in every slot (197-246), so the slot is still a guess"
   },
   {
    "at": "2026-12-26T21:13+02:00",
+   "platform": "instagram",
+   "episode": "ep06",
+   "file": "ep06ig.mp4",
+   "text": "Your shadow is one second late... then it waves FIRST 😱\n\n#animation #3danimation #storytime #spooky #animatedstory",
+   "state": "planned",
+   "why": "number: ep01 at 21:40 got 1,282 views; ep06 moved here from 17:13",
+   "failed": "2026-12-25 21:15 and one retry: Instagram error 2207077 (media upload failed), nothing was published. File is fine: same format as ep04, which went out at 17:14. If it fails again, mark blocked and tell the owner",
+   "note": "freshly encoded copy, in case Instagram disliked the first file"
+  },
+  {
+   "at": "2026-12-26T23:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep07",
+   "file": "ep07.mp4",
+   "text": "My sister's hair is REAL clouds ☁️ When she cries, it rains 😢\n\n#animation #3danimation #storytime #family",
+   "state": "planned",
+   "why": "number: ep01r at 00:08 is second best (166 views); long stories are watched longest here (ep05 22.9 s)"
+  },
+  {
+   "at": "2026-12-27T11:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep08",
+   "file": "ep08.mp4",
+   "text": "Dad says \"I'm not scared\"... and his beard GROWS 😂\n\n#animation #3danimation #funny #dad",
+   "state": "planned",
+   "why": "number: 11:37 is the best TikTok slot so far (ep04, 275 views)"
+  },
+  {
+   "at": "2026-12-27T13:13+02:00",
+   "platform": "facebook",
+   "episode": "ep07",
+   "file": "ep07.mp4",
+   "text": "When my little sister cries, it rains in our house... so we told her: cry 🥹\n\n#animation #family",
+   "state": "planned",
+   "why": "test: the long story at midday against ep05 (long) at 19:38"
+  },
+  {
+   "at": "2026-12-27T17:13+02:00",
+   "platform": "instagram",
+   "episode": "ep08",
+   "file": "ep08.mp4",
+   "text": "Every time dad says \"I'm not scared\", his beard GROWS 😂\n\n#animation #3danimation #funny #family #animatedstory",
+   "state": "planned",
+   "why": "number: best Instagram slot so far (ep04, 1,970 views in 9 h); checks if the slot or the story did it"
+  },
+  {
+   "at": "2026-12-27T19:37+02:00",
+   "platform": "youtube",
+   "episode": "ep07",
+   "file": "ep07.mp4",
+   "text": "Her hair is made of REAL clouds... and when she cries, it rains in our house 🌧️\n\n#animation #3danimation #storytime #family #shorts",
+   "state": "planned",
+   "why": "test: half of the viewers with a known country are in Germany (339 of 666), 19:37 here is 18:37 there; afternoon stays the reference (1,020-1,055 views)",
+   "title": "My little sister woke up with REAL CLOUDS for hair ☁️😱 #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "little sister",
+    "storytime",
+    "shorts"
+   ]
+  },
+  {
+   "at": "2026-12-27T21:13+02:00",
    "platform": "instagram",
    "episode": "ep05",
    "file": "ep05.mp4",
    "text": "Every lie makes you SMALLER... and the last one hurts the most 😢\n\n#animation #3danimation #storytime #friendship #animatedstory",
    "state": "planned",
-   "why": "number: ep01 at 21:40 is the best there"
+   "why": "number: ep01 at 21:40 (1,282 views); the other long one, moved from 26 Dec to make room for ep07"
   }
  ]
 }

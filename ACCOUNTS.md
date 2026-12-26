@@ -15,12 +15,12 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
    Then compare with OUR retention per platform: when they disagree, our own numbers win once we have about 6 posts.
 5. Update "Formula now", add the night to the history (keep 30 days), name the pattern in `log.json` ("pattern"). Take patterns only: never characters, stories, titles, catchphrases, sounds or footage.
 
-## Formula now (25 Dec 2026)
+## Formula now (26 Dec 2026)
 
 | Finding | TikTok | YouTube | Facebook | Instagram | Use |
 |---|---|---|---|---|---|
 | One strange rule or idea, said at once and in the title | yes | yes | not seen | yes | both videos |
-| Same hero in every video, easy to recognise | yes | ? | yes (Jed, Fellman, the cartoon golfer) | yes (Huss Hero, Leo, a recurring bunny couple) | both: Cky and Nib |
+| Same hero in every video, easy to recognise | yes | yes (BlobbyClips, Alan Becker, Capybluh) | yes (Jed, Fellman, the cartoon golfer) | yes (Huss Hero, Leo, a recurring bunny couple) | both: Cky and Nib |
 | The ending turns the rule around on the hero | yes (blocktowns' format too) | ? | ? | yes (same stories) | both |
 | Big readable face, moving in the first second | yes (Low Poly Shorts: visual surprise first) | yes | yes (covers) | yes (zoviz: fast opening) | both |
 | A new shot every 2.5 s or faster | yes (Zack D. Films 2.5, Low Poly 2.45) | ? | ? | yes (goopie: fast cuts) | both |
@@ -28,6 +28,9 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 | A feeling people send to a friend | ? | yes (Animal Verse: lost and found family) | yes (Jed) | yes (bunny couple) | long one: friendship |
 | Calm voice, 159-213 words a minute | yes (4 channels measured) | ? | ? | ? | test in both |
 | About 60-90 seconds | yes (11 of 14 viral ones ran 62-91 s; blocktowns 132 s) | mixed: 35 s median | weak | mixed: 14 s | TEST: ep05 60.7 s, ep06 21.1 s |
+
+New on 26 Dec: **a family member with a twist in the title** (YouTube: MSA's "My Mom Thinks I'm a Curse"; TikTok: XDJame's mom and sister stories) = used in both new episodes. **One extreme face, clean loop** (Instagram: littlepukuai) = used in ep08.
+Our own numbers agree with "a change you can see at once" (ep04 best on Instagram and TikTok).
 
 **Test for the next nights:** make one episode of 60-70 s and one of 20-25 s, both with this formula, both sent to all four accounts at their own times. Compare average seconds watched AND views
 per platform. Our Facebook viewers leave after 5-8 s, so the long one must also work as a complete joke in its first 8 seconds. After 3 pairs, keep the length that wins; if platforms disagree, prefer the
@@ -61,6 +64,22 @@ with one impossible change said in the first line, a new place every few seconds
 Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the second episode short (18-25 s) so long against short stays a fair test.
 
 ## History
+
+### 26 Dec 2026
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| TikTok | king.science | nearly 9M followers (article changed Sept 2026) | one character in the same clothes every time |
+| TikTok | yimotapir | over 5M (same article) | 3D dance moves, no language needed |
+| TikTok | breadbarbershop | over 2M (same article) | known 3D characters in new small situations made for TikTok |
+| YouTube | BlobbyClips | 291.5M views in the week to 27 Sept, 2.27M subscribers | one simple figure put into an extreme situation |
+| YouTube | MSA (My Story Animated) | 27.9M subscribers, 13.9B views (4 Dec) | title = family plus a personal twist, paid off slowly |
+| YouTube | Capybluh | 275.8M views in the week to 27 Sept, 4.13M subscribers | two hosts, small and big, in funny challenges |
+| Instagram | fruitstoryversehq | 161K followers on 1 Dec, +52K in 90 days | a series with the same cast |
+| Instagram | littlepukuai | 128.8K likes on one 9 s reel (3 Aug) | one big expression, ends as it starts |
+| Instagram | lucas_the_spider | 2.1M followers (Sept 2025) | cute small animal with huge eyes |
+| Facebook | unnamed page (JD Weekly video, own claim, not checked) | one AI drama reel of 15-30 s: 15M views, 23K followers in 10 days | short, clear conflict |
+Only one Facebook example again and it has no name: search gives none, Facebook pages need a browser and this run has none. TikTok numbers are from an article, not from recent videos (TikTok's own pages refuse reading). tubestats.io was not reachable.
+Sources: cravefx.com/blog/top-20-animated-tiktok-accounts-you-should-follow, tubefilter.com (28 Sept 2026), air.io/en/trending/10-most-popular-animation-channels-on-youtube-in-2026, creatordb.app/creatorstats/fruitstoryversehq, alici.ai (littlepukuai), superprofile.bio/blog/top-instagram-animation-creators, 2ldw.com. About 25 web calls used.
 
 ### 25 Dec 2026
 | Platform | Account | Numbers | What we take |

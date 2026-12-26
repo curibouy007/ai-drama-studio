@@ -153,16 +153,19 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 
 **Platform profiles** (update every "make" run)
 
-| Platform | Slots now (Harare) | Why these | Numbers on 25 Dec 2026, 02:15 (4 episodes: hints only) |
+| Platform | Slots now (Harare) | Why these | Numbers on 26 Dec 2026, 02:15 (hints: 4-6 posts each) |
 |---|---|---|---|
-| Instagram | 21:13 + one test (17:13 on 25 Dec) | our two posts at 21:40 and 00:08 passed 1,260 views each; 14:53 got 261 in 11 h | average watch 12.0 s of 27 (44%) ep01, 9.8 of 21 (48%) ep01r, 9.1 of 26 (35%) ep02, 8.5 of 23 (37%) ep03; early skips 24%, 41%, 39%, 36%; best ep01 1,274 views |
-| Facebook | 19:37 + one test (13:13 on 25 Dec) | ep03 at 19:38: 284 plays in 6.6 h, ep02 at 14:53: 275 in 11 h | average watch 7.7 s (28%) ep01, 4.8 (23%) ep01r, 6.5 (25%) ep02, 6.9 (30%) ep03; best ep01 689 plays. Leaves soonest: the joke must be complete by second 8 |
-| TikTok | 23:37 and 11:37 | ep01r at 00:08 is best (166 views); 21:14 slow (50 in 5 h) | full watch 24%, 22%, 12%, 17%; still there at 5 s: 57% ep01, 44% ep01r, 35% ep02, 46% ep03; views 50-166 |
-| YouTube | 15:37, 1 a day | ep01r at 14:53: 765 views in 5.5 h | ep01 1,032 views, ep01r 1,020; watch time not published yet |
+| Instagram | 17:13 (best) and 21:13 | ep04 at 17:14: 1,970 views in 9 h, best of all posts; ep01 at 21:40: 1,282; 23:38 (ep03) 152 and 14:53 (ep02) 292 are weak | average watch 16.2 s of 24 (67%) ep04, 12.0 (44%) ep01, 9.8 (48%) ep01r, 8.9 (35%) ep02, 8.4 (37%) ep03; early skips 24% ep04 and ep01, 36-40% the others |
+| Facebook | 13:13 and 19:37, both guesses | every post since ep01 stops at 197-246 views, whatever the slot; ep01 has 563 | average watch 15.4 s (27%) ep05, 8.2 (46%) ep06, 7.7 (28%) ep01, 6.9 (30%) ep03, 6.4 (25%) ep02, 4.8 (23%) ep01r. The two without "Imagine" hold longest |
+| TikTok | 11:37 (best) and 23:37 | ep04 at 11:38: 275 views in 14.6 h; ep01r at 00:08: 166; 21:14 slow (56) | watched to the end 32% ep04, 25% ep01, 22% ep01r, 19% ep05 (56 s), 16% ep03, 12% ep02; average 22.9 s for ep05, 14.4 s ep04; still there at 5 s: 65% ep05, 60% ep04, 56% ep01, 35-47% the others |
+| YouTube | 15:37; test 19:37 on 27 Dec; 1 a day | 1,020-1,055 views from the afternoon, 1,364 for ep01 (21:41); nearly all from the Shorts feed | first watch data (ep01, 23 Dec only): 25.4 s on average, 71% of the video. Countries that day: Germany 339, Brazil 96, United States 80, Mexico 60 |
 
-Common so far: 15-17% are gone after 1 second and 35-42% after 3 seconds in EVERY episode, whatever the topic. ep01, which starts in the middle of a visual joke, has the fewest early skips (24% on Instagram)
-and holds best at 5 s on TikTok; the three that open with "Imagine..." skip 36-41%. ep03 showed its threat early and still lost people, so an early threat alone is not enough.
-Now testing: no "Imagine", action already going in frame one, slower voice (ep05, ep06), and length (ep05 60.7 s against ep06 21.1 s).
+**What the numbers say on 26 Dec.** ep04 (the lift that makes you older) is best on Instagram AND TikTok: a change you SEE in the first second, the same thing getting bigger step by step, a small detail that comes back at the end.
+ep05 (56 s) is watched longest on Facebook and TikTok, so long is fine when something changes every 2 s; it loses people from second 47 on (28% -> 15%), so a long story needs a new picture in its last 10 seconds.
+Weak on every platform: "Imagine..." openings with a slow set-up (ep02, ep03).
+Now testing: the new family cast, a rule you can see in frame one (ep07, ep08), and length (ep07 59 s against ep08 about 24 s).
+TikTok `audience_activity_hour` has numbers now, but from 3 followers: ignore it until about 50. Always pass `accounts` to `get_data`: without it TikTok and Instagram also return tech.cky.
+Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views` (with `video_post_id`, `created_time`) and `post_video_avg_time_watched` instead.
 
 ## "Post" run
 
@@ -183,6 +186,12 @@ Now testing: no "Imagine", action already going in frame one, slower voice (ep05
 
 ## Studio (`studio2/`, smooth style)
 
+**New on 26 Dec: `sets.js`** (loaded after the kit and family). `const Q=mkSets()` once, `Q.hide()` first in every `setup(t)`, then switch on what you need: `Q.living`, `Q.kitchen`, `Q.class`+`Q.desk`, `Q.bedroom`, `Q.roof` (sit on the ridge),
+`Q.bench`, `Q.tub`, people `Q.teacher`, `Q.grandma`; weather `Q.rain(t,o)`, `Q.snow(t,o)`, `Q.water(t,height)`; `Q.mkUmb(a,b)` umbrellas; `hold(thing,P,'aR',dx,dy,dz)` puts a prop in a hand; `at(n,'WORD')`, `ed(n)` word times; `talkF`, `SADF`, `HAP`.
+Models: ep07.js (long; clouds as hair with moods, sun, lightning, rainbow, roof) and ep08.js (short; hair that grows along its own curve with `grow(locks,0..1)`).
+**Face above the caption:** the word sits 17% of the picture height below the middle. Picture height is 0.65 x camera distance; so aim the camera at most (0.12 x height) above the chin. The little sister's chin is at y 2.6, others at about 3.8-4.4.
+Order of work: `stills.sh` overwrites `scene.js`, so start stills only after both `build/p?.mp4.tmp.mp4` exist. `narr.py` needs about 2 minutes. `nar.wav` belongs to the last `narr.py` run.
+
 `./setup.sh` once (also run `mkdir -p build`). Per episode write three files, then run two scripts:
 - `episodes/epNN_nar.json`: the narration, one sentence per line (voice am_fenrir, speed about 1.22). `python3 narr.py epNN` prints each sentence's start time
   and writes `epNN_words.js` (`WORDS`, `ST` sentence starts, `NEND`). Use `ST[n]` for shot times so pictures follow the voice.
@@ -198,7 +207,7 @@ Arms: raise -3.05 is straight up, -1.35 forward. `person({skin,jacket,trim,pants
 Reusable sets in episode files: ep03.js Christmas living room, snow garden with house, snowman, giant present `pres()`; ep04.js lift cabin with floor display `led()`, sliding `doors()`, hallway, golden room, `age(n)`/`old()` for an old Cky.
 ep05.js classroom, grandma's kitchen, giant door, bench, toy car, chicken, robot (whole, broken, taped), teacher `TC`, grandma `GR`, sweater, `size()` shrink/grow with a stamp, sitting pose `sit()`, shot list `SHOTS` (easiest model for long episodes); ep06.js bedroom, a living shadow `shadow(pose)`, `dark(P,k)` turns a person into a shadow.
 Our own repeated sound: `lie()` in ep05_sound.py (falling slide and pop) whenever Cky shrinks.
-Do not run narr.py while a film is being made in the first minute (it needs nar.wav), and set the first CUT to 0. A one-minute film takes about 27 minutes, and its build/contact.png shows only the first 34 s: make a fuller sheet with fps=1.6,tile=14x7.
+Do not run narr.py while a film is being made in the first minute (it needs nar.wav), and set the first CUT to 0. A one-minute film takes 27-37 minutes, and its build/contact.png shows only the first 34 s: make a fuller sheet with fps=1.6,tile=14x7.
 The city street, bakery, tower and skyline are in the kit; build new places inside the episode file (hide street objects you don't need) and move good ones into the kit.
 Everything is a function of `t`: no Math.random, no clocks. Characters are about 5 units tall. Keep faces above y 1200 px; the big word sits at y 1290.
 
@@ -217,7 +226,12 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 25 Dec 2026: among viral Roblox Shorts, titles average 8.5 words, 76% use an emoji, 44% an ALL-CAPS word (tubestats.io).
 - Posting times: Buffer 2026 studies (see "Posting times").
 
+- 26 Dec 2026: 35 of the 50 most viewed YouTube channels in the week to 27 Sept lived mainly on Shorts (https://www.tubefilter.com/2026/09/28/top-50-most-viewed-youtube-channels-week-of-09-27-2026/).
+- 26 Dec 2026: a 9 s wordless cartoon loop with one pouting face got 128.8K likes on Instagram; it ends in its starting pose (alici.ai, their analysis). Big readable face plus a clean loop.
+
 ## Lessons from our own numbers
+
+- 26 Dec 2026 (7 episodes, still a hint). The best story shows its change in the first second and lets it grow (ep04). See "What the numbers say on 26 Dec" in the profiles.
 
 - 24 Dec 2026 (only 2 posts, hours old: a hint, not a rule). On TikTok both videos keep about 70% of viewers at 3 s, then ep01r falls to 43% at 5 s and ep01 to 57%.
   The 3-5 s stretch is where people leave: show the threat or the twist on screen BEFORE second 3. Testing this in ep03 and ep04.
