@@ -80,6 +80,23 @@ Creative Blessing, "3 strategies" (a coach selling sessions; one person's experi
 "what your audience watches" shows which videos our viewers like. No. 3 is the useful one: when the owner sends that list, use it as the first source for ideas. 1 and 2 can only be done by hand in YouTube; Windsor can't. Don't ask for them daily.
 Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
 
+
+## Three more videos from the owner (26 Dec 2026, listened to in full)
+**A. "10 things never to do after uploading" (faceless long-video coach; opinions, not YouTube rules).** What fits us:
+- Check the FILE fully before upload. Never open our own fresh post to check it, and do not send the link around in the first day: check through the numbers instead.
+- Leave title and picture alone for 48 h. Later change ONE thing and note the date in log.json.
+- Never delete or hide a weak video, never upload the same file twice on one account. A good topic gets a new story from a new angle.
+- Do not change the format after one weak video: judge after 10-20. Judge a video after 3-4 days, not after 3 hours (early numbers are only for choosing times).
+- People leave early = fix the first seconds. People stay but few come = fix title and first picture.
+- Never buy views. (Not for us: his advice against Shorts is for long-video channels.)
+**B. "Viral stickman shorts" (30-second what-if stories; claims about views and money are his, not checked).** What fits us:
+- One impossible rule, said in the first sentence; it gets worse in 3 clear steps; one sentence of narration = one visible action; dry funny last line. About 70 words for 30 s.
+- WARNING: his shared prompt offers the same ideas we used (lies make you smaller, the shadow with its own will). Many channels will make these. No more generic what-ifs: every rule must belong to OUR family and could not be moved to another cast.
+**C. "AI short dramas" (sponsored by the tool he sells).** What fits us:
+- Series effect: same cast every time, and a reason to look for the next one. Stop the video the moment the cliffhanger lands, no outro.
+- TEST once: one two-part family story. Part 1 has its own payoff AND a new surprise in the last second; "PART 2 TOMORROW" on screen (no question). Part 2 goes out next day on the same account. Compare with single stories before making more.
+**Money facts checked 26 Dec 2026:** YouTube ads for new channels: 1,000 subscribers + 10 million Shorts views in 90 days (or 4,000 watch hours in 12 months); from 1 Feb 2027 20 million or 8,000 hours. TikTok Creator Rewards: 8 countries, not Zimbabwe. So do NOT stretch TikTok videos past 1 minute for its pay; choose length by what people finish.
+
 ## Endings (owner's decision, 25 Dec 2026)
 
 **No question at the end for now**: not in the narration, not on screen, not as the last line of a caption. Bring questions back only when the owner says so (he said: later, when we have grown).

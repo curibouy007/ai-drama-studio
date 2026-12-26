@@ -10,6 +10,7 @@ D. **Everybody in our street wears the colour of their mood.** Dad is always pin
 E. **Our house is upside down, but only for me.** (SHORT)
 F. **"My dad was known as the scariest man in our street."** Picture: he is asleep with a kitten on his beard. Every night he sneaks out... to feed every stray cat. (LONG, evening light, warm ending; cats fill the house)
 G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
+H. **TWO-PART TEST:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
 
 ## Older ideas
 
