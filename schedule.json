@@ -121,8 +121,11 @@
    "episode": "ep06",
    "file": "ep06.mp4",
    "text": "Your shadow is one second late... then it waves FIRST 😱\n\n#animation #3danimation #storytime #spooky",
-   "state": "planned",
-   "why": "number: ep04 at 11:38 is our best TikTok (275 views in 14.6 h, 32% watched it all); slot kept"
+   "state": "posted",
+   "why": "number: ep04 at 11:38 is our best TikTok (275 views in 14.6 h, 32% watched it all); slot kept",
+   "posted_at": "2026-12-26T11:38+02:00",
+   "id": "posted, no id returned",
+   "note": "sent with is_ai_generated true (synthetic narrator voice), earlier TikTok posts were sent without it"
   },
   {
    "at": "2026-12-26T13:13+02:00",
