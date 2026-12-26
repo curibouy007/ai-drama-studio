@@ -199,8 +199,10 @@
    "episode": "ep07",
    "file": "ep07.mp4",
    "text": "My sister's hair is REAL clouds ☁️ When she cries, it rains 😢\n\n#animation #3danimation #storytime #family",
-   "state": "planned",
-   "why": "number: ep01r at 00:08 is second best (166 views); long stories are watched longest here (ep05 22.9 s)"
+   "state": "posted",
+   "why": "number: ep01r at 00:08 is second best (166 views); long stories are watched longest here (ep05 22.9 s)",
+   "posted_at": "2026-12-26T23:38+02:00",
+   "id": "posted, no id returned"
   },
   {
    "at": "2026-12-27T11:37+02:00",
