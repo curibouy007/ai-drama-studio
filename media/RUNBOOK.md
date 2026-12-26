@@ -504,6 +504,7 @@ stated unless noted).
 - Day 14 at 24 h: 0 views, 0 reach, 0 plays, while the reel is live (REELS permalink, comments on) and Day 13 updated in the same pull (116 / 104). First SMOOTH reel = worst result of 14 (Day 8 had 1 reach). One SMOOTH reel is not a verdict on the style (owner's decision; compare Days 14-20), but the Christmas wording + new look both changed. Day 15 (SMOOTH, story-first 'BYTE HAD ONE JOB', 17 s, normal tags) is the check: if it also reads ~0 at 24 h, suspect the SMOOTH render or account-level hold, not the hook.
 
 - Day 15 early check (2.7 h, 20:36 Harare): 32 views, 24 reach, 0 interactions, skip 40% (second-best hold after Day 13), avg watch 5.5 s of 17 s (32%). Normal start right after Day 14's 0 reach, with the same SMOOTH style and tags, so the SMOOTH render is not what blocked Day 14; the Christmas-song hook/frame is the likelier cause (like Day 4's trend frame). Story-first 'one job' hook holds well; judge reach at 24 h vs the ~100 norm. Followers 1, Day 14 still 0.
+- Day 15 at ~10.8 h (04:36 Harare): 43 views, 35 reach, skip 42.9%, avg watch 5.0 s of 17 s (29%), 0 interactions; grew from 24 at 2.7 h and the best ~11 h reach since Day 9 (Days 10-13: 26, 17, 10, 21). The story-first 'one job' hook in SMOOTH style distributes normally, so Day 14's 0 (still 0 at 35 h) points at the Christmas frame, not the style. Next ideas keep story/mystery hooks and keep holiday words out of hook text.
 
 ## Money plan (once there is an audience)
 

@@ -1419,6 +1419,13 @@
           "fetched_at_utc": "2026-12-25T15:40:00",
           "hours_after_post": 23.8,
           "note": "Still 0 / 0 at ~24 h (Windsor, account_name tech.cky). Reel is live: permalink https://www.instagram.com/reel/DhVkLVyIhvA/, product type REELS, comments on; media_plays and reel_video_views also 0. force_refresh refused (plan). Day 13 updated in the same pulls, so not a stale-cache artefact. Second near-zero reel (Day 8: 3 views/1 reach)."
+        },
+        "check_35h": {
+          "fetched_at_utc": "2026-12-26T02:38:00",
+          "hours_after_post": 34.8,
+          "views": 0,
+          "reach": 0,
+          "note": "Still 0 / 0 while Day 13 (116/104) and Day 15 (43/35) read fresh in the same pull: Day 14 was not distributed at all."
         }
       },
       "tiktok": {
@@ -1487,6 +1494,20 @@
           "skip_rate_raw": 0.4,
           "interactions": 0,
           "note": "Normal start after Day 14's 0 reach: the SMOOTH render is NOT blocked (same style, same tags). Mid-pack 3 h reach (Days 3/5/9: 30-37; Day 13: 7). Skip 40% is the second-best 3 h hold (Day 13 28.6%); avg watch 5.5 s of 17 s = 32% of the reel. Story-first 'one job' hook holds. Day 14's 0 now points at the Christmas-song wording/frame, like Day 4's trend frame and Day 8's new tag. Fresh pull (cache_age empty). 0 interactions; judge at 24 h vs ~100 norm."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-26T02:38:00",
+          "hours_after_post": 10.8,
+          "views": 43,
+          "reach": 35,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5006,
+          "skip_rate_raw": 0.429,
+          "interactions": 0,
+          "note": "Grew 24 -> 35 reach since 2.7 h. Best ~11 h reach since Day 9 (Days 10-13 at ~11 h: 26, 17, 10, 21), with skip 42.9% and 5.0 s avg of 17 s (29%). Story-first one-job hook in SMOOTH style is distributing normally; 0 interactions. Fresh pull (cache_age empty), filtered account_name = tech.cky. Judge at 24 h vs ~100 norm."
         }
       },
       "tiktok": {
@@ -1714,6 +1735,12 @@
       "time_harare": "20:36",
       "followers": 1,
       "media_count": 15
+    },
+    {
+      "date": "2026-12-26",
+      "time_harare": "04:36",
+      "followers": 1,
+      "note": "Windsor, account_name = tech.cky"
     }
   ],
   "blockers": [
@@ -2204,6 +2231,16 @@
         "'New year, same me' AI split-line meme (@silkwaylex, 37.3M plays per template seller, 16 Dec): fits a 31 Dec/1 Jan episode with the real $0.00 counter not moving",
         "Tech/AI winning formats (Volume 24 Dec): just-launched AI feature with many examples ~38x (@will.ai.m 'Claude just launched widgets' 276x), result in second one ~18x; Claude home-screen widgets launched ~15 Dec",
         "Virlo 24 Dec: curiosity 44.9%, controversy biggest riser (40.7%), question 30.4%; top new Tech/AI post @huawei year-recap story tease 8.9M; no new Instagram ranking change found"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time_harare": "04:36",
+      "job": "episode_ideas",
+      "findings": [
+        "Day 15 (story-first 'one job') at 10.8 h: 43 views, 35 reach, skip 42.9%, 0 interactions: best ~11 h reach since Day 9; Day 14 still 0 reach at 35 h; followers 1",
+        "3 new ideas: 'BYTE MADE ONE WISH FOR 2027. TINO SAID NO.' (year-end mystery hook, rising 'wish for 2027' format), Claude widget result-first (only after the feature is confirmed first-hand), 'new year, same me' 2026|2027 line for 1 Jan",
+        "Removed '0 VIEWS ON CHRISTMAS' (Day 15 already told that beat; self-focused sequels sank twice); 12 open"
       ]
     }
   ],
