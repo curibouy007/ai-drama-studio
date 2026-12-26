@@ -153,6 +153,9 @@ silkwaylex (Instagram, AI-labelled "2027: a new me!!" split-line pet reel, 37.3M
 "Claude just launched widgets" photo post 276x), huawei (TikTok brand account, China-based company; year-recap story tease 8.9M, 23 Dec), reneelouisetech
 (TikTok, 16K, 192x), drtechcto ("call out the group at risk" 27x), itricksmark (hidden-feature 42x), theaiimpact (43x) (checked 26 Dec 2026; countries not
 stated unless noted).
+miaveil.ai (Instagram, 20K, AI story short 11M), stefanviralaiacademy (133K, 19.8M), afterpromptt (157K, 17.1M), motionmonck (15.1K, anime-style AI short
+~48M), maren.frames (77.5K, "Comment MUSE"), karam.mahaan (prompt-test reel, "Comment LAGOON"), tat_suharu (Japanese-language captions, so likely Japan),
+lenzai.app (animated slapstick shorts), trinitysuchan, melsellsfl, chocholvte (TikTok year-end formats) (checked 27 Dec 2026; countries not stated unless noted).
 
 ## What works (research, keep updating)
 
@@ -460,6 +463,27 @@ stated unless noted).
   Platform: still no Instagram ranking change found sourced to Instagram after 2 Dec (one Dec "algorithm update" page failed to load). Pattern: a
   year-end mystery hook rather than a recap list ("Byte made ONE wish for 2027. Tino said no.") and keep everything original. (virlo.ai/trending-on-tiktok-this-week,
   updated 25 Dec 2026; vendor data, AI-made/animated posts excluded from its niche list)
+
+- Night scan 27 Dec 2026 (00:36 Harare), 1/3: emotional AI story shorts own Instagram's AI list this week, not tips. Ignix (week of 21 Dec, updated
+  26 Dec): @miaveil.ai 11M views on 20K followers (0:53, caps story hook "HE WAS LATE FOR THE MOST IMPORTANT INTERVIEW OF HIS LIFE", kindness payoff,
+  no CTA); @stefanviralaiacademy 19.8M on 133K (0:31, "Dad always gets the first bite. Always."); @afterpromptt 17.1M on 157K (0:53, CTA "Write
+  'Amen' for your mother"); a 0:30 anime-style AI short by @motionmonck reportedly 48.2M on 15.1K ("He punched a hole in a cliff to show off", CTA
+  comment RINGS; from a summary of the page, not read verbatim). The one ChatGPT tip reel listed (@astexplains, 0:09) got 807K, far below. Pattern for
+  us: confirms our Day 16 result (story-first hook, best 3 h start yet): a one-line caps story hook about a small human moment, a warm payoff, and the
+  AI tip tucked inside, never the lead. (ignix.social/trends/instagram; vendor data, countries not stated)
+- Night scan 27 Dec, 2/3: post-Christmas formats (LightReel weekly report 19-26 Dec, updated 26 Dec; Later, 25 Dec). "Christmas is over. Time to lock
+  in." 2027 rebrand (@trinitysuchan, TikTok: laptop, planner, voiceover); counted challenges with episode numbers, daily progress and an end-card
+  scoreboard (@melsellsfl, TikTok, "get rid of 1,000 things"); year recap styled as movie end credits (@chocholvte, TikTok); "Best purchases of 2026"
+  top-5 from a tech creator (@thespenceryan). Later's newest Reels format is a bait-and-switch zoom-out reveal ("I don't think I look great in this
+  photo" -> camera pulls back; original audio). Pattern for us: a "Byte is locking in" episode with a scoreboard end card (real Day N, reach, $0.00),
+  and a zoom-out reveal shot (tight on Byte bragging, pull back to the real counter). Keep holiday words out of the hook text (Day 14 lesson); no
+  trend tag or audio. (lightreel.ai/blogs/viral-ugc-trends; later.com/blog/instagram-reels-trends; creators' countries not stated)
+- Night scan 27 Dec, 3/3: platform. Still no Instagram ranking change dated after the 2 Dec AI-label rule (keywordseverywhere, updated 19 Dec; latest
+  item Mosseri 18 Dec on banned words/"link in bio"). SocialSamosa's 2026 review (India, 22 Dec) adds that Instagram in December "began showing episodic
+  series in the For You feed" (citing EmbedSocial, second-hand) and that accounts that repeatedly skip the AI label "could lose eligibility for
+  recommendations". Pattern: keep `is_ai_generated: true`; keep "Day N of 60" consistent in hook, caption and end card so a series feature can group
+  the reels; check in-app for a Series option before each post. Note: Virlo and Volume pages could not be read this run (fetch not permitted), so
+  no fresh hook-type percentages. (keywordseverywhere.com/news/instagram-algorithm-updates; socialsamosa.com/socialthrowback/social-throwback-2026-instagram-updates-ai-creators-teen-safety-12937015)
 
 ## Lessons (one line per learning, newest last)
 
