@@ -1605,6 +1605,15 @@
           "fetched_at_utc": "2026-12-27T15:40:00",
           "views": 80,
           "reach": 60
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-27T18:38:00",
+          "hours_after_post": 50.8,
+          "views": 80,
+          "reach": 60,
+          "avg_watch_ms": 8251,
+          "skip_rate_raw": 0.45,
+          "note": "barely moved since 24 h (77/57)"
         }
       },
       "tiktok": {
@@ -1796,6 +1805,22 @@
         "posted_at_utc": "2026-12-27T18:22:49",
         "caption": "I said no day off. My AI left anyway… so I made the video myself 💀 Which mistake have you made? Day 17 of 60\n\n#ai #claude #aitools #buildinpublic",
         "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
+      },
+      "metrics": {
+        "check_3h": {
+          "fetched_at_utc": "2026-12-27T18:38:00",
+          "hours_after_post": 2.8,
+          "views": 15,
+          "reach": 14,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4082,
+          "skip_rate_raw": 0.571,
+          "interactions": 0,
+          "note": "SLOW START: 14 reach at 2.8 h vs Day 16's 97 (best) and Day 15's 24. Weakest hold since Day 12: skip 57.1%, avg watch 4.1 s of 21.9 s (19%). Changes vs Day 16: Tino's face at frame 1 (Days 15-16 opened on Byte), 3.7 s longer, sequel hook that needs Day 16 for context. Not a verdict (Day 13 went 7 -> 103 by 24 h); judge at 24 h. Fresh pull (cache_age empty), account_name = tech.cky."
+        }
       }
     }
   ],
@@ -2040,6 +2065,12 @@
       "time_harare": "17:40",
       "followers": 1,
       "media_count_before_post": 16
+    },
+    {
+      "date": "2026-12-27",
+      "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 17
     }
   ],
   "blockers": [
