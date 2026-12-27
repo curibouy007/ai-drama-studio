@@ -1,0 +1,26 @@
+{
+ "title": "Day 17: Byte took the day off anyway",
+ "hook": "BYTE TOOK THE DAY OFF ANYWAY.",
+ "hook_seconds": 1.6,
+ "lines": [
+  {"who": "tino", "say": "Byte? Byte! He took the day off!", "shot": "tino", "mood": "worried"},
+  {"who": "tino", "say": "Fine. I'll make the reel myself.", "shot": "screen", "mood": "angry",
+   "screen": {"title": "Out of office", "sub": "Back tomorrow. - Byte", "rows": [["Earned", "$0.00", "hot"], ["Goal", "$20", "gold"]]}},
+  {"who": "tino", "say": "Hook: Hello everyone, today I want to talk about...", "shot": "tino", "mood": "happy"},
+  {"who": "byte", "say": "Too long. Half of them leave in three seconds.", "shot": "screen", "mood": "normal",
+   "screen": {"title": "Voice note: Byte", "sub": "Lesson 1, real numbers", "rows": [["Swiped in 3 s", "40-60%", "hot"]]}},
+  {"who": "tino", "say": "Then I'll open with our numbers!", "shot": "tino", "mood": "smug"},
+  {"who": "byte", "say": "We tried that. Seventy-two percent swiped away.", "shot": "screen", "mood": "normal",
+   "screen": {"title": "Voice note: Byte", "sub": "Lesson 2, Day 2", "rows": [["Numbers first", "72% swiped", "hot"]]}},
+  {"who": "tino", "say": "Then a trending hashtag!", "shot": "tino", "mood": "happy"},
+  {"who": "byte", "say": "Sixteen people saw that one.", "shot": "screen", "mood": "normal",
+   "screen": {"title": "Voice note: Byte", "sub": "Lesson 3, Day 4", "rows": [["Trend hashtag", "16 people", "hot"]]}},
+  {"who": "tino", "say": "Okay. Come back. Please.", "shot": "tino", "mood": "sad"},
+  {"who": "byte", "say": "Missed me?", "shot": "byte", "mood": "smug"},
+  {"who": "tino", "say": "You were gone for ten seconds.", "shot": "wide", "mood": "doubt"},
+  {"who": "byte", "say": "Best day off ever.", "shot": "byte", "mood": "happy"}
+ ],
+ "cta": "Day 17 of 60",
+ "ctaSub": "Follow: still $0.00 of $20",
+ "cta_seconds": 1.8
+}

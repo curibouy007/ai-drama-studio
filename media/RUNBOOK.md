@@ -485,6 +485,17 @@ lenzai.app (animated slapstick shorts), trinitysuchan, melsellsfl, chocholvte (T
   the reels; check in-app for a Series option before each post. Note: Virlo and Volume pages could not be read this run (fetch not permitted), so
   no fresh hook-type percentages. (keywordseverywhere.com/news/instagram-algorithm-updates; socialsamosa.com/socialthrowback/social-throwback-2026-instagram-updates-ai-creators-teen-safety-12937015)
 
+- Weekly scan 27 Dec 2026 (Sunday daily run): Later's newest Reels formats (25 Dec, no view counts): "Not right now honey" (cropped shot with a
+  self-doubting line, then zoom out to the reveal; original audio), "Had a bad day, maybe I should go for a walk" (relatable rough patch that
+  transitions into a product/business), "What's it like being married to a...?" (Q&A flex). SocialPilot's latest list is still 2-10 Dec ("Comment
+  'December' to manifest" 1.1M Reels). Pattern: a zoom-out reveal suits "BYTE IS LOCKING IN" (tight brag -> wide real counter); "bad day -> walk"
+  fits a Tino rough-day open that turns into the tip. (later.com/blog/instagram-reels-trends; socialpilot.co/blog/instagram-reels-trends)
+- Talking-object/character monologue format (OpusClip guide, updated 23 Dec 2026, vendor claims): reveal 0-1 s, monologue 1-10 s, escalation
+  10-13 s, button 13-15 s, under 50 words, face by 0.5 s, 8-15 s for completion. Postiz (4 Dec) self-reports one unnamed new account with a
+  recurring code-rendered cartoon character reaching 904K views and 1,101 follows in two weeks (top reel 166K; US 40%, UK 17%). Pattern for us:
+  our reels run 17-23 s; test a 12-15 s cut with the same beat map (hook face at frame 1, button at the end), the length test Day 8 never
+  isolated (it changed three things). (opus.pro/blog/ai-talking-object-videos; postiz.com/blog/gemini-4-neon-animation; vendor pages, unverified)
+
 ## Lessons (one line per learning, newest last)
 
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
@@ -534,6 +545,7 @@ lenzai.app (animated slapstick shorts), trinitysuchan, melsellsfl, chocholvte (T
 - Day 15 at ~10.8 h (04:36 Harare): 43 views, 35 reach, skip 42.9%, avg watch 5.0 s of 17 s (29%), 0 interactions; grew from 24 at 2.7 h and the best ~11 h reach since Day 9 (Days 10-13: 26, 17, 10, 21). The story-first 'one job' hook in SMOOTH style distributes normally, so Day 14's 0 (still 0 at 35 h) points at the Christmas frame, not the style. Next ideas keep story/mystery hooks and keep holiday words out of hook text.
 - Day 15 at 24 h: 77 views, 57 reach, skip 43.9%, avg watch 8.4 s of 17 s (50%, best watch share of all 15 reels), 0 interactions. Grew late (35 -> 57) but stayed near half the ~100 norm. Story-first hooks now hold best (Day 13 controversy, Day 15 one-job) while reach still lacks a send; Day 14 still 0 at 48 h. Day 16 repeats the story/mystery lane ('ONE WISH') with no holiday words in the hook to confirm it.
 - Day 16 at ~10.8 h (04:36 Harare): 117 views, 98 reach, 1 like, skip 40%, avg watch 7.0 s of 18.2 s (39%), 0 shares/saves; flat since 2.8 h (116/97). Best first push of the series, then a stall like the other fast starters (Day 2, Day 6). Story/mystery hooks win the first push; the missing piece is still a send. Next ideas keep the story lane and add a payoff strangers want to send (real reel mistakes, a family moment).
+- Day 16 at 24 h: 117 views, 98 reach, 1 like, skip 40%, avg watch 7.0 s of 18.2 s, 0 shares/saves; unchanged since 2.8 h. Second-best 24 h reach of 16 reels and the best SMOOTH reel, but like Days 2 and 6 the whole push came in 3 h. Story/mystery hooks win the first push (Days 15-16); a send is still missing. Day 17 keeps the story lane as a sequel and puts 3 real, saveable reel lessons in the payoff.
 
 ## Money plan (once there is an audience)
 
