@@ -82,6 +82,10 @@ Creative Blessing, "3 strategies" (a coach selling sessions; one person's experi
 Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
 
 
+## Zapier for a second YouTube upload (TEST, not in use yet; 27 Dec 2026, 22:05)
+Connected to the owner's Zapier, action youtube_upload_video. Four tries of ep08 (private) gave "429 Too Many Requests", from GitHub AND from a Windsor temporary link, so the file address is not the cause; probably YouTube's limit for Zapier.
+Nothing was uploaded. The owner's chat tries once more on 28 Dec at 10:24. Scheduled runs: do NOT use Zapier until this note says it works.
+
 ## GOAL NUMBER ONE: REACH (owner's decision, 27 Dec 2026, 21:38). Wins over older style notes below.
 Owner: do whatever brings more views, shares, likes and comments, even "In this town"; do not hold on to our own way for its own sake.
 - **Both videos of the night 27-28 Dec open with "In this town, ..."** (words AND caption in second 1, the rule already visible in the first frame). One short (20-28 s, skeleton of our hit), one long (60-90 s, story with feeling).
