@@ -1,0 +1,2 @@
+import {course,run} from './sim.mjs';
+for(const m of ['pegs','zigzag','spinners','crates','bumpers','funnel','slides']){const C=course(1,[m]);const f=[],l=[];for(let k=0;k<25;k++){const r=run(C,k,4000);const e=r.ev.filter(e=>e.e=='finish').map(e=>e.t);f.push(e[0]||60);l.push(e[5]||60)}f.sort((a,b)=>a-b);l.sort((a,b)=>a-b);console.log(m,'len',-C.finish-7,'first',f[12].toFixed(1),'last',l[12].toFixed(1),l[22].toFixed(1))}

@@ -1,0 +1,108 @@
+{
+ "season": 1,
+ "ends": "2027-02-28",
+ "cast": [
+  "PIP",
+  "MOSS",
+  "ZUZU",
+  "TOFU",
+  "BOLT",
+  "HONEY"
+ ],
+ "races": [
+  {
+   "race": 1,
+   "file": "race1.mp4",
+   "mods": [
+    "pegs",
+    "zigzag",
+    "spinners",
+    "crates",
+    "bumpers",
+    "funnel"
+   ],
+   "theme": "candy",
+   "seed": 497,
+   "winner": "PIP",
+   "place": [
+    "PIP",
+    "ZUZU",
+    "BOLT",
+    "HONEY",
+    "TOFU",
+    "MOSS"
+   ],
+   "gain": [
+    12,
+    2,
+    9,
+    2,
+    11,
+    4
+   ],
+   "total": [
+    12,
+    2,
+    9,
+    2,
+    11,
+    4
+   ],
+   "secs": 27.6,
+   "lead_changes": 6,
+   "status": "ready",
+   "title": "6 boxes, 1 lava: who makes it? 🌋 Boxbux League Race 1 #shorts",
+   "caption": "6 boxes. 1 lava. The physics decides 🌋 Race 1 of the Boxbux League. Pick your box, it races all season.\n\n#simulation #marblerace #satisfying #physics",
+   "posts": {},
+   "metrics": {},
+   "testing": "first race, standard course"
+  },
+  {
+   "race": 2,
+   "file": "race2.mp4",
+   "mods": [
+    "pegs",
+    "slides",
+    "spinners",
+    "bumpers",
+    "crates",
+    "funnel"
+   ],
+   "theme": "ocean",
+   "seed": 84,
+   "winner": "ZUZU",
+   "place": [
+    "ZUZU",
+    "PIP",
+    "BOLT",
+    "HONEY",
+    "MOSS",
+    "TOFU"
+   ],
+   "gain": [
+    9,
+    2,
+    13,
+    2,
+    5,
+    4
+   ],
+   "total": [
+    21,
+    4,
+    22,
+    4,
+    16,
+    8
+   ],
+   "secs": 29.1,
+   "lead_changes": 6,
+   "status": "ready",
+   "title": "Someone gets cooked AGAIN 🌋 Boxbux League Race 2 #shorts",
+   "caption": "Someone gets cooked again 🌋 And the new season leader has ONE eye and a lead of ONE. Race 2 of the Boxbux League.\n\n#simulation #marblerace #satisfying #physics",
+   "posts": {},
+   "metrics": {},
+   "testing": "jam before the funnel for tension"
+  }
+ ]
+}
