@@ -205,22 +205,40 @@
    "id": "posted, no id returned"
   },
   {
+   "at": "2026-12-27T09:13+02:00",
+   "platform": "facebook",
+   "episode": "ep07",
+   "file": "ep07.mp4",
+   "text": "When my little sister cries, it rains in our house... so we told her: cry 🥹\n\n#animation #family",
+   "state": "planned",
+   "why": "test: moved from 13:13. All Facebook posts since 24 Dec stop at 201-247 views in the afternoon, evening and night; the morning was never tried"
+  },
+  {
    "at": "2026-12-27T11:37+02:00",
    "platform": "tiktok",
    "episode": "ep08",
    "file": "ep08.mp4",
    "text": "Dad says \"I'm not scared\"... and his beard GROWS 😂\n\n#animation #3danimation #funny #dad",
    "state": "planned",
-   "why": "number: 11:37 is the best TikTok slot so far (ep04, 275 views)"
+   "why": "number: best TikTok slot, twice: ep04 285 views, ep06 225 in 14.6 h (48% watched it all)"
   },
   {
    "at": "2026-12-27T13:13+02:00",
    "platform": "facebook",
-   "episode": "ep07",
-   "file": "ep07.mp4",
-   "text": "When my little sister cries, it rains in our house... so we told her: cry 🥹\n\n#animation #family",
+   "episode": "ep10",
+   "file": "ep10.mp4",
+   "text": "My mom is missing one slipper. I know exactly where it is 😭🩴\n\n#animation #family",
    "state": "planned",
-   "why": "test: the long story at midday against ep05 (long) at 19:38"
+   "why": "number: ep08 at 13:14 got 235 views, ep06 227 with 22% watching to the end: short and visual goes here"
+  },
+  {
+   "at": "2026-12-27T15:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep09",
+   "file": "ep09.mp4",
+   "text": "When grandma hugs you, you FLOAT 🥹 Then one day it stopped working\n\n#animation #3danimation #storytime #family",
+   "state": "planned",
+   "why": "test: the second slot leaves 23:37, where ep07 got only 16 views in 2.6 h (ep05 had 32). 93-95% of the viewers with a known country are in Zimbabwe, so a daytime slot at home is tried"
   },
   {
    "at": "2026-12-27T17:13+02:00",
@@ -229,7 +247,7 @@
    "file": "ep08.mp4",
    "text": "Every time dad says \"I'm not scared\", his beard GROWS 😂\n\n#animation #3danimation #funny #family #animatedstory",
    "state": "planned",
-   "why": "number: best Instagram slot so far (ep04, 1,970 views in 9 h); checks if the slot or the story did it"
+   "why": "number: best Instagram slot, twice: ep04 1,977 views, ep07 1,486 in 9 h"
   },
   {
    "at": "2026-12-27T19:37+02:00",
@@ -238,7 +256,7 @@
    "file": "ep07.mp4",
    "text": "Her hair is made of REAL clouds... and when she cries, it rains in our house 🌧️\n\n#animation #3danimation #storytime #family #shorts",
    "state": "planned",
-   "why": "test: half of the viewers with a known country are in Germany (339 of 666), 19:37 here is 18:37 there; afternoon stays the reference (1,020-1,055 views)",
+   "why": "test, kept: 655 of the 1,545 views with a known country are from Germany, 19:37 here is 18:37 there; reference is 15:37 (ep03b 1,055 and ep04 1,212 in 10.6 h)",
    "title": "My little sister woke up with REAL CLOUDS for hair ☁️😱 #shorts",
    "tags": [
     "3d animation",
@@ -252,11 +270,65 @@
   {
    "at": "2026-12-27T21:13+02:00",
    "platform": "instagram",
+   "episode": "ep09",
+   "file": "ep09.mp4",
+   "text": "My grandma's hugs make you FLOAT... until the day she ran empty 🥹\n\n#animation #3danimation #storytime #family #grandma",
+   "state": "planned",
+   "why": "number: ep06 at 21:15 got 1,647 views in 5 h, ep01 1,283; ep07, the last long family story, is our most liked (62). ep05 moves to tomorrow"
+  },
+  {
+   "at": "2026-12-28T11:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep10",
+   "file": "ep10.mp4",
+   "text": "My mom's slipper is following me 😭🩴\n\n#animation #3danimation #funny #mom",
+   "state": "planned",
+   "why": "number: 11:37 is the best TikTok slot (285 and 225 views), short and visual is watched to the end most (ep06, 48%)"
+  },
+  {
+   "at": "2026-12-28T15:37+02:00",
+   "platform": "youtube",
+   "episode": "ep06",
+   "file": "ep06.mp4",
+   "text": "Your shadow is one second late... then it waves FIRST 😱\n\n#animation #3danimation #storytime #shorts",
+   "state": "planned",
+   "why": "number: 15:37 grew from 1,055 to 1,212 views in 10.6 h; ep06 first of the waiting ones because it holds best (48% to the end on TikTok, 1,647 views in 5 h on Instagram)",
+   "title": "Your shadow is one second late... then it waves FIRST 😱 #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "shadow story",
+    "storytime",
+    "funny animation",
+    "shorts"
+   ]
+  },
+  {
+   "at": "2026-12-28T17:13+02:00",
+   "platform": "instagram",
+   "episode": "ep10",
+   "file": "ep10.mp4",
+   "text": "My mom is missing one slipper. I know where it is 😭🩴\n\n#animation #3danimation #funny #mom #family",
+   "state": "planned",
+   "why": "number: best Instagram slot (1,977 and 1,486 views)"
+  },
+  {
+   "at": "2026-12-28T19:37+02:00",
+   "platform": "facebook",
+   "episode": "ep09",
+   "file": "ep09.mp4",
+   "text": "All her life, grandma lifted everybody else. Then the whole street came back to lift her 🥹\n\n#animation #family",
+   "state": "planned",
+   "why": "number: ep05, the last long one at 19:38, was watched 15.8 s, our longest on Facebook"
+  },
+  {
+   "at": "2026-12-28T21:13+02:00",
+   "platform": "instagram",
    "episode": "ep05",
    "file": "ep05.mp4",
    "text": "Every lie makes you SMALLER... and the last one hurts the most 😢\n\n#animation #3danimation #storytime #friendship #animatedstory",
    "state": "planned",
-   "why": "number: ep01 at 21:40 (1,282 views); the other long one, moved from 26 Dec to make room for ep07"
+   "why": "number: ep06 at 21:15 got 1,647 views in 5 h; moved from 27 Dec to make room for ep09"
   }
  ]
 }

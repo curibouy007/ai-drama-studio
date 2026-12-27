@@ -15,7 +15,7 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
    Then compare with OUR retention per platform: when they disagree, our own numbers win once we have about 6 posts.
 5. Update "Formula now", add the night to the history (keep 30 days), name the pattern in `log.json` ("pattern"). Take patterns only: never characters, stories, titles, catchphrases, sounds or footage.
 
-## Formula now (26 Dec 2026)
+## Formula now (27 Dec 2026)
 
 | Finding | TikTok | YouTube | Facebook | Instagram | Use |
 |---|---|---|---|---|---|
@@ -31,6 +31,8 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 
 New on 26 Dec: **a family member with a twist in the title** (YouTube: MSA's "My Mom Thinks I'm a Curse"; TikTok: XDJame's mom and sister stories) = used in both new episodes. **One extreme face, clean loop** (Instagram: littlepukuai) = used in ep08.
 Our own numbers agree with "a change you can see at once" (ep04 best on Instagram and TikTok).
+
+New on 27 Dec: **everyday home life, exaggerated** (TikTok: Spina, Levels chillspot; YouTube: Mark Angel Comedy; Instagram: Domics, TheOdd1sOut tell daily life too) = seen on 3 platforms, used in both new episodes. **The same thing again in a new place** (YouTube: Pencilmation slapstick; TikTok: Ray Vines repeats one situation) = ep10. Our own numbers agree on family (ep07) and on short visual jokes (ep06).
 
 **Test for the next nights:** make one episode of 60-70 s and one of 20-25 s, both with this formula, both sent to all four accounts at their own times. Compare average seconds watched AND views
 per platform. Our Facebook viewers leave after 5-8 s, so the long one must also work as a complete joke in its first 8 seconds. After 3 pairs, keep the length that wins; if platforms disagree, prefer the
@@ -64,6 +66,22 @@ with one impossible change said in the first line, a new place every few seconds
 Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the second episode short (18-25 s) so long against short stays a fair test.
 
 ## History
+
+### 27 Dec 2026
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| TikTok | skits_by_spina (Zimbabwe) | over 300,000 followers (article updated 27 Dec 2026) | everyday scenes, then exaggerated; faces and silence are the joke |
+| TikTok | levels_chillspot (Zimbabwe) | 238.3K followers, 12.07% engagement, 70K average views (Modash estimate, 20 Dec) | friends and family situations everybody knows |
+| TikTok | ray_vines (Zimbabwe) | 64.4K followers, 61.8K average views, best 289.3K (same source) | one situation in one line ("X be like") |
+| YouTube | Mark Angel Comedy (Emmanuella) | 9.62M subscribers, 2.57B views (Wikipedia, copy of 21 Dec) | a small girl wins against the grown-ups, short skits |
+| YouTube | DaFuq!?Boom! | 47.9M subscribers, 21.5B views (4 Dec) | began with Shorts under 30 s, one absurd picture as a series |
+| YouTube | Pencilmation | 20.6M subscribers, 12.4B views (4 Dec) | slapstick without words, one object causes all the trouble |
+| Instagram | domics | 1.8M followers (Sept 2025) | small personal stories, same simple hero |
+| Instagram | theodd1sout | 2.3M followers (Sept 2025) | daily life told in the first person |
+| Instagram | jaiden_animations | 1.4M followers (Sept 2025) | honest feelings between jokes |
+| Facebook | none with numbers | ? | Body Animation, Rasooli Animation and Family Animation exist, but Facebook refuses to be read without a browser and this run has none |
+The three Instagram names are 2D story accounts (nearest niche) and their numbers are old. Checked on purpose: Zimbabwe, because our TikTok viewers are there.
+Sources: zimbabwenow.co.zw/articles/21362, modash.io/find-influencers/tiktok/zimbabwe, en.wikipedia.org/wiki/Emmanuella, air.io/en/trending/10-most-popular-animation-channels-on-youtube-in-2026, superprofile.bio/blog/top-instagram-animation-creators, tubefilter.com (21 Dec 2026), influencers.club. About 22 web calls used.
 
 ### 26 Dec 2026
 | Platform | Account | Numbers | What we take |

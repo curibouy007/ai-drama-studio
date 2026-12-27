@@ -158,6 +158,46 @@
       "average_view_percentage": 70.6,
       "note": "watch numbers cover 23 Dec, 1,039 views; 1,016 of them from the Shorts feed"
      }
+    },
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "instagram": {
+      "views": 1283,
+      "reach": 906,
+      "avg_watch_s": 12.0,
+      "skip_rate": 0.242,
+      "likes": 8,
+      "saves": 1,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 565,
+      "avg_watch_s": 7.7,
+      "reactions": 12,
+      "complete_views": 65,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 110,
+      "avg_watch_s": 12.51,
+      "full_watch_rate": 0.252,
+      "likes": 6,
+      "comments": 0,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.84,
+       "3s": 0.65,
+       "5s": 0.56,
+       "10s": 0.4,
+       "end": 0.23
+      }
+     },
+     "youtube": {
+      "views": 1365,
+      "likes": 5
+     }
     }
    ],
    "note": "file removed from the videos branch on 26 Dec (posted everywhere, only the newest 10 stay)"
@@ -169,7 +209,7 @@
    "style": "smooth narrated",
    "status": "posted",
    "extra": true,
-   "note": "Posted on the owner's direct request; does not count towards the daily 2",
+   "note": "Posted on the owner's direct request; does not count towards the daily 2. File removed from the videos branch on 27 Dec (posted everywhere)",
    "posted_at": "2026-12-24T00:08+02:00",
    "slot": "00:08",
    "hook": "Imagine you build the safest house in the world",
@@ -317,6 +357,50 @@
       "views": 1020,
       "likes": 7
      }
+    },
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "instagram": {
+      "views": 1278,
+      "reach": 977,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.404,
+      "likes": 13,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 246,
+      "avg_watch_s": 4.8,
+      "reactions": 2,
+      "complete_views": 19,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 166,
+      "avg_watch_s": 9.84,
+      "full_watch_rate": 0.2261,
+      "likes": 4,
+      "comments": 0,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.84,
+       "3s": 0.63,
+       "5s": 0.44,
+       "10s": 0.35,
+       "end": 0.22
+      }
+     },
+     "youtube": {
+      "views": 1290,
+      "likes": 10,
+      "engaged_views": 394,
+      "average_view_duration_s": 27.6,
+      "average_view_percentage": 114.1,
+      "note": "watch numbers cover 24 Dec, 1,021 views; people watch it more than once"
+     }
     }
    ]
   },
@@ -433,9 +517,46 @@
        "end": 0.11
       }
      }
+    },
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "instagram": {
+      "views": 293,
+      "reach": 235,
+      "avg_watch_s": 8.9,
+      "skip_rate": 0.381,
+      "likes": 3,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 222,
+      "avg_watch_s": 6.5,
+      "reactions": 1,
+      "complete_views": 20,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 65,
+      "avg_watch_s": 8.0,
+      "full_watch_rate": 0.1196,
+      "likes": 1,
+      "comments": 0,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.82,
+       "3s": 0.59,
+       "5s": 0.36,
+       "10s": 0.21,
+       "end": 0.11
+      }
+     }
     }
    ],
-   "youtube_note": "ends on a question and holds worst on TikTok, Facebook and Instagram; 5 better videos wait"
+   "youtube_note": "ends on a question and holds worst on TikTok, Facebook and Instagram; 5 better videos wait",
+   "note": "file removed from the videos branch on 27 Dec (posted on three platforms, skipped on YouTube)"
   },
   {
    "id": "ep03",
@@ -547,6 +668,46 @@
       "likes": 9,
       "note": "ep03b, 10.6 h after posting"
      }
+    },
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "instagram": {
+      "views": 153,
+      "reach": 138,
+      "avg_watch_s": 8.3,
+      "skip_rate": 0.368,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 247,
+      "avg_watch_s": 6.9,
+      "reactions": 1,
+      "complete_views": 18,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 56,
+      "avg_watch_s": 10.39,
+      "full_watch_rate": 0.1511,
+      "likes": 2,
+      "comments": 0,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.83,
+       "3s": 0.59,
+       "5s": 0.46,
+       "10s": 0.36,
+       "end": 0.2
+      }
+     },
+     "youtube": {
+      "views": 1061,
+      "likes": 9
+     }
     }
    ],
    "youtube_version": "ep03b.mp4: new looping ending without a question (25 Dec)"
@@ -624,6 +785,47 @@
        "end": 0.3
       }
      }
+    },
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "note": "hours after posting: Facebook 6.6, YouTube 10.6",
+     "instagram": {
+      "views": 1977,
+      "reach": 1269,
+      "avg_watch_s": 16.2,
+      "skip_rate": 0.242,
+      "likes": 12,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 215,
+      "avg_watch_s": 8.6,
+      "reactions": 1,
+      "complete_views": 48,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 285,
+      "avg_watch_s": 14.37,
+      "full_watch_rate": 0.3252,
+      "likes": 6,
+      "comments": 0,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.85,
+       "3s": 0.7,
+       "5s": 0.6,
+       "10s": 0.45,
+       "end": 0.3
+      }
+     },
+     "youtube": {
+      "views": 1212,
+      "likes": 4
+     }
     }
    ]
   },
@@ -693,6 +895,32 @@
       },
       "new_followers": 2
      }
+    },
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "facebook": {
+      "video_views": 201,
+      "avg_watch_s": 15.8,
+      "reactions": 1,
+      "complete_views": 36,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 170,
+      "avg_watch_s": 24.37,
+      "full_watch_rate": 0.204,
+      "likes": 8,
+      "comments": 1,
+      "new_followers": 4,
+      "retention": {
+       "1s": 0.84,
+       "3s": 0.65,
+       "5s": 0.58,
+       "10s": 0.46,
+       "end": 0.15
+      }
+     }
     }
    ]
   },
@@ -753,6 +981,43 @@
       "shares": 0,
       "comments": 0
      }
+    },
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "note": "hours after posting: Instagram 5, TikTok 14.6",
+     "instagram": {
+      "views": 1647,
+      "reach": 1061,
+      "avg_watch_s": 11.3,
+      "skip_rate": 0.316,
+      "likes": 13,
+      "saves": 0,
+      "shares": 0,
+      "comments": 0
+     },
+     "facebook": {
+      "video_views": 227,
+      "avg_watch_s": 8.1,
+      "reactions": 1,
+      "complete_views": 49,
+      "shares": 0,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 225,
+      "avg_watch_s": 13.34,
+      "full_watch_rate": 0.4818,
+      "likes": 7,
+      "comments": 0,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.88,
+       "3s": 0.73,
+       "5s": 0.67,
+       "10s": 0.55,
+       "end": 0.46
+      }
+     }
     }
    ]
   },
@@ -797,7 +1062,38 @@
      "id": "posted, no id returned",
      "at": "2026-12-26T23:38+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "note": "hours after posting: Instagram 9, TikTok 2.6",
+     "instagram": {
+      "views": 1486,
+      "reach": 1088,
+      "avg_watch_s": 31.9,
+      "skip_rate": 0.267,
+      "likes": 62,
+      "saves": 1,
+      "shares": 2,
+      "comments": 0
+     },
+     "tiktok": {
+      "views": 16,
+      "avg_watch_s": 22.39,
+      "full_watch_rate": 0.2258,
+      "likes": 2,
+      "comments": 0,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.97,
+       "3s": 0.82,
+       "5s": 0.7,
+       "10s": 0.52,
+       "end": 0.12
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ep08",
@@ -836,7 +1132,89 @@
      "id": "1196609216084097",
      "at": "2026-12-26T13:14+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-27T02:15+02:00",
+     "note": "hours after posting: Facebook 13",
+     "facebook": {
+      "video_views": 235,
+      "avg_watch_s": 7.5,
+      "reactions": 1,
+      "complete_views": 35,
+      "shares": 0,
+      "comments": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "ep09",
+   "name": "When my grandma hugs you, you float",
+   "seconds": 52.1,
+   "status": "ready",
+   "style": "smooth narrated, family cast, LONG, new grandma FM.GM",
+   "made_for": "Instagram and TikTok first (ep07, the long family story, got 62 likes and 31.9 s watched on Instagram; ep05 24.4 s on TikTok)",
+   "hook": "When my grandma hugs you, you float",
+   "caption": "My grandma's hugs make you FLOAT... until the day she ran empty 🥹",
+   "youtube_title": "When my grandma hugs you, you FLOAT... then it stopped working 🥹 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#family",
+    "#grandma"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "grandma",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "RETENTION: long stories lose people in seconds 8-15 (TikTok: ep07 61% at 8 s, 39% at 11 s; ep05 50% at 8 s, 39% at 15 s), while the rule is still being listed. Here the rule is over in 6 s and the PROBLEM starts at 6.3 s (the hug stops working). Second test: a new place in the last 15 s (roof, city, sky, moon), because ep05 lost people from second 47",
+   "pattern": "a rule you can see in one frame (Jexario) + a feeling for the whole family (ep07, our most liked) + everyday home life exaggerated (Spina, Mark Angel Comedy) + same cast (all platforms)",
+   "metrics": {},
+   "youtube": "waiting",
+   "ending": "payoff, then a twist",
+   "loop": true,
+   "cast": "family",
+   "posts": {}
+  },
+  {
+   "id": "ep10",
+   "name": "Mom's slipper is following me",
+   "seconds": 21.1,
+   "status": "ready",
+   "style": "smooth narrated, family cast, SHORT",
+   "made_for": "TikTok and Facebook first (ep06, short and visual, is watched to the end by 48% on TikTok and 22% on Facebook)",
+   "hook": "My mom is missing one slipper. It's behind me.",
+   "caption": "My mom is missing one slipper. I know where it is 😭🩴",
+   "youtube_title": "My mom's SLIPPER is following me 😭🩴 #shorts",
+   "hashtags": [
+    "#animation",
+    "#3danimation",
+    "#funny",
+    "#mom",
+    "#family"
+   ],
+   "tags": [
+    "3d animation",
+    "funny animation",
+    "animated story",
+    "mom",
+    "family comedy",
+    "shorts"
+   ],
+   "testing": "RETENTION: Facebook viewers leave after 7-8 s: a new place and a new costume for the slipper every 1.5-2 s until second 9, then one open question (what does it want?) that is answered only at 15 s, and a second joke at 19 s. LENGTH: short against ep09. Works without sound",
+   "pattern": "visual surprise in frame one (Low Poly Shorts, ep06) + the same thing again and again in a new place (Pencilmation) + silence and faces do the joke (Spina) + the rule comes back on Cky",
+   "metrics": {},
+   "youtube": "waiting",
+   "ending": "comeback",
+   "loop": true,
+   "cast": "family",
+   "posts": {}
   }
  ],
  "account_totals": [
@@ -870,6 +1248,29 @@
     "Philippines": 24
    },
    "note": "no comments anywhere yet; first YouTube watch time and countries (23 Dec only, 666 of 1,039 views have a country). Facebook 'plays' field came back 0 this time, so Facebook views are total_video_views from now on (a little lower than the old plays)"
+  },
+  {
+   "read_at": "2026-12-27T02:15+02:00",
+   "youtube_subscribers": 3,
+   "youtube_channel_views": 3717,
+   "instagram_followers": 1,
+   "tiktok_followers": 6,
+   "facebook_followers": 2,
+   "youtube_countries_23_24_dec": {
+    "Germany": 655,
+    "United States": 253,
+    "Philippines": 180,
+    "Brazil": 96,
+    "Indonesia": 72,
+    "India": 69,
+    "United Kingdom": 61,
+    "Mexico": 60
+   },
+   "tiktok_viewer_countries": {
+    "ep01": "Zimbabwe 92.8%",
+    "ep01r": "Zimbabwe 95.3%"
+   },
+   "note": "First TikTok viewer countries: almost only Zimbabwe. First comment ever (a laughing sticker, TikTok ep05). First shares ever (2, Instagram ep07)"
   }
  ]
 }

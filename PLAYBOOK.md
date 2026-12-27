@@ -68,6 +68,7 @@ The owner likes the character type of XDJame's stories (soft layered hair, big s
 - **FM.M Mom**: green headwrap with a knot, gold hoops, red flower dress, apron. Warm, quick, sees everything.
 - **FM.D Dad**: huge shoulders, big beard, small flat cap, green football shirt number 1. Looks tough, scared of tiny things.
 - **FM.L little sister**: two giant puffs with star clips, mint dungarees, violet eyes. Loud, fearless, causes most of the trouble.
+- **FM.GM Grandma** (new 27 Dec): silver curls with a big bun, round gold glasses, violet cardigan, cream knitted shawl, pink flower skirt, pink slippers. Gentle, funny, never complains. Use her, not the old `Q.grandma`.
 - **N Nib**: same purple horned hoodie, gets the new green eyes when `mkFamily()` runs. The Stranger `Z` stays.
 - They have no names yet: say "my mom", "my dad", "my little sister". New people (grandma, teacher) get the same care: `lockG` hair, `drawFace2` through `v2()`, printed clothes with `print_`.
 - Never copy another creator's avatar: no white wolf-ear hair, no blue round sunglasses on the head, no other channel's outfits or catchphrases.
@@ -153,18 +154,20 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 
 **Platform profiles** (update every "make" run)
 
-| Platform | Slots now (Harare) | Why these | Numbers on 26 Dec 2026, 02:15 (hints: 4-6 posts each) |
+| Platform | Slots now (Harare) | Why these | Numbers on 27 Dec 2026, 02:15 (6-8 posts each: still hints) |
 |---|---|---|---|
-| Instagram | 17:13 (best) and 21:13 | ep04 at 17:14: 1,970 views in 9 h, best of all posts; ep01 at 21:40: 1,282; 23:38 (ep03) 152 and 14:53 (ep02) 292 are weak | average watch 16.2 s of 24 (67%) ep04, 12.0 (44%) ep01, 9.8 (48%) ep01r, 8.9 (35%) ep02, 8.4 (37%) ep03; early skips 24% ep04 and ep01, 36-40% the others |
-| Facebook | 13:13 and 19:37, both guesses | every post since ep01 stops at 197-246 views, whatever the slot; ep01 has 563 | average watch 15.4 s (27%) ep05, 8.2 (46%) ep06, 7.7 (28%) ep01, 6.9 (30%) ep03, 6.4 (25%) ep02, 4.8 (23%) ep01r. The two without "Imagine" hold longest |
-| TikTok | 11:37 (best) and 23:37 | ep04 at 11:38: 275 views in 14.6 h; ep01r at 00:08: 166; 21:14 slow (56) | watched to the end 32% ep04, 25% ep01, 22% ep01r, 19% ep05 (56 s), 16% ep03, 12% ep02; average 22.9 s for ep05, 14.4 s ep04; still there at 5 s: 65% ep05, 60% ep04, 56% ep01, 35-47% the others |
-| YouTube | 15:37; test 19:37 on 27 Dec; 1 a day | 1,020-1,055 views from the afternoon, 1,364 for ep01 (21:41); nearly all from the Shorts feed | first watch data (ep01, 23 Dec only): 25.4 s on average, 71% of the video. Countries that day: Germany 339, Brazil 96, United States 80, Mexico 60 |
+| Instagram | 17:13 and 21:13, both proven twice | 17:13: ep04 1,977, ep07 1,486 in 9 h; 21:13: ep06 1,647 in 5 h, ep01 1,283; 23:38 (153) and 14:53 (293) are weak | average watch 31.9 s of 59 ep07 (54%), 16.2 (67%) ep04, 11.3 (64%) ep06, 12.0 (44%) ep01, 8-10 the others; early skips 24% ep04 and ep01, 27% ep07, 32% ep06, 37-40% the others. ep07: 62 likes, 2 shares, the best so far |
+| Facebook | 13:13; test 09:13 on 27 Dec; 19:37 for long ones | every post since 24 Dec stops at 201-247 views, whatever the slot | average watch 15.8 s ep05, 8.6 ep04, 8.1 ep06, 7.5 ep08, 7.7 ep01; watched to the end 22% ep06 and ep04, 18% ep05, 15% ep08, 7-11% the first ones |
+| TikTok | 11:37 (best, twice); second slot tested at 15:37 on 27 Dec | 11:38: ep04 285, ep06 225; 23:37: ep05 170 in a day, ep07 only 16 in 2.6 h. Viewers 93-95% in ZIMBABWE (ep01, ep01r) | to the end 48% ep06 (best), 33% ep04, 25% ep01, 20% ep05 (56 s); average 24.4 s ep05; ep07 keeps 97% at 1 s and 82% at 3 s (others 84-88% and 59-73%), only 16 views |
+| YouTube | 15:37; test 19:37 on 27 Dec; 1 a day | 15:38: ep03b 1,055 and ep04 1,212 in 10.6 h; 14:53 ep01r 1,290; 21:41 ep01 1,365 | ep01r watched 27.6 s = 114% of its length (replays), ep01 71%. Countries 23-24 Dec: Germany 655, United States 253, Philippines 180, Brazil 96, Indonesia 72, India 69 |
 
-**What the numbers say on 26 Dec.** ep04 (the lift that makes you older) is best on Instagram AND TikTok: a change you SEE in the first second, the same thing getting bigger step by step, a small detail that comes back at the end.
-ep05 (56 s) is watched longest on Facebook and TikTok, so long is fine when something changes every 2 s; it loses people from second 47 on (28% -> 15%), so a long story needs a new picture in its last 10 seconds.
-Weak on every platform: "Imagine..." openings with a slow set-up (ep02, ep03).
-Now testing: the new family cast, a rule you can see in frame one (ep07, ep08), and length (ep07 59 s against ep08 about 24 s).
-TikTok `audience_activity_hour` has numbers now, but from 3 followers: ignore it until about 50. Always pass `accounts` to `get_data`: without it TikTok and Instagram also return tech.cky.
+**What the numbers say on 27 Dec.** The family cast works: ep07 (long, warm) got 62 likes and our first 2 shares on Instagram, against 13 likes at most before. Short and visual (ep06) is watched to the end most often on TikTok and Facebook.
+Long stories lose people between second 8 and 15, while the rule is still being explained (ep07 on TikTok 61% at 8 s, 39% at 11 s; ep05 50% to 39%): start the PROBLEM before second 7. ep09 tests this.
+YouTube curves of ep01 and ep01r fall fastest between second 4 and 7, then stay nearly flat; compared with other videos of that length our second half is good (0.8 of 1), our start only average (0.45-0.6).
+TikTok shows us to people at home: everyday home life of our street (slippers, power cuts, uniforms, grandma's house) fits there, and everybody else understands it too. No local language or place needed.
+ep04 stays the model for a visible change that grows step by step; "Imagine..." openings with a slow set-up are weak everywhere.
+Now testing: problem before second 7 and four new places in the last 12 s (ep09, 52 s); one open question answered late (ep10, 21 s); morning on Facebook, afternoon on TikTok, evening on YouTube.
+TikTok `audience_activity_hour` has numbers now, but from 6 followers: ignore it until about 50. Always pass `accounts` to `get_data`: without it TikTok and Instagram also return tech.cky.
 Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views` (with `video_post_id`, `created_time`) and `post_video_avg_time_watched` instead.
 
 ## "Post" run
@@ -185,6 +188,12 @@ Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views
    are all done set the episode's status to "posted". Commit, `git pull --rebase`, push `blockycky`.
 
 ## Studio (`studio2/`, smooth style)
+
+**New on 27 Dec, use these from now on:** `const X=mkStage()` BEFORE `mkFamily()`: hides the street and gives `X.light('in'|'out'|'dim'|'dusk'|'gold'|'space',x,y,z)`, `X.city()`, `X.sky()`, `X.hide()`; then `runShots(SHOTS,CUT,t)`. Shortest clean model: ep10.js. Long model with crowds: ep09.js.
+- Hugs: people stand SIDE BY SIDE, turned only 0.35 to each other, heads tilted together, outer arm across at raise about -0.95 (`hug()` and `hh()` in ep09.js). Turned further, arms and faces cover each other.
+- Also in ep09.js: moon with Earth and tiny house, wall clock, three neighbours `mkP()`, clouds, sparks, city from above. In ep10.js: the slipper `mkSlip()` (reuse it as a running joke), bathroom with foam, big cake, lunch box, sandwich; mom without one slipper `barefoot(true)`.
+- `./chain.sh ep09 ep10 0.35` (last number: seconds after NEND) waits for the first film and then makes the second.
+- In `filter(w=>w[0]>=ST[n]...)` use `>=`: the first word of a sentence starts exactly at `ST[n]`.
 
 **New on 26 Dec: `sets.js`** (loaded after the kit and family). `const Q=mkSets()` once, `Q.hide()` first in every `setup(t)`, then switch on what you need: `Q.living`, `Q.kitchen`, `Q.class`+`Q.desk`, `Q.bedroom`, `Q.roof` (sit on the ridge),
 `Q.bench`, `Q.tub`, people `Q.teacher`, `Q.grandma`; weather `Q.rain(t,o)`, `Q.snow(t,o)`, `Q.water(t,height)`; `Q.mkUmb(a,b)` umbrellas; `hold(thing,P,'aR',dx,dy,dz)` puts a prop in a hand; `at(n,'WORD')`, `ed(n)` word times; `talkF`, `SADF`, `HAP`.
@@ -229,7 +238,13 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 26 Dec 2026: 35 of the 50 most viewed YouTube channels in the week to 27 Sept lived mainly on Shorts (https://www.tubefilter.com/2026/09/28/top-50-most-viewed-youtube-channels-week-of-09-27-2026/).
 - 26 Dec 2026: a 9 s wordless cartoon loop with one pouting face got 128.8K likes on Instagram; it ends in its starting pose (alici.ai, their analysis). Big readable face plus a clean loop.
 
+- 27 Dec 2026: 39 of the 50 most viewed YouTube channels in the week to 20 Dec live mainly on Shorts (35 at the end of September): https://www.tubefilter.com/2026/12/21/top-50-most-viewed-youtube-channels-worldwide-week-of-12-20-2026/
+- 27 Dec 2026: the most followed Zimbabwean skit makers exaggerate everyday life at home and on the street, with faces, timing and silence more than words (https://zimbabwenow.co.zw/articles/21362/spina-and-the-rise-of-township-comedy). Fits TikTok, where our viewers are at home.
+- 27 Dec 2026: small animation accounts (1,000-10,000 followers) get a median engagement of 9.2% on TikTok against 3.0% on Instagram and 3.1% on YouTube (https://influencers.club/index/category/entertainment-and-media/animation-and-cartoons/).
+
 ## Lessons from our own numbers
+
+- 27 Dec 2026 (8 episodes). Warm family story = likes and shares; short visual joke = watched to the end. Make one of each a day. Start the problem of a long story before second 7.
 
 - 26 Dec 2026 (7 episodes, still a hint). The best story shows its change in the first second and lets it grow (ep04). See "What the numbers say on 26 Dec" in the profiles.
 
