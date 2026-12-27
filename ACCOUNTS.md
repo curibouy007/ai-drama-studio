@@ -23,7 +23,7 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 - **YouTube:** goopie (claims 62.4K), Roblox Animated @robloxanimatedgreen (494K subscribers, 488M views, 23 Dec), Roblox Animation @robloxanimation (226K, slow now), Jexario; search Shorts for "in this town", "in this world", "roblox story animation".
 - **Instagram:** noirfilmsanimations (61.8K on 12 Nov; one reel 6.7M views, 577K likes, 90.8K shares: the same picture comes back again and again while the story moves on), rblxanimates (90-120 s stories), goopie (claims 76K).
 - **Facebook:** no confirmed page yet. Look for the names above on Facebook first (same makers often post there), then "in this town" reels.
-- The whole niche now uses "In this town / In this world, every..." as first line. Many tools make it in one click, so do not use that opening ourselves: our difference is one fixed family.
+- The whole niche now uses "In this town / In this world, every..." as first line. **USE IT (owner, 27 Dec 2026: reach comes first).** The opening is a common format; the rule, story, characters and pictures stay our own.
 
 ## Formula now (27 Dec 2026)
 

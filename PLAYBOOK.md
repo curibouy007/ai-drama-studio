@@ -82,6 +82,16 @@ Creative Blessing, "3 strategies" (a coach selling sessions; one person's experi
 Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
 
 
+## GOAL NUMBER ONE: REACH (owner's decision, 27 Dec 2026, 21:38). Wins over older style notes below.
+Owner: do whatever brings more views, shares, likes and comments, even "In this town"; do not hold on to our own way for its own sake.
+- **Both videos of the night 27-28 Dec open with "In this town, ..."** (words AND caption in second 1, the rule already visible in the first frame). One short (20-28 s, skeleton of our hit), one long (60-90 s, story with feeling).
+  From 28 Dec keep at least one a day until 6 are out; then compare with ep01-ep10 per platform (views at 24 h, seconds watched, likes, shares, follows per 1,000 views) and move most of the work to what wins.
+- Follow what is working in OUR niche right now, not what we did before. Format, length, opening, pace, cover style and topics may all change with the evidence.
+- Make people SEND it: a rule everybody can apply to their own mother, friend or school. Make people COMMENT without asking: an ending with two sides, or a small detail in the background that sharp viewers will point out.
+- Every caption and title carries the rule itself ("In this town, birthdays make you YOUNGER").
+- Still fixed: no copied characters, stories, titles, sounds or footage; no official Roblox/Minecraft material or claims; no bought views or follow-for-follow; all ages; tech.cky separate; no question at the end; 2 new videos a day until the review on 31 Dec.
+- This replaces the "no more generic what-ifs / must belong only to our family" line in the notes on the owner's three videos. The family cast stays because known faces help follows, but they now live in the town.
+
 ## OUR FIRST HIT: ep04 "Every floor makes you one year older" (27 Dec 2026, 21:20)
 - Facebook: **5,688 plays about 26 h after posting (all others there: 250-700)**, 1,794 of them replays, 55 reactions, 13.3 s average of 24 s. But 0 comments, 0 shares, 0 new followers from it.
 - It is also our best on Instagram (1,977) and TikTok (290), and 1,211 on YouTube with 94-95 % viewed. The only video that is top or near the top everywhere.
