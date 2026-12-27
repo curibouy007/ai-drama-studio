@@ -1643,6 +1643,20 @@
           "skip_rate_raw": 0.404,
           "interactions": 1,
           "note": "FAST START: best 3 h reach in the series (previous best Day 6: 72; Day 15: 24; Days 9-13: 7-31). Already above Day 15's 24 h total (60 reach). Skip 40.4% ties the best 3 h hold of a full-length reel; avg watch 7.0 s of 18.2 s (39%). First like on a SMOOTH reel. Second story-first/mystery hook in a row is working: keep that lane. Fresh pull (cache_age empty), filtered account_name = tech.cky."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-27T02:38:00",
+          "hours_after_post": 10.8,
+          "views": 117,
+          "reach": 98,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7015,
+          "skip_rate_raw": 0.4,
+          "interactions": 1,
+          "note": "Flat since 2.8 h (116/97): the whole first push came in the first 3 h, then stopped, like the other fast starters (Day 2 109, Day 6 72) that stalled at 11 h. Hold still good (skip 40%, 7.0 s of 18.2 s = 39%). Already above Day 15's final 60 reach. 0 shares/saves: still no send to earn a second push. Fresh pull (cache_age empty), account_name = tech.cky."
         }
       }
     }
@@ -2402,6 +2416,16 @@
         "Ignix (week of 21 Dec): emotional AI story shorts lead Instagram's AI list (@miaveil.ai 11M on 20K, 0:53, caps story hook; @stefanviralaiacademy 19.8M; @afterpromptt 17.1M); the one ChatGPT tip reel got 807K. Story-first, tip inside.",
         "LightReel 19-26 Dec / Later 25 Dec: post-Christmas 'lock in' rebrand, counted challenges with an end-card scoreboard, end-credits year recap, zoom-out bait-and-switch reveal.",
         "Platform: no ranking change after 2 Dec; SocialSamosa (22 Dec) says Instagram began showing episodic series in For You in Dec (second-hand). Virlo and Volume unreadable this run."
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time_harare": "04:36",
+      "job": "episode_ideas",
+      "findings": [
+        "Day 16 at 10.8 h: 117 views, 98 reach, 1 like, skip 40%, 7.0 s avg of 18.2 s; flat since 2.8 h (fast start, then stall, no sends). Day 15 final 80/60; Day 14 still 0.",
+        "3 new ideas: 'BYTE TOOK THE DAY OFF ANYWAY.' (story sequel to Day 16, series continuity), 'GOGO HAS NEVER HAD A PRICE LIST.' (warm small-human-moment story, tip inside), 'BYTE IS LOCKING IN.' (zoom-out reveal + scoreboard end card)",
+        "Removed price-list (merged into Gogo), kombi algorithm and $20-test ideas (oldest, stale numbers, self-focused); 11 open"
       ]
     }
   ],
