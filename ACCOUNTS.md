@@ -54,7 +54,7 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 6. Fast cuts in almost all. Part 1/2 works on TikTok.
 Do not make: timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold: already used by others.
 
-**vidIQ is connected (free plan: 150 credits a month, 140 left on 27 Dec, renews 27 Jan).** Nightly: ONE `vidiq_instagram_tiktok_outlier_search` (5 credits; concept = blocky 3D narrated town story, family/friendship; resultsPerPlatform 12; posted in the last 7 days) and nothing else that costs credits. It replaces most web searching. No vidIQ tools in the run or credits gone: use the older way below. Never buy credits.
+**vidIQ is connected (free plan: 150 credits a month, 140 left on 27 Dec, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
 
 ## Formula now (27 Dec 2026)
 

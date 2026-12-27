@@ -82,9 +82,12 @@ Creative Blessing, "3 strategies" (a coach selling sessions; one person's experi
 Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
 
 
-## Zapier for a second YouTube upload (TEST, not in use yet; 27 Dec 2026, 22:05)
-Connected to the owner's Zapier, action youtube_upload_video. Four tries of ep08 (private) gave "429 Too Many Requests", from GitHub AND from a Windsor temporary link, so the file address is not the cause; probably YouTube's limit for Zapier.
-Nothing was uploaded. The owner's chat tries once more on 28 Dec at 10:24. Scheduled runs: do NOT use Zapier until this note says it works.
+## YouTube twice a day: Windsor AND vidIQ (owner's decision, 27 Dec 2026, 22:30)
+- Video 1 of the day: Windsor, a normal schedule entry (state "planned"), as before. Video 2: vidIQ, entry with `"via": "vidiq"` and state **"vidiq"**. The Windsor posting runs must ignore state "vidiq".
+- "make" run: every night plan BOTH for the coming day, at least 4 hours apart, never the same episode. The vidIQ entry may have any minute, not only the slots, and must lie after 08:00. First use up waiting episodes (ep02, ep05, ep09, ep10), newest "In this town" videos may jump the queue.
+- Only the task "BlockyCky vidIQ daily" (06:47) has vidIQ. It uploads the video with that publish time, sets the entry to "posted" with the id, and does the ONE niche search of the day (5 credits), saving it in ACCOUNTS.md under "Breakout videos". The make run reads that; it has no vidIQ itself.
+- vidIQ free plan: 3 uploads a day; channel id UClVpuWcQi5iaW19Y6aE74Lw. First upload ep08 = XkgiHTdVq40, worked at once. Zapier was tried and failed (429): do not use it.
+- Real total from 28 Dec: up to 8 posts a day.
 
 ## GOAL NUMBER ONE: REACH (owner's decision, 27 Dec 2026, 21:38). Wins over older style notes below.
 Owner: do whatever brings more views, shares, likes and comments, even "In this town"; do not hold on to our own way for its own sake.
