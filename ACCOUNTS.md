@@ -25,6 +25,37 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 - **Facebook:** no confirmed page yet. Look for the names above on Facebook first (same makers often post there), then "in this town" reels.
 - The whole niche now uses "In this town / In this world, every..." as first line. **USE IT (owner, 27 Dec 2026: reach comes first).** The opening is a common format; the rule, story, characters and pictures stay our own.
 
+## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, real numbers; views against the account's own middle value)
+| Where | Account (followers) | First line / title | Views | x normal |
+|---|---|---|---|---|
+| Instagram | storytelling101tv (15.9K) | "In this town, your mum feels the cold so you never do" (caption: send this to the person who always asks if...) | **3M in 3 days** | 83x |
+| Instagram | inthistown1928 (2.3K) | "In this town, we never land" | 1.4M | 46x |
+| Instagram | drea_dora10 (735) | "In this town, women always win arguments" part 1/2 | 232.9K | 34x |
+| Instagram | oddelio_ (**38**) | "Every morning, a giant zipper pulls our town together" (mom across the street) | 119.8K | 48x |
+| Instagram | toytownmysteries (2.9K) | "every kid looks exactly like their dad" | 103.6K | 5.5x |
+| Instagram | ro_bixie (**44**) | "My whole city lives in one shadow" | 85K | 9x |
+| Instagram | casualrobloxstories1 (260) | "My dad broke his TV" (sad, father and son) | 58.5K | 15x |
+| TikTok | fcfcfca197 (16.1K) | name rule, 94 s | 1.1M | 832x |
+| TikTok | nadia03130 (15.5K) | "everyone goes out partying", 109 s | 721.5K | 430x |
+| TikTok | vexaro_roblox0 (44.8K) | "If you beat the mayor's son, you become the mayor's son", 150 s, part 2 | 315.9K | 60x |
+| TikTok | kalemodyt (5.9K) | "Every morning, the giant on our hill gives my town one gold coin", 140 s | 277K | 80x |
+| TikTok | strange_town_tales (690) | "Birthday Auction" (father's sacrifice), 148 s | 183.7K | 57x |
+| YouTube | Flookus (168K) | "Mother May I", 2:33 | 8.2M | 15x |
+| YouTube | TeamDeam (1.1M) | name rule, 2:53 | 2.4M | 0.6x |
+| YouTube | FakerUp's Basement (291K) | "I Broke Down The Wall", 2:02 | 632.1K | 15x |
+| YouTube | yukcen (230) | "Everyone Has a Timer Above Their Head", 0:57 | 26.8K | 59x |
+
+**What it says (stories only as pattern, never to be retold):**
+1. **Tiny accounts break out on Instagram** (38, 44, 260 followers). Followers are not needed; the first line and the story are.
+2. **A parent's hidden sacrifice, noticed by the child and given back, is the strongest pattern** (3M; also Birthday Auction, My dad broke his TV). This beats jokes. It is made for sharing.
+3. **The caption tells people WHO to send it to** ("Send this to the person who always..."). Not a question, so allowed by the owner. Use one such line in every caption from now on.
+4. **TikTok winners run 89-177 s**, YouTube winners 57 s to 2:53. Our longest is 59 s. The long video of the night should be **80-100 s** when the story carries it.
+5. First line: "In this town," + a rule of at most 12 words, on screen AND spoken at 0:00, with the rule already happening.
+6. Fast cuts in almost all. Part 1/2 works on TikTok.
+Do not make: timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold: already used by others.
+
+**vidIQ is connected (free plan: 150 credits a month, 140 left on 27 Dec, renews 27 Jan).** Nightly: ONE `vidiq_instagram_tiktok_outlier_search` (5 credits; concept = blocky 3D narrated town story, family/friendship; resultsPerPlatform 12; posted in the last 7 days) and nothing else that costs credits. It replaces most web searching. No vidIQ tools in the run or credits gone: use the older way below. Never buy credits.
+
 ## Formula now (27 Dec 2026)
 
 | Finding | TikTok | YouTube | Facebook | Instagram | Use |
