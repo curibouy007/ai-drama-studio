@@ -243,8 +243,10 @@
    "episode": "ep09",
    "file": "ep09.mp4",
    "text": "When grandma hugs you, you FLOAT 🥹 Then one day it stopped working\n\n#animation #3danimation #storytime #family",
-   "state": "planned",
-   "why": "test: the second slot leaves 23:37, where ep07 got only 16 views in 2.6 h (ep05 had 32). 93-95% of the viewers with a known country are in Zimbabwe, so a daytime slot at home is tried"
+   "state": "posted",
+   "why": "test: the second slot leaves 23:37, where ep07 got only 16 views in 2.6 h (ep05 had 32). 93-95% of the viewers with a known country are in Zimbabwe, so a daytime slot at home is tried",
+   "posted_at": "2026-12-27T15:39+02:00",
+   "id": "posted, no id returned"
   },
   {
    "at": "2026-12-27T17:13+02:00",
