@@ -16,6 +16,7 @@ F. **"My dad was known as the scariest man in our street."** Picture: he is asle
 G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
 H. **TWO-PART TEST:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
 J. **Mom hears everything, so her ears grow every time we whisper.** (SHORT, works without sound)
+I. **FIRST CHOICE (skeleton of our hit):** "Every candle grandpa blows out makes him one year YOUNGER." Counter on the cake 70, 60, 50... until he is as small as Cky and they play together for one minute. Then Cky quietly lights the candles again, so he can come home as grandpa. (22-28 s, loops to the full cake)
 
 ## Older ideas
 

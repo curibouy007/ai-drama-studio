@@ -82,6 +82,13 @@ Creative Blessing, "3 strategies" (a coach selling sessions; one person's experi
 Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
 
 
+## OUR FIRST HIT: ep04 "Every floor makes you one year older" (27 Dec 2026, 21:20)
+- Facebook: **5,688 plays about 26 h after posting (all others there: 250-700)**, 1,794 of them replays, 55 reactions, 13.3 s average of 24 s. But 0 comments, 0 shares, 0 new followers from it.
+- It is also our best on Instagram (1,977) and TikTok (290), and 1,211 on YouTube with 94-95 % viewed. The only video that is top or near the top everywhere.
+- What it has and others lack: a NUMBER that counts on screen, the character changes a little at every step, two friends, a warm last beat, only 24 s, loops well.
+- **Do tonight (first choice):** one new story with the same skeleton (counter + visible step-by-step change + friendship/family + warm end + clean loop, 20-28 s), a completely different rule and place, new cast. Not a sequel or copy of the lift. The other video tonight stays free.
+- Facebook per-video fields that work: reels_description, fb_reels_total_plays, fb_reels_replay_count, post_video_avg_time_watched (ms), post_video_total_reactions, post_video_followers.
+
 ## YouTube Studio, owner's screenshots (27 Dec 2026, 11:06)
 - ep04 "Every floor" (24 s): 1.2K views in 19.5 h, **1st of our 4** at the same age, **94-95 % average viewed**, but 4 likes, 0 comments. Channel: 3 subscribers, 10.8 watch hours (to 25 Dec).
 - Hourly chart: each video gets one burst of about 3 hours (up to ~460 views an hour), then nearly stops. All four ended between 1,200 and 1,400 views.
