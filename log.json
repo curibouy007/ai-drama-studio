@@ -1025,7 +1025,7 @@
    "id": "ep07",
    "name": "My little sister's hair turned into real clouds",
    "seconds": 59.2,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated, NEW CAST, LONG (about one minute)",
    "made_for": "Instagram and YouTube first (long, warm; viewers there stay longest)",
    "hook": "My little sister woke up with real clouds for hair",
@@ -1061,6 +1061,10 @@
     "tiktok": {
      "id": "posted, no id returned",
      "at": "2026-12-26T23:38+02:00"
+    },
+    "facebook": {
+     "id": "1840237717059095",
+     "at": "2026-12-27T09:14+02:00"
     }
    },
    "metrics_history": [

@@ -210,8 +210,10 @@
    "episode": "ep07",
    "file": "ep07.mp4",
    "text": "When my little sister cries, it rains in our house... so we told her: cry 🥹\n\n#animation #family",
-   "state": "planned",
-   "why": "test: moved from 13:13. All Facebook posts since 24 Dec stop at 201-247 views in the afternoon, evening and night; the morning was never tried"
+   "state": "posted",
+   "why": "test: moved from 13:13. All Facebook posts since 24 Dec stop at 201-247 views in the afternoon, evening and night; the morning was never tried",
+   "posted_at": "2026-12-27T09:14+02:00",
+   "id": "1840237717059095"
   },
   {
    "at": "2026-12-27T11:37+02:00",
