@@ -232,8 +232,10 @@
    "episode": "ep10",
    "file": "ep10.mp4",
    "text": "My mom is missing one slipper. I know exactly where it is 😭🩴\n\n#animation #family",
-   "state": "planned",
-   "why": "number: ep08 at 13:14 got 235 views, ep06 227 with 22% watching to the end: short and visual goes here"
+   "state": "posted",
+   "why": "number: ep08 at 13:14 got 235 views, ep06 227 with 22% watching to the end: short and visual goes here",
+   "posted_at": "2026-12-27T13:14+02:00",
+   "id": "1659587542578788"
   },
   {
    "at": "2026-12-27T15:37+02:00",
