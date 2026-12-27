@@ -82,6 +82,12 @@ Creative Blessing, "3 strategies" (a coach selling sessions; one person's experi
 Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
 
 
+## YouTube Studio, owner's screenshots (27 Dec 2026, 11:06)
+- ep04 "Every floor" (24 s): 1.2K views in 19.5 h, **1st of our 4** at the same age, **94-95 % average viewed**, but 4 likes, 0 comments. Channel: 3 subscribers, 10.8 watch hours (to 25 Dec).
+- Hourly chart: each video gets one burst of about 3 hours (up to ~460 views an hour), then nearly stops. All four ended between 1,200 and 1,400 views.
+- Reading (our guess): people watch to the end, but do not react or follow, so YouTube has little reason to push a second wave. Watching is fine; the gap is likes and subscribers.
+- **Test from the next new videos:** (1) keep ~24 s as the YouTube reference length and compare the 59 s ep07 against 94 %; (2) in the last 1-1.5 s, over the payoff picture (never a separate outro, no question), one small line that gives a reason to follow: "A NEW FAMILY STORY EVERY DAY". Put it in ONE of the two nightly videos, and compare likes and subscribers per 1,000 views; (3) same family on screen in the first second every time.
+
 ## Three more videos from the owner (26 Dec 2026, listened to in full)
 **A. "10 things never to do after uploading" (faceless long-video coach; opinions, not YouTube rules).** What fits us:
 - Check the FILE fully before upload. Never open our own fresh post to check it, and do not send the link around in the first day: check through the numbers instead.
