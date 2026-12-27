@@ -106,6 +106,9 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
   - Day 15 at 24 h (two videos, still early): 160 views, 7 likes, about level with Day 14 (172 at 21 h; 243 at 45 h). Two different hooks
     lose viewers the same way: 52-56% left at 3 s, 6-7% watch to the end. Day 15 fell faster in the middle (25% left at 7 s, Day 14 35%).
     Next test: a new turn or the payoff by 5-7 s.
+  - Day 16 at 24 h (three videos, small numbers): fewest views (149; Day 15 had 160 at 24 h) but the best quality so far: 7.4 s average watch,
+    9.1% watched to the end (Days 14-15: 6-7%), 10 likes, 2 new followers. The wish/mystery story holds people who stay, so keep that lane.
+    The start is unchanged: 53-56% left at 3 s on all three videos, so the first 3 s is the thing to fix next.
 
 ## Research scope: worldwide
 
