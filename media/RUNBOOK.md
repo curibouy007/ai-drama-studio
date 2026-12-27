@@ -159,6 +159,12 @@ stated unless noted).
 miaveil.ai (Instagram, 20K, AI story short 11M), stefanviralaiacademy (133K, 19.8M), afterpromptt (157K, 17.1M), motionmonck (15.1K, anime-style AI short
 ~48M), maren.frames (77.5K, "Comment MUSE"), karam.mahaan (prompt-test reel, "Comment LAGOON"), tat_suharu (Japanese-language captions, so likely Japan),
 lenzai.app (animated slapstick shorts), trinitysuchan, melsellsfl, chocholvte (TikTok year-end formats) (checked 27 Dec 2026; countries not stated unless noted).
+making.w.malte (Instagram, 12K, AI skit-to-tutorial 1.8M, caption tags NYC), benito.builds (2.3K, 3D skit-to-tutorial 441.8K), heypauline.mp4 (609 followers,
+209K, tags LA), theprofessorsinclair (1.2K, 317.5K, tags Miami) (all four tagged #higgsfieldpartner, i.e. paid tool partners), autoaeonline (Instagram, 6.3K, animated
+'Working in 2026 be like...' AI office skit 663K), imdrewrodriguez (6.4K, low-poly 3D character + AI assistant skit 250.7K), continuousmorning (TikTok, 7.9K,
+'Working in 2026' AI office skit 208.8K), mayorskii (TikTok, 45.3K, Blender 3D anti-doom AI monologue 174.4K), jukesanimations10 (TikTok, 21.4K, 3D ChatGPT
+story 63.9K), larpniverse (TikTok, 'Huss Huss Huss' sound, 36M+ in six days per Kapwing citing Know Your Meme) (vidIQ outliers 18-25 Dec, checked
+28 Dec 2026; US only implied by caption city tags, other countries not stated).
 
 ## What works (research, keep updating)
 
@@ -498,6 +504,32 @@ lenzai.app (animated slapstick shorts), trinitysuchan, melsellsfl, chocholvte (T
   recurring code-rendered cartoon character reaching 904K views and 1,101 follows in two weeks (top reel 166K; US 40%, UK 17%). Pattern for us:
   our reels run 17-23 s; test a 12-15 s cut with the same beat map (hook face at frame 1, button at the end), the length test Day 8 never
   isolated (it changed three things). (opus.pro/blog/ai-talking-object-videos; postiz.com/blog/gemini-4-neon-animation; vendor pages, unverified)
+
+- Night scan 28 Dec 2026 (00:36 Harare), 1/3: the biggest outliers in our exact niche this week are animated "skit-to-tutorial" reels. vidIQ outlier
+  search (posted 18-25 Dec): @making.w.malte 1.8M views on 12K followers (1,123x his median), hook line "Relax, he's just a friend"; @benito.builds
+  441.8K on 2.3K (345x, Pixar-style 3D, "Relax, boys. First class boards first."); @theprofessorsinclair 317.5K on 1.2K (200x, "That's my sister");
+  @heypauline.mp4 209K on 609 (146x, "Table 6 is about to propose"). Shape: frame 1 = a character mid-scene saying ONE dramatic line of dialogue
+  (no setup), cut to the how-to, then return to finish the story at the end so viewers stay for the payoff. Caveat: all four are tagged
+  #higgsfieldpartner (paid tool partners) and city tags suggest US; small-account multiples can be partly paid boost. Pattern for us: open on Tino or
+  Byte saying one in-scene line that implies a story ("Relax, Byte. Nobody reads captions."), put the real tip in the middle, and hold the story's
+  punchline for the last 2 s. (vidIQ instagram/tiktok outlier search, run 28 Dec 2026; reels DhHDE7CBcec, DhQZUsJIKoT, DhGqKoISNHp, DhJGcdszbwg)
+- Night scan 28 Dec, 2/3: "Working in 2026 be like..." AI-at-work skits are breaking out on both apps. @autoaeonline (Instagram, 6.3K) 663K views
+  (289x), an animated 3-character loop: hero hands a task to the AI, it fails, an authority figure makes everyone redo it by hand; CTA "Comment
+  'Motion'". @continuousmorning (TikTok, 7.9K) 208.8K (144x, 39 s, same hook, "AI talking to AI with middlemen and extra steps"). @imdrewrodriguez
+  250.7K on 6.4K (155x): a low-poly 3D guy chatting with his named AI assistant, which corrects him, ending on a punchline, i.e. our exact Tino/Byte
+  setup. @mayorskii (TikTok, 45.3K, Blender) 174.4K with an anti-doom AI monologue. Pattern: AI-meets-real-life friction where the AI is NOT magic
+  is what spreads; a Byte-fails-then-Tino-saves-it loop that ends where it started (looped) fits the show and our honest numbers.
+  (vidIQ outlier search, run 28 Dec 2026; countries not stated)
+- Night scan 28 Dec, 3/3: the "In this town..." rule format (Roblox-style low-poly characters) is the animated meme of the month. NewEngen (updated
+  25 Dec) lists "Huss Huss Huss Locked In": an animated character says "In this town, nobody is locked in except me", original audio, 7-12 s.
+  Kapwing (23 Dec) breaks the story version into hook 0-3 s (state the rule: "In this town, every lie creates a balloon above your head"),
+  character 3-10 s, escalation 10-25 s, payoff 25-35 s; it traces the sound to @larpniverse (TikTok, 36M+ views in six days, via Know Your Meme) and
+  shows Claude Code building the town in Three.js, the same kind of code-rendered pipeline we use. Pattern (rule hook, not their characters or the
+  sound): "In this house, the AI pays the rent." with Tino as the one person who isn't locked in, 12-15 s, our own audio. Platform: no confirmed
+  Instagram ranking change through 26 Dec (keywordseverywhere); Instagram says cartoons/animation don't need the AI label, but we keep it for the AI
+  voices. Virlo (27 Dec): "What's your wish for 2027?" is a TikTok trend not yet on Reels (213 creators). Ignix, Virlo TikTok, TrendTemplate and
+  LightReel pages could not be read this run. (newengen.com/insights/instagram-trends; kapwing.com/resources/how-to-make-viral-in-this-town-ai-videos-with-claude-free-skill;
+  keywordseverywhere.com/news/instagram-algorithm-updates; virlo.ai/instagram-trends)
 
 ## Lessons (one line per learning, newest last)
 
