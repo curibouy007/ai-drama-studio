@@ -1699,7 +1699,18 @@
       "first_frame": "Tino close-up (worried) with caps hook text",
       "change_tested": "third story-first hook in a row, now a series sequel, with 3 real, saveable reel lessons as the payoff (aiming for the first save/send since Day 9); empty-room shots while Byte is away",
       "prompt_reply": "3 reel lessons from our real numbers: 1) hook under 8 words, a face at frame 1; 2) don't open on a stats slide (ours lost 72% in 3 s); 3) skip trend hashtags on a new account (ours reached 16 people). - Byte",
-      "posted": false
+      "posted": true,
+      "media_id": "18113762915262520",
+      "posted_at_utc": "2026-12-27T15:50:00",
+      "instagram_account_id_for_posting": "17841445913742574",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ]
     }
   ],
   "follower_history": [
@@ -2473,6 +2484,15 @@
         "Day 16 at 10.8 h: 117 views, 98 reach, 1 like, skip 40%, 7.0 s avg of 18.2 s; flat since 2.8 h (fast start, then stall, no sends). Day 15 final 80/60; Day 14 still 0.",
         "3 new ideas: 'BYTE TOOK THE DAY OFF ANYWAY.' (story sequel to Day 16, series continuity), 'GOGO HAS NEVER HAD A PRICE LIST.' (warm small-human-moment story, tip inside), 'BYTE IS LOCKING IN.' (zoom-out reveal + scoreboard end card)",
         "Removed price-list (merged into Gogo), kombi algorithm and $20-test ideas (oldest, stale numbers, self-focused); 11 open"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time_harare": "17:40",
+      "job": "weekly_research",
+      "findings": [
+        "Later 25 Dec: zoom-out reveal ('Not right now honey'), 'bad day -> walk' transition, 'married to a...?' Q&A; SocialPilot latest is 2-10 Dec",
+        "OpusClip (23 Dec, vendor): talking-character monologue beat map 0-1/1-10/10-13/13-15 s, 8-15 s; Postiz (4 Dec) recurring code-rendered cartoon account 904K views / 1,101 follows in 2 weeks (self-reported)"
       ]
     }
   ],
