@@ -1103,7 +1103,7 @@
    "id": "ep08",
    "name": "Dad's beard grows every time he says I'm not scared",
    "seconds": 24.1,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated, NEW CAST, SHORT",
    "made_for": "Facebook and TikTok first (viewers there leave soonest)",
    "hook": "Every time dad says, I'm not scared, his beard grows",
@@ -1139,6 +1139,10 @@
     "tiktok": {
      "id": "posted, no id returned",
      "at": "2026-12-27T11:38+02:00"
+    },
+    "instagram": {
+     "id": "17920937211664180",
+     "at": "2026-12-27T17:15+02:00"
     }
    },
    "metrics_history": [
