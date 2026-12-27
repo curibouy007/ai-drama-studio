@@ -44,7 +44,7 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 2. **Learn.** Windsor: `get_fields`, then `get_data` per platform for the last 14 days: views, watch time / average view
    percentage, likes, comments, shares, saves, followers. Save under each episode in `log.json`. Never invent numbers.
    With fewer than about 6 posts, treat differences as noise.
-3. **Study the big accounts.** Follow and update `ACCOUNTS.md` every night (owner asked for this, 24 Dec 2026); 12 NEW accounts each night, 3 per platform; its combined formula applies to both new episodes, and every episode must fit all four platforms, and the summary says which account pattern was used. Also: Searches (web calls: limit in `ACCOUNTS.md`): what successful block-animation,
+3. **Study the big accounts.** Follow and update `ACCOUNTS.md` every night (owner asked for this, 24 Dec 2026); 12 accounts each night, 3 per platform, ONLY accounts that make the same content as us (blocky 3D narrated stories), never chosen by country; its combined formula applies to both new episodes, and every episode must fit all four platforms, and the summary says which account pattern was used. Also: Searches (web calls: limit in `ACCOUNTS.md`): what successful block-animation,
    3D-skit and gaming-short accounts anywhere in the world posted lately, which hooks, lengths, topics and trends work.
    Add only useful, sourced lines to "What works". Take the pattern, never the characters, script, joke-for-joke plot, footage or audio.
 4. **Write** the next 2 episodes (keep 2 ready in stock as a buffer when possible). Choose from `ideas.md`, update it, keep at most 12 ideas.

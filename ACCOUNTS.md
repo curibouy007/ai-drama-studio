@@ -4,8 +4,10 @@ Owner's rule (24 Dec 2026): every night check **3 accounts on TikTok, 3 on YouTu
 combine what all four sides show into ONE video that fits all our accounts. Never build from YouTube alone or Facebook alone.
 
 ## How to do it every night
-1. **Pick 12 new accounts.** Successful in animated / 3D / block / story shorts, active in the last 30 days. None may appear in the history below from the last 14 days.
-   If a platform truly has no third new one, take the nearest niche (2D story, funny 3D, scary story) and say so. Never invent an account or a number; write "?" when unknown.
+1. **Pick 12 accounts, SAME CONTENT AS OURS ONLY (owner's correction, 27 Dec 2026).** That means: blocky 3D (Roblox- or Minecraft-like) characters in short NARRATED STORIES, vertical, active in the last 30 days.
+   NOT allowed: accounts chosen by country (never search "Zimbabwe" or any other place), live skits and comedians, 2D cartoons, dances, pets, gameplay, general "top animation" lists.
+   None from the last 7 days of history. If a platform has fewer than three, check fewer there and say so: **never fill up with another niche**. Never invent an account or a number; write "?" when unknown.
+   Start from the pool below, and add every new same-niche name you meet to it.
 2. **Where to look.** YouTube: tubestats.io/viral-youtube-niches?category=roblox&format=short, vidIQ, web search. Facebook: `facebook.com/PAGE/reels/` shows followers and plays without login
    (cloud browser, or web search); hashtag pages lead to new pages. TikTok: the profile shows followers and likes, not videos; use reports and search. Instagram: closed without login; use reports and search.
    Never sign in, never ask the owner for a password, leave CAPTCHAs alone. At most 25 web calls for the whole study.
@@ -14,6 +16,14 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 4. **Combine.** For each finding note on which platforms it was seen. Seen on 3-4 platforms = goes in BOTH new videos. On 2 = goes in one video as a test. On 1 = only a note.
    Then compare with OUR retention per platform: when they disagree, our own numbers win once we have about 6 posts.
 5. Update "Formula now", add the night to the history (keep 30 days), name the pattern in `log.json` ("pattern"). Take patterns only: never characters, stories, titles, catchphrases, sounds or footage.
+
+## Pool of accounts that make our kind of video (found 27 Dec 2026; follower numbers are from articles or the accounts' own claims)
+- **TikTok:** goopie (since 11 Nov; claims 350K followers, 123M views), larpniverse (one video 94M views), in.this.world.stories, inthisworldstory, spellbound.mtg, astero_dev (Kingdom Tales), ispinks (Sphinx), gr4y_animations,
+  jigpx, blocktowns, midnightbloz, minejame (XDJame), jexario, rex_animation4.
+- **YouTube:** goopie (claims 62.4K), Roblox Animated @robloxanimatedgreen (494K subscribers, 488M views, 23 Dec), Roblox Animation @robloxanimation (226K, slow now), Jexario; search Shorts for "in this town", "in this world", "roblox story animation".
+- **Instagram:** noirfilmsanimations (61.8K on 12 Nov; one reel 6.7M views, 577K likes, 90.8K shares: the same picture comes back again and again while the story moves on), rblxanimates (90-120 s stories), goopie (claims 76K).
+- **Facebook:** no confirmed page yet. Look for the names above on Facebook first (same makers often post there), then "in this town" reels.
+- The whole niche now uses "In this town / In this world, every..." as first line. Many tools make it in one click, so do not use that opening ourselves: our difference is one fixed family.
 
 ## Formula now (27 Dec 2026)
 
@@ -32,7 +42,7 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 New on 26 Dec: **a family member with a twist in the title** (YouTube: MSA's "My Mom Thinks I'm a Curse"; TikTok: XDJame's mom and sister stories) = used in both new episodes. **One extreme face, clean loop** (Instagram: littlepukuai) = used in ep08.
 Our own numbers agree with "a change you can see at once" (ep04 best on Instagram and TikTok).
 
-New on 27 Dec: **everyday home life, exaggerated** (TikTok: Spina, Levels chillspot; YouTube: Mark Angel Comedy; Instagram: Domics, TheOdd1sOut tell daily life too) = seen on 3 platforms, used in both new episodes. **The same thing again in a new place** (YouTube: Pencilmation slapstick; TikTok: Ray Vines repeats one situation) = ep10. Our own numbers agree on family (ep07) and on short visual jokes (ep06).
+(Older note, made from accounts OUTSIDE our niche: the owner rejected that choice. Weak evidence.) New on 27 Dec: **everyday home life, exaggerated** (TikTok: Spina, Levels chillspot; YouTube: Mark Angel Comedy; Instagram: Domics, TheOdd1sOut tell daily life too) = seen on 3 platforms, used in both new episodes. **The same thing again in a new place** (YouTube: Pencilmation slapstick; TikTok: Ray Vines repeats one situation) = ep10. Our own numbers agree on family (ep07) and on short visual jokes (ep06).
 
 **Test for the next nights:** make one episode of 60-70 s and one of 20-25 s, both with this formula, both sent to all four accounts at their own times. Compare average seconds watched AND views
 per platform. Our Facebook viewers leave after 5-8 s, so the long one must also work as a complete joke in its first 8 seconds. After 3 pairs, keep the length that wins; if platforms disagree, prefer the
@@ -80,7 +90,7 @@ Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the se
 | Instagram | theodd1sout | 2.3M followers (Sept 2025) | daily life told in the first person |
 | Instagram | jaiden_animations | 1.4M followers (Sept 2025) | honest feelings between jokes |
 | Facebook | none with numbers | ? | Body Animation, Rasooli Animation and Family Animation exist, but Facebook refuses to be read without a browser and this run has none |
-The three Instagram names are 2D story accounts (nearest niche) and their numbers are old. Checked on purpose: Zimbabwe, because our TikTok viewers are there.
+The three Instagram names are 2D story accounts (nearest niche) and their numbers are old. WRONG CHOICE, not to be repeated: other content than ours (owner, 27 Dec).
 Sources: zimbabwenow.co.zw/articles/21362, modash.io/find-influencers/tiktok/zimbabwe, en.wikipedia.org/wiki/Emmanuella, air.io/en/trending/10-most-popular-animation-channels-on-youtube-in-2026, superprofile.bio/blog/top-instagram-animation-creators, tubefilter.com (21 Dec 2026), influencers.club. About 22 web calls used.
 
 ### 26 Dec 2026
