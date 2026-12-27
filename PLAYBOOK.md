@@ -82,12 +82,12 @@ Creative Blessing, "3 strategies" (a coach selling sessions; one person's experi
 Never join "I support all creators" sub-for-sub groups: those viewers don't watch and spoil the retention numbers.
 
 
-## YouTube twice a day: Windsor AND vidIQ (owner's decision, 27 Dec 2026, 22:30)
-- Video 1 of the day: Windsor, a normal schedule entry (state "planned"), as before. Video 2: vidIQ, entry with `"via": "vidiq"` and state **"vidiq"**. The Windsor posting runs must ignore state "vidiq".
-- "make" run: every night plan BOTH for the coming day, at least 4 hours apart, never the same episode. The vidIQ entry may have any minute, not only the slots, and must lie after 08:00. First use up waiting episodes (ep02, ep05, ep09, ep10), newest "In this town" videos may jump the queue.
-- Only the task "BlockyCky vidIQ daily" (06:47) has vidIQ. It uploads the video with that publish time, sets the entry to "posted" with the id, and does the ONE niche search of the day (5 credits), saving it in ACCOUNTS.md under "Breakout videos". The make run reads that; it has no vidIQ itself.
-- vidIQ free plan: 3 uploads a day; channel id UClVpuWcQi5iaW19Y6aE74Lw. First upload ep08 = XkgiHTdVq40, worked at once. Zapier was tried and failed (429): do not use it.
-- Real total from 28 Dec: up to 8 posts a day.
+## YouTube: Windsor AND vidIQ, catching up (owner's decision, 27 Dec 2026, 22:32)
+- Windsor: 1 video a day, a normal schedule entry (state "planned"), as before. vidIQ: entries with `"via": "vidiq"` and state **"vidiq"**, at most 3 a day (free plan limit, resets about 10:00). The Windsor posting runs must ignore state "vidiq".
+- **Catch-up until every finished episode is on YouTube:** up to 4 videos a day there, at least 3 hours apart. After that 2 a day (each night's two new videos): 1 Windsor, 1 vidIQ. This replaces "YouTube: 1 a day".
+- "make" run: every night plan both kinds for the coming day, never the same episode twice. vidIQ times may be any minute from 11:30 on (its task runs at 10:23). New "In this town" videos go before old ones. Slow down to 2 a day at once if the newest videos get clearly fewer views than the first ones did at the same age (about 1,200 in 10 h).
+- Only the task "BlockyCky vidIQ daily" (10:23) has vidIQ. It uploads with that publish time, sets the entry to "posted", and does the ONE niche search of the day (5 credits) for ACCOUNTS.md. The make run has no vidIQ.
+- Channel id UClVpuWcQi5iaW19Y6aE74Lw. First upload ep08 = XkgiHTdVq40, worked at once. Zapier was tried and failed (429): do not use it.
 
 ## GOAL NUMBER ONE: REACH (owner's decision, 27 Dec 2026, 21:38). Wins over older style notes below.
 Owner: do whatever brings more views, shares, likes and comments, even "In this town"; do not hold on to our own way for its own sake.
