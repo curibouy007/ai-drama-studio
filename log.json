@@ -80,7 +80,8 @@
      }
     }
    },
-   "testing": "first race, standard course"
+   "testing": "first race, standard course",
+   "format": "lava"
   },
   {
    "race": 2,
@@ -122,12 +123,194 @@
    ],
    "secs": 29.1,
    "lead_changes": 6,
-   "status": "ready",
+   "status": "posted",
    "title": "Someone gets cooked AGAIN 🌋 Boxbux League Race 2 #shorts",
    "caption": "Someone gets cooked again 🌋 And the new season leader has ONE eye and a lead of ONE. Race 2 of the Boxbux League.\n\n#simulation #marblerace #satisfying #physics",
+   "posts": {
+    "facebook": {
+     "at": "2026-12-28 about 09:45",
+     "id": "29429855586706919"
+    },
+    "tiktok": {
+     "at": "2026-12-28 about 09:45",
+     "id": "no id returned"
+    }
+   },
+   "metrics": {},
+   "testing": "jam before the funnel for tension",
+   "format": "lava"
+  },
+  {
+   "race": 3,
+   "file": "race3.mp4",
+   "mods": [
+    "ring"
+   ],
+   "format": "ring",
+   "theme": "candy",
+   "seed": 133,
+   "winner": "HONEY",
+   "place": [
+    "HONEY",
+    "BOLT",
+    "MOSS",
+    "PIP",
+    "ZUZU",
+    "TOFU"
+   ],
+   "gain": [
+    3,
+    5,
+    2,
+    1,
+    7,
+    10
+   ],
+   "total": [
+    24,
+    9,
+    24,
+    5,
+    23,
+    18
+   ],
+   "secs": 19.7,
+   "lead_changes": 0,
+   "status": "ready",
+   "title": "The ring is breaking... last box in WINS 😱 Boxbux League #shorts",
+   "caption": "The ring is breaking 😱 Last box inside wins. Did yours survive?\n\n#simulation #satisfying #physics #animation",
    "posts": {},
    "metrics": {},
-   "testing": "jam before the funnel for tension"
+   "testing": "format test 28 Dec: ring"
+  },
+  {
+   "race": 4,
+   "file": "race4.mp4",
+   "mods": [
+    "tiles"
+   ],
+   "format": "tiles",
+   "theme": "night",
+   "seed": 160,
+   "winner": "PIP",
+   "place": [
+    "PIP",
+    "ZUZU",
+    "MOSS",
+    "BOLT",
+    "TOFU",
+    "HONEY"
+   ],
+   "gain": [
+    10,
+    5,
+    7,
+    2,
+    3,
+    1
+   ],
+   "total": [
+    34,
+    14,
+    31,
+    7,
+    26,
+    19
+   ],
+   "secs": 14.3,
+   "lead_changes": 0,
+   "status": "ready",
+   "title": "Don't stand still, the floor FALLS 🌋 Boxbux League #shorts",
+   "caption": "Every tile you touch falls 🌋 Four boxes went at once.\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 28 Dec: tiles"
+  },
+  {
+   "race": 5,
+   "file": "race5.mp4",
+   "mods": [
+    "dig"
+   ],
+   "format": "dig",
+   "theme": "ocean",
+   "seed": 145,
+   "winner": "TOFU",
+   "place": [
+    "TOFU",
+    "ZUZU",
+    "BOLT",
+    "MOSS",
+    "HONEY",
+    "PIP"
+   ],
+   "gain": [
+    1,
+    3,
+    7,
+    10,
+    5,
+    2
+   ],
+   "total": [
+    35,
+    17,
+    38,
+    17,
+    31,
+    21
+   ],
+   "secs": 21.8,
+   "lead_changes": 8,
+   "status": "ready",
+   "title": "11 blocks each: who digs the FASTEST? ⛏️ Boxbux League #shorts",
+   "caption": "11 blocks each. The lead changes 8 times ⛏️ Who did you pick?\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 28 Dec: dig"
+  },
+  {
+   "race": 6,
+   "file": "race6.mp4",
+   "mods": [
+    "rain"
+   ],
+   "format": "rain",
+   "theme": "mint",
+   "seed": 46,
+   "winner": "TOFU",
+   "place": [
+    "TOFU",
+    "BOLT",
+    "ZUZU",
+    "PIP",
+    "HONEY",
+    "MOSS"
+   ],
+   "gain": [
+    3,
+    1,
+    5,
+    10,
+    7,
+    2
+   ],
+   "total": [
+    38,
+    18,
+    43,
+    27,
+    38,
+    23
+   ],
+   "secs": 19.9,
+   "lead_changes": 7,
+   "status": "ready",
+   "title": "15 seconds to grab every coin 🪙 Boxbux League #shorts",
+   "caption": "15 seconds. Most coins wins 🪙 It came down to the last second.\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 28 Dec: rain"
   }
  ]
 }

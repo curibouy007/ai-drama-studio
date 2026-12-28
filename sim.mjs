@@ -30,10 +30,10 @@ export function run(C,seed,lavaT,rec){const R=rng(seed),w=new P.World({gravity:V
  const ord=[0,1,2,3,4,5].map(i=>[R(),i]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);
  const B=CAST.map((c,i)=>{const b=w.createDynamicBody({position:V((ord.indexOf(i)-2.5)*1.6,.02),angularDamping:.3,bullet:true});b.createFixture(new P.Box(S*.96,S*.96),{density:1,friction:.22,restitution:.38});b.setUserData(i);return b});
  const hits=[];let t=0;w.on('post-solve',(c,im)=>{const a=c.getFixtureA(),b=c.getFixtureB(),i=a.getBody().getUserData()??b.getBody().getUserData(),j=b.getBody().getUserData();const p=im.normalImpulses[0]||0;if(i!=null&&p>1.5)hits.push([+t.toFixed(3),i,+Math.min(p,14).toFixed(1),(a.getUserData()||b.getUserData()||(j!=null&&i!=j?'box':'wall'))])});
- const st=B.map(()=>({done:0,out:0,stuck:0,bux:0,exp:0}));const got=C.coins.map(()=>-1),fr=[],cr=[],ev=[],order=[];let nOut=0,lead=-1,leadCh=0,leadT=0,lava=9;const GO=1.0,dt=1/60;let endT=0;
- for(let n=0;n<60*60;n++){t=n*dt;if(n==GO*60){w.destroyBody(gate);ev.push({t,e:'go'})}
+ const st=B.map(()=>({done:0,out:0,stuck:0,bux:0,exp:0}));const got=C.coins.map(()=>-1),fr=[],cr=[],ev=[],order=[];let nOut=0,lead=-1,leadCh=0,leadT=0,lava=9;const GO=.4,dt=1/60;let endT=0;
+ for(let n=0;n<60*60;n++){t=n*dt;if(n==Math.round(GO*60)){w.destroyBody(gate);ev.push({t,e:'go'})}
   for(const[q,b]of movers)if(q.k=='move')b.setLinearVelocity(V(q.amp*q.sp*Math.cos(q.sp*t+q.ph),0));
-  lava=t<3?9-t*1.2:5.4+(C.finish-5.4)*Math.pow((t-3)/(lavaT-3),1.08);
+  lava=t<3?8.4-t*1.3:4.5+(C.finish-4.5)*Math.pow((t-3)/(lavaT-3),1.08);
   w.step(dt,8,4);
   B.forEach((b,i)=>{const s=st[i];if(s.done||s.out)return;const p=b.getPosition(),v=b.getLinearVelocity();
    if(t>GO+.4){s.stuck=v.length()<.7?s.stuck+dt:0;if(s.stuck>.3){b.setLinearVelocity(V((R()-.5)*8,4.5+R()*2.5));b.setAngularVelocity((R()-.5)*12);s.stuck=0;ev.push({t,e:'hop',i})}}
@@ -49,10 +49,10 @@ export function run(C,seed,lavaT,rec){const R=rng(seed),w=new P.World({gravity:V
  return{place,ev,hits,fr,cr,got,endT,first:f[0]||99,gap:(f[1]||99)-(f[0]||0),gap2:(f[2]||99)-(f[1]||0),leadCh,nOut,bux:st.map(s=>s.bux)}}
 if(process.argv[1].endsWith('sim.mjs')){const[,,no,ms,tries=300,LT=30]=process.argv,C=course(+no,ms.split(','));let best,bs=-1e9;const wins=[0,0,0,0,0,0];let stat=[];
  for(let k=0;k<+tries;k++){const r=run(C,+no*100000+k,+LT);if(r.place.length<6||r.nOut>3||r.gap<.06)continue;wins[r.place[0]]++;stat.push([r.first,r.endT,r.nOut,r.leadCh]);
-  const s=-Math.abs(r.endT-25)*1.1-r.gap*7-Math.min(r.gap2,3)*1.5+Math.min(r.leadCh,8)*1.2-Math.abs(r.nOut-2)*4-Math.max(0,r.endT-r.first-1.8)*4;if(s>bs){bs=s;best=k}}
+  const s=-Math.abs(r.endT-(+process.env.LEN||17))*1.1-r.gap*7-Math.min(r.gap2,3)*1.5+Math.min(r.leadCh,8)*1.2-Math.abs(r.nOut-2)*4-Math.max(0,r.endT-r.first-1.8)*4;if(s>bs){bs=s;best=k}}
  const m=i=>stat.map(a=>a[i]).sort((a,b)=>a-b)[stat.length>>1];console.log('finish y',C.finish,'median first/end/out/leads',m(0),m(1),m(2),m(3),'wins',wins.join(' '));
  if(best===undefined){console.error('NO GOOD RACE: use other sections or a bigger lava time');process.exit(2)}
  const r=run(C,+no*100000+best,+LT,1);
  fs.writeFileSync(`races/race${no}.json`,JSON.stringify({no:+no,mods:ms.split(','),seed:best,C,...r,cast:CAST,pay:PAY}));
- if(r.endT>29||r.endT<18||r.gap>2.5||r.nOut>3){console.error('WEAK RACE: end',r.endT,'gap',r.gap,'outs',r.nOut)}
+ if(r.endT>(+process.env.LEN||17)+5||r.endT<12||r.gap>2.5||r.nOut>3){console.error('WEAK RACE: end',r.endT,'gap',r.gap,'outs',r.nOut)}
  console.log('seed',best,'score',bs.toFixed(1),'end',r.endT.toFixed(1),'gap',r.gap.toFixed(2),'outs',r.nOut,'leads',r.leadCh,'place',r.place.map(i=>CAST[i].name).join('>'),'bux',r.bux.join())}

@@ -19,26 +19,41 @@ Pay: places 10/7/5/3/2/1 bux + 1 per coin. Totals carry over in every video: tha
 No betting language, no real money, no Roblox/Minecraft names or logos, no copied sounds (all sound is synthesised here).
 Why this: vidIQ on 28 Dec 2026 showed physics/colour races from channels with 100-1,700 subscribers at 27K-164K views, but likes only about 0.3-0.8 %. People watch and do not follow, so we add characters and a season.
 
-## Daily run
-1. Setup (fresh machine): `npm i`, `mkdir -p build`. Google Chrome, ffmpeg and python3 with numpy are needed.
-2. **Numbers.** Windsor get_data per account (get_fields first when unsure): Facebook `reels_description, fb_reels_total_plays, fb_reels_replay_count, post_video_avg_time_watched, post_video_total_reactions, post_video_followers, page_fans`; TikTok `video_caption, video_views_count, video_average_time_watched, video_full_watched_rate, video_likes, video_comments, video_shares, video_new_followers, total_followers_count`; YouTube `video_title, video_view_count, video_like_count, video_comment_count, average_view_percentage, subscriber_count`. Save in log.json under each race's `metrics` with the date.
-3. **Post** the oldest race that a platform has not had, one race per platform per run, races always in order. Check get_action_history first so nothing goes out twice. URL `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/boxbux-videos/raceN.mp4` must answer 200.
-   - Facebook `create_reel`; TikTok `create_video_post` with is_ai_generated true; YouTube `upload_video` public, category_id "24", made_for_kids false, title under 100 characters ending in #shorts.
-   - On an error read the action history before ONE retry. Never delete posts, never reply as a person.
-   - **YouTube limit:** the Windsor trial gives 1 upload a day for ALL channels together, and BlockyCky uses it. Use it for Boxbux only when `schedule.json` on branch `blockycky` (read only) has no YouTube entry with state "planned" for that day and none was uploaded since 10:00 Harare. Otherwise leave YouTube waiting. If Windsor becomes a paid plan, post one race a day there and catch up in order. If the owner writes that Boxbux may take the slot, add it here.
-4. **Make** the next race so that one is always in stock: `./race.sh N "sections" THEME "HOOK 1" "HOOK 2" LAVA` (about 4 minutes, 10 minute timeout, never two at once). Look at `build/contactN.jpg`: names readable, lava seen, no dead time, hook fits. "WEAK RACE" or "NO GOOD RACE" printed: try other sections or lava time. Then `python3 commit_race.py N` ONCE and fill in title and caption in log.json.
-   - Sections: pegs, zigzag, spinners, crates, bumpers, funnel, slides. Use 5-7, a different order every time. Start with pegs, zigzag or bumpers so the pack mixes; end with funnel or spinners. Not pegs last (too slow). crates right before funnel jams for about 6 seconds: tense, but not every time. Lava time 27-31.
-   - Themes: candy, ocean, mint, night (change daily). Hook: two short lines, new each time, true to the standings ("ZUZU LEADS BY 1.", "CAN PIP TAKE IT BACK?").
-   - Build something new at least every 4th race (new section, twist, final, revenge race, giant tower). Same-looking videos every day get ignored, and YouTube does not pay for templated channels.
-5. **Store.** `boxbux-videos` holds ONE commit with the newest 10 files: amend and `git push --force-with-lease` on that branch ONLY; never remove a race a platform still needs. Commit and normal push for `boxbux`.
-6. Update for the owner: 3 short phone lines (what went where, best real number, anything only he can fix).
+## Formats (owner, 28 Dec 2026: "five races each with different formats so you get feedback sooner")
+| format | what | command | length |
+|---|---|---|---|
+| lava | race down a tower, lava chases | `./race.sh N "sections" THEME "H1" "H2" 23` | 20-30 s |
+| ring | rotating ring loses pieces, last box inside wins | `./race.sh N ring THEME "H1" "H2"` | about 18 s |
+| tiles | touched tiles fall into lava, last one wins | `./race.sh N tiles ...` | about 14 s |
+| dig | six lanes, break 11 blocks first | `./race.sh N dig ...` | about 21 s |
+| rain | 15 s timer, most coins wins | `./race.sh N rain ...` | 20 s |
+All share the cast and the season table. Code: `sim.mjs` (lava), `games.mjs` (others), `scene.mjs` (look), `sound.py`.
+
+## Five posts a day
+Facebook and TikTok each get the SAME round at each slot: 08:40, 12:40, 15:40, 20:40 (task "Boxbux posts") and 22:35 (task "Boxbux League daily race").
+
+### Post run (every slot)
+1. Next round = lowest race number in log.json without a `facebook` / `tiktok` entry. None in stock: stop with one line.
+2. get_action_history for the account first, so nothing goes out twice. `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/boxbux-videos/raceN.mp4` must answer 200.
+3. Facebook `create_reel` and TikTok `create_video_post` (is_ai_generated true) with the caption from log.json. On an error read the history before ONE retry. Never delete posts, never reply as a person.
+4. **YouTube:** the Windsor trial gives 1 upload a day for ALL channels together, and BlockyCky uses it. Use it for Boxbux only when `schedule.json` on branch `blockycky` (read only) has no YouTube entry with state "planned" for that day and none was uploaded since 10:00 Harare. If the owner writes that Boxbux may take the slot, or the plan becomes paid, note it here and post the best performing round there daily. Public, category_id "24", made_for_kids false, title from log.json.
+5. Write `posts` (time, id) in log.json, commit, pull --rebase, push `boxbux`.
+
+### Night run (22:35), after its own post
+1. Setup: `npm i`, `mkdir -p build`. Chrome, ffmpeg, python3 with numpy.
+2. Numbers with Windsor (get_fields if unsure): Facebook `reels_description, fb_reels_total_plays, fb_reels_replay_count, post_video_avg_time_watched, post_video_total_reactions, post_video_followers, page_fans`; TikTok `video_caption, video_views_count, video_average_time_watched, video_full_watched_rate, video_likes, video_comments, video_shares, video_new_followers, total_followers_count`; YouTube when used. Save under each race's `metrics` with the date, and keep a table per FORMAT in Lessons (median views, seconds watched / length, follows).
+3. Make 5 rounds for the next day: `race.sh`, one at a time (1.5-3 minutes each, 10 minute timeout, never two at once), look at `build/contactN.jpg` (hook fits, names readable, no dead time), then `python3 commit_race.py N` ONCE and fill in title, caption, testing. "WEAK RACE" or "NO GOOD": other sections or lava time.
+   - Lava sections: pegs, zigzag, spinners, crates, bumpers, funnel, slides; 5 of them, new order each time. Good: "bumpers,zigzag,spinners,pegs,funnel", "zigzag,crates,bumpers,spinners,funnel". Not pegs last, not pegs then crates.
+   - Hooks: two short lines, true, new each time, use the standings or the last result. Themes candy, ocean, mint, night: change.
+4. Store: `boxbux-videos` holds ONE commit with the newest 12 files: amend and `git push --force-with-lease` on that branch ONLY; never remove a round a platform still needs. Normal push for `boxbux`.
+5. Owner update: 3 short phone lines.
 
 ## Learning and changing course
-- Judge after 8-10 races, not after one. Change one thing at a time and write it in the race's `testing` field.
-- Watch: seconds watched / length, full-watch rate, follows per 1,000 views.
-- **If after 10 posted races the median is under 300 views on Facebook AND on TikTok, or follows stay at 0:** the idea is not working. Design a clearly different show (new concept, not anything the owner suggested before), write why here, and start it. No need to ask.
-- If races do well, try 2 a day.
+- 28 and 29 Dec: every format gets 2 rounds, same slots mixed, so time of day does not decide. From 30 Dec: give 3 of 5 slots to the best format (by seconds watched / length first, then views), 1 to the second best, 1 to something NEW. Drop a format that is last twice.
+- One video proves nothing; compare medians. Never invent numbers.
+- When one video clearly breaks out (5 times the median), make variations of it the next day.
+- **If after 25 posted rounds the median is under 300 views on Facebook AND TikTok, or follows stay near 0:** the idea is not working. Design a clearly different show (not anything the owner suggested before), write why here, and start it without asking.
 
 ## Lessons
-- Race 1 after about 6 h (one video, treat as noise): Facebook 261 plays, 8.9 s of 27.6 s; TikTok 55 views, 11.5 s, 3.9 % watched to the end. People leave in the first third. From Race 3 test a faster start: boxes already falling in frame 1, lava on screen within 2 s, whole video 18-22 s (5 sections, lava time about 22-24).
+- Race 1 after about 6 h (one video, treat as noise): Facebook 261 plays, 8.9 s of 27.6 s; TikTok 55 views, 11.5 s, 3.9 % watched to the end. People leave in the first third. Rounds 3-6 have a faster start; test it: boxes already falling in frame 1, lava on screen within 2 s, whole video 18-22 s (5 sections, lava time about 22-24).
 - YouTube Boxbux had nothing by 28 Dec 07:10: waiting for an upload slot.

@@ -17,7 +17,7 @@ def boom(d=.8):t=T(d);x=np.cumsum(rs.randn(len(t)));x-=np.convolve(x,np.ones(400
 def whoosh(d=.5):t=T(d);x=rs.randn(len(t));x=np.convolve(x,np.ones(24)/24,'same');return x*np.sin(np.pi*t/d)**2*2
 # music: gets faster and fuller towards the finish
 KEY=[0,2,-3,5][D['no']%4];CH=[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]];lead=[[72,76,79,76],[72,76,81,76],[72,77,81,77],[71,74,79,74]]
-bpm=132;b=60/bpm;t0=1.0;beat=0;t=t0
+bpm=132;b=60/bpm;t0=.4;beat=0;t=t0
 while t<n+.2:
     pr=(t-t0)/(n-t0);bar=int(beat//4)%4;c=CH[bar];stp=b/4
     put(mus,t,kick(),.85);
@@ -46,6 +46,7 @@ for e in D['ev']:
     if e['e']=='coin':
         for j,m in enumerate((88,93)):put(fx,e['t']+j*.065,marimba(m,.35),.3)
     if e['e']=='out':put(fx,e['t'],boom(),.85);[put(fx,e['t']+.1+j*.09,pluck(67-j*3,.2),.3) for j in range(4)]
+    if e['e']=='smash':put(fx,e['t'],noise(.16,22),.42);q=T(.12);put(fx,e['t'],np.sin(2*np.pi*(230*q-500*q*q))*np.exp(-q*24),.4)
     if e['e']=='go':put(fx,e['t'],whoosh(),.6)
     if e['e']=='hop':q=T(.13);put(fx,e['t'],np.sin(2*np.pi*(330*q+1300*q*q))*np.exp(-q*10),.13)
     if e['e']=='finish':
@@ -53,8 +54,7 @@ for e in D['ev']:
             for j,m in enumerate((72,76,79,84)):put(fx,e['t']+j*.08,marimba(m+KEY,.7),.42)
             put(fx,e['t'],noise(1.1,3.5),.3)
         else:put(fx,e['t'],marimba(84-e['pl']*2,.4),.35)
-for j in range(3):put(fx,.1+j*.3,marimba(67 if j<2 else 67,.25),.4)
-put(fx,1.0,marimba(79,.5),.5)
+put(fx,.02,marimba(67,.25),.4);put(fx,.4,marimba(79,.5),.5)
 for p in range(6):put(fx,n+.0+p*.07,whoosh(.16),.12);put(fx,n+.35+p*.07,marimba(84+p,.2),.12)
 env=np.ones(N+SR*2)
 for e in D['ev']:
