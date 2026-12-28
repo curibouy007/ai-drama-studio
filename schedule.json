@@ -507,7 +507,7 @@
   {
    "at": "2026-12-29T18:43+02:00",
    "platform": "youtube",
-   "via": "vidiq",
+   "via": "zapier",
    "episode": "ep02",
    "file": "ep02b.mp4",
    "text": "Red makes you strong. Blue lets you fly. Gold saves him, but he forgets you forever 🥹\n\n#animation #3danimation #storytime #friendship #shorts",
@@ -520,8 +520,10 @@
     "storytime",
     "shorts"
    ],
-   "state": "vidiq",
-   "why": "catch-up, last of the old ones. The old file was no longer stored and ended on a question, so it was made again with a real ending (ep02b); at least 3 hours after the 15:37 video"
+   "state": "posted",
+   "why": "catch-up, last of the old ones. The old file was no longer stored and ended on a question, so it was made again with a real ending (ep02b); at least 3 hours after the 15:37 video",
+   "id": "QhXA7i0G9Fc",
+   "note": "uploaded 28 Dec 10:52 through Zapier, private; YouTube makes it public at this time"
   },
   {
    "at": "2026-12-29T19:37+02:00",
