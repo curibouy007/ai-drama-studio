@@ -259,10 +259,19 @@
    ],
    "secs": 14.3,
    "lead_changes": 0,
-   "status": "ready",
+   "status": "posted",
    "title": "Don't stand still, the floor FALLS 🌋 Boxbux League #shorts",
    "caption": "Every tile you touch falls 🌋 Four boxes went at once.\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-28T18:21+02:00",
+     "id": "2663282177416873"
+    },
+    "tiktok": {
+     "at": "2026-12-28T18:21+02:00",
+     "id": "no id returned"
+    }
+   },
    "metrics": {},
    "testing": "format test 28 Dec: tiles"
   },
