@@ -993,7 +993,7 @@
    "id": "ep05",
    "name": "Every lie makes you smaller",
    "seconds": 56.2,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated, LONG test (about one minute)",
    "made_for": "Instagram and YouTube first (viewers there stay longest)",
    "hook": "Every lie you tell makes you smaller",
@@ -1033,6 +1033,10 @@
      "id": "SCVub8UpFec",
      "at": "2026-12-28T18:43+02:00",
      "via": "vidiq"
+    },
+    "instagram": {
+     "id": "18365236243223645",
+     "at": "2026-12-28T17:15+02:00"
     }
    },
    "metrics_history": [
