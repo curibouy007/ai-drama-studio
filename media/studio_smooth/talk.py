@@ -4,7 +4,7 @@ R='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.
 for f in('kokoro-v1.0.int8.onnx','voices-v1.0.bin'):
     if not os.path.exists(f):urllib.request.urlretrieve(R+f,f)
 from kokoro_onnx import Kokoro
-k=Kokoro('kokoro-v1.0.int8.onnx','voices-v1.0.bin');c=json.load(open(sys.argv[1]));V={'tino':('am_michael',1.18,'en-us'),'byte':('bf_emma',1.16,'en-gb')}
+k=Kokoro('kokoro-v1.0.int8.onnx','voices-v1.0.bin');c=json.load(open(sys.argv[1]));V={'nar':('am_michael',1.1,'en-us'),'tino':('am_michael',1.18,'en-us'),'byte':('bf_emma',1.16,'en-gb')}
 sr=24000;t=.05;out=np.zeros(120*sr);W=[];ST=[]
 for l in c['lines']:
     v,s,g=V[l['who']];a,sr=k.create(l['say'],voice=v,speed=l.get('speed',s),lang=g);i=np.where(abs(a)>.015)[0];a=a[max(0,i[0]-120):i[-1]+400];d=len(a)/sr;ST.append(round(t,3))

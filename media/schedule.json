@@ -1,0 +1,30 @@
+{
+ "timezone": "Africa/Harare",
+ "slots": [
+  "09:52",
+  "11:52",
+  "14:52",
+  "17:52",
+  "19:52",
+  "21:52"
+ ],
+ "note": "The make run (03:34) adds the stories of the day. Instagram 3, TikTok 3, own times.",
+ "entries": [
+  {
+   "at": "2026-12-29T11:52+02:00",
+   "platform": "instagram",
+   "file": "t19.mp4",
+   "caption": "Your phone battery is YOU. At 1%, only one friend stopped 🔋🤖\n\nSend this to the friend who always shares their charger.\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "first tech story, test slot"
+  },
+  {
+   "at": "2026-12-29T19:52+02:00",
+   "platform": "tiktok",
+   "file": "t19.mp4",
+   "caption": "At 1% nobody stopped... except my robot 🔋🥹\n\n#animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "close to the old TikTok time (20:21), so results compare"
+  }
+ ]
+}

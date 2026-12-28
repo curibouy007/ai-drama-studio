@@ -1,5 +1,40 @@
 # tech.cky autopilot runbook
 
+## NEW SHOW FROM 29 DEC 2026: "TECH STORIES", 3 A DAY. This section wins over everything below it.
+Owner, 28 Dec 2026, 22:52-22:55: tech.cky is "very poor, not impressed", "we need to work hard" on it, "always check what's trending in the niche and improve it", "three posts a day for tech from now". He is asleep / phone only: no questions, no approval per post.
+
+**Why the old show failed (18 reels):** Instagram median 98 views, 1 follower. The owner's other new channel has the same kind of engine and also 1 follower, and its median is 1,278. The difference is the content: we had two characters standing in one yellow room talking about OUR numbers. Nothing happened. "Can my AI pay for itself", "Day N of 60", the $0.00 counter, stats panels and reels about our own reach are RETIRED: never in a video, title or caption again.
+
+**The new show:** short animated what-if stories about TECHNOLOGY and everyday life: phones, batteries, Wi-Fi, messages, passwords, robots, AI. One impossible rule, said in the first sentence and VISIBLE in frame 1.
+1. First line = the rule ("In this world, your phone battery is YOUR battery."). Problem visible before second 4.
+2. A number or object on screen that changes step by step (100, 50, 10, 1), and a body or place that changes with it.
+3. A new picture about every 2 seconds. Street, room and new places; other people with their own number. Never two talking heads. Never the room alone for a whole story.
+4. A choice that costs something, then a warm or surprising end. No question at the end. 20-30 s, one spoken sentence = one visible action, about 70 words.
+5. Cast: Tino (the "I", he does not talk, the narrator does), Byte his robot (at most one short line), neighbours. Use Byte's kindness and his body (cable, dark face, falling).
+6. No date or holiday words, no "follow", no trend tags. End card at most "A NEW TECH STORY EVERY DAY".
+Stay different from BlockyCky: technology rules only, our cast, never its characters, stories, voice (am_fenrir) or files.
+
+**Model episode:** `studio_smooth/episodes/ep19.json` + `ep19.js` + `ep19_sound.py`. Copy it. In it: narrator voice `nar`; `CUSTOM={line:(t,u,q)=>...,end:t=>...}`; `base(street,light,tint)` first in every shot; `bat()` floating battery; `mkN()` neighbours; `run()` `walk()` `SIT`; `wire()` cable; `at(line,'WORD')` word times.
+Camera for one person z about 12, two people side by side z about 13.5, batteries or numbers fully inside the picture and below the top 8 %. Look at 16 stills before filming and fix, then `film.sh` in the background (about 15 minutes).
+
+### Make run (03:34 every night, task "tech.cky make 3 stories")
+1. Read this section, `log.json`, `schedule.json`, `stories.md`. Setup: `studio_smooth/setup.sh`.
+2. Numbers of every story, Instagram and TikTok separately (Windsor get_fields, get_data): views, seconds watched / length, skip rate, likes, shares, saves, follows. Save them under the story. Compare with the old median of 98 and with each other.
+3. Niche check: 3 accounts on Instagram and 3 on TikTok, same content only (animated 3D stories, what-if rules, robots and phones), other ones each night, active in the last 30 days, never by country, real numbers only, at most 15 web calls. The night research writes findings in "What works"; use them.
+4. Write down in one line what tonight does better because of 2 and 3. Then make stories until 3 are ready for today: finish, check (contact sheet, length, sound) and push each one before the next. One good story beats two weak ones.
+5. Store `tNN.mp4` on branch `techcky-videos` (one commit, newest 12 files, amend and force-push-with-lease on that branch ONLY; never remove one still waiting for a platform). The public link must answer 200.
+6. Plan today and tomorrow in `schedule.json`: Instagram 3 and TikTok 3, the same story never on both in the same slot. Times are decided again each day from each account's own numbers, inside the 6 slots.
+7. Comments: as in the old step 7. Commit, pull --rebase, push `media`.
+
+### Post run (09:52, 11:52, 14:52, 17:52, 19:52, 21:52, task "tech.cky posts")
+Take the entries in `schedule.json` with state "planned" and `at` up to now + 20 minutes; none = stop. Overdue by over 5 hours = move to that platform's next free slot. At most 3 a day per platform. Check get_action_history first: never the same story twice on one account. Post only to the entry's platform: Instagram `create_video_post` account 17841445913742574 (is_ai_generated true, share_to_feed true), TikTok `create_video_post` account _000nlRM7dwiR5650zO_-TD7d_7vVLlQZfXb (is_ai_generated true). NEVER YouTube. An error: read the history, then one retry. Save time and id, state "posted", push `media`.
+
+### Judging it
+A story is judged after 24 h, the show after 9 stories per platform. Median under 200 on Instagram = change something big again (length, opening, kind of rule) and write why here. A story with 5 times the median: make two new stories with the same skeleton the next night.
+
+---
+# OLD SHOW (retired 28 Dec 2026). Research, lessons and "Rules" below stay useful; the daily job, the show and the episode format do not apply any more.
+
 This file is the brain of the tech.cky account. Every scheduled run reads it first,
 does today's job, and updates `media/log.json`. The owner handed the account to Claude
 ("you're in charge"), so runs act without asking, inside the rules at the bottom.
@@ -601,7 +636,7 @@ story 63.9K), larpniverse (TikTok, 'Huss Huss Huss' sound, 36M+ in six days per 
   Never touch other accounts or brands.
 - Original characters and stories only; never copy another creator's characters or scripts.
 - Always set the AI label. Never claim money, followers or results that did not happen.
-- No spam: one episode a day, at most 3 posts a day even when testing.
+- No spam: 3 posts a day per platform (owner, 28 Dec 2026), never more.
 - No sexual, hateful, political or dangerous content; nothing about real private people.
 - Never put API keys or customer data in the repo (it is public).
 - Report each run's result in a short summary at the end of the run.

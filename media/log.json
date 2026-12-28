@@ -3021,5 +3021,18 @@
       "correction_24_dec_2036": "Windsor's account_name field shows this reel is on the owner's separate BlockyCky Instagram account (connected to Windsor alongside tech.cky), not tech.cky. It was never on tech.cky; it only appeared mixed into the all-accounts media pull. Its numbers are another account's audience and must not be compared with tech.cky as 'same account'.",
       "account": "blockycky"
     }
+  ],
+  "stories": [
+    {
+      "story": 19,
+      "file": "t19.mp4",
+      "branch": "techcky-videos",
+      "script": "media/studio_smooth/episodes/ep19.json",
+      "rule": "your phone battery is your battery",
+      "length_s": 24.44,
+      "testing": "new show: visible rule, counter, street, choice, warm end; compare with the old Instagram median of 98 views",
+      "status": "ready",
+      "posts": {}
+    }
   ]
 }

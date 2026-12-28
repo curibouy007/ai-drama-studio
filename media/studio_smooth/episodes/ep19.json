@@ -1,0 +1,14 @@
+{"title":"Your phone battery is you","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, your phone battery is YOUR battery.","pause":0.2},
+{"who":"nar","say":"At a hundred, I can outrun a bus.","pause":0.2},
+{"who":"nar","say":"At fifty, my legs get heavy.","pause":0.25},
+{"who":"nar","say":"At ten, I can't stand up.","pause":0.3},
+{"who":"nar","say":"One percent. No charger. And nobody stopped.","pause":0.4},
+{"who":"nar","say":"Then my robot pulled out his own cable.","pause":0.2},
+{"who":"byte","say":"Take mine.","pause":0.3},
+{"who":"nar","say":"My number went up. His went down.","pause":0.3},
+{"who":"nar","say":"And his lights went out.","pause":0.6},
+{"who":"nar","say":"So I carried him home, and plugged him into me.","pause":0.3},
+{"who":"nar","say":"Now we both live on fifty.","pause":0.1}],
+"cta_seconds":1.3}
