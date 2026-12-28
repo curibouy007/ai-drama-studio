@@ -27,3 +27,9 @@ Voices: announcer am_michael, Big Biscuit am_onyx (lower), Granny bf_emma (highe
 - Plan of the owner: 4 fights a day in the round of 16, then 2 a day down to the final. Dates move with the start.
 - Filming costs about 3.6 s per frame per core at 1080x1920: about 45 minutes for a 50 s fight on 2 cores.
 - 28 Dec 20:26: the owner sent a character sheet (polished studio-film cartoon teens, AI drawn) as the look he wants. STYLE reference only: never copy those characters, names or designs. The code-drawn 3D cannot reach that; he has to choose the route.
+
+## THE LOOK (28 Dec 20:30, owner: "Exactly like these")
+- The approved look is an AI-drawn studio-film cartoon picture of two fighters in the ring, brought to life by film/ (prep.py cuts the picture in layers with isnet-general-use.onnx, anim.py moves heads, jaws, lips, eyelids, gloves, camera). studio/ and studio3d/ are no longer used.
+- One picture costs 12 vidIQ credits (vidiq_image_generate with a reference picture). 103 left on 28 Dec, 150 a month from 27 Jan. No free vidIQ video.
+- Filming is fast: about 1.5 s a frame per core.
+- Open: who drew the owner's original sheet (ask before posting those two), names (idea: Viper, Big Teal), the other 14 fighters, his yes on the test. The picture itself is not in this public repo.
