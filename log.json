@@ -1468,7 +1468,7 @@
    "id": "ep09",
    "name": "When my grandma hugs you, you float",
    "seconds": 52.1,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated, family cast, LONG, new grandma FM.GM",
    "made_for": "Instagram and TikTok first (ep07, the long family story, got 62 likes and 31.9 s watched on Instagram; ep05 24.4 s on TikTok)",
    "hook": "When my grandma hugs you, you float",
@@ -1509,6 +1509,10 @@
      "id": "sZTrCCSOWV0",
      "at": "2026-12-28T21:43+02:00",
      "via": "vidiq"
+    },
+    "facebook": {
+     "id": "1568201338482826",
+     "at": "2026-12-28T13:14+02:00"
     }
    },
    "metrics_history": [
