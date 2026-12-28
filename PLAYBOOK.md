@@ -36,8 +36,16 @@ Facebook and TikTok each get the SAME round at each slot: 08:40, 12:40, 15:40, 2
 1. Next round = lowest race number in log.json without a `facebook` / `tiktok` entry. None in stock: stop with one line.
 2. get_action_history for the account first, so nothing goes out twice. `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/boxbux-videos/raceN.mp4` must answer 200.
 3. Facebook `create_reel` and TikTok `create_video_post` (is_ai_generated true) with the caption from log.json. On an error read the history before ONE retry. Never delete posts, never reply as a person.
-4. **YouTube:** the Windsor trial gives 1 upload a day for ALL channels together, and BlockyCky uses it. Use it for Boxbux only when `schedule.json` on branch `blockycky` (read only) has no YouTube entry with state "planned" for that day and none was uploaded since 10:00 Harare. If the owner writes that Boxbux may take the slot, or the plan becomes paid, note it here and post the best performing round there daily. Public, category_id "24", made_for_kids false, title from log.json.
+4. YouTube is NOT part of the post run or the night run: the task "Boxbux YouTube" does it (section below). Never use the daily Windsor YouTube upload, it belongs to BlockyCky.
 5. Write `posts` (time, id) in log.json, commit, pull --rebase, push `boxbux`.
+
+### YouTube run (10:12, task "Boxbux YouTube")
+Zapier shares one daily upload quota between all its users. It answered 429 on 28 Dec at 17:27 and 17:28 (and the evening before for BlockyCky) but worked at 10:52, so upload right after the reset at 10:00 Harare, never later in the day.
+1. Zapier connection for Boxbux: `025b80da-73ca-8fef-a43c-2e29868bacb6` (checked: channel UCL8bK6DZTZ857qRysm2j56Q). ALWAYS pass it as connection_id: the default connection is BlockyCky. First run `youtube_get_my_channel` with it; if the id is not UCL8bK6DZTZ857qRysm2j56Q, stop.
+2. Up to 5 January 2027: upload the 3 lowest rounds without a `youtube` entry. From 6 January the free plan is about 100 tasks a month at 2 per call: 1 upload a day, no channel check, and pick the round with the best Facebook/TikTok numbers.
+3. execute_zapier_write_action, selected_api YouTubeV4CLIAPI, action `upload_video`: title, description (caption), video (raw GitHub URL), tags, category_id "24", made_for_kids "false". First one privacy_status public. The others private, then Windsor `youtube_update_video_details` (account 280183) with privacy_status private and publish_at: 16:10 and 21:10 Harare the same day.
+4. On 429 wait 60 seconds, check that nothing arrived, retry ONCE, then leave it for tomorrow. Never upload a round twice: check the channel's videos with Windsor get_data (connector youtube, account 280183: video, video_title, privacy_status) first.
+5. Write the `youtube` entry (id, time) in log.json, commit, pull --rebase, push `boxbux`.
 
 ### Night run (22:35), after its own post
 1. Setup: `npm i`, `mkdir -p build`. Chrome, ffmpeg, python3 with numpy.
@@ -56,4 +64,3 @@ Facebook and TikTok each get the SAME round at each slot: 08:40, 12:40, 15:40, 2
 
 ## Lessons
 - Race 1 after about 6 h (one video, treat as noise): Facebook 261 plays, 8.9 s of 27.6 s; TikTok 55 views, 11.5 s, 3.9 % watched to the end. People leave in the first third. Rounds 3-6 have a faster start; test it: boxes already falling in frame 1, lava on screen within 2 s, whole video 18-22 s (5 sections, lava time about 22-24).
-- YouTube Boxbux had nothing by 28 Dec 07:10: waiting for an upload slot.
