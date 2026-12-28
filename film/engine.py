@@ -22,6 +22,11 @@ def talk(who,t):
     return float(cl(o*(.25+.95*v),0,1)),r
 lid=lambda t,ts:max([0]+[1-min(1,abs(t-b)/.085)**2 for b in ts])
 exec(open(f'rigs/{EP}.py').read())
+for _k in F: # lid colours from the skin above the eye when the rig gives only a point; glove centres from the layers
+    if 'lidp' in F[_k]:_x,_y=F[_k]['lidp'];_c=LAY[_k][_y-3:_y+4,_x-5:_x+6,:3].reshape(-1,3).astype(float).mean(0);F[_k]['lid']=tuple(_c*.93);F[_k]['lid2']=tuple(np.minimum(255,_c*1.12))
+GC={'A1':(262,812),'A2':(497,820),'B1':(712,815),'B2':(935,848)}
+if EP!='n01':
+    for _k in GC:_w=LAY[_k][...,3]>128;_ys,_xs=np.where(_w);GC[_k]=(float(_xs.min()+_xs.max())/2,float(_ys.min()+_ys.max())/2-15)
 SHUT={}
 for _k,_L in(('A',LAY['A']),('B',LAY['B'])):
     # the same face with the eyes painted over with skin, for eyes that are shut tight
@@ -46,7 +51,9 @@ def body(o,k,X,Y,p):
     w=1-ss(f['h0'],f['h1'],y);px,py=f['piv'];a=p.get('rot',0)*w;hx,hy=rot(x-p.get('hx',0)*w,y-p.get('hy',0)*w,px,py,a);x,y=hx,hy
     # hair and snakes follow a little later
     up=ss(470,250,y);x=x-p.get('lag',0)*up**1.5*9
-    if k=='A':
+    if p.get('wing'): # wings flutter: everything beside the body stretches and folds
+        g=ss(150,215,np.abs(x-868))*ss(560,640,y)*(1-ss(900,960,y));x=x+np.sign(x-868)*g*p['wing']*70;y=y-g*p['wing']*40
+    if k=='A' and EP=='n01':
         T=p['t']
         for cx,cy,r,q in((405,235,48,0.),(452,318,30,1.7),(150,395,48,3.1)):g=np.exp(-((x-cx)**2+(y-cy)**2)/(2*(r*.8)**2));x=x-g*7*S(T*3.1+q);y=y-g*5*S(T*2.3+q*2)
     for cx,cy,r in f['brow']:g=np.exp(-((x-cx)/r)**2-((y-cy)/22)**2);y=y+g*p.get('brow',0)*13+g*(x-cx)/r*p.get('ang',0)*(1 if cx<f['c'][0] else -1)*12
@@ -71,17 +78,18 @@ def body(o,k,X,Y,p):
         c=samp(SHUT[k],x,y);m=(c[...,3:]/255)*sq_*(q[...,3:]/255);q[...,:3]=mix(q[...,:3],c[...,:3],m);nose=f['c'][0]
         for ex,et,eb in f['eyes']:
             x0,x1=ex[0],ex[-1];mt=(max(et)+min(eb))/2;ym=(min(et)+max(eb))/2+4;hh=(max(eb)-min(et))*.30;mid=(x0+x1)/2;one=len(f['eyes'])==1
-            if p.get('sleep') or one:d=np.minimum(seg_(x,y,(x0+3,ym-2),(mid,ym+hh*.6)),seg_(x,y,(mid,ym+hh*.6),(x1-3,ym-2)))
+            if p.get('sleep') or one:
+                ha=(x1-x0)*.5;u_=(x-mid)/ha;yc=ym-4+hh*.95*(1-cl(np.abs(u_))**2);d=np.abs(y-yc)/np.sqrt(1+(1.9*hh*u_/ha)**2)-(3.0-1.9*np.minimum(np.abs(u_),1)**3)*(1 if not one else .8)+np.maximum(np.abs(u_)-1,0)*ha-(-1.5 if one else 0)
             else:
                 xi,xo=(x1-5,x0+4) if mid<nose else (x0+5,x1-4);tilt=(f['eyes'][-1][1][3]-f['eyes'][0][1][3])*.25*(1 if mid>nose else -1)*0;d=np.minimum(seg_(x,y,(xo,ym-hh),(xi,ym+tilt)),seg_(x,y,(xi,ym+tilt),(xo,ym+hh)))
-            q[...,:3]=mix(q[...,:3],np.array([30,18,22.]),(cl(.6-d*.9)*sq_*(q[...,3]/255))[...,None])
-    bl=0 if sq_>.5 else p.get('lid',0);bl=bl if isinstance(bl,tuple) else (bl,bl)
+            q[...,:3]=mix(q[...,:3],np.array([30,18,22.]),(cl(.6-(d-(3 if one else 0))*.9)*sq_*(q[...,3]/255))[...,None])
+    bl=0 if sq_>.5 else p.get('lid',0);bl=bl if isinstance(bl,tuple) else (bl,)*3
     for(ex,et,eb),b in zip(f['eyes'],bl):
         if b<.02:continue
         T0=np.interp(x,ex,et);B0=np.interp(x,ex,eb);ln=T0+(B0-T0+2)*b;in_=(x>ex[0]-1)&(x<ex[-1]+1);m=cl((y-T0+3)*.8)*cl((ln-y)*1.2)*in_;n=cl((y-T0)/np.maximum(B0-T0,4))[...,None];c=mix(np.array(f['lid']),np.array(f['lid2']),S(n*2.6));q[...,:3]=mix(q[...,:3],c,m[...,None]);la=np.exp(-((y-ln)/2.6)**2)*in_*cl(b*3);q[...,:3]=mix(q[...,:3],np.array([26,16,20.]),(la*.92)[...,None])
     return q,rx,ry
 def glove(o,k,x,y,g):
-    cx,cy={'A1':(262,812),'A2':(497,820),'B1':(712,815),'B2':(935,848)}[k];s=g.get('s',1);gx,gy=rot(x-g.get('x',0),y-g.get('y',0),cx,cy,g.get('r',0));return samp(LAY[k],cx+(gx-cx)/s,cy+(gy-cy)/s)
+    cx,cy=GC[k];s=g.get('s',1);gx,gy=rot(x-g.get('x',0),y-g.get('y',0),cx,cy,g.get('r',0));return samp(LAY[k],cx+(gx-cx)/s,cy+(gy-cy)/s)
 FT={}
 def text(o,s,cx,cy,sz,col,sc=1):
     f=FT.setdefault(int(sz*sc),ImageFont.truetype('bungee.ttf',int(sz*sc)));im=Image.fromarray(o.clip(0,255).astype(np.uint8)[...,::-1]);d=ImageDraw.Draw(im);d.text((cx,cy),s,font=f,fill=col,anchor='mm',stroke_width=int(sz*sc*.12),stroke_fill='#110c18');return np.asarray(im)[...,::-1].astype(np.float32)

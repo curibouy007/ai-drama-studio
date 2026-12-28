@@ -1,0 +1,11 @@
+{"start":0.2,"cast":{"ann":["am_michael",1.25,1.0],"A":["af_nicole",1.25,1.06],"B":["am_fenrir",1.08,1.02]},"lines":[
+["ann","Mischief! Versus Big Blink!",0.15],
+["B","Ow! I blinked.",0.2],
+["A","One eye? Never blink!",0.2],
+["ann","Round one!",2.0],
+["ann","Round two!",1.95],
+["B","Okay. No more blinking.",0.2],
+["ann","Round three!",2.35],
+["B","You blinked.",2.75],
+["ann","One! Two! Three! Big Blink wins!",0.2],
+["A","Ow. I blinked.",0.3]]}

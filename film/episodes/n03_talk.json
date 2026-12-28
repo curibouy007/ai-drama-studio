@@ -1,0 +1,14 @@
+{"start":0.2,"cast":{"ann":["am_michael",1.25,1.0],"A":["af_heart",1.15,1.02],"B":["am_echo",1.1,0.94]},"lines":[
+["ann","Triple Vision! Versus Mane Event!",0.15],
+["B","Hey! Not the hair!",0.2],
+["A","I see the future. You lose.",0.2],
+["ann","Round one!",0.1],
+["A","Left. Right.",1.35],
+["ann","Round two!",1.75],
+["B","Stop seeing things!",0.2],
+["ann","Round three!",0.55],
+["A","Uh oh. I see the ceiling.",0.25],
+["B","Ha! You're going down!",0.25],
+["A","No. You are.",2.6],
+["ann","One! Two! Three! Triple Vision wins!",0.2],
+["B","Nice ceiling.",0.35]]}

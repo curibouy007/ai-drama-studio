@@ -26,11 +26,13 @@
    "a": "Mischief",
    "b": "Big Blink",
    "at": "2026-12-29T10:43+02:00",
-   "winner": null,
-   "trick": "",
+   "winner": "Big Blink",
+   "trick": "she hits him every time his only eye blinks; in round three it is a staring contest and she blinks first",
    "file": "t1-02.mp4",
-   "state": "planned",
-   "caption_start": "Fight 2 of 15 🥊 Mischief vs Big Blink"
+   "state": "ready",
+   "caption_start": "Fight 2 of 15 🥊 Mischief vs Big Blink",
+   "seconds": 20.2,
+   "caption": "Fight 2 of 15 🥊 Mischief vs Big Blink\nHe has only one eye, and she waits for it to close. 👁️\n\n#animation #3danimation #boxing #funny #thumptown"
   },
   {
    "fight": 3,

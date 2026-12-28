@@ -1,0 +1,14 @@
+{"start":0.2,"cast":{"ann":["am_michael",1.25,1.0],"A":["af_sky",1.15,1.12],"B":["am_onyx",1.12,0.9]},"lines":[
+["ann","Lil Twig! Versus Tusk!",0.35],
+["B","Was that a fly?",0.2],
+["ann","Round one!",1.95],
+["B","Didn't feel it.",0.2],
+["ann","Round two!",1.45],
+["B","Still nothing.",0.2],
+["A","Wait for it.",0.2],
+["ann","Round three!",0.25],
+["B","See? I feel noth",0.12],
+["B","Ow! Ow! Ow! Ow!",1.35],
+["A","He's a bit slow.",0.3],
+["ann","One! Two! Three! Lil Twig wins!",0.2],
+["B","There it is.",0.35]]}
