@@ -78,6 +78,21 @@
       "likes": 0,
       "follows": 0
      }
+    },
+    "2026-12-28 16:00": {
+     "facebook": {
+      "plays": 306,
+      "avg_s": 8.28,
+      "reactions": 1,
+      "follows": 0
+     },
+     "tiktok": {
+      "views": 148,
+      "avg_s": 7.56,
+      "full_watch_rate": 0.0313,
+      "likes": 0,
+      "follows": 0
+     }
     }
    },
    "testing": "first race, standard course",
@@ -136,7 +151,23 @@
      "id": "no id returned"
     }
    },
-   "metrics": {},
+   "metrics": {
+    "2026-12-28 16:00": {
+     "facebook": {
+      "plays": 237,
+      "avg_s": 6.1,
+      "reactions": 0,
+      "follows": 0
+     },
+     "tiktok": {
+      "views": 87,
+      "avg_s": 5.33,
+      "full_watch_rate": 0.0315,
+      "likes": 2,
+      "follows": 0
+     }
+    }
+   },
    "testing": "jam before the funnel for tension",
    "format": "lava"
   },
@@ -176,10 +207,19 @@
    ],
    "secs": 19.7,
    "lead_changes": 0,
-   "status": "ready",
+   "status": "posted",
    "title": "The ring is breaking... last box in WINS 😱 Boxbux League #shorts",
    "caption": "The ring is breaking 😱 Last box inside wins. Did yours survive?\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-28T16:01+02:00",
+     "id": "1156844457120992"
+    },
+    "tiktok": {
+     "at": "2026-12-28T16:01+02:00",
+     "id": "no id returned"
+    }
+   },
    "metrics": {},
    "testing": "format test 28 Dec: ring"
   },
