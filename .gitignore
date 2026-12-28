@@ -5,3 +5,4 @@ sound.py
 *.wav
 *.onnx
 *.bin
+studio3d/node_modules

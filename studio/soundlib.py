@@ -40,3 +40,29 @@ def v(n,t,g,up=1.17,vib=0):
     a,r=sf.read(n+'.wav');x=np.interp(np.arange(0,len(a)/r/up,1/sr)*r*up,np.arange(len(a)),a)
     if vib:x=np.interp(np.arange(len(x))+vib*np.sin(6.283*11*np.arange(len(x))/sr),np.arange(len(x)),x)
     x=sosfilt(butter(2,110,'high',fs=sr,output='sos'),x);x/=abs(x).max();add(vo,x,t,g);print(n,len(x)/sr)
+
+# fight sounds
+def thump(d=.5,f=62):t=T(d);return np.sin(6.283*(f*t+34*(1-np.exp(-t*24))/24*3))*np.exp(-t*8)*1.3+lp(nz(d),1500)*np.exp(-t*34)*1.8+bp(nz(d),900,3200)*np.exp(-t*60)*.7
+def bell(d=1.6):t=T(d);return sum(np.sin(6.283*f*t)*np.exp(-t*k)*v for f,k,v in((820,3,.5),(1233,4,.35),(1640,5,.3),(2210,7,.2),(3105,9,.12)))+bp(nz(d),2000,8000)*np.exp(-t*90)*.5
+def crowd(d,g=1):t=T(d);e=np.minimum(1,np.minimum(t*5,(d-t)*2.2));w=1+.25*np.sin(6.283*3.1*t)+.15*np.sin(6.283*5.3*t+1);return (bp(nz(d),380,1300)+.5*bp(nz(d),1300,2600))*e*w*g
+def rise(d):t=T(d);return bp(nz(d),300,3200)*(t/d)**2.2
+def ding(m,d=.8):t=T(d);f=440*2**((m-69)/12);return (np.sin(6.283*f*t)+.4*np.sin(6.283*2.76*f*t)*np.exp(-t*7))*np.exp(-t*4)*.5
+def drum(t0,t1,bpm,ns,k=1):
+    s=60/bpm/2;t=t0;i=0
+    while t<t1-.05:
+        n=ns[i%len(ns)]
+        if n:add(mu,pl(n,.4,1),t,.8*k);add(mu,pl(n+12,.3),t,.3*k,.3)
+        if i%4==0:q=T(.18);add(mu,np.sin(6.283*(52*q+3*(1-np.exp(-q*40))))*np.exp(-q*16),t,1.0*k)
+        if i%4==2:add(mu,bp(nz(.12),800,5000)*np.exp(-T(.12)*32),t,.45*k)
+        if i%2:add(mu,bp(nz(.03),6000,11000)*np.exp(-T(.03)*150),t,.18*k)
+        t+=s;i+=1
+def words(E):
+    import json as _j,re as _r;_t=open(f'episodes/{E}_words.js').read()
+    ST=_j.loads(_r.search(r'const ST=(\[.*?\])',_t)[1]);EN=_j.loads(_r.search(r',EN=(\[.*?\])',_t)[1]);WD=_j.loads(_r.search(r'WORDS=(\[\[.*?\]\]);',_t)[1])
+    a,r=sf.read('nar.wav');x=resample_poly(a,2,1);x=sosfilt(butter(2,80,'high',fs=sr,output='sos'),x);add(vo,x/abs(x).max(),0,1.0)
+    return ST,EN,lambda n,w:[q[0] for q in WD if q[0]>=ST[n]-.01 and q[2].startswith(w)][0]
+def winner(t):
+    for k in(0,.18,.36):add(fx,bell(1.2),t+k,.6)
+    for i,n in enumerate((72,76,79,84,88)):add(fx,ding(n,.9),t+i*.07,.4,.4*(-1)**i)
+def tweets(t):
+    for i in range(6):add(fx,ding(84+[0,4,7,12,7,4][i],.35),t+i*.28,.18,.5*(-1)**i)

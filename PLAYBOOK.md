@@ -15,7 +15,14 @@ Brand new project of the owner (28 Dec 2026), YouTube + Facebook. Fully separate
 ## Season 1, round of 16
 1 Granny Thunder - Big Biscuit | 2 Tiny Rex - Mr. Monday | 3 Professor Boom - Queen Bee | 4 Captain Nap - Sir Clank | 5 Robo Rusty - Doctor Ouch | 6 Chilli Charlie - Snowball | 7 Sister Sparkle - Coach Whistle | 8 DJ Bubbles - The Janitor
 Quarter finals: winner 1 - winner 2, 3 - 4, 5 - 6, 7 - 8.
-Results: fight 1 Granny Thunder (made, not posted: build/f01.mp4, 18.9 s).
+Results: fight 1 Granny Thunder (posted on Facebook 28 Dec 19:57, video 2238264013567696, OLD blocky look, 18.9 s).
 ## Making a fight
 episodes/fNN_talk.json (cast + lines) > fNN.js (shots) > fNN_sound.py; ./stills.sh fNN times; python3 sheet.py build/sheet.jpg build/s_*.jpg; ./film.sh fNN (about 5 minutes for 19 s). Model: f01.
 Voices: announcer am_michael, Big Biscuit am_onyx (lower), Granny bf_emma (higher).
+
+## HOLD: new look waits for the owner's yes (28 Dec 2026, 20:04)
+- Owner about fight 1: not satisfied. Wants better characters and effects, mouths that really move, more realistic, more cinematic, and a picture to judge BEFORE anything is made. Nothing is made or posted until he says yes. Both scheduled tasks are switched off until then.
+- New look = studio3d/ (hero.js sculpts heads, bodies and gloves; fighters.js; arena.js; talkface.js moves lips and jaw with the voice). studio/ is the old look: do not use it for new fights.
+- **Every fight has 3 rounds** (owner, 20:07), so videos get longer: about 45-60 s.
+- Plan of the owner: 4 fights a day in the round of 16, then 2 a day down to the final. Dates move with the start.
+- Filming costs about 3.6 s per frame per core at 1080x1920: about 45 minutes for a 50 s fight on 2 cores.
