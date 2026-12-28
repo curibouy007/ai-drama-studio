@@ -184,19 +184,19 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 
 **Platform profiles** (update every "make" run)
 
-| Platform | Slots now (Harare) | Why these | Numbers on 27 Dec 2026, 02:15 (6-8 posts each: still hints) |
+| Platform | Slots now (Harare) | Why these | Numbers on 28 Dec 2026, 02:15 |
 |---|---|---|---|
-| Instagram | 17:13 and 21:13, both proven twice | 17:13: ep04 1,977, ep07 1,486 in 9 h; 21:13: ep06 1,647 in 5 h, ep01 1,283; 23:38 (153) and 14:53 (293) are weak | average watch 31.9 s of 59 ep07 (54%), 16.2 (67%) ep04, 11.3 (64%) ep06, 12.0 (44%) ep01, 8-10 the others; early skips 24% ep04 and ep01, 27% ep07, 32% ep06, 37-40% the others. ep07: 62 likes, 2 shares, the best so far |
-| Facebook | 13:13; test 09:13 on 27 Dec; 19:37 for long ones | every post since 24 Dec stops at 201-247 views, whatever the slot | average watch 15.8 s ep05, 8.6 ep04, 8.1 ep06, 7.5 ep08, 7.7 ep01; watched to the end 22% ep06 and ep04, 18% ep05, 15% ep08, 7-11% the first ones |
-| TikTok | 11:37 (best, twice); second slot tested at 15:37 on 27 Dec | 11:38: ep04 285, ep06 225; 23:37: ep05 170 in a day, ep07 only 16 in 2.6 h. Viewers 93-95% in ZIMBABWE (ep01, ep01r) | to the end 48% ep06 (best), 33% ep04, 25% ep01, 20% ep05 (56 s); average 24.4 s ep05; ep07 keeps 97% at 1 s and 82% at 3 s (others 84-88% and 59-73%), only 16 views |
-| YouTube | 15:37; test 19:37 on 27 Dec; 1 a day | 15:38: ep03b 1,055 and ep04 1,212 in 10.6 h; 14:53 ep01r 1,290; 21:41 ep01 1,365 | ep01r watched 27.6 s = 114% of its length (replays), ep01 71%. Countries 23-24 Dec: Germany 655, United States 253, Philippines 180, Brazil 96, Indonesia 72, India 69 |
+| Instagram | 21:13 steady; 17:13 good twice, bad once | 21:13: ep06 1,673, ep01 1,283, ep09 1,046 in 5 h; 17:13: ep04 1,977, ep07 1,492, ep08 only 126 (short joke) | average watch 31.8 s of 59 ep07 (54%), 20.3 s of 52 ep09 (39%), 16.2 of 24 ep04 (67%), 11.2 of 24 ep08; early skips 24% ep04, 27% ep07, 33% ep08, 35% ep09; likes 62 ep07, 41 ep09, 13 or fewer the others |
+| Facebook | 19:37 (the hit's slot); 13:13 ordinary; 09:13 gave nothing extra | ep04 at 19:37: 5,708 plays; every other video 252-319 since 24 Dec, morning (ep07 264) and noon (ep10 273) alike | average watch 16.0 s ep05, 13.3 ep04, 8.1 ep06, 7.9 ep08, 6.4 ep07, 5.7 ep10 |
+| TikTok | 11:37 (best, three times); 19:37 tested on 28 Dec | 11:37: ep08 298, ep04 290, ep06 231; 15:37: ep09 35; 23:37: ep05 176, ep07 49 | to the end 48% ep06, 38% ep08, 33% ep04, 20% ep05, 14% ep07, 8% ep09. ep08: 14 likes, 3 new followers (best). 9 followers |
+| YouTube | 15:37 for the new video; vidIQ times around it | 15:38: ep03b 1,055 and ep04 1,212 in 10.6 h | not readable on 28 Dec: Windsor's daily YouTube quota was used up. Last known: ep04 94-95% watched, ep01r 114%, ep01 71% |
 
-**What the numbers say on 27 Dec.** The family cast works: ep07 (long, warm) got 62 likes and our first 2 shares on Instagram, against 13 likes at most before. Short and visual (ep06) is watched to the end most often on TikTok and Facebook.
-Long stories lose people between second 8 and 15, while the rule is still being explained (ep07 on TikTok 61% at 8 s, 39% at 11 s; ep05 50% to 39%): start the PROBLEM before second 7. ep09 tests this.
-YouTube curves of ep01 and ep01r fall fastest between second 4 and 7, then stay nearly flat; compared with other videos of that length our second half is good (0.8 of 1), our start only average (0.45-0.6).
-TikTok shows us to people at home: everyday home life of our street (slippers, power cuts, uniforms, grandma's house) fits there, and everybody else understands it too. No local language or place needed.
-ep04 stays the model for a visible change that grows step by step; "Imagine..." openings with a slow set-up are weak everywhere.
-Now testing: problem before second 7 and four new places in the last 12 s (ep09, 52 s); one open question answered late (ep10, 21 s); morning on Facebook, afternoon on TikTok, evening on YouTube.
+**What the numbers say on 28 Dec.** Short and long do different jobs: on TikTok three of four videos under 25 s posted at 11:37 were finished by 33-48% and got the views, long ones were not (but they never had the good slot: ep12 gets it on 29 Dec).
+On Instagram the long family stories get the likes (62 and 41 against 1-13), the short joke ep08 failed there (126 views).
+ep09 is our warning: on TikTok 65% at 3 s, 47% at 5 s, 39% at 7 s, 33% at 10 s, faster than ep07 (71, 57, 51, 42). The quiet second sentence ("the longer the hug...") explained instead of showing. In a long story the PROBLEM must come before second 4 and be visible.
+Facebook: jokes do not carry (5.7-8 s watched). ep04 stays alone; ep11 tests on 28 Dec whether its skeleton can be repeated in the same slot.
+Now testing: ep11 (same skeleton as the hit, "In this town") and ep12 (71 s, problem at 3.7 s, a number in nearly every shot, one open question from 15 s to 47 s, small follow line at the end).
+YouTube: read its numbers in a run after 10:00 when possible, or keep the pull small (few fields): Windsor's quota is shared and can be empty at 02:15. The field is `video`, not `video_id`.
 TikTok `audience_activity_hour` has numbers now, but from 6 followers: ignore it until about 50. Always pass `accounts` to `get_data`: without it TikTok and Instagram also return tech.cky.
 Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views` (with `video_post_id`, `created_time`) and `post_video_avg_time_watched` instead.
 
@@ -218,6 +218,14 @@ Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views
    are all done set the episode's status to "posted". Commit, `git pull --rebase`, push `blockycky`.
 
 ## Studio (`studio2/`, smooth style)
+
+**New on 28 Dec: `crowd.js`** (loaded after sets.js). `const Y=mkCrowd(FM)` after `mkFamily()`, `Y.hide()` first in `setup(t)`:
+- `Y.gp` grandpa with `Y.age(n)` for any age 70..10 (hair, beard, size, freckles); `Y.girl` small girl with backpack; neighbours `Y.N1 Y.N2 Y.N3`; `Y.dog(t,x,z,ry,scale)`.
+- `Y.num(i,P,value,{dx,dy,h,s,pop})` floating heart with a number over a head (call AFTER `look()`), `Y.heart(i,value,x,y,z,s)` anywhere, value 'inf' = infinity, 0 turns grey. The dog always has infinity.
+- `Y.hug(A,o,x,y,z,faceA,faceO,{oy,a,o})` two people side by side; `hh()`, `sitOn()`, `Y.spark()`; big counter on top of the picture: `G.BIG=[[text,x,y,size,colour,scale]]` (ep11 `AGE`).
+- ep11.js: cake with seven candles `cake(t,n,...)`, backflip `flip()`. ep12.js: bus stop, box of photos, baby in a blanket, old-photo frame `FR` through `G.TINT`, run and walk poses.
+- `./tstills.sh ep12 1,2,3` makes stills in its own folder (/tmp/claude-0/st/build/sheet.jpg), so you can check the next episode WHILE a film is being made.
+- Two people with hearts above them need a camera distance of 12-14, a group 17-19; aim about 4.3 high so the caption lies on the chest.
 
 **New on 27 Dec, use these from now on:** `const X=mkStage()` BEFORE `mkFamily()`: hides the street and gives `X.light('in'|'out'|'dim'|'dusk'|'gold'|'space',x,y,z)`, `X.city()`, `X.sky()`, `X.hide()`; then `runShots(SHOTS,CUT,t)`. Shortest clean model: ep10.js. Long model with crowds: ep09.js.
 - Hugs: people stand SIDE BY SIDE, turned only 0.35 to each other, heads tilted together, outer arm across at raise about -0.95 (`hug()` and `hh()` in ep09.js). Turned further, arms and faces cover each other.
@@ -268,11 +276,16 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 26 Dec 2026: 35 of the 50 most viewed YouTube channels in the week to 27 Sept lived mainly on Shorts (https://www.tubefilter.com/2026/09/28/top-50-most-viewed-youtube-channels-week-of-09-27-2026/).
 - 26 Dec 2026: a 9 s wordless cartoon loop with one pouting face got 128.8K likes on Instagram; it ends in its starting pose (alici.ai, their analysis). Big readable face plus a clean loop.
 
+- 28 Dec 2026: the YouTube channel "In This Town" (joined 28 Nov 2026) has 19.7K subscribers and 9.0M views from 64 videos; its biggest is a 50 s Short (2.95M views, 8 Dec), its middle Short is 1:06 long with 38.9K views (https://vidiq.com/youtube-stats/channel/@inthistown-q5v/videos/). One minute works; most videos stay small.
+- 28 Dec 2026: a review video "Ranking The BEST In This Town Youtubers" got 1.85M views in 4 days (https://trari.com/en/story/milosworldus-80126): interest in the format is still high. A trend page warns such audio trends peak in 7-10 days (https://newengen.com/insights/instagram-trends/, no source given).
+
 - 27 Dec 2026: 39 of the 50 most viewed YouTube channels in the week to 20 Dec live mainly on Shorts (35 at the end of September): https://www.tubefilter.com/2026/12/21/top-50-most-viewed-youtube-channels-worldwide-week-of-12-20-2026/
 - 27 Dec 2026: the most followed Zimbabwean skit makers exaggerate everyday life at home and on the street, with faces, timing and silence more than words (https://zimbabwenow.co.zw/articles/21362/spina-and-the-rise-of-township-comedy). Fits TikTok, where our viewers are at home.
 - 27 Dec 2026: small animation accounts (1,000-10,000 followers) get a median engagement of 9.2% on TikTok against 3.0% on Instagram and 3.1% on YouTube (https://influencers.club/index/category/entertainment-and-media/animation-and-cartoons/).
 
 ## Lessons from our own numbers
+
+- 28 Dec 2026 (10 episodes). A second sentence that only explains loses a third of the viewers (ep09). Say the rule, then show the problem before second 4. Short jokes belong to TikTok at 11:37, not to Instagram.
 
 - 27 Dec 2026 (8 episodes). Warm family story = likes and shares; short visual joke = watched to the end. Make one of each a day. Start the problem of a long story before second 7.
 

@@ -16,10 +16,12 @@ F. **"My dad was known as the scariest man in our street."** Picture: he is asle
 G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
 H. **TWO-PART TEST:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
 J. **Mom hears everything, so her ears grow every time we whisper.** (SHORT, works without sound)
-I. **FIRST CHOICE (skeleton of our hit):** "Every candle grandpa blows out makes him one year YOUNGER." Counter on the cake 70, 60, 50... until he is as small as Cky and they play together for one minute. Then Cky quietly lights the candles again, so he can come home as grandpa. (22-28 s, loops to the full cake)
-**TONIGHT 27-28 DEC (both "In this town"):**
-J. SHORT, replaces I: **"In this town, birthdays make you YOUNGER."** Every candle grandpa blows out takes one year off: counter on the cake 70, 60, 50... he shrinks and changes at each step until he is as small as Cky; they play. Then Cky quietly lights the candles again so he can come home as grandpa. Loops to the full cake.
-K. LONG: **"In this town, everybody can see how many hugs they have left."** Make it 80-100 s: the breakout videos of our niche are that long, and a hidden sacrifice of a parent or grandparent is what people send on. Caption ends: "Send this to the person who hugs you first." So: Cky slowly finds out WHY grandma has only 1 left: all the others went to him. A glowing number over every head. People save them, nobody hugs any more. Dad has 212, the teacher 40, Cky's grandma has 1. She spends it on a crying stranger child. Everybody goes quiet... then her number starts counting UP: the ones you give away come back. The whole street hugs, numbers everywhere. (Background detail for comments: the dog's number is the infinity sign.)
+**Used on 28 Dec:** birthdays make you younger (ep11, short) and hugs you have left (ep12, 71 s).
+
+**"In this town" stock (our own rules; draw it in one frame first):**
+T1. "In this town, every promise is a string on your finger." Dad has hundreds and can hardly move. One is grey: the one to grandpa. (LONG, sacrifice, warm)
+T2. "In this town, your bed sails away if nobody says good night." Mom works late; the little sister swims from bed to bed. (SHORT, clean loop, night picture)
+T3. "In this town, everybody can hear what the dogs say." They only ever say one thing: you came back! (SHORT, all ages, everybody sends it to a dog owner)
 
 ## Older ideas
 

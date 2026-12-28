@@ -1,0 +1,52 @@
+{
+"voice": "am_fenrir",
+"speed": 1.06,
+"start": 0.05,
+"gap": 0.13,
+"lines": [
+[
+"In this town, birthdays make you younger.",
+0.35
+],
+[
+"Every candle my grandpa blows out takes ten years off.",
+0.35
+],
+[
+"Fifty. His back stopped hurting.",
+0.3
+],
+[
+"Thirty. He did a backflip.",
+0.4
+],
+[
+"Ten.",
+0.45
+],
+[
+"And my grandpa was smaller than me.",
+0.35
+],
+[
+"We played until the sun went down.",
+0.4
+],
+[
+"But at home, grandma had made tea for two.",
+0.6
+],
+[
+"So I lit the candles again. All of them.",
+0.55
+],
+[
+"Welcome home, old man, she said.",
+0.45
+],
+[
+"Next year, she's blowing them out with him.",
+0.3
+]
+]
+}

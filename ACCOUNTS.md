@@ -108,6 +108,21 @@ Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the se
 
 ## History
 
+### 28 Dec 2026 (same niche only)
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| YouTube | In This Town (@inthistownq5v0) | 19.7K subscribers, 9.05M views, 64 videos since 28 Nov; best Short 2.95M (0:50, "you forget everything when you turn 12"); middle Short 1:06, 38.9K views | one rule about the whole life of a person; about a minute is enough |
+| YouTube | Sens Blocks, Xenost (named in Milo's ranking of 19 Dec, 1.85M views) | ? | titles are one strange family or rule: "a kid who picks a new dad" |
+| TikTok | nr1chad | 17.6K followers; 3.9M views, 498K likes, 95K shares (15 Nov) | small account, one rule everybody knows from school, very many shares |
+| TikTok | stickpipexplains | 674K views on a "part 2" (15 Nov) | a second part can carry as much as the first |
+| TikTok | plot.rush88 | 139K likes on one video (Nov) | ? |
+| Instagram | storytelling101tv, inthistown1928, oddelio_ (from the vidIQ table above) | 3M, 1.4M, 119.8K views | a parent's hidden sacrifice, given back; caption says who to send it to = ep12 |
+| Facebook | none found with numbers | ? | search names no page of our niche; not filled up with other niches |
+Pool, new names without numbers yet: Gneef, Kif Stories, Sloppy Joe Roblox, GreenBro Rants, Noobified, R6Rants, Gelo Stories, CusterkTWO, Bloxolox, robloxtown777 (YouTube or unknown); neyroblox23, kipstoriess, talesbyyoshi (TikTok).
+**Pattern used tonight:** "In this town" + the rule already happening in frame one (3 platforms) in BOTH videos; counter that changes step by step (our ep04) = ep11; hidden sacrifice of a grandparent (Instagram, TikTok) = ep12; send-this line in every caption (Instagram).
+Checked: none of the pages read tells a story about birthdays that make people younger or hugs that are counted.
+Sources: vidiq.com/youtube-stats/channel/@inthistown-q5v/videos, genzdecoded.com/blog/in-this-town, trari.com/en/story/milosworldus-80126, tryclico.com/blog/how-to-make-roblox-story-videos, bloxdevguides.com/guides/in-this-town-roblox-video, newengen.com/insights/instagram-trends, kapwing.com, higgsfield.ai (vendor pages: their own claims). About 15 web calls.
+
 ### 27 Dec 2026
 | Platform | Account | Numbers | What we take |
 |---|---|---|---|
