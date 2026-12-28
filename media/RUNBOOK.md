@@ -203,6 +203,8 @@ making.w.malte (Instagram, 12K, AI skit-to-tutorial 1.8M, caption tags NYC), ben
 'Working in 2026' AI office skit 208.8K), mayorskii (TikTok, 45.3K, Blender 3D anti-doom AI monologue 174.4K), jukesanimations10 (TikTok, 21.4K, 3D ChatGPT
 story 63.9K), larpniverse (TikTok, 'Huss Huss Huss' sound, 36M+ in six days per Kapwing citing Know Your Meme) (vidIQ outliers 18-25 Dec, checked
 28 Dec 2026; US only implied by caption city tags, other countries not stated).
+bloxyy.boy, arcfunny69, sillystown, aishrillll, yui_haein, giitchverse, robozam2, pockettales51 (animated in-this-town / in-this-world
+rule stories, outliers 21-27 Dec, checked 29 Dec 2026; countries not stated).
 
 ## What works (research, keep updating)
 
@@ -568,6 +570,31 @@ story 63.9K), larpniverse (TikTok, 'Huss Huss Huss' sound, 36M+ in six days per 
   voices. Virlo (27 Dec): "What's your wish for 2027?" is a TikTok trend not yet on Reels (213 creators). Ignix, Virlo TikTok, TrendTemplate and
   LightReel pages could not be read this run. (newengen.com/insights/instagram-trends; kapwing.com/resources/how-to-make-viral-in-this-town-ai-videos-with-claude-free-skill;
   keywordseverywhere.com/news/instagram-algorithm-updates; virlo.ai/instagram-trends)
+
+- Night scan 29 Dec 2026 (00:36 Harare), 1/3: OUR t19 RULE IS ALREADY WORKING FOR SOMEONE ELSE, and "a number over every head" is the
+  shared frame 1 of this week's winners. @bloxyy.boy (Instagram, 3.3K) 283.9K views (7.4x), 25 Dec: first line "In this town your battery is
+  your life!", frame 1 = a character walking at the camera in a square, every person with a battery % above the head. @pockettales51 (TikTok,
+  4.1K) 247.4K (50.8x), 37 s, 26 Dec: floating numbers over a couple's heads, misread, wholesome twist. @arcfunny69 (Instagram, 11.4K) 175.4K
+  (34.9x), 27 Dec: "In this town, a timer showed how long someone had spent waiting for you", frame 1 = man on a bench with the timer over his head.
+  Change: (a) t19 stays, but keep our own words ("your phone battery is YOUR battery"), never "in this town" + "your life" in hook or caption,
+  and make Byte giving his charge the point from second 1 so it is plainly our story, not theirs; (b) every story: the number sits ABOVE
+  HEADS, everyone in the street has a different one in frame 1, and Tino's is the odd one. (vidIQ outlier search, run 29 Dec 2026: reels
+  DhW2qz_zjsp, DhckU60NDqL; TikTok 7723629918898146599; countries not stated)
+- Night scan 29 Dec, 2/3: the biggest outliers measure a FEELING, and end with someone giving their counted thing away. @sillystown (TikTok, 32K)
+  1.3M (14.4x), 133 s, 25 Dec: "In this town, if someone misses you, you float", piano only, sad reveal at the end. @aishrillll (Instagram, 440
+  followers) 429.1K (235x), 27 Dec: low-poly "YEARS OFFICE", a boy transfers his years to his dog, melancholic acoustic track. @yui_haein
+  (Instagram, 432 followers) 144.1K (46.5x), 27 Dec: "In this town a girl's hair shows how she feels". Change: pick tech rules whose number tracks
+  a feeling (messages you deleted, minutes someone waited for your reply, who misses you, Wi-Fi bars next to someone you love) over pure gadget
+  rules; the ending is a gift of the counted thing (Byte's charge, memory, his one undo); soft piano/acoustic bed under the narrator instead
+  of upbeat music for these. (vidIQ outlier search, run 29 Dec 2026: TikTok 7723071045896391950; reels DhcvzOFRNeH, Dhd2HeIgeuy)
+- Night scan 29 Dec, 3/3: hook line "Everyone has X. Mine is ___." and numbered parts. @giitchverse (Instagram, 3.3K) 661.4K (197.8x), 24 Dec:
+  "Everyone gets a dungeon rank… mine was Z. The weakest ever recorded. Episode 1." @robozam2 (TikTok, 2.6K) 3.7M (1,287x), 164 s, 21 Dec: "In this
+  world, if you grow too TALL, you can't breathe", blocky neighbours in a street. @nexverse007 (Instagram, 400) 143.1K (66.7x) "Episode 1". TikTok
+  winners in this niche run long (78-164 s: @robozam2, @fun.for.all45 1.7M at 122 s, @sillystown 133 s), but 20-37 s ones also broke out
+  (@mezziamsc 2.3M at 20 s, beat-synced; @pockettales51 37 s). Change: second sentence = "Everyone's is ___. Mine is ___." (Tino as the odd one
+  out); keep 20-30 s on Instagram, and test ONE story on TikTok as a 60-90 s "Part 1" that ends on a cliff, Part 2 the next day (still no
+  "follow" in video or caption; "Part 1" in the title only). (vidIQ outlier search, run 29 Dec 2026: reels DhUXM4KNqMU, DhaUp_HuZMD; TikTok
+  7721641109645954326, 7722048390241996046, 7723044651019570465; countries not stated)
 
 ## Lessons (one line per learning, newest last)
 
