@@ -414,8 +414,10 @@
    "episode": "ep10",
    "file": "ep10.mp4",
    "text": "My mom's slipper is following me 😭🩴\n\n#animation #3danimation #funny #mom",
-   "state": "planned",
-   "why": "test: evening at home in Zimbabwe, never tried on TikTok. The other second slots are weak (15:37 ep09 35 views in 12 h, 23:37 ep07 49 in 29 h). Moved from 11:37 to give the best slot to ep11. Shares 19:37 with Facebook on purpose, other episode"
+   "state": "posted",
+   "why": "test: evening at home in Zimbabwe, never tried on TikTok. The other second slots are weak (15:37 ep09 35 views in 12 h, 23:37 ep07 49 in 29 h). Moved from 11:37 to give the best slot to ep11. Shares 19:37 with Facebook on purpose, other episode",
+   "posted_at": "2026-12-28T19:38+02:00",
+   "id": "posted, no id returned"
   },
   {
    "at": "2026-12-28T19:37+02:00",
@@ -423,8 +425,10 @@
    "episode": "ep11",
    "file": "ep11.mp4",
    "text": "In this town, birthdays make you younger. Every candle takes ten years off my grandpa... but grandma had made tea for two 🥹🎂\nSend this to someone who has been together forever.\n\n#animation #family",
-   "state": "planned",
-   "why": "number: ep04 (counter + visible change) reached 5,708 plays in exactly this slot; ep11 has the same skeleton, so this is the test whether it can be repeated"
+   "state": "posted",
+   "why": "number: ep04 (counter + visible change) reached 5,708 plays in exactly this slot; ep11 has the same skeleton, so this is the test whether it can be repeated",
+   "posted_at": "2026-12-28T19:38+02:00",
+   "id": "3426319984424481"
   },
   {
    "at": "2026-12-28T21:13+02:00",
