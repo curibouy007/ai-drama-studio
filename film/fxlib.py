@@ -3,16 +3,16 @@ def capsule(o,X,Y,p0,p1,r,col):
     dx,dy=p1[0]-p0[0],p1[1]-p0[1];L=np.hypot(dx,dy)+1e-3;ux,uy=dx/L,dy/L;u=(X-p0[0])*ux+(Y-p0[1])*uy;v=-(X-p0[0])*uy+(Y-p0[1])*ux;d=np.hypot(u-cl(u,0,L),v);e=1/max(.3,X[0,1]-X[0,0]);m=cl((r-d)*e+.5);n=cl(1-(v/r)**2)**.5;f=.95+.035*S(u*.16+.9*S(v*.05+u*.02))+.03*S(u*.053+2)-.10*np.exp(-u/26.)*(u>0)
     cc=(col*(.25+.95*(n*.8+.2*cl(.5-v/r*.5))[...,None]))*f[...,None];return o*(1-m[...,None])+cc*m[...,None]
 def tex(side):
-    x0,x1,y0,y1=CLOTH_[side];p=engine.LAY[side][y0:y1,x0:x1,:3].astype(np.float32);p=np.hstack([p,p[:,::-1]]);p=np.vstack([p,p[::-1]]);m=p.reshape(-1,3).mean(0);return np.clip(m+(p-cv2.GaussianBlur(p,(0,0),18))*1.5+(cv2.GaussianBlur(p,(0,0),18)-m)*.5,0,255)
+    x0,x1,y0,y1=CLOTH_[side];p=engine.LAY[side][y0:y1,x0:x1,:3].astype(np.float32);p=np.hstack([p,p[:,::-1]]);p=np.vstack([p,p[::-1]]);m=p.reshape(-1,3).mean(0);return np.clip(m+(p-cv2.GaussianBlur(p,(0,0),18))*1.5+(cv2.GaussianBlur(p,(0,0),18)-m)*.1,0,255)
 TX={k:tex(k) for k in('A','B')}
 def sleeve(o,X,Y,p0,p1,r0,r1,side,bendy=0.):
     # an arm in the fighter's own cloth, with an elbow; r0 at the shoulder, r1 at the wrist
     p0,p1=np.array(p0,float),np.array(p1,float);d=p1-p0;n=np.array([-d[1],d[0]])/(np.hypot(*d)+1e-3);n=n if n[1]>0 else -n;P=[p0+(d*k)+n*bendy*4*k*(1-k) for k in np.linspace(0,1,9)]
     best=np.full(X.shape,1e9,np.float32);U=np.zeros_like(best);V_=np.zeros_like(best);RR=np.ones_like(best);acc=0.
     for i in range(8):
-        a,b=P[i],P[i+1];e=b-a;L=np.hypot(*e)+1e-3;e=e/L;u=(X-a[0])*e[0]+(Y-a[1])*e[1];uc=cl(u,0,L);v=-(X-a[0])*e[1]+(Y-a[1])*e[0];ds=np.hypot(u-uc,v);k=(i+uc/L)/8;rr=mix(r0,r1,k)*(1+.05*S((acc+uc)*.11)+.035*S((acc+uc)*.27+1));q=ds-rr;m=q<best;best=np.where(m,q,best);U=np.where(m,acc+uc,U);V_=np.where(m,np.where(u!=uc,np.sign(v)*ds,v),V_);RR=np.where(m,rr,RR);acc+=L
+        a,b=P[i],P[i+1];e=b-a;L=np.hypot(*e)+1e-3;e=e/L;u=(X-a[0])*e[0]+(Y-a[1])*e[1];uc=cl(u,0,L);v=-(X-a[0])*e[1]+(Y-a[1])*e[0];ds=np.hypot(u-uc,v);k=(i+uc/L)/8;rr=mix(r0,r1,k)*(1+.03*S((acc+uc)*.06)+.015*S((acc+uc)*.27+1));q=ds-rr;m=q<best;best=np.where(m,q,best);U=np.where(m,acc+uc,U);V_=np.where(m,np.where(u!=uc,np.sign(v)*ds,v),V_);RR=np.where(m,rr,RR);acc+=L
     e=1/max(.3,X[0,1]-X[0,0]);m=cl(-best*e+.5)*ss(2,46,U);n_=cl(1-(V_/RR)**2)**.5;t=TX[side];c=cv2.remap(t,((U*.9)%(t.shape[1]-1)).astype(np.float32),((V_*.9+400)%(t.shape[0]-1)).astype(np.float32),cv2.INTER_LINEAR)
-    fold=1+.10*S(U*.10+1.6*S(V_*.045+U*.012))*n_+.05*S(U*.23+V_*.06);sh=(.34+.78*(n_*.75+.25*cl(.5-V_/RR*.5)))*fold;return o*(1-m[...,None])+cl(c*sh[...,None],0,255)*m[...,None]
+    fold=1+.05*S(U*.10+1.6*S(V_*.045+U*.012))*n_+.025*S(U*.23+V_*.06);sh=(.34+.78*(n_*.75+.25*cl(.5-V_/RR*.5)))*fold;return o*(1-m[...,None])+cl(c*sh[...,None],0,255)*m[...,None]
 def sweat(o,a,x,y,sg,z,n=26):
     if a<0 or a>.75:return o
     u=o.clip(0,255).astype(np.uint8).copy()

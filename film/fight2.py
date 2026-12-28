@@ -39,8 +39,10 @@ def frame(fi):
     scr=lambda x,y:((x-cx)*z+540,(y-cy)*z+960)
     if n=='talk':
         cx,cy,z=fx_-45*s,mix(fy_+88,fy_+58,K),mix(1.62,1.86,K);p['hy']-=7*e;p['brow']+=.8*e;p['rot']+=.05*S(t*5)*e*s
+        if m_=='glee':p.update(brow=1.,lid=0,hy=p['hy']-10*abs(S(q*9)))
+        if m_ in('smug','glee','happy') and 'smile' in F[k]:p['hurt']=-F[k]['smile']
         if m_=='smug':p.update(ang=.6,lid=max(p['lid'],.24))
-        if m_=='mad':p.update(ang=1.,brow=-.5+.4*e);[v.update(y=v['y']-25*S(np.pi*K)) for v in g.values()]
+        if m_=='mad':p.update(ang=1.,brow=-.5+.4*e,hurt=.75);[v.update(y=v['y']-25*S(np.pi*K)) for v in g.values()]
         if m_=='afraid':p.update(ang=-1.2,brow=1.3,hurt=.95,lid=0,hx=5*S(t*36));dof=2
         if m_=='bored':p.update(lid=.42,brow=.3,rot=p['rot']+.08*s)
         if m_=='ow':p.update(ang=-1.,brow=1.1,hurt=.9,lid=.3+.2*S(t*4),rot=p['rot']-.1*s);xs,ys=scr(fx_+10*s,fy_-300);post.append(lambda o:stars(o,t,xs,ys,165*z,34*z,z,5))
@@ -109,10 +111,10 @@ def frame(fi):
         for m,w in(('1','ONE'),('2','TWO'),('3','THREE')):
             if O.get('line') is not None and t>=wt(O['line'],w)-.03:mm,tq=m,t-wt(O['line'],w)+.03
         if O.get('line') is not None and t>=wt(O['line'],'ONE')-.03:post.append(lambda o:text(o,mm,540,400,330,'#ffffff',max(.3,float(back(cl(tq/.15))))))
-        post.append(lambda o:stars(o,t,560 if k=='A' else 520,650,300,70,2.0,6))
+        post.append(lambda o:stars(o,t,560 if k=='A' else 430,650 if k=='A' else 575,300,60,2.0,6))
         if O.get('next'):post.append(lambda o:text(text(o,'NEXT FIGHT',540,330,64,'#ffd23e',max(.3,float(back(cl(q/.18))))),NEXT[0]+' vs '+NEXT[1],540,410,58 if len(NEXT[0]+NEXT[1])<17 else 46,'#ffffff',max(.3,float(back(cl(q/.18))))))
     elif n=='win':
-        j=abs(S(q*8));cx,cy,z=fx_+5*s,mix(fy_+150,fy_+135,K),mix(1.30,1.36,K);p.update(dy=-70*j,brow=.8,mouth=p['mouth'] if p['mouth'][0]>.03 else (.75,-.5),lid=0,rot=.08*S(q*8),lag=2*C(q*8),ang=.2);a_,b_=('A2','A1') if k=='A' else ('B1','B2');ex,ey=(-20,-250) if (EP,k)!=('n04','A') else (-20,-190)
+        j=abs(S(q*8));cx,cy,z=fx_+5*s,mix(fy_+150,fy_+135,K),mix(1.30,1.36,K);p.update(dy=-70*j,brow=.8,mouth=p['mouth'] if p['mouth'][0]>.03 else (.75,-.5),lid=0,rot=.08*S(q*8),lag=2*C(q*8),ang=.2,hurt=-F[k].get('smile',0));a_,b_=('A2','A1') if k=='A' else ('B1','B2');ex,ey=(-20,-250) if (EP,k)!=('n04','A') else (-20,-190)
         g[a_]=dict(x=ex*-s,y=ey-40*j,r=s*.25);g[b_]=dict(x=-65*s,y=-290-40*j,r=-.55*s)
         pre.append(('up',k,a_,b_,ex*-s,ey,-65*s,-290));post+=[lambda o:confetti(o,q+.25),lambda o:text(o,'WINNER!',540,340,160,'#ffd23e',max(.3,float(back(cl(q/.18)))))];fl=2.5
     if n not in('fall','lie') and len(order)==1:cx=min(cx,1150-540/z) if k=='B' else max(cx,2+540/z)
