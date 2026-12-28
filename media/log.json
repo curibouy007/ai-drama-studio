@@ -572,6 +572,17 @@
           "avg_watch_ms": 7174,
           "skip_rate_raw": 0.477,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 76,
+          "reach": 61,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7174,
+          "skip_rate_raw": 0.477
         }
       }
     },
@@ -673,6 +684,17 @@
           "avg_watch_ms": 6497,
           "skip_rate_raw": 0.67,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 123,
+          "reach": 94,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 6497,
+          "skip_rate_raw": 0.67
         }
       }
     },
@@ -797,6 +819,17 @@
           "avg_watch_ms": 4550,
           "skip_rate_raw": 0.692,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 118,
+          "reach": 105,
+          "likes": 1,
+          "comments": 2,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4550,
+          "skip_rate_raw": 0.692
         }
       }
     },
@@ -894,6 +927,17 @@
           "avg_watch_ms": 4688,
           "skip_rate_raw": 0.667,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 5,
+          "reach": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4688,
+          "skip_rate_raw": 0.667
         }
       }
     },
@@ -982,6 +1026,17 @@
           "avg_watch_ms": 9382,
           "skip_rate_raw": 0.445,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 162,
+          "reach": 125,
+          "likes": 0,
+          "comments": 0,
+          "shares": 1,
+          "saves": 0,
+          "avg_watch_ms": 9382,
+          "skip_rate_raw": 0.445
         }
       }
     },
@@ -1071,6 +1126,17 @@
           "avg_watch_ms": 4416,
           "skip_rate_raw": 0.522,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 52,
+          "reach": 45,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 4416,
+          "skip_rate_raw": 0.522
         }
       }
     },
@@ -1161,6 +1227,17 @@
           "avg_watch_ms": 5226,
           "skip_rate_raw": 0.5,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 22,
+          "reach": 18,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5226,
+          "skip_rate_raw": 0.5
         }
       }
     },
@@ -1254,6 +1331,17 @@
           "avg_watch_ms": 8216,
           "skip_rate_raw": 0.607,
           "fetched_at_utc": "2026-12-25T15:40:00"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 32,
+          "reach": 27,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8216,
+          "skip_rate_raw": 0.607
         }
       }
     },
@@ -1362,9 +1450,15 @@
           "fetched_at_utc": "2026-12-25T15:40:00"
         },
         "latest": {
-          "fetched_at_utc": "2026-12-27T15:40:00",
+          "fetched_at_utc": "2026-12-28T15:40:00",
           "views": 116,
-          "reach": 104
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7248,
+          "skip_rate_raw": 0.476
         }
       }
     },
@@ -1442,6 +1536,17 @@
           "views": 0,
           "reach": 0,
           "note": "still 0 at ~48 h: never distributed"
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 0,
+          "reach": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 0,
+          "skip_rate_raw": 0
         }
       },
       "tiktok": {
@@ -1602,9 +1707,15 @@
           "note": "Flat since 24 h (77/57)."
         },
         "latest": {
-          "fetched_at_utc": "2026-12-27T15:40:00",
+          "fetched_at_utc": "2026-12-28T15:40:00",
           "views": 80,
-          "reach": 60
+          "reach": 60,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8251,
+          "skip_rate_raw": 0.45
         },
         "check_48h": {
           "fetched_at_utc": "2026-12-27T18:38:00",
@@ -1747,6 +1858,17 @@
           "skip_rate_raw": 0.4,
           "interactions": 1,
           "note": "Flat since 2.8 h (116/97 -> 117/98): all reach came in the first 3 h. Second-best 24 h reach of 16 reels (Day 9 125, Day 3 111 now). Fresh pull, account_name = tech.cky."
+        },
+        "latest": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 117,
+          "reach": 98,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 7015,
+          "skip_rate_raw": 0.4
         }
       },
       "tiktok_metrics": {
@@ -1834,6 +1956,20 @@
           "skip_rate_raw": 0.429,
           "interactions": 0,
           "note": "Still weak: 21 reach at 10.8 h (Day 16 98, Day 15 35 at the same point). Hold improved since 2.8 h (skip 57.1% -> 42.9%, avg 4.1 -> 5.5 s of 21.9 s = 25%). Fresh pull (cache_age empty), account_name = tech.cky. Day 16 final 117/98, Day 15 80/60, Day 14 still 0."
+        },
+        "check_24h": {
+          "fetched_at_utc": "2026-12-28T15:40:00",
+          "views": 134,
+          "reach": 104,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 8521,
+          "skip_rate_raw": 0.365,
+          "hours_after_post": 23.8,
+          "interactions": 0,
+          "note": "Late jump: 21 reach at 10.8 h -> 104 at 23.8 h. Best skip rate of all 18 reels (36.5%), avg watch 8.5 s of 21.9 s (39%). 0 likes/shares/saves. The Tino-face sequel was NOT a flop: the 11 h read was wrong again (like Day 13). Windsor cache, account_name = tech.cky."
         }
       }
     }
@@ -2091,6 +2227,12 @@
       "time_harare": "04:36",
       "followers": 1,
       "media_count": 17
+    },
+    {
+      "date": "2026-12-28",
+      "time_harare": "17:40",
+      "followers": 1,
+      "media_count_before_post": 17
     }
   ],
   "blockers": [
@@ -2098,7 +2240,7 @@
     "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
   ],
   "comments_checked": {
-    "at_utc": "2026-12-27T15:40:00",
+    "at_utc": "2026-12-28T15:40:00",
     "new_comments": 0,
     "replied": [],
     "note": "only comments still Day 7 (william__cool + our reply); nothing new"

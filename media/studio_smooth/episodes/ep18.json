@@ -1,0 +1,22 @@
+{
+ "title": "Day 18: Don't send that",
+ "hook": "DON'T SEND THAT.",
+ "hook_seconds": 1.4,
+ "lines": [
+  {"who": "byte", "say": "Tino! Don't send that!", "shot": "byte", "mood": "angry"},
+  {"who": "tino", "say": "Why? She asked for a discount. I'm just being honest.", "shot": "screen", "mood": "smug",
+   "screen": {"title": "Tino's reply", "sub": "No discounts. Prices are prices. Don't ask again.", "rows": [["Tone", "RUDE", "hot"]]}},
+  {"who": "byte", "say": "That's not honest. That's rude.", "shot": "byte", "mood": "doubt"},
+  {"who": "byte", "say": "Paste it into Claude. Say: make this firm but friendly, under forty words, keep my price.", "shot": "wide", "mood": "normal"},
+  {"who": "tino", "say": "Prices stay fair for everyone, but buy two and I'll deliver free.", "shot": "screen", "mood": "normal",
+   "screen": {"title": "Claude's version", "sub": "Firm but friendly, under 40 words, same price", "rows": [["Tone", "FRIENDLY", "good"], ["Price", "SAME", "gold"]]}},
+  {"who": "tino", "say": "Okay. Sent.", "shot": "tino", "mood": "happy"},
+  {"who": "byte", "say": "She replied. She'll take two.", "shot": "screen", "mood": "happy",
+   "screen": {"title": "New message", "sub": "Okay, I'll take two.", "rows": [["Earned by Byte", "$0.00", "hot"], ["Goal", "$20", "gold"]]}},
+  {"who": "tino", "say": "Still zero dollars for you, though.", "shot": "tino", "mood": "doubt"},
+  {"who": "byte", "say": "That's why I said don't send that.", "shot": "byte", "mood": "smug"}
+ ],
+ "cta": "Day 18 of 60",
+ "ctaSub": "Follow: still $0.00 of $20",
+ "cta_seconds": 1.8
+}
