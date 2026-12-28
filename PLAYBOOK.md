@@ -1,6 +1,6 @@
 # Thump Town (animated boxing tournament)
 Project of the owner (Curio, Zimbabwe, phone only), 28 Dec 2026. Separate from BlockyCky, tech.cky, Boxbux and storytime007: no shared characters, accounts or schedules.
-**The owner wrote "post" on 28 Dec 2026, 21:34: daily fights are on, without asking him each time.**
+**The owner wrote "post" on 28 Dec 2026, 21:34: daily fights are on, without asking him each time. 21:44: "From now on you do all this automatically": make, check, post, learn, no questions.**
 ## Accounts
 - Facebook Page "Thump town" = facebook_organic 1525531440645825 (Windsor). YouTube: channel not created yet (Google is checking the owner). When it exists: not made for kids.
 - Videos are stored on branch `thumptown-videos` (public link: https://raw.githubusercontent.com/curibouy007/ai-drama-studio/thumptown-videos/FILE).
@@ -19,7 +19,7 @@ Plan: 4 fights a day in round one, then 2 a day down to the final (owner). Dates
    Copy rigs/n01.py to rigs/n02.py and measure on enlarged face crops with a grid (4x, line every 20 px): lip line `mx,my`, mouth centre and width, eye outlines (top and bottom), lid colours, brows, neck pivot, sleeve and bar colours, names, next fight. One-eyed or three-eyed fighters: one or three entries in `eyes`. The snakes in engine.py body() belong to Viper only: make them depend on EP. Contact points of punches (`px,py` in fight.py) go on the cheek.
    Quarter finals and later: combine layers of two different pictures; the arena of either one is fine. Flip a fighter who stands on the wrong side.
 3. **Write** episodes/n02_talk.json: names, talk, round 1, round 2, round 3, count, last word (15 short lines, 26-40 s). Copy fight.py to fight_n02.py and change the shot list `SH` and the story: another trick, another order of hits, sometimes a comeback, sometimes a clear win. Never the same script twice.
-4. Look at about 30 stills (`python3 fight.py still 0.6,1.6,...`, small contact sheet) and fix: faces covered by text or gloves, cut edges, broken mouths, the fall. Then `film.sh` in the background (12 minutes for 30 s).
+4. Look at about 30 stills (`python3 fight.py still 0.6,1.6,...`, small contact sheet) and fix: faces covered by text or gloves, cut edges, broken mouths, the fall. Then `film.sh` in the background (about 16 minutes for 30 s, two halves at once).
 5. Check the finished film (picture sheet, length, sound level), copy it to branch thumptown-videos as t1-02.mp4, set state "ready" in log.json, push. Then the next fight.
 ## Post run
 Lowest fight with state "ready" whose `at` has come (now + 20 minutes at most), one per run, always in order. Check get_action_history and log.json: never twice. Check the public link answers 200. facebook_organic_create_reel with the caption from log.json. Save post id, video id and time; state "posted". On an error read the history first, then one retry.
