@@ -7,14 +7,14 @@ Repo: curibouy007/ai-drama-studio (PUBLIC: never write passwords or keys here). 
 | **BlockyCky** (Roblox-style town stories) | `blockycky`: PLAYBOOK.md, ACCOUNTS.md, schedule.json, log.json | `blockycky-videos` | YouTube, TikTok, Instagram, Facebook | 2 new videos a day, each platform its own times. Goal 50K views by 31 Dec; from 1 Jan 3 a day if "In this town" wins |
 | **Thump Town** (boxing tournament, his own Meta AI fighters) | `thumptown`: PLAYBOOK.md, ACCOUNTS.md, log.json, film/ | `thumptown-videos` | Facebook only; YouTube when Google approves him | 29 Dec fights 2-5, 30 Dec 6-8, 31 Dec and 1 Jan quarter finals, 2 Jan semis, 3 Jan final. Descriptions start with the fight number |
 | **Boxbux** (box league) | `boxbux`: PLAYBOOK.md, log.json | `boxbux-videos` | Facebook, TikTok, YouTube | 5 rounds a day. Goal 1,000 subscribers and 1,000 followers by 28 Feb 2027 |
-| **tech.cky** (AI skits, Day N of 60) | `media`: media/RUNBOOK.md, media/log.json, media/ideas.md | in the branch | Instagram, TikTok. **NEVER YouTube** | 1 episode a day |
+| **tech.cky** (Tech stories, new show from 29 Dec) | `media`: media/RUNBOOK.md (top section), media/log.json, media/schedule.json, media/stories.md | `techcky-videos` | Instagram, TikTok. **NEVER YouTube** | 3 new stories a day (owner, 28 Dec 22:55) |
 Account ids are in each playbook.
 
 ## Scheduled tasks (names on his account; look up ids with the list tool)
 - BlockyCky: "make videos and learn" 02:11, "post 1" 09:13 13:13 17:13 21:13, "post 2" 11:37 15:37 19:37 23:37, "vidIQ daily" 10:23, "end-of-year results" 31 Dec 17:42 (arrives in the old BlockyCky chat).
 - Thump Town: "make fights" 00:38, "posts" 10:43 14:43 18:43 21:43.
-- Boxbux: "posts" 08:40 12:40 15:40 20:40, "League daily race" 22:35. The playbook also names a "Boxbux YouTube" task at 10:12: it was not in the task list on 28 Dec 22:42, check it.
-- tech.cky: "daily episode" 17:37, "TikTok post" 20:21, "night research" 20:36 00:36 04:36.
+- Boxbux: "posts" 08:40 12:40 15:40 20:40, "League daily race" 22:35. "Boxbux YouTube" 10:12 (seen and on, 28 Dec 22:43).
+- tech.cky: "make 3 stories" 03:34, "posts" 09:52 11:52 14:52 17:52 19:52 21:52, "night research" 20:36 00:36 04:36.
 - NOT part of this control room, never touch unless he asks: trading tasks (MT5, Claude Trader), the AI drama task (Metricool, storytime007), reminders.
 
 ## Rules he gave for everything
@@ -24,6 +24,15 @@ Account ids are in each playbook.
 4. Never: copy other people's characters, stories, sounds or footage; bought views; deleting posts, replying or changing profiles without his clear word; passwords in chat; force-push except on the *-videos branches where the playbook says so; anything on `main` or `episodes`.
 5. Shared limits: Windsor gives 1 YouTube upload a day (belongs to BlockyCky). vidIQ free plan: about 100 credits left until 27 Jan (5 a day for BlockyCky). Zapier free plan: about 100 tasks a month, 2 per upload, shared by BlockyCky (spare) and Boxbux.
 6. Changes go into the channel's playbook on its branch, so that the scheduled runs know them. A running task may push at the same time: pull --rebase first.
+
+7. **Improvement on all channels (owner, 28 Dec 2026, 22:54: "from now on want to see improvement on all channels, you're in charge").** Every night each channel checks what is trending in its own niche, changes at least one thing because of it, and writes down what it changed and whether it worked. Compare with this start line and tell him honestly when a channel does not improve:
+
+| Start line 28 Dec 2026, 22:45 | Views in total | Followers | Typical video |
+|---|---|---|---|
+| BlockyCky | about 32,850 | YT 10, TikTok 10, FB 2, IG 1 | IG median 1,278; YT 1,100-1,370; FB about 280 (best 5,762); TikTok 43-307 |
+| Boxbux | about 1,770 | TikTok 1, FB 0, YT 0 | FB 219-309, TikTok 45-172, watched 5-8 s |
+| tech.cky | about 2,240 | TikTok 10, IG 1 | IG median 98, TikTok 127-247 |
+| Thump Town | 2 (one hour old) | FB 0 | none yet |
 
 ## Daily report when he asks "how are we doing"
 One block per channel: posted today, best video with real numbers, followers, what changed, problems only he can fix. Totals last. Keep it under one phone screen.
