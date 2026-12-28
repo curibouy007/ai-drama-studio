@@ -1631,7 +1631,12 @@
    "loop": true,
    "cast": "family + grandpa",
    "format": "in this town",
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "posted, no id returned",
+     "at": "2026-12-28T11:38+02:00"
+    }
+   }
   },
   {
    "id": "ep12",
