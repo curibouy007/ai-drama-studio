@@ -40,4 +40,5 @@ Why this: vidIQ on 28 Dec 2026 showed physics/colour races from channels with 10
 - If races do well, try 2 a day.
 
 ## Lessons
-(none yet: first post 28 Dec 2026)
+- Race 1 after about 6 h (one video, treat as noise): Facebook 261 plays, 8.9 s of 27.6 s; TikTok 55 views, 11.5 s, 3.9 % watched to the end. People leave in the first third. From Race 3 test a faster start: boxes already falling in frame 1, lava on screen within 2 s, whole video 18-22 s (5 sections, lava time about 22-24).
+- YouTube Boxbux had nothing by 28 Dec 07:10: waiting for an upload slot.

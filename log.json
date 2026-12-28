@@ -50,11 +50,36 @@
    ],
    "secs": 27.6,
    "lead_changes": 6,
-   "status": "ready",
+   "status": "posted",
    "title": "6 boxes, 1 lava: who makes it? 🌋 Boxbux League Race 1 #shorts",
    "caption": "6 boxes. 1 lava. The physics decides 🌋 Race 1 of the Boxbux League. Pick your box, it races all season.\n\n#simulation #marblerace #satisfying #physics",
-   "posts": {},
-   "metrics": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-28T01:14+02:00",
+     "id": "2335215210606457"
+    },
+    "tiktok": {
+     "at": "2026-12-28T01:15+02:00",
+     "id": "7724126158429752596"
+    }
+   },
+   "metrics": {
+    "2026-12-28 about 6 h": {
+     "facebook": {
+      "plays": 261,
+      "avg_s": 8.9,
+      "reactions": 1,
+      "follows": 0
+     },
+     "tiktok": {
+      "views": 55,
+      "avg_s": 11.53,
+      "full_watch_rate": 0.0385,
+      "likes": 0,
+      "follows": 0
+     }
+    }
+   },
    "testing": "first race, standard course"
   },
   {
