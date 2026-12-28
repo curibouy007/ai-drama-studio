@@ -1630,7 +1630,7 @@
    "testing": "REPEAT THE HIT: same skeleton as ep04 (counter on screen, a visible change at every step, warm end, loop) with a new rule, place and person. RETENTION: people leave between 1 s and 5 s, so the first change happens at 1.7 s and the next at about 5 s, then one every 2 s",
    "pattern": "'In this town' + rule already happening in frame one (whole niche) + step-by-step counter (our ep04) + send-this line (storytelling101tv) + one rule, two quick examples, meaning flips in the last third",
    "metrics": {},
-   "youtube": "waiting",
+   "youtube": "posted",
    "ending": "payoff, then back to the cake",
    "loop": true,
    "cast": "family + grandpa",
@@ -1639,6 +1639,10 @@
     "tiktok": {
      "id": "posted, no id returned",
      "at": "2026-12-28T11:38+02:00"
+    },
+    "youtube": {
+     "id": "ep6_cQg1qTo",
+     "at": "2026-12-28T15:39+02:00"
     }
    }
   },
