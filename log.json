@@ -311,10 +311,19 @@
    ],
    "secs": 21.8,
    "lead_changes": 8,
-   "status": "ready",
+   "status": "posted",
    "title": "11 blocks each: who digs the FASTEST? ⛏️ Boxbux League #shorts",
    "caption": "11 blocks each. The lead changes 8 times ⛏️ Who did you pick?\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-28T20:42+02:00",
+     "id": "1276865358240892"
+    },
+    "tiktok": {
+     "at": "2026-12-28T20:42+02:00",
+     "id": "no id returned"
+    }
+   },
    "metrics": {},
    "testing": "format test 28 Dec: dig"
   },
