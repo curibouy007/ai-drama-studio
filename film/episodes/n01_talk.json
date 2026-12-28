@@ -1,0 +1,16 @@
+{"start":0.25,"cast":{"ann":["am_michael",1.22,1.0],"her":["af_bella",1.06,1.04],"him":["am_puck",1.08,0.98]},"lines":[
+["ann","Viper! Versus, Big Ginger!",0.3],
+["her","You look scared, big guy.",0.3],
+["him","No! This is just my face!",0.35],
+["ann","Round one! Fight!",3.1],
+["him","Ow. My face.",0.5],
+["ann","Round two!",0.3],
+["him","Okay. My turn!",1.75],
+["her","Too slow!",1.75],
+["him","I see, three of you.",0.3],
+["her","Then hit the one in the middle!",0.5],
+["ann","Round three!",0.35],
+["him","The middle one.",0.4],
+["her","Wait. No, no, no!",2.6],
+["ann","One! Two! Three! Big Ginger wins!",0.3,0.85],
+["him","I got the middle one!",1.7]]}

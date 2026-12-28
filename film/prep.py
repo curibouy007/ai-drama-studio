@@ -1,5 +1,11 @@
 import cv2,numpy as np
-im=cv2.imread('pair1.jpg').astype(np.float32);h,w=im.shape[:2];L=np.load('L.npy');R=np.load('R.npy')
+# EP=n01 python3 prep.py art/01_Viper-Big_Ginger.jpg : cuts one picture into moving layers (lay/EP/*.npy, bg.png). Look at build/prep.jpg afterwards.
+import sys,os,onnxruntime as ort
+EP=os.environ.get('EP','n01');os.makedirs(f'lay/{EP}',exist_ok=True)
+im=cv2.imread(sys.argv[1]).astype(np.float32);h,w=im.shape[:2];s_=ort.InferenceSession('isnet.onnx');n_=s_.get_inputs()[0].name
+def seg(c):
+    x=cv2.resize(c,(1024,1024))[:,:,::-1].astype(np.float32)/255-.5;m=s_.run(None,{n_:x.transpose(2,0,1)[None]})[0][0,0];m=(m-m.min())/(m.max()-m.min());return cv2.resize(m,(c.shape[1],c.shape[0]))
+L=np.zeros((h,w),np.float32);R=L.copy();u8=im.astype(np.uint8);L[180:1900,0:600]=seg(u8[180:1900,0:600]);R[180:1900,585:]=seg(u8[180:1900,585:])
 hsv=cv2.cvtColor(im.astype(np.uint8),cv2.COLOR_BGR2HSV)
 def poly(p):m=np.zeros((h,w),np.uint8);cv2.fillPoly(m,[np.array(p)],255);return m
 # his left glove was half see-through: cut it again
@@ -37,7 +43,7 @@ def clean(rgb,al):# push solid colour into the soft edge, so no background colou
     s=(al>.92).astype(np.float32);n=cv2.GaussianBlur(rgb*s[...,None],(0,0),4);d=cv2.GaussianBlur(s,(0,0),4)[...,None]+1e-4;k=np.clip((1-al)*1.6,0,1)[...,None]*(d>.02);return rgb*(1-k)+n/d*k
 lay={'A':(clean(bodyA,L),Lb),'B':(clean(bodyB,R),Rb)}
 for k in M:lay[k]=(clean(im,M[k]),M[k])
-for k,(c,a) in lay.items():np.save(f'lay_{k}.npy',np.dstack([c*a[...,None],a*255]).clip(0,255).astype(np.uint8))
+for k,(c,a) in lay.items():np.save(f'lay/{EP}/{k}.npy',np.dstack([c*a[...,None],a*255]).clip(0,255).astype(np.uint8))
 # empty arena
 m=cv2.dilate((np.maximum(L,R)>.03).astype(np.uint8),np.ones((27,27)));m[1800:1900]|=cv2.dilate(m[1800:1900],np.ones((3,61)));bg=im.copy()
 for y in range(h):
@@ -61,11 +67,11 @@ rowm=rope.mean(1);sm=cv2.GaussianBlur(rowm,(1,0),sigmaX=.1,sigmaY=40) if 0 else 
 d=np.abs(rowm-sm).max(1);rw=np.clip((d-16)/18,0,1);rw=np.convolve(rw,np.ones(5)/5,'same')[:,None]*np.ones((1,w))*rz
 fillc=soft*.8+bk*.45*cz[...,None];fillc=fillc*(1-rw[...,None])+rope*rw[...,None]
 k=cv2.GaussianBlur(m.astype(np.float32),(0,0),7)[...,None];bg=im*(1-k)+fillc*k
-cv2.imwrite('bg.png',bg.clip(0,255).astype(np.uint8))
+cv2.imwrite(f'lay/{EP}/bg.png',bg.clip(0,255).astype(np.uint8))
 v=[]
 for k in('A','B'):
-    q=np.load(f'lay_{k}.npy').astype(np.float32);a=q[...,3:]/255;v.append(q[...,:3]+np.array([60,200,60])*(1-a))
+    q=np.load(f'lay/{EP}/{k}.npy').astype(np.float32);a=q[...,3:]/255;v.append(q[...,:3]+np.array([60,200,60])*(1-a))
 q=np.full((h,w,3),(60,200,60),np.float32)
 for k in M:
-    z=np.load(f'lay_{k}.npy').astype(np.float32);q=z[...,:3]+q*(1-z[...,3:]/255)
-cv2.imwrite('prep.jpg',cv2.resize(np.hstack([bg]+v+[q]),(0,0),fx=.4,fy=.4))
+    z=np.load(f'lay/{EP}/{k}.npy').astype(np.float32);q=z[...,:3]+q*(1-z[...,3:]/255)
+cv2.imwrite('build/prep.jpg',cv2.resize(np.hstack([bg]+v+[q]),(0,0),fx=.4,fy=.4))

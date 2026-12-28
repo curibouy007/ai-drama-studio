@@ -6,3 +6,10 @@ sound.py
 *.onnx
 *.bin
 studio3d/node_modules
+film/lay
+film/*.npy
+film/build
+film/mix.wav
+film/nar.wav
+film/sound.py
+__pycache__

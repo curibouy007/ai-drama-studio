@@ -1,0 +1,157 @@
+{
+ "tournament": 1,
+ "note": "times are Harare; the make run may move times inside the posting runs 10:43, 14:43, 18:43, 21:43",
+ "fights": [
+  {
+   "fight": 1,
+   "a": "Viper",
+   "b": "Big Ginger",
+   "at": "2026-12-28T21:58+02:00",
+   "winner": "Big Ginger",
+   "trick": "she tells the dizzy boy to hit the one in the middle, and he does",
+   "file": "t1-01.mp4",
+   "state": "making",
+   "caption": "She told him exactly where to hit. Big mistake. 🥊 Viper vs Big Ginger, fight 1 of 15.\n\n#animation #3danimation #boxing #funny #thumptown"
+  },
+  {
+   "fight": 2,
+   "a": "Mischief",
+   "b": "Big Blink",
+   "at": "2026-12-29T10:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-02.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 3,
+   "a": "Triple Vision",
+   "b": "Mane Event",
+   "at": "2026-12-29T14:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-03.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 4,
+   "a": "Lil Twig",
+   "b": "Tusk",
+   "at": "2026-12-29T18:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-04.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 5,
+   "a": "Uno",
+   "b": "Sugar Wings",
+   "at": "2026-12-29T21:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-05.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 6,
+   "a": "Stormy",
+   "b": "Mossy",
+   "at": "2026-12-30T14:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-06.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 7,
+   "a": "Cherry Bomb",
+   "b": "Tangerine Tank",
+   "at": "2026-12-30T18:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-07.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 8,
+   "a": "Scales",
+   "b": "Goggles",
+   "at": "2026-12-30T21:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-08.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 9,
+   "a": null,
+   "b": null,
+   "at": "2026-12-31T18:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-09.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 10,
+   "a": null,
+   "b": null,
+   "at": "2026-12-31T21:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-10.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 11,
+   "a": null,
+   "b": null,
+   "at": "2027-01-01T18:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-11.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 12,
+   "a": null,
+   "b": null,
+   "at": "2027-01-01T21:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-12.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 13,
+   "a": null,
+   "b": null,
+   "at": "2027-01-02T18:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-13.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 14,
+   "a": null,
+   "b": null,
+   "at": "2027-01-02T21:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-14.mp4",
+   "state": "planned"
+  },
+  {
+   "fight": 15,
+   "a": null,
+   "b": null,
+   "at": "2027-01-03T18:43+02:00",
+   "winner": null,
+   "trick": "",
+   "file": "t1-15.mp4",
+   "state": "planned"
+  }
+ ]
+}
