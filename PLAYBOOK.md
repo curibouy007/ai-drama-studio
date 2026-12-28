@@ -1,6 +1,6 @@
 # Thump Town (animated boxing tournament)
 Brand new project of the owner (28 Dec 2026), YouTube + Facebook. Fully separate from BlockyCky, tech.cky, Boxbux and storytime007: no shared characters, accounts or schedules.
-- Name chosen by Claude: Thump Town ("Bam" dropped: nickname of a real boxer). Accounts: not connected yet. NOTHING is posted until the owner has created and connected both.
+- Name chosen by Claude: Thump Town ("Bam" dropped: nickname of a real boxer). Facebook Page "Thump town" = facebook_organic 1525531440645825 (connected 28 Dec 2026, 19:47). YouTube: channel not created yet, Google is checking the owner's identity video. Videos: branch thumptown-videos.
 - Format: 16 own fighters, bracket 16 > 8 > 4 > final (15 fights), one fight per video, 25-35 s: entrance, big slapstick hits, surprise, knockout. All ages: no blood, no injuries, no real boxers, clips, belts or brands.
 - Fans pick their fighter in the comments; the favourite gets a small, openly explained boost next round. Never invent votes: count only real comments, and say so when there are none.
 - Start: 1 fight a day. YouTube audience setting: not made for kids.
