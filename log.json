@@ -29,7 +29,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-02.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 2 of 15 🥊 Mischief vs Big Blink"
   },
   {
    "fight": 3,
@@ -39,7 +40,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-03.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 3 of 15 🥊 Triple Vision vs Mane Event"
   },
   {
    "fight": 4,
@@ -49,7 +51,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-04.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 4 of 15 🥊 Lil Twig vs Tusk"
   },
   {
    "fight": 5,
@@ -59,7 +62,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-05.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 5 of 15 🥊 Uno vs Sugar Wings"
   },
   {
    "fight": 6,
@@ -69,7 +73,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-06.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 6 of 15 🥊 Stormy vs Mossy"
   },
   {
    "fight": 7,
@@ -79,7 +84,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-07.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 7 of 15 🥊 Cherry Bomb vs Tangerine Tank"
   },
   {
    "fight": 8,
@@ -89,7 +95,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-08.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 8 of 15 🥊 Scales vs Goggles"
   },
   {
    "fight": 9,
@@ -99,7 +106,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-09.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 9 of 15, QUARTER FINAL 🥊 "
   },
   {
    "fight": 10,
@@ -109,7 +117,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-10.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 10 of 15, QUARTER FINAL 🥊 "
   },
   {
    "fight": 11,
@@ -119,7 +128,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-11.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 11 of 15, QUARTER FINAL 🥊 "
   },
   {
    "fight": 12,
@@ -129,7 +139,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-12.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 12 of 15, QUARTER FINAL 🥊 "
   },
   {
    "fight": 13,
@@ -139,7 +150,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-13.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 13 of 15, SEMI FINAL 🥊 "
   },
   {
    "fight": 14,
@@ -149,7 +161,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-14.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 14 of 15, SEMI FINAL 🥊 "
   },
   {
    "fight": 15,
@@ -159,7 +172,8 @@
    "winner": null,
    "trick": "",
    "file": "t1-15.mp4",
-   "state": "planned"
+   "state": "planned",
+   "caption_start": "Fight 15 of 15, THE FINAL 🥊 "
   }
  ]
 }
