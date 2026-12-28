@@ -33,3 +33,8 @@ Voices: announcer am_michael, Big Biscuit am_onyx (lower), Granny bf_emma (highe
 - One picture costs 12 vidIQ credits (vidiq_image_generate with a reference picture). 103 left on 28 Dec, 150 a month from 27 Jan. No free vidIQ video.
 - Filming is fast: about 1.5 s a frame per core.
 - Open: who drew the owner's original sheet (ask before posting those two), names (idea: Viper, Big Teal), the other 14 fighters, his yes on the test. The picture itself is not in this public repo.
+
+## LINE-UP (owner's own Meta AI pictures, names approved 28 Dec 21:16)
+Tournament 1, round one: 1 Viper - Big Ginger | 2 Mischief - Big Blink | 3 Triple Vision - Mane Event | 4 Lil Twig - Tusk | 5 Uno - Sugar Wings | 6 Stormy - Mossy | 7 Cherry Bomb - Tangerine Tank | 8 Scales - Goggles. Quarter finals: winners 1-2, 3-4, 5-6, 7-8.
+Tournament 2: Half Horn - Miss Stampede | Plum Crazy - Ram Jam | Third Eye - Blue Monday | Firecracker - Grins | Captain Worry - Stinger | Sour Apple - Daisy Doom | Hoofbeat - Lady Riot | Lunchbox - Queen Claw. Before using: Blue Monday, Grins, Captain Worry need other colours (too close to a film character); paint out the drink logo on Firecracker and Lady Riot.
+The old line-up (Granny Thunder and so on) is dropped. **NOTHING is posted until the owner writes "post".** Result fight 1: Big Ginger wins in round 3.
