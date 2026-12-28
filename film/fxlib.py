@@ -3,7 +3,7 @@ def capsule(o,X,Y,p0,p1,r,col):
     dx,dy=p1[0]-p0[0],p1[1]-p0[1];L=np.hypot(dx,dy)+1e-3;ux,uy=dx/L,dy/L;u=(X-p0[0])*ux+(Y-p0[1])*uy;v=-(X-p0[0])*uy+(Y-p0[1])*ux;d=np.hypot(u-cl(u,0,L),v);e=1/max(.3,X[0,1]-X[0,0]);m=cl((r-d)*e+.5);n=cl(1-(v/r)**2)**.5;f=.95+.035*S(u*.16+.9*S(v*.05+u*.02))+.03*S(u*.053+2)-.10*np.exp(-u/26.)*(u>0)
     cc=(col*(.25+.95*(n*.8+.2*cl(.5-v/r*.5))[...,None]))*f[...,None];return o*(1-m[...,None])+cc*m[...,None]
 def tex(side):
-    x0,x1,y0,y1=CLOTH_[side];p=engine.LAY[side][y0:y1,x0:x1,:3].astype(np.float32);p=np.hstack([p,p[:,::-1]]);p=np.vstack([p,p[::-1]]);m=p.reshape(-1,3).mean(0);return np.clip(m+(p-cv2.GaussianBlur(p,(0,0),18))*1.5+(cv2.GaussianBlur(p,(0,0),18)-m)*.1,0,255)
+    x0,x1,y0,y1=CLOTH_[side];p=engine.LAY[side][y0:y1,x0:x1,:3].astype(np.float32);p=np.hstack([p,p[:,::-1]]);p=np.vstack([p,p[::-1]]);m=p.reshape(-1,3).mean(0);return np.clip(m+(p-cv2.GaussianBlur(p,(0,0),18))*globals().get('TEXK',{}).get(side,1.5)+(cv2.GaussianBlur(p,(0,0),18)-m)*.1,0,255)
 TX={k:tex(k) for k in('A','B')}
 def sleeve(o,X,Y,p0,p1,r0,r1,side,bendy=0.):
     # an arm in the fighter's own cloth, with an elbow; r0 at the shoulder, r1 at the wrist

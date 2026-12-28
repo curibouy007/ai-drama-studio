@@ -85,11 +85,12 @@ def frame(fi):
         if md=='fly':ty-=150
         if md=='miss':tx-=20*s
         g[gn]=dict(x=tx*w,y=ty*w,r=s*(.75 if near else .35)*w);p.update(sh=p['sh']+.10*w*s,knee=30*w,hip=44*w*s,turn=1.*w,dx=26*w*s,ang=.85,mouth=p['mouth'] if p['mouth'][0]>.03 else (.5*w,-.5));a0=SHOU[gn];pre.append(('arm',k,a0,(gx+tx*w-30*w*s,gy+ty*w+95-60*w),w))
+        if EP=='n04' and gn=='A2':g[gn]['x']=tx*w-120*(1-w);g[gn]['y']=ty*w+30*(1-w)
         if md in('hit','bored'):
             f=1. if md=='hit' else 0.
             if f:p2.update(hip=-30*w*SG[v],knee=22*w,hurt=.9*w,ang=-.7,shut=1. if w>.35 else 0.,rot=s*(.05+.12*w),hx=22*w*s,sh=.05*w*s,brow=1.,mouth=(.5*w,.4));xs,ys=scr(vx-75*s,vy+20);post.append(lambda o:sweat(o,(q%Q)-.09,xs,ys,s,z*1.3,14));fl=1.5
             else:p2.update(lid=.45,brow=.35,rot=.05*S(t*2.2)+s*.02*w,hx=4*w*s,mouth=(.9*ss(.25,.6,K)*(1-ss(.75,1,K)),.8) if O.get('yawn') else (0,0))
-            sh=9*w*(f+.25);W_=O.get('words',['POW','BIFF','BAM','THUMP']);wx_=540+s*[190,270,130,250][j%4];post.append(lambda o:pow_(o,(q%Q)-.08,W_[j%len(W_)],wx_,[470,600,560,480][j%4],74,O.get('col',(40,60,235) if j%2==0 else (200,90,30)),O.get('tc','#ffd23e')))
+            sh=9*w*(f+.25);W_=O.get('words',['POW','BIFF','BAM','THUMP']);wx_=540+s*[190,270,130,250][j%4];post.append(lambda o:pow_(o,(q%Q)-.08,W_[j%len(W_)],wx_,([470,600,560,480] if md=='hit' else [370,405,360,395])[j%4],74,O.get('col',(40,60,235) if j%2==0 else (200,90,30)),O.get('tc','#ffd23e')))
         else:
             d=ss(.0,.3,u)*(1-ss(.6,1.,u))
             if md=='fly':
@@ -116,6 +117,7 @@ def frame(fi):
     elif n=='win':
         j=abs(S(q*8));cx,cy,z=fx_+5*s,mix(fy_+150,fy_+135,K),mix(1.30,1.36,K);p.update(dy=-70*j,brow=.8,mouth=p['mouth'] if p['mouth'][0]>.03 else (.75,-.5),lid=0,rot=.08*S(q*8),lag=2*C(q*8),ang=.2,hurt=-F[k].get('smile',0));a_,b_=('A2','A1') if k=='A' else ('B1','B2');ex,ey=(-20,-250) if (EP,k)!=('n04','A') else (-20,-190)
         g[a_]=dict(x=ex*-s,y=ey-40*j,r=s*.25);g[b_]=dict(x=-65*s,y=-290-40*j,r=-.55*s)
+        if (EP,k)==('n04','A'):g[a_]=dict(x=0,y=-14*j,r=0) # her arm is stretched out in the picture: only the other one goes up
         pre.append(('up',k,a_,b_,ex*-s,ey,-65*s,-290));post+=[lambda o:confetti(o,q+.25),lambda o:text(o,'WINNER!',540,340,160,'#ffd23e',max(.3,float(back(cl(q/.18)))))];fl=2.5
     if n not in('fall','lie') and len(order)==1:cx=min(cx,1150-540/z) if k=='B' else max(cx,2+540/z)
     ox,oy=sh*S(t*97),sh*S(t*121+1);X=(uu-540+ox)/z+cx;Y=(vv-960+oy)/z+cy
@@ -135,7 +137,7 @@ def frame(fi):
         o=over(o,q_)
         if ar and ar[4]>.03:o=sleeve(o,rx,ry,ar[2],ar[3],70,50,x,34*(1 if ar[4]>0 else 0))
         if up:
-            for gn_,dx_,dy_,b_ in((up[2],up[4],up[5],-14),(up[3],up[6],up[7],14)):x0,y0=SHOU[gn_];x1,y1=GC[gn_][0]+dx_,GC[gn_][1]+dy_+100;o=sleeve(o,rx,ry,(x0,y0),(x1,y1),68,52,x,b_)
+            for gn_,dx_,dy_,b_ in(((up[2],up[4],up[5],-14),) if (EP,x)!=('n04','A') else ())+((up[3],up[6],up[7],14),):x0,y0=SHOU[gn_];x1,y1=GC[gn_][0]+dx_,GC[gn_][1]+dy_+100;o=sleeve(o,rx,ry,(x0,y0),(x1,y1),68,52,x,b_)
         for m,gq in G:
             if g_[m].get('s',1)>3:gq=cv2.GaussianBlur(gq,(0,0),min(9,g_[m]['s']*.7))
             o=over(o,gq)
