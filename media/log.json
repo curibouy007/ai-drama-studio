@@ -1820,6 +1820,20 @@
           "skip_rate_raw": 0.571,
           "interactions": 0,
           "note": "SLOW START: 14 reach at 2.8 h vs Day 16's 97 (best) and Day 15's 24. Weakest hold since Day 12: skip 57.1%, avg watch 4.1 s of 21.9 s (19%). Changes vs Day 16: Tino's face at frame 1 (Days 15-16 opened on Byte), 3.7 s longer, sequel hook that needs Day 16 for context. Not a verdict (Day 13 went 7 -> 103 by 24 h); judge at 24 h. Fresh pull (cache_age empty), account_name = tech.cky."
+        },
+        "check_11h": {
+          "fetched_at_utc": "2026-12-28T02:38:00",
+          "hours_after_post": 10.8,
+          "views": 23,
+          "reach": 21,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "avg_watch_ms": 5471,
+          "skip_rate_raw": 0.429,
+          "interactions": 0,
+          "note": "Still weak: 21 reach at 10.8 h (Day 16 98, Day 15 35 at the same point). Hold improved since 2.8 h (skip 57.1% -> 42.9%, avg 4.1 -> 5.5 s of 21.9 s = 25%). Fresh pull (cache_age empty), account_name = tech.cky. Day 16 final 117/98, Day 15 80/60, Day 14 still 0."
         }
       }
     }
@@ -2069,6 +2083,12 @@
     {
       "date": "2026-12-27",
       "time_harare": "20:36",
+      "followers": 1,
+      "media_count": 17
+    },
+    {
+      "date": "2026-12-28",
+      "time_harare": "04:36",
       "followers": 1,
       "media_count": 17
     }
@@ -2620,6 +2640,16 @@
         "vidIQ outliers 18-25 Dec: animated skit-to-tutorial reels lead the niche (@making.w.malte 1.8M on 12K, 1,123x, hook 'Relax, he's just a friend'; @benito.builds 441.8K on 2.3K; @theprofessorsinclair 317.5K on 1.2K; @heypauline.mp4 209K on 609). One in-scene dramatic line at frame 1, tip in the middle, story payoff at the end. All tagged #higgsfieldpartner.",
         "'Working in 2026 be like...' AI-at-work skits: @autoaeonline 663K on 6.3K (animated 3-character AI-fails loop), @continuousmorning (TikTok) 208.8K, @imdrewrodriguez 250.7K low-poly character + AI assistant skit (our setup).",
         "'In this town...' rule format (NewEngen 25 Dec 'Huss Huss Huss Locked In', 7-12 s; Kapwing 23 Dec 4-beat story version; @larpniverse sound 36M+ in six days). No Instagram ranking change through 26 Dec. Ignix/Virlo TikTok/TrendTemplate/LightReel unreadable this run."
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time_harare": "04:36",
+      "job": "episode_ideas",
+      "findings": [
+        "Day 17 at 10.8 h: 23 views, 21 reach, skip 42.9%, 5.5 s avg of 21.9 s, 0 interactions; the Tino-face sequel hook lost the first push Day 16 won (98). Followers 1.",
+        "3 new ideas: 'DON'T SEND THAT.' (skit-to-tutorial, Byte line at frame 1, real rewrite prompt in the middle, story payoff last), 'IN THIS HOUSE, ONLY BYTE IS LOCKED IN.' (rule hook + zoom-out + scoreboard, 12-15 s length test), 'TINO ASKED FOR ONE CAPTION.' (AI-fails loop that ends where it starts)",
+        "Merged 'BYTE IS LOCKING IN' and 'EVERYTHING COSTS A FOLLOWER' into the rule-hook idea; removed the unverified widget idea; Gogo now opens on Byte; 10 open"
       ]
     }
   ],
