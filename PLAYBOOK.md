@@ -38,3 +38,16 @@ Voices: announcer am_michael, Big Biscuit am_onyx (lower), Granny bf_emma (highe
 Tournament 1, round one: 1 Viper - Big Ginger | 2 Mischief - Big Blink | 3 Triple Vision - Mane Event | 4 Lil Twig - Tusk | 5 Uno - Sugar Wings | 6 Stormy - Mossy | 7 Cherry Bomb - Tangerine Tank | 8 Scales - Goggles. Quarter finals: winners 1-2, 3-4, 5-6, 7-8.
 Tournament 2: Half Horn - Miss Stampede | Plum Crazy - Ram Jam | Third Eye - Blue Monday | Firecracker - Grins | Captain Worry - Stinger | Sour Apple - Daisy Doom | Hoofbeat - Lady Riot | Lunchbox - Queen Claw. Before using: Blue Monday, Grins, Captain Worry need other colours (too close to a film character); paint out the drink logo on Firecracker and Lady Riot.
 The old line-up (Granny Thunder and so on) is dropped. **NOTHING is posted until the owner writes "post".** Result fight 1: Big Ginger wins in round 3.
+
+## SAME SETTINGS AS BLOCKYCKY (owner, 28 Dec 2026, 21:19: "check accounts in our niche and improve daily"). They start with the owner's word "post"
+1. **Reach first.** Do what brings views, shares, likes, comments and follows; format, length, opening, pace, captions and times may all change with the evidence. The tournament, results and characters stay.
+2. **Niche check every night**, noted in ACCOUNTS.md: 3 accounts per platform (Facebook, YouTube, Instagram, TikTok), other ones each night, none from the last 7 days. SAME CONTENT ONLY: animated 3D film-style characters in funny fights, versus videos or tournaments, vertical, active in the last 30 days.
+   Never chosen by country; no real boxing clips, live skits, gameplay or general animation lists. Fewer than 3 found = say so, never fill up, never invent an account or a number.
+   Per account: followers, best recent video, times its own normal, length, first line, first picture, ending. Take patterns only, never characters, stories, sounds or footage.
+3. **Own numbers every night**, per platform: views, seconds watched, replays, likes, comments, shares, follows. Each new fight fixes one problem that the numbers show. Compare short and long, talk and action, openings.
+4. **Every platform has its own times**, chosen again each day from its own numbers; never one video to all accounts at once. Facebook only for now; YouTube once the channel exists (not made for kids).
+5. **Fully automatic, no manual work and no questions** once the owner has said "post". Never late or missed on purpose; a failed post gets one retry after reading the history.
+6. No question as the ending of a video. No bought views, no follow-for-follow, no copied material, no deleting or replying without the owner.
+7. Write one dated lesson a day under "Lessons", only when real numbers show it.
+## Lessons
+(none yet)
