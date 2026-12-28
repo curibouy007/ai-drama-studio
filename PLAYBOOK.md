@@ -139,7 +139,7 @@ Every episode ends so well that people like it, save it, send it and watch again
 - Stop within 1 second after the last word. No end card, no "like and follow", no begging: the story has to earn it.
 - Captions tell the hook or the feeling as a statement. A title may still be a hook ("Every floor makes you ONE YEAR older").
 - Log the kind of ending ("ending": "comeback" | "payoff" | "twist", "loop": true/false) and compare likes, saves, shares and full-watch rate with ep01r-ep03, which ended on questions.
-- ep02 still ends on a question: before it goes to YouTube, give it a new ending like ep03b (new last lines, new last shots), or skip it.
+- ep02 ended on a question: remade for YouTube on 28 Dec as `ep02b.mp4` with a real ending (he picks gold, and every morning he tells his friend his name again).
 
 **Long or short: keep testing (owner, 25 Dec 2026).** One long and one short episode every day. Study "Owner's own examples" in `ACCOUNTS.md` first: they decide the next long episode. In every daily summary give the score so far per platform: views, seconds watched, share watched, likes, saves and shares.
 
