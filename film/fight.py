@@ -6,7 +6,7 @@ wt=lambda n,w:next(x[0] for x in WORDS if x[0]>=ST[n]-.01 and x[2].startswith(w)
 # ---- shot list: (start, name)
 SH=[(0,'nameA'),(wt(0,'BIG')-.05,'nameB'),(c(1),'talkA'),(c(2),'talkB'),(c(3),'round1'),(E_[3]+.1,'jabA'),(E_[3]+.5,'hitB'),(E_[3]+1.2,'hitB2'),(E_[3]+1.85,'flurry'),(c(4,.2),'dizzyB'),
  (c(5),'round2'),(c(6),'talkB2'),(E_[6]+.1,'miss'),(c(7,.12),'talkA2'),(E_[7]+.08,'jabA'),(E_[7]+.48,'hitB3'),(c(8,.12),'dizzyB'),(wt(8,'THREE')-.03,'three'),
- (c(10,.2),'round3'),(c(11),'focus'),(c(12,.12),'merge'),(E_[12]+.05,'windup'),(E_[12]+.8,'jabB'),(E_[12]+1.2,'hitA'),(E_[12]+1.74,'fall'),(c(13,.1),'count'),(wt(13,'BIG')-.08,'win'),(c(14,.12),'talkW'),(E_[14]+.18,'next'),(D+9,'end')]
+ (c(10,.2),'round3'),(c(11),'focus'),(c(12,.12),'merge'),(E_[12]+.05,'windup'),(E_[12]+.8,'jabB'),(E_[12]+1.2,'hitA'),(E_[12]+1.70,'fall'),(E_[12]+3.0,'count'),(wt(13,'BIG')-.08,'win'),(c(14,.12),'talkW'),(E_[14]+.18,'next'),(D+9,'end')]
 if __name__=='__main__' and sys.argv[1]=='list':print([(round(a,2),b) for a,b in SH],D);sys.exit()
 def shot(t):
     i=max(i for i,s in enumerate(SH) if t>=s[0]);return SH[i][1],t-SH[i][0],SH[i+1][0]-SH[i][0],i
@@ -26,10 +26,31 @@ def bars(o,t,a=1.):
 def capsule(o,X,Y,p0,p1,r,col):
     dx,dy=p1[0]-p0[0],p1[1]-p0[1];L=np.hypot(dx,dy)+1e-3;ux,uy=dx/L,dy/L;u=(X-p0[0])*ux+(Y-p0[1])*uy;v=-(X-p0[0])*uy+(Y-p0[1])*ux;d=np.hypot(u-cl(u,0,L),v);e=1/max(.3,X[0,1]-X[0,0]);m=cl((r-d)*e+.5);n=cl(1-(v/r)**2)**.5;f=.95+.035*S(u*.16+.9*S(v*.05+u*.02))+.03*S(u*.053+2)-.10*np.exp(-u/26.)*(u>0)
     cc=(col*(.25+.95*(n*.8+.2*cl(.5-v/r*.5))[...,None]))*f[...,None];return o*(1-m[...,None])+cc*m[...,None]
+def tex(side):
+    x0,x1,y0,y1=CLOTH_[side];p=engine.LAY[side][y0:y1,x0:x1,:3].astype(np.float32);p=np.hstack([p,p[:,::-1]]);p=np.vstack([p,p[::-1]]);m=p.reshape(-1,3).mean(0);return np.clip(m+(p-cv2.GaussianBlur(p,(0,0),18))*1.5+(cv2.GaussianBlur(p,(0,0),18)-m)*.5,0,255)
+TX={k:tex(k) for k in('A','B')}
+def sleeve(o,X,Y,p0,p1,r0,r1,side,bendy=0.):
+    # an arm in the fighter's own cloth, with an elbow; r0 at the shoulder, r1 at the wrist
+    p0,p1=np.array(p0,float),np.array(p1,float);d=p1-p0;n=np.array([-d[1],d[0]])/(np.hypot(*d)+1e-3);n=n if n[1]>0 else -n;P=[p0+(d*k)+n*bendy*4*k*(1-k) for k in np.linspace(0,1,9)]
+    best=np.full(X.shape,1e9,np.float32);U=np.zeros_like(best);V_=np.zeros_like(best);RR=np.ones_like(best);acc=0.
+    for i in range(8):
+        a,b=P[i],P[i+1];e=b-a;L=np.hypot(*e)+1e-3;e=e/L;u=(X-a[0])*e[0]+(Y-a[1])*e[1];uc=cl(u,0,L);v=-(X-a[0])*e[1]+(Y-a[1])*e[0];ds=np.hypot(u-uc,v);k=(i+uc/L)/8;rr=mix(r0,r1,k)*(1+.05*S((acc+uc)*.11)+.035*S((acc+uc)*.27+1));q=ds-rr;m=q<best;best=np.where(m,q,best);U=np.where(m,acc+uc,U);V_=np.where(m,np.where(u!=uc,np.sign(v)*ds,v),V_);RR=np.where(m,rr,RR);acc+=L
+    e=1/max(.3,X[0,1]-X[0,0]);m=cl(-best*e+.5)*ss(2,46,U);n_=cl(1-(V_/RR)**2)**.5;t=TX[side];c=cv2.remap(t,((U*.9)%(t.shape[1]-1)).astype(np.float32),((V_*.9+400)%(t.shape[0]-1)).astype(np.float32),cv2.INTER_LINEAR)
+    fold=1+.10*S(U*.10+1.6*S(V_*.045+U*.012))*n_+.05*S(U*.23+V_*.06);sh=(.34+.78*(n_*.75+.25*cl(.5-V_/RR*.5)))*fold;return o*(1-m[...,None])+cl(c*sh[...,None],0,255)*m[...,None]
+def sweat(o,a,x,y,sg,z,n=26):
+    if a<0 or a>.75:return o
+    u=o.clip(0,255).astype(np.uint8).copy()
+    for i in range(n):
+        an=-.9+1.9*rnd(i*3);v=(420+900*rnd(i*7))*z/1.8;vx,vy=sg*v*C(an),v*S(an)-260;px=x+vx*a;py=y+vy*a+900*a*a;R0=(3+9*rnd(i*5))*z/1.8*(1-a*.6);sp=np.hypot(vx,vy+1800*a);L=max(1.2,min(3.6,sp/420));ang=np.degrees(np.arctan2(vy+1800*a,vx))
+        cv2.ellipse(u,(int(px),int(py)),(max(1,int(R0*L)),max(1,int(R0))),ang,0,360,(255,240,222),-1,cv2.LINE_AA);cv2.circle(u,(int(px-R0*.4),int(py-R0*.4)),max(1,int(R0*.4)),(255,255,255),-1,cv2.LINE_AA)
+    return mix(o,u.astype(np.float32),.9*(1-ss(.45,.75,a)))
+def ringdust(o,a,x,y,z):
+    if a<0 or a>.7:return o
+    R0=(60+700*ss(0,1,a/.5)**.6)*z;d=np.hypot((uu-x)/R0,(vv-y)/(R0*.22));return mix(o,np.array([215,205,220.]),(np.exp(-((d-1)/.32)**2)*.5*(1-a/.7))[...,None])
 def fistside(o,X,Y,side,gx,gy,blur=0):
     # a glove on a sleeve coming in from the left (A) or right (B)
-    if side=='A':o=capsule(o,X,Y,(gx-900,gy+26),(gx-92,gy+6),62,SL['A']);px,py=rot((X-gx)*.92,(Y-gy)*.92,0,0,.72);q=samp(LAY['A1'],px+262,py+812)
-    else:o=capsule(o,X,Y,(gx+900,gy+26),(gx+96,gy+8),70,SL['B']);px,py=rot((X-gx)*.96,(Y-gy)*.96,0,0,-.62);q=samp(LAY['B2'],px+935,py+848)
+    if side=='A':o=sleeve(o,X,Y,(gx-760,gy+150),(gx-96,gy+8),92,58,'A',46);px,py=rot((X-gx)*.92,(Y-gy)*.92,0,0,.72);q=samp(LAY['A1'],px+262,py+812)
+    else:o=sleeve(o,X,Y,(gx+760,gy+150),(gx+98,gy+10),100,64,'B',46);px,py=rot((X-gx)*.96,(Y-gy)*.96,0,0,-.62);q=samp(LAY['B2'],px+935,py+848)
     if blur:q=cv2.blur(q,(blur,1))
     return over(o,q)
 def lines(o,fi,cx,cy,k=.55,r0=430):
@@ -62,7 +83,7 @@ def frame(fi):
     elif n=='talkA':cx,cy,z=mix(318,330,k),mix(690,650,k),mix(1.62,1.8,k);order=['A'];pa['rot']+=.05*ss(.4,.9,k);pa['brow']+=.6*ss(.4,.7,k);pa['hy']-=5*e
     elif n=='talkB':cx,cy,z=825,mix(660,640,k),mix(1.72,1.82,k);order=['B'];w=ss(0,.2,k)*(1-ss(.3,.45,k));pb['rot']+=.07*S(q*17)*w;pb['brow']+=.9*e;pb['hy']-=6*e
     elif n in('round1','round2','round3'):
-        wide=1;order=['A','B'];cy=mix(1010,960,cl(q/L));z=mix(.985,1.06,cl(q/L));dof=0;pa['dy']=-16*abs(S(q*9.5));pb['dy']=-16*abs(S(q*9.5+1));pa['ang']=.6;pb['brow']=.9
+        wide=1;order=['A','B'];cy=mix(1010,960,cl(q/L));z=mix(.985,1.06,cl(q/L));dof=0;pa.update(knee=26*abs(S(q*8.5)),hip=20*S(q*8.5),turn=.5*S(q*8.5));pb.update(knee=26*abs(S(q*8.5+1)),hip=-20*S(q*8.5+1),turn=.5*S(q*8.5+1));pa['ang']=.6;pb['brow']=.9
         i={'round1':3,'round2':5,'round3':10}[n];s_='ROUND '+n[-1];tq=t-ST[i]
         if n=='round1' and t>=wt(3,'FIGHT')-.03:s_='FIGHT!';tq=t-wt(3,'FIGHT')+.03
         if n!='round1':
@@ -72,44 +93,46 @@ def frame(fi):
         A=n=='jabA';p,g,gn=(pa,ga,'A2') if A else (pb,gb,'B1');q1=cl(q/L);order=['A' if A else 'B'];cx=mix(350,400,q1) if A else mix(815,770,q1);cy,z=mix(700,760,q1),mix(1.5,1.62,q1);p['ang']=.8;p['mouth']=(.75*ss(0,.4,q1),-.5);p['rot']+=.08*q1*(1 if A else -1);w=ss(0,.3,q1)*(1-ss(.3,.42,q1));s=1+12*cl((q1-.36)/.64)**2.6;sg=1 if A else -1
         g[gn]=dict(x=sg*(mix(0,30,q1)-60*w),y=-40*w-10+30*cl((q1-.4)/.6),s=s*(1-.12*w),r=-sg*.25*w);sh=5*q1;dof=2;pre.append(lambda o:lines(o,fi,620 if A else 460,900) if q1>.25 else o);tw=cl((q-L+.05)/.05)*.8
     elif n in('hitB','hitB2','hitB3','hitA'):
-        A=n=='hitA';p,g=(pa,ga) if A else (pb,gb);order=['A' if A else 'B'];hit=.14;a=q-hit;big=n in('hitB3','hitA');hold=.5 if big else .3;f=F['A' if A else 'B'];sg=-1 if A else 1
+        A=n=='hitA';p,g=(pa,ga) if A else (pb,gb);order=['A' if A else 'B'];hit=.14;q=q if q<hit+.02 else max(hit+.02,q-.10);a=q-hit;big=n in('hitB3','hitA');hold=.5 if big else .3;f=F['A' if A else 'B'];sg=-1 if A else 1
         con=ss(-.02,.05,a)*(1-ss(hold,hold+.2,a));wob=np.exp(-max(a-hold-.05,0)*5)*S(max(a-hold-.05,0)*38)*.35*(a>hold+.05)
-        cx,cy,z=(mix(415,402,k) if A else mix(812,826,k)),(625 if A else 610),mix(1.85,2.0 if big else 1.95,k);px=482 if A else 738;py=(598 if A else 600)
-        p.update(mouth=(.85*ss(-.05,.1,a)*(1-.4*ss(hold,.9,a)),1.),rot=sg*(.18 if big else .13)*ss(0,.12,a)*(1-.5*ss(hold,.9,a))+wob*.12,hx=sg*36*ss(0,.14,a)*(1-ss(hold+.1,.95,a)),brow=1.1,sq=(con+wob,px,py,sg),lid=((max(.9*con,0.),0.) if not A else (.0,max(.9*con,0.))),lag=-3*sg*con)
+        cx,cy,z=(mix(415,402,k) if A else mix(812,826,k)),(625 if A else 610),mix(1.85,2.0 if big else 1.95,k)*(1+(.10 if big else .07)*np.exp(-max(a,0)*7)*(a>-.01));px=482 if A else 738;py=(598 if A else 600)
+        p.update(hurt=1.0*ss(-.03,.06,a),ang=-.9,mouth=(.62*ss(-.05,.1,a)*(1-.35*ss(hold,.9,a)),.5),rot=sg*(.18 if big else .13)*ss(0,.12,a)*(1-.5*ss(hold,.9,a))+wob*.12,hx=sg*(62 if big else 46)*ss(0,.12,a)*(1-ss(hold+.1,.95,a)),brow=1.1,sq=(con+wob,px,py,sg),shut=1. if -.02<a<hold+.25 else 0.,lid=.5 if a>=hold+.25 else 0.,lag=-3*sg*con)
         X0=px-sg*(76+540*(1-ss(0,1,cl(q/hit))))+sg*18*ss(0,.12,a)-sg*560*ss(hold+.05,hold+.32,a)**1.3;bl=61 if (q<hit+.01 or a>hold+.2) else 0
         pre.append(lambda o:fistside(o,X,Y,'B' if A else 'A',X0,py+12+8*S(q*20),bl))
+        pre.append(lambda o:sweat(o,a,(px+sg*30-cx)*z+540,(py-10-cy)*z+960,sg,z,34 if big else 22))
         if a>-.04 and a<.4:pre.append(lambda o:lines(o,fi,700 if A else 380,900))
-        sh=(22 if big else 15)*np.exp(-max(a,0)*7)*(a>0);dof=2;w_={'hitB':'THUMP!','hitB2':'WHACK!','hitB3':'KA-THUMP!','hitA':'KA-BOOM!'}[n];post.append(lambda o:pow_(o,a,w_,740 if A else 340,470,92 if len(w_)<8 else 78,(40,60,235) if not A else (190,60,30)))
+        sh=(34 if big else 22)*np.exp(-max(a,0)*8)*(a>0);dof=2;w_={'hitB':'THUMP!','hitB2':'WHACK!','hitB3':'KA-THUMP!','hitA':'KA-BOOM!'}[n];post.append(lambda o:pow_(o,a,w_,740 if A else 340,470,92 if len(w_)<8 else 78,(40,60,235) if not A else (190,60,30)))
         tw=.95*(1-cl(q/.12)) if n!='hitB2' else 0
         if 0<=a<.04:tw=max(tw,.6)
     elif n=='flurry':
         # wide exchange: stretchy cartoon punches
         wide=1;order=['B','A'];cx,cy,z=mix(576,590,k),mix(900,860,k),mix(1.1,1.2,k);dof=0;P=.3;j=int(q/P);u=(q%P)/P;w=ss(.05,.35,u)*(1-ss(.5,.95,u));gn='A2' if j%2==0 else 'A1';tx,ty=(262,-205) if gn=='A2' else (430,-190)
-        ga[gn]=dict(x=tx*w,y=ty*w,r=(.75 if gn=='A2' else .35)*w);pa['sh']+=.10*w;pa['ang']=.8;pa['mouth']=(.5,-.5);pb['rot']=.05+.12*w*(1 if j%2==0 else .8);pb['hx']=22*w;pb['sh']=-.05*w;pb['brow']=1.;pb['mouth']=(.6*w,1.);pb['lid']=(.85*w,.6*w);sh=9*w
+        ga[gn]=dict(x=tx*w,y=ty*w,r=(.75 if gn=='A2' else .35)*w);pa['sh']+=.10*w;pa.update(knee=30*w,hip=44*w,turn=1.*w,dx=26*w);pb.update(hip=30*w,knee=22*w,hurt=.9*w,ang=-.7);pa['ang']=.8;pa['mouth']=(.5,-.5);pb['rot']=.05+.12*w*(1 if j%2==0 else .8);pb['hx']=22*w;pb['sh']=-.05*w;pb['brow']=1.;pb['mouth']=(.5*w,.4);pb['shut']=1. if w>.35 else 0.;post.append(lambda o:sweat(o,(q%P)-.09,(770-cx)*z+540,(610-cy)*z+960,1,z*1.3,14));sh=9*w
         a0=(500,905) if gn=='A2' else (190,900);gc=(497,820) if gn=='A2' else (262,812);pre.append(('armA',a0,(gc[0]+tx*w-30*w,gc[1]+ty*w+95-60*w),w,gn))
         W_=['POW','BIFF','BAM','THUMP'];post.append(lambda o:pow_(o,(q%P)-.08,W_[j%4],[760,840,700,820][j%4],[430,560,520,440][j%4],74,(40,60,235) if j%2==0 else (200,90,30)))
     elif n=='dizzyB':
-        cx,cy,z=mix(826,830,k),mix(640,620,k),mix(1.62,1.76,k);order=['B'];hv=si>12;pb.update(rot=.13*S(t*3.0),hx=12*S(t*3.0),lid=(cl(.5+.18*S(t*4)),cl(.42+.18*S(t*4+1.5))),brow=.7,ang=-.4,sh=.02*S(t*3),lag=1.5*S(t*3-.7));gb['B1']['y']+=35;gb['B2']['y']+=35;post.append(lambda o:stars(o,t,(858-cx)*z+540,(292-cy)*z+960,165*z,34*z,z,7 if hv else 5))
+        cx,cy,z=mix(826,830,k),mix(640,620,k),mix(1.62,1.76,k);order=['B'];hv=si>12;pb.update(rot=.13*S(t*3.0),hx=12*S(t*3.0),lid=(cl(.5+.18*S(t*4)),cl(.42+.18*S(t*4+1.5))),brow=.7,ang=-.6,hurt=.75,hip=16*S(t*3+1),sh=.02*S(t*3),lag=1.5*S(t*3-.7));gb['B1']['y']+=35;gb['B2']['y']+=35;post.append(lambda o:stars(o,t,(858-cx)*z+540,(292-cy)*z+960,165*z,34*z,z,7 if hv else 5))
     elif n=='talkB2':cx,cy,z=825,mix(655,630,k),mix(1.72,1.92,k);order=['B'];pb['ang']=.7;pb['brow']=-.3;pb['hy']-=6*e;gb['B1']['y']-=20*ss(.4,.9,k);gb['B2']['y']-=20*ss(.4,.9,k);pb['lid']=0
     elif n=='miss':
         wide=1;order=['A','B'];cx,cy,z=mix(576,560,k),mix(900,880,k),1.12;dof=0;P=.62;j=int(q/P);u=(q%P)/P;w=ss(.08,.38,u)*(1-ss(.55,.95,u));d=ss(.0,.3,u)*(1-ss(.6,1.,u));gn='B1' if j%2==0 else 'B2';tx,ty=(-275,-185) if gn=='B1' else (-400,-215)
-        gb[gn]=dict(x=tx*w,y=ty*w,r=(-.75 if gn=='B1' else -.35)*w);pb['sh']-=.09*w;pb['ang']=.7;pb['mouth']=(.6*w,-.4)
-        if j%2==0:pa.update(sh=pa['sh']-.13*d,rot=-.10*d,br=-.035*d)
+        gb[gn]=dict(x=tx*w,y=ty*w,r=(-.75 if gn=='B1' else -.35)*w);pb['sh']-=.09*w;pb.update(knee=26*w,hip=-46*w,turn=1.*w,dx=-30*w);pb['ang']=.7;pb['mouth']=(.6*w,-.4)
+        if j%2==0:pa.update(sh=pa['sh']-.13*d,rot=-.10*d,br=-.035*d,hip=-34*d,knee=30*d)
         else:pa.update(br=-.16*d,rot=.07*d,hy=26*d)
         pa['brow']=-.2;pa['ang']=.4;pa['mouth']=(.25*d,-.6);gc=(712,815) if gn=='B1' else (935,848);a0=(690,900) if gn=='B1' else (1010,930);pre.append(('armB',a0,(gc[0]+tx*w+30*w,gc[1]+ty*w+95-60*w),w,gn));post.append(lambda o:pow_(o,(q%P)-.2,['MISS!','WHIFF!'][j%2],[300,420][j%2],[330,300][j%2],74,(150,120,90),'#ffffff'))
     elif n=='talkA2':cx,cy,z=mix(345,358,k),mix(620,605,k),mix(1.95,2.1,k);order=['A'];pa['ang']=.5;pa['lid']=max(pa['lid'],.2);pa['rot']-=.06*k;dof=2
     elif n in('three','merge'):
         order=['A'];cx,cy,z=360,mix(720,690,k),mix(1.18,1.3,k);dof=2
         if n=='three':sp=300+26*S(t*2.4);pa['rot']+=.03;pa['ang']=.3
-        else:sp=300*(1-ss(.05,.62,k));pa.update(ang=-1.,brow=1.2,lid=0,rot=.05*S(t*14)*ss(.2,.5,k),hx=8*S(t*31)*ss(.3,.6,k));cx,cy,z=mix(360,372,k),mix(690,630,k),mix(1.3,1.8,ss(.4,1,k))
+        else:sp=300*(1-ss(.05,.62,k));pa.update(ang=-1.2,brow=1.3,lid=0,hurt=.95*ss(.02,.2,k),rot=.05*S(t*14)*ss(.2,.5,k),hx=8*S(t*31)*ss(.3,.6,k));cx,cy,z=mix(360,372,k),mix(690,630,k),mix(1.3,1.8,ss(.4,1,k))
         tw=0
     elif n=='focus':cx,cy,z=mix(828,835,k),mix(620,585,k),mix(1.9,2.4,k);order=['B'];pb.update(ang=1.,brow=-.7,lid=.18,rot=.03);dof=2
     elif n=='windup':cx,cy,z=mix(835,800,k),mix(640,700,k),mix(1.7,1.45,k);order=['B'];w=ss(0,.6,k);pb.update(ang=1.1,brow=-.6,sh=.10*w,rot=.10*w,mouth=(.35+.4*w,-.6),lid=.1);gb['B1']=dict(x=55*w+4*S(t*60)*w,y=70*w+4*S(t*47)*w,r=.4*w,s=1+.12*w);dof=2;pre.append(lambda o:lines(o,fi,540,960,.4*k,520));sh=4*w
     elif n=='fall':
-        order=['A'];wide=1;a=cl(q/.4);r=a*a*a;cx,cy,z=mix(420,30,ss(0,.55,k)),mix(1010,1150,ss(0,.55,k)),mix(.98,.8,ss(0,.55,k));dof=0;pa.update(rr=-1.47*r,dx=60*k+160*r,ry=-40*r,mouth=(.7*(1-.7*r),1.),lid=(.5+.45*r),brow=1.,rot=-.08);bq=q-.4;sh=26*np.exp(-max(bq,0)*8)*(bq>0);pre.append(('smoke',bq));post.append(lambda o:pow_(o,bq,'BOOM!',430,820,110))
+        order=['A'];wide=1;w0=.34;T1=.42;a=cl((q-w0)/T1);r=a*a*a;b1=q-w0-T1;bo=max(0.,S(cl(b1/.24)*np.pi))*(b1>0);cx,cy,z=mix(420,40,ss(w0,w0+T1,q)),mix(980,1190,ss(w0,w0+T1,q)),mix(1.0,.84,ss(w0,w0+T1,q));dof=0
+        pa.update(rr=-1.50*r+.10*bo+.05*S(q*15)*(1-a)*ss(0,.2,q),dx=40*a+180*r,ry=-46*r-70*bo,mouth=(.55*(1-.6*r),.4),hurt=1.,shut=1.,brow=.9,ang=-.9,rot=-.12+.1*S(q*13)*(1-a),knee=30*ss(0,.3,q)*(1-a),hip=26*S(q*15)*(1-a));bq=b1;sh=40*np.exp(-max(bq,0)*8)*(bq>0);pre.append(('smoke',bq));pre.append(lambda o:ringdust(o,bq,(-250-cx)*z+540,(1850-cy)*z+960,z));post.append(lambda o:pow_(o,bq,'BOOM!',430,800,120))
     elif n=='count':
         # she lies on her back, seen from above her head
-        order=['A'];cx,cy,z=mix(350,345,k),mix(640,650,k),mix(1.25,1.38,k);dof=2;pa.update(rot=.05*S(t*2),lid=(.93,.9),mouth=(.12+.06*S(t*3),0),brow=.6,ang=-.5);pre.append(('lie',));wn=[(m,w) for m,w in(('1','ONE'),('2','TWO'),('3','THREE')) if t>=wt(13,w)-.03]
+        order=['A'];cx,cy,z=mix(350,345,k),mix(640,650,k),mix(1.25,1.38,k);dof=2;pa.update(rot=.05*S(t*2),shut=1.,sleep=1,mouth=(.12+.06*S(t*3),0),brow=.6,ang=-.5);pre.append(('lie',));wn=[(m,w) for m,w in(('1','ONE'),('2','TWO'),('3','THREE')) if t>=wt(13,w)-.03]
         if wn:m,w=wn[-1];tq=t-wt(13,w)+.03;post.append(lambda o:text(o,m,540,400,330,'#ffffff',max(.3,float(back(cl(tq/.15))))))
         post.append(lambda o:stars(o,t,560,650,300,70,2.0,6))
     elif n=='win':order=['B'];j=abs(S(q*8));cx,cy,z=850,mix(735,720,k),mix(1.36,1.42,k);pb.update(dy=-70*j,brow=.8,mouth=(.75,-.5),lid=0,rot=.08*S(q*8),lag=2*C(q*8));gb['B1']=dict(x=-20,y=-250-40*j,r=-.25);gb['B2']=dict(x=65,y=-290-40*j,r=.55);pre.append(('up',));post+= [lambda o:confetti(o,q+.25),lambda o:text(o,'WINNER!',540,300,170,'#ffd23e',max(.3,float(back(cl(q/.18)))))]
@@ -123,11 +146,11 @@ def frame(fi):
     lying=any(isinstance(p_,tuple) and p_[0]=='lie' for p_ in pre)
     if lying:
         zb,bx,by=1.25,560,1760;o=cv2.remap(BGs[2],((uu-540)/zb+bx).astype(np.float32),((vv-960)/zb+by).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(np.float32)*.8;X,Y=rot(X,Y,cx,cy,1.18)
-    else:o=cv2.remap(BGs[dof],((uu-540+ox*.6)/zb+bx).astype(np.float32),((vv-960+oy*.6)/zb+by).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+    else:rp=0. if n!='fall' else 13*S(q*46)*np.exp(-max(bq,0)*5)*(bq>0);o=cv2.remap(BGs[dof],((uu-540+ox*.6)/zb+bx).astype(np.float32),((vv-960+oy*.6)/zb+by+rp*S(uu*.006)).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(np.float32)
     o*=.93+.07*S(t*2.3)
     if wide and n!='fall':
         for ex,ey,ew in((120,1868,130),(410,1772,150),(745,1745,160),(1060,1868,140)):o*=(1-.55*np.exp(-((X-ex)/ew)**2-((Y-ey)/20)**2))[...,None]
-    if n=='fall':o*=(1-.5*np.exp(-((X-(300+pa['dx']-650*r))/(200+650*r))**2-((Y-1880)/34)**2))[...,None]
+    if n=='fall':o*=(1-.5*np.exp(-((X-(300+pa['dx']-600*r))/(200+650*r))**2-((Y-1880)/34)**2))[...,None]
     def draw(o,kk,X,Y,al=1.):
         p,g=(pa,ga) if kk=='A' else (pb,gb);q_,rx,ry=body(o,kk,X,Y,p)
         ar=next((p_ for p_ in pre if isinstance(p_,tuple) and p_[0]=='arm'+kk),None);up=any(isinstance(p_,tuple) and p_[0]=='up' for p_ in pre) and kk=='B'
@@ -136,8 +159,8 @@ def frame(fi):
             for m,gq in G:
                 if g[m].get('s',1)<2:a=cv2.GaussianBlur(cv2.resize(gq[...,3],(W//4,H//4)),(0,0),5*z/1.7);a=cv2.resize(a,(W,H));q_[...,:3]*=(1-.42*cv2.warpAffine(a,np.float32([[1,0,6*z],[0,1,15*z]]),(W,H))/255)[...,None]
         o1=over(o1,q_)
-        if ar and ar[3]>.03:o1=capsule(o1,rx,ry,ar[1],ar[2],48 if kk=='A' else 56,SL[kk])
-        if up:o1=capsule(o1,rx,ry,(690,860),(705,672),52,SL['B']);o1=capsule(o1,rx,ry,(1040,860),(1062,700),56,SL['B'])
+        if ar and ar[3]>.03:o1=sleeve(o1,rx,ry,ar[1],ar[2],66 if kk=='A' else 74,46 if kk=='A' else 54,kk,34)
+        if up:o1=sleeve(o1,rx,ry,(700,900),(706,664),66,50,'B',-14);o1=sleeve(o1,rx,ry,(1030,900),(1058,690),70,54,'B',14)
         for m,gq in G:
             if g[m].get('s',1)>3:gq=cv2.GaussianBlur(gq,(0,0),min(9,g[m]['s']*.7))
             o1=over(o1,gq)
@@ -160,7 +183,7 @@ def frame(fi):
     if z>1.4:o=o+(o-cv2.GaussianBlur(o,(0,0),2.2))*.38
     o*=VIG[...,None]
     if n in('nameA','nameB'):
-        s_,col=(NA,'#d9a4ff') if n=='nameA' else (NB,'#ff9a5a');s=max(.3,float(back(cl(q/.16))));o*=(1-.6*np.exp(-((vv-1500)/170)**2))[...,None];o=text(o,s_,540,1500,185 if len(s_)<7 else 128,col,s);o=mix(o,255.,.7*(1-cl(q/.1)) if n=='nameB' else 0)
+        s_,col=(NA,'#d9a4ff') if n=='nameA' else (NB,'#ff9a5a');s=max(.3,float(back(cl(q/.16)))) if n=='nameB' else 1+.12*(1-cl(q/.15));o*=(1-.6*np.exp(-((vv-1500)/170)**2))[...,None];o=text(o,s_,540,1500,185 if len(s_)<7 else 128,col,s);o=mix(o,255.,.7*(1-cl(q/.1)) if n=='nameB' else 0)
     for f_ in post:o=f_(o)
     if t>=T0('round1') and t<T0('win') and n not in('count',):o=bars(o,t)
     w=next((w for w in WORDS if w[0]<=t<w[1]),None)

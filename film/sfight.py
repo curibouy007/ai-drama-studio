@@ -16,14 +16,14 @@ for j in('jabA','jabB'):
     for a0,b0 in SH:
         if b0==j:add(fx,rise(.4),a0,.8);add(fx,whoosh(.4,200,3200),a0+.12,1.7)
 for n,g in(('hitB',1.5),('hitB2',1.5),('hitB3',2.1),('hitA',2.3)):
-    h=T_(n)+.14;add(fx,whoosh(.2,300,2400),h-.16,1.1,-.5);add(fx,thump(.8 if g<2 else 1.1,60 if g<2 else 44),h,g);add(fx,slam(),h,g*.5);add(fx,boing(),h+(.34 if g<2 else .54),.9)
+    h=T_(n)+.14;add(fx,bp(nz(.22),2500,9000)*np.exp(-T(.22)*18),h+.08,.5);add(fx,whoosh(.2,300,2400),h-.16,1.1,-.5);add(fx,thump(.8 if g<2 else 1.1,60 if g<2 else 44),h,g);add(fx,slam(),h,g*.5);add(fx,boing(),h+(.34 if g<2 else .54),.9)
 for i in range(4):
     h=T_('flurry')+.3*i+.1
     if h<T_('dizzyB'):add(fx,whoosh(.16),h-.1,.8);add(fx,thump(.35,85+12*i),h,1.2)
 for i in(0,1):h=T_('miss')+.62*i;add(fx,whoosh(.42,250,2600),h+.05,1.7);add(fx,squeak(.2,900,1500),h+.2,.3)
 tweets(T_('dizzyB')+.05);tweets(T_('dizzyB',1)+.02);add(fx,ding(88,.6),EN[7]+.02,.3);add(fx,squeak(.35,900,2200),EN[12]-.1,.3)
 add(fx,rise(.8),T_('windup'),1.3)
-f0=T_('fall');t=T(.35);add(fx,np.sin(6.283*np.cumsum(900-1700*t)/sr)*np.minimum(1,t*30)*.3,f0,.8);add(fx,thump(1.0,40),f0+.4,2.0);add(fx,slam(),f0+.4,.8)
+f0=T_('fall');t=T(.35);add(fx,np.sin(6.283*np.cumsum(900-1700*t)/sr)*np.minimum(1,t*30)*.3,f0,.8);add(fx,thump(1.0,40),f0+.76,2.2);add(fx,slam(),f0+.76,.9);add(fx,thump(.5,60),f0+1.0,.8);add(fx,boing(),f0+.05,.6)
 for w in('ONE','TWO','THREE'):add(fx,thump(.25,120),wt(13,w),.7)
 _add=add;winner(T_('win'));add(fx,whoosh(.25),T_('next')-.08,.9);add(fx,pop(520),T_('next')+.05,.9);add(fx,thump(.3,90),T_('next')+.07,.9)
 A=(45,45,None,45,48,None,50,48);B=(45,None,None,45,48,None,43,None);C=(48,48,55,None,53,None,52,50)

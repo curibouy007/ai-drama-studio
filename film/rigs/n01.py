@@ -6,3 +6,6 @@ F={'A':dict(foot=(300,1860),piv=(395,735),h0=690,h1=800,mx=[340,350,362,380,400,
 NA,NB='VIPER','BIG GINGER';CA,CB=(214,70,150),(50,60,235)
 SL={'A':np.array([118,60,116.]),'B':np.array([128,104,44.])}
 NEXTART,NEXTA,NEXTB='art/02_Mischief-Big_Blink.jpg','MISCHIEF','BIG BLINK'
+# flat piece of own cloth for the arms: x0,x1,y0,y1 in the picture
+CLOTH_={'A':(118,225,985,1125),'B':(800,1000,1050,1150)}
+F['B']['hurtk']=1.75;F['A']['hurtk']=1.1

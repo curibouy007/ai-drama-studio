@@ -22,6 +22,15 @@ def talk(who,t):
     return float(cl(o*(.25+.95*v),0,1)),r
 lid=lambda t,ts:max([0]+[1-min(1,abs(t-b)/.085)**2 for b in ts])
 exec(open(f'rigs/{EP}.py').read())
+SHUT={}
+for _k,_L in(('A',LAY['A']),('B',LAY['B'])):
+    # the same face with the eyes painted over with skin, for eyes that are shut tight
+    _m=np.zeros(_L.shape[:2],np.uint8)
+    for _ex,_et,_eb in F[_k]['eyes']:cv2.fillPoly(_m,[np.array(list(zip(_ex,_et))+list(zip(_ex,_eb))[::-1],np.int32)],255)
+    _d=cv2.dilate(_m,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(25,25)));_i=cv2.inpaint(_L[...,:3],_d,9,cv2.INPAINT_TELEA);_i=cv2.GaussianBlur(np.maximum(_i,(np.array(F[_k]['lid'])*.97).astype(np.uint8)),(0,0),6);_w=cv2.GaussianBlur(cv2.dilate(_m,np.ones((15,15))).astype(np.float32),(0,0),3.2)[...,None]/255
+    SHUT[_k]=np.dstack([(_i*np.ones(3)).astype(np.uint8),(_w[...,0]*255).astype(np.uint8)])
+def seg_(x,y,a,b):
+    ax,ay=a;bx,by=b[0]-ax,b[1]-ay;t=cl(((x-ax)*bx+(y-ay)*by)/(bx*bx+by*by+1e-6));return np.hypot(x-ax-t*bx,y-ay-t*by)-(2.1+1.9*S(np.pi*(.15+.7*t)))
 def samp(L,x,y):return cv2.remap(L,x.astype(np.float32),y.astype(np.float32),cv2.INTER_LINEAR if x[0,1]-x[0,0]>.8 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_CONSTANT).astype(np.float32)
 def over(o,q):a=q[...,3:]/255;return o*(1-a)+q[...,:3]
 def rot(x,y,cx,cy,a):c,s=np.cos(a),np.sin(a);return cx+(x-cx)*c+(y-cy)*s,cy-(x-cx)*s+(y-cy)*c
@@ -29,6 +38,11 @@ def body(o,k,X,Y,p):
     f=F[k];fx,fy=f['foot'];x=X-p.get('dx',0);y=Y
     if p.get('rr'):x,y=rot(x,y-p.get('ry',0),fx,fy,p['rr'])
     b=p.get('br',0);y=fy+(y-fy-p.get('dy',0))/(1+b);x=fx+(x-fx-p.get('sh',0)*(fy-y))/(1-b*.6);rx,ry=x,y
+    kn=p.get('knee',0)
+    if kn:y=np.where(y<1180+kn,y-kn,1180+(y-1180-kn)*(fy-1180)/(fy-1180-kn));y=np.where(Y>fy,Y,y) if not p.get('rr') else y
+    if p.get('hip'):x=x-p['hip']*np.exp(-((y-1230)/330)**2)
+    if p.get('turn'):x=fx+(x-fx)/(1-abs(p['turn'])*.09*np.exp(-((y-930)/330)**2))
+    rx,ry=x,y
     w=1-ss(f['h0'],f['h1'],y);px,py=f['piv'];a=p.get('rot',0)*w;hx,hy=rot(x-p.get('hx',0)*w,y-p.get('hy',0)*w,px,py,a);x,y=hx,hy
     # hair and snakes follow a little later
     up=ss(470,250,y);x=x-p.get('lag',0)*up**1.5*9
@@ -38,6 +52,9 @@ def body(o,k,X,Y,p):
     for cx,cy,r in f['brow']:g=np.exp(-((x-cx)/r)**2-((y-cy)/22)**2);y=y+g*p.get('brow',0)*13+g*(x-cx)/r*p.get('ang',0)*(1 if cx<f['c'][0] else -1)*12
     if p.get('sq'):
         q,cx,cy,sg=p['sq'];g=np.exp(-((x-cx)**2/(2*70**2)+(y-cy)**2/(2*80**2)));x=x-sg*q*g*62;g2=np.exp(-((x-cx-sg*150)**2/(2*60**2)+(y-cy-30)**2/(2*70**2)));x=x-sg*q*g2*30
+    fr=p.get('hurt',0)
+    if fr:
+        cx,cy=f['c'];tl=(f['my'][-1]-f['my'][0])/(f['mx'][-1]-f['mx'][0]);v=(x-cx)/f['mw'];yl=cy+tl*(x-cx)*.8;g=np.exp(-((y-yl)/44)**2)*np.exp(-(np.abs(v)/1.55)**4);y=y-fr*f.get('hurtk',1)*g*(30*np.minimum(v*v,1.5)-13);x=x-fr*g*v*(-7)
     # mouth: the jaw drops along the lip line
     op,rd=p.get('mouth',(0,0));cx,cy=f['c'];xs=cx+(x-cx)*(1+.35*max(rd,0)*op*np.exp(-((y-cy)/50)**2)) if rd>0 else cx+(x-cx)*(1+.12*rd*op*np.exp(-((y-cy)/40)**2-((x-cx)/90)**2))
     U=np.interp(xs,f['mx'],f['my']);ww=cl(1-np.abs((xs-(f['mx'][0]+f['mx'][-1])/2)/((f['mx'][-1]-f['mx'][0])/2))**2.4);chin=np.exp(-((x-cx)/(f['mw']*2.1))**4);s=op*f['open']*(ww*.999);sj=op*f['open']*np.maximum(ww,chin*.55)
@@ -49,7 +66,16 @@ def body(o,k,X,Y,p):
         th=np.minimum(.40*s,12);te=cl((th-(y-U))*1.4)*cl(ww*7);gap=1-.35*np.exp(-(((xs-cx)%15.5-7.75)/.7)**2);tc=np.stack([226+0*n,240+0*n,250+0*n],-1)*(gap*(.8+.2*cl((y-U)/5)))[...,None];col=mix(col,tc,te[...,None])
         q[...,:3]=q[...,:3]*(1-m)+col*m;q[...,3:]=np.maximum(q[...,3:],m*255)
         lip=np.exp(-((y-U-s-2.2)/2.3)**2)*cl(ww*3)*cl(s/8)*.5;q[...,:3]*=(1-lip*.45)[...,None]
-    bl=p.get('lid',0);bl=bl if isinstance(bl,tuple) else (bl,bl)
+    sq_=p.get('shut',0)
+    if sq_>.02:
+        c=samp(SHUT[k],x,y);m=(c[...,3:]/255)*sq_*(q[...,3:]/255);q[...,:3]=mix(q[...,:3],c[...,:3],m);nose=f['c'][0]
+        for ex,et,eb in f['eyes']:
+            x0,x1=ex[0],ex[-1];mt=(max(et)+min(eb))/2;ym=(min(et)+max(eb))/2+4;hh=(max(eb)-min(et))*.30;mid=(x0+x1)/2;one=len(f['eyes'])==1
+            if p.get('sleep') or one:d=np.minimum(seg_(x,y,(x0+3,ym-2),(mid,ym+hh*.6)),seg_(x,y,(mid,ym+hh*.6),(x1-3,ym-2)))
+            else:
+                xi,xo=(x1-5,x0+4) if mid<nose else (x0+5,x1-4);tilt=(f['eyes'][-1][1][3]-f['eyes'][0][1][3])*.25*(1 if mid>nose else -1)*0;d=np.minimum(seg_(x,y,(xo,ym-hh),(xi,ym+tilt)),seg_(x,y,(xi,ym+tilt),(xo,ym+hh)))
+            q[...,:3]=mix(q[...,:3],np.array([30,18,22.]),(cl(.6-d*.9)*sq_*(q[...,3]/255))[...,None])
+    bl=0 if sq_>.5 else p.get('lid',0);bl=bl if isinstance(bl,tuple) else (bl,bl)
     for(ex,et,eb),b in zip(f['eyes'],bl):
         if b<.02:continue
         T0=np.interp(x,ex,et);B0=np.interp(x,ex,eb);ln=T0+(B0-T0+2)*b;in_=(x>ex[0]-1)&(x<ex[-1]+1);m=cl((y-T0+3)*.8)*cl((ln-y)*1.2)*in_;n=cl((y-T0)/np.maximum(B0-T0,4))[...,None];c=mix(np.array(f['lid']),np.array(f['lid2']),S(n*2.6));q[...,:3]=mix(q[...,:3],c,m[...,None]);la=np.exp(-((y-ln)/2.6)**2)*in_*cl(b*3);q[...,:3]=mix(q[...,:3],np.array([26,16,20.]),(la*.92)[...,None])
