@@ -26,3 +26,4 @@ Voices: announcer am_michael, Big Biscuit am_onyx (lower), Granny bf_emma (highe
 - **Every fight has 3 rounds** (owner, 20:07), so videos get longer: about 45-60 s.
 - Plan of the owner: 4 fights a day in the round of 16, then 2 a day down to the final. Dates move with the start.
 - Filming costs about 3.6 s per frame per core at 1080x1920: about 45 minutes for a 50 s fight on 2 cores.
+- 28 Dec 20:26: the owner sent a character sheet (polished studio-film cartoon teens, AI drawn) as the look he wants. STYLE reference only: never copy those characters, names or designs. The code-drawn 3D cannot reach that; he has to choose the route.
