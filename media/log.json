@@ -1972,6 +1972,30 @@
           "note": "Late jump: 21 reach at 10.8 h -> 104 at 23.8 h. Best skip rate of all 18 reels (36.5%), avg watch 8.5 s of 21.9 s (39%). 0 likes/shares/saves. The Tino-face sequel was NOT a flop: the 11 h read was wrong again (like Day 13). Windsor cache, account_name = tech.cky."
         }
       }
+    },
+    {
+      "day": 18,
+      "file": "media/videos/day18.mp4",
+      "script": "media/studio_smooth/episodes/ep18.json",
+      "hook": "DON'T SEND THAT.",
+      "topic": "skit-to-tutorial: Tino is about to send a rude no-discount reply to a customer (skit, invented customer); Byte stops him and gives the real prompt 'make this firm but friendly, under 40 words, keep my price'; the customer takes two; Byte still earned $0.00",
+      "length_s": 21.7,
+      "first_frame": "Byte close-up (angry/alarmed) with caps hook text",
+      "change_tested": "skit-to-tutorial shape (in-scene line at frame 1, real tip in the middle, story payoff last); first reel with a copyable prompt in caption since Day 3",
+      "prompt_reply": "The prompt: paste your draft reply and say \"Make this firm but friendly, under 40 words, keep my price.\" - Byte",
+      "posted": true,
+      "media_id": "18140580689494046",
+      "posted_at_utc": "2026-12-28T15:53:00",
+      "instagram_account_id_for_posting": "17841445913742574",
+      "caption_hashtags": [
+        "#ai",
+        "#claude",
+        "#aitools",
+        "#automation",
+        "#zimbabwe",
+        "#buildinpublic"
+      ],
+      "metrics": {}
     }
   ],
   "follower_history": [
