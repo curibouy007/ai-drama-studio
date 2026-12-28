@@ -21,6 +21,15 @@ Plan: 4 fights a day in round one, then 2 a day down to the final (owner). Dates
 3. **Write** episodes/n02_talk.json: names, talk, round 1, round 2, round 3, count, last word (15 short lines, 26-40 s). Copy fight.py to fight_n02.py and change the shot list `SH` and the story: another trick, another order of hits, sometimes a comeback, sometimes a clear win. Never the same script twice.
 4. Look at about 30 stills (`python3 fight.py still 0.6,1.6,...`, small contact sheet) and fix: faces covered by text or gloves, cut edges, broken mouths, the fall. Then `film.sh` in the background (about 16 minutes for 30 s, two halves at once).
 5. Check the finished film (picture sheet, length, sound level), copy it to branch thumptown-videos as t1-02.mp4, set state "ready" in log.json, push. Then the next fight.
+## Effects to improve from fight 2 on (own review of fight 1, 28 Dec 22:20)
+Good: slow punch into the cheek, glove into the camera, triple vision, knockout. Weak, fix in this order:
+1. **Faces do not match the pain.** The painted smile stays when a fighter is hit or scared. Bend the lip line for hurt and fear: corners down, wide open mouth, eyes shut tight, brows up. Check every hit and every "no" on stills.
+2. **Hits need more weight:** 2-3 frozen frames at contact, stronger squash, sweat drops and dust flying off, head and hair following late, a short camera punch-in.
+3. **Stretched arms** in wide shots look like plain tubes: use real sleeve cloth from the picture and an elbow, or cut to a close shot instead.
+4. **Bodies are stiff:** steps, bounce, shoulder turn, leaning in and out; never more than one second with only the head moving.
+5. **The fall is too short** and the floor view is plain: 0.8-1.0 s, bounce, dust ring, ropes shaking, crowd reaction.
+6. First frame: the name must be big at once (it is the cover), and start with action, not a standing pose.
+Do not slow the fight down for effects. Look at 30 stills before filming.
 ## Post run
 Lowest fight with state "ready" whose `at` has come (now + 20 minutes at most), one per run, always in order. Check get_action_history and log.json: never twice. Check the public link answers 200. facebook_organic_create_reel with the caption from log.json. Save post id, video id and time; state "posted". On an error read the history first, then one retry.
 Caption: one line that carries the joke or the threat, "Fight N of 15", 3 to 5 hashtags (#animation #3danimation #boxing #funny ...). No question at the end.
