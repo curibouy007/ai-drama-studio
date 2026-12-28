@@ -25,19 +25,19 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 - **Facebook:** no confirmed page yet. Look for the names above on Facebook first (same makers often post there), then "in this town" reels.
 - The whole niche now uses "In this town / In this world, every..." as first line. **USE IT (owner, 27 Dec 2026: reach comes first).** The opening is a common format; the rule, story, characters and pictures stay our own.
 
-## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, real numbers; views against the account's own middle value)
+## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, 4 rows replaced and 1 updated on 28 Dec; real numbers; views against the account's own middle value)
 | Where | Account (followers) | First line / title | Views | x normal |
 |---|---|---|---|---|
 | Instagram | storytelling101tv (15.9K) | "In this town, your mum feels the cold so you never do" (caption: send this to the person who always asks if...) | **3M in 3 days** | 83x |
 | Instagram | inthistown1928 (2.3K) | "In this town, we never land" | 1.4M | 46x |
-| Instagram | drea_dora10 (735) | "In this town, women always win arguments" part 1/2 | 232.9K | 34x |
+| Instagram | _omegastudio_ (1.6K) | "In this world, you can only say I love you three times in your life" (posted 22 Dec) | **850.1K** | **150x** |
 | Instagram | oddelio_ (**38**) | "Every morning, a giant zipper pulls our town together" (mom across the street) | 119.8K | 48x |
-| Instagram | toytownmysteries (2.9K) | "every kid looks exactly like their dad" | 103.6K | 5.5x |
+| Instagram | hypoverse.exe (**75**) | "In this town, if you beat someone at chess, you get to give them one command" (25 Dec) | 240.2K | 105x |
 | Instagram | ro_bixie (**44**) | "My whole city lives in one shadow" | 85K | 9x |
 | Instagram | casualrobloxstories1 (260) | "My dad broke his TV" (sad, father and son) | 58.5K | 15x |
-| TikTok | fcfcfca197 (16.1K) | name rule, 94 s | 1.1M | 832x |
-| TikTok | nadia03130 (15.5K) | "everyone goes out partying", 109 s | 721.5K | 430x |
-| TikTok | vexaro_roblox0 (44.8K) | "If you beat the mayor's son, you become the mayor's son", 150 s, part 2 | 315.9K | 60x |
+| TikTok | fcfcfca197 (16.4K) | name rule, 94 s (23 Dec, still growing) | 1.2M | 908x |
+| TikTok | apki_zoniii (10.8K) | "This town, there are no mirrors", 142 s (23 Dec) | 296.1K | 245x |
+| TikTok | good_300866 (11.1K) | "In this town you get whatever rhymes with your name", 114 s (26 Dec) | 376.8K | 24x |
 | TikTok | kalemodyt (5.9K) | "Every morning, the giant on our hill gives my town one gold coin", 140 s | 277K | 80x |
 | TikTok | strange_town_tales (690) | "Birthday Auction" (father's sacrifice), 148 s | 183.7K | 57x |
 | YouTube | Flookus (168K) | "Mother May I", 2:33 | 8.2M | 15x |
@@ -52,9 +52,15 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 4. **TikTok winners run 89-177 s**, YouTube winners 57 s to 2:53. Our longest is 59 s. The long video of the night should be **80-100 s** when the story carries it.
 5. First line: "In this town," + a rule of at most 12 words, on screen AND spoken at 0:00, with the rule already happening.
 6. Fast cuts in almost all. Part 1/2 works on TikTok.
-Do not make: timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold: already used by others.
 
-**vidIQ is connected (free plan: 150 credits a month, 140 left on 27 Dec, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
+**New on 28 Dec (search of posts since 21 Dec, 24 results; pattern only):**
+7. **A limit on something everyone gives away for free** (words of love): the search's biggest Instagram breakout against its own account, 850K from 1.6K followers. The object with the limit is in close-up in the first frame. Our ep12 (hugs left) already tests this idea, so no second "limited love" story until its numbers are in.
+8. **A rule that gives one person power over another** works too: 240K from 75 followers. The viewer knows at once what could go wrong. Our way: the power is used kindly, inside a family or friendship.
+9. **Length on TikTok holds:** 11 of the 12 TikTok results run 73-225 s (the other is a 45-minute compilation). Keep the long video at 80 s or more when the story carries it.
+
+Do not make: timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+
+**vidIQ is connected (free plan: 150 credits a month, 120 left on 28 Dec, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
 
 ## Formula now (27 Dec 2026)
 
