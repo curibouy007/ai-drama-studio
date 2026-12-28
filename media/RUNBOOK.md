@@ -109,6 +109,9 @@ told honestly in public. Every episode is a short scene in Tino's room in Harare
   - Day 16 at 24 h (three videos, small numbers): fewest views (149; Day 15 had 160 at 24 h) but the best quality so far: 7.4 s average watch,
     9.1% watched to the end (Days 14-15: 6-7%), 10 likes, 2 new followers. The wish/mystery story holds people who stay, so keep that lane.
     The start is unchanged: 53-56% left at 3 s on all three videos, so the first 3 s is the thing to fix next.
+  - Day 17 at 24 h (four videos, small numbers): lowest on views (123 vs 149-160 at 24 h), likes (4) and full watches (3.7% vs 5.9-9.1%).
+    It is also the longest (21.9 s) and a sequel. It held best at 1 s (89%) but the same 53% at 3 s, then only 29% at 5 s (others 37-40%).
+    Instagram liked the same reel (best skip rate so far), so the two audiences differ. For TikTok, try 15-18 s and a story that needs no earlier episode.
 
 ## Research scope: worldwide
 

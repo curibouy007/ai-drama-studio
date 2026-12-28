@@ -1629,6 +1629,32 @@
             "16s": 0.07
           },
           "note": "Windsor served this from its cache; the exact age of the numbers is not stated"
+        },
+        "check_93h": {
+          "fetched_at_utc": "2026-12-28T18:22:00",
+          "hours_after_post": 93.4,
+          "video_id": "7722978445348605202",
+          "views": 247,
+          "reach": 241,
+          "avg_watch_s": 6.23,
+          "duration_s": 16.8,
+          "full_watch_rate": 0.0714,
+          "likes": 9,
+          "comments": 0,
+          "shares": 0,
+          "favorites": 1,
+          "new_followers": 1,
+          "account_followers": 10,
+          "retention": {
+            "1s": 0.81,
+            "3s": 0.55,
+            "5s": 0.43,
+            "7s": 0.35,
+            "9s": 0.26,
+            "10s": 0.19,
+            "16s": 0.07
+          },
+          "note": "cache_age empty in Windsor's answer"
         }
       }
     },
@@ -1785,6 +1811,32 @@
             "16s": 0.08
           },
           "note": "Windsor served this from its cache; the exact age of the numbers is not stated"
+        },
+        "check_72h": {
+          "fetched_at_utc": "2026-12-28T18:22:00",
+          "hours_after_post": 72.0,
+          "video_id": "7723308704967249170",
+          "views": 174,
+          "reach": 172,
+          "avg_watch_s": 5.85,
+          "duration_s": 17.003,
+          "full_watch_rate": 0.063,
+          "likes": 8,
+          "comments": 0,
+          "shares": 0,
+          "favorites": 1,
+          "new_followers": 0,
+          "account_followers": 10,
+          "retention": {
+            "1s": 0.85,
+            "3s": 0.53,
+            "5s": 0.37,
+            "7s": 0.25,
+            "9s": 0.18,
+            "10s": 0.17,
+            "16s": 0.08
+          },
+          "note": "cache_age empty in Windsor's answer"
         }
       }
     },
@@ -1897,6 +1949,32 @@
             "16s": 0.09
           },
           "note": "Windsor served this from its cache; the exact age of the numbers is not stated"
+        },
+        "check_48h": {
+          "fetched_at_utc": "2026-12-28T18:22:00",
+          "hours_after_post": 47.9,
+          "video_id": "7723681060290235669",
+          "views": 173,
+          "reach": null,
+          "avg_watch_s": 7.44,
+          "duration_s": 18.208,
+          "full_watch_rate": 0.1014,
+          "likes": 10,
+          "comments": 0,
+          "shares": 0,
+          "favorites": 0,
+          "new_followers": 2,
+          "account_followers": 10,
+          "retention": {
+            "1s": 0.84,
+            "3s": 0.53,
+            "5s": 0.4,
+            "7s": 0.29,
+            "9s": 0.23,
+            "10s": 0.22,
+            "16s": 0.11
+          },
+          "note": "cache_age empty in Windsor's answer"
         }
       }
     },
@@ -1971,6 +2049,34 @@
           "interactions": 0,
           "note": "Late jump: 21 reach at 10.8 h -> 104 at 23.8 h. Best skip rate of all 18 reels (36.5%), avg watch 8.5 s of 21.9 s (39%). 0 likes/shares/saves. The Tino-face sequel was NOT a flop: the 11 h read was wrong again (like Day 13). Windsor cache, account_name = tech.cky."
         }
+      },
+      "tiktok_metrics": {
+        "check_24h": {
+          "fetched_at_utc": "2026-12-28T18:22:00",
+          "hours_after_post": 24.0,
+          "video_id": "7724050911135337734",
+          "views": 123,
+          "reach": null,
+          "avg_watch_s": 6.84,
+          "duration_s": 21.867,
+          "full_watch_rate": 0.0374,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "favorites": 1,
+          "new_followers": 1,
+          "account_followers": 10,
+          "retention": {
+            "1s": 0.89,
+            "3s": 0.53,
+            "5s": 0.29,
+            "7s": 0.2,
+            "9s": 0.15,
+            "10s": 0.15,
+            "16s": 0.07
+          },
+          "note": "cache_age empty in Windsor's answer"
+        }
       }
     },
     {
@@ -1995,7 +2101,13 @@
         "#zimbabwe",
         "#buildinpublic"
       ],
-      "metrics": {}
+      "metrics": {},
+      "tiktok": {
+        "account": "tech.cky",
+        "posted_at_utc": "2026-12-28T18:22:47",
+        "caption": "My AI stopped me one second before I sent this reply 😬 Would you have sent it? Day 18 of 60\n\n#ai #claude #aitools #buildinpublic",
+        "result": "posted via Windsor (history: succeeded), no id returned; AI-generated label on"
+      }
     }
   ],
   "follower_history": [
