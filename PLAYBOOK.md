@@ -65,3 +65,15 @@ Zapier shares one daily upload quota between all its users. It answered 429 on 2
 
 ## Lessons
 - Race 1 after about 6 h (one video, treat as noise): Facebook 261 plays, 8.9 s of 27.6 s; TikTok 55 views, 11.5 s, 3.9 % watched to the end. People leave in the first third. Rounds 3-6 have a faster start; test it: boxes already falling in frame 1, lava on screen within 2 s, whole video 18-22 s (5 sections, lava time about 22-24).
+- **28 Dec 22:40, numbers per FORMAT** (young videos of different age: 2-21 h, so views are not comparable yet; watched = average seconds / length):
+  | format | rounds | Facebook plays | FB watched | TikTok views | TT watched | follows |
+  |---|---|---|---|---|---|---|
+  | tiles | 1 | 266 | 5.3 s / 37 % | 97 | 3.8 s / 27 % | 0 |
+  | dig | 1 | 217 | 5.8 s / 26 % | 41 | 7.7 s / 35 % | 0 |
+  | ring | 1 | 219 | 5.2 s / 26 % | 88 | 4.4 s / 22 % | 0 |
+  | lava | 2 | median 276 | median 25 % | median 142 | median 22 % | 0 |
+  | rain | 1 | just posted | - | - | - | - |
+  Every round so far stops near 220-310 Facebook plays, whatever the format: that looks like a first test audience, and nobody follows. Short videos win on % watched partly because they are short; in plain seconds lava race 1 is first (8.2 s). No format is dropped yet.
+- Rain (from the next rain round, not round 7) starts with coins already in the air: in rounds 6 and 7 the first 2.5 s have no coin to catch. The rain hook now sits above the boxes, not over their names.
+- 29 Dec slots: 08:40 rain, 12:40 tiles, 15:40 dig, 20:40 lava, 22:35 ring (mixed against 28 Dec). In the night run of 29 Dec compare again, then apply the 3/1/1 rule.
+- Plan B is due at 25 posted rounds (about 1 Jan evening) if the 300-view / follows rule is not met: have the new show designed by then.

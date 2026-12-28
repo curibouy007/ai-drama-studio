@@ -31,9 +31,9 @@ export function game(mode,seed){const R=rng(seed),w=new P.World({gravity:V(0,{ri
    for(const i of live){const b=B[i];if(b.hopNow){b.setLinearVelocity(V((R()-.5)*1.5,6.2+R()*3.2));b.setAngularVelocity((R()-.5)*7);b.hopNow=0}if(sc[i]>=rows&&win<0){win=i;over=t+1.3;ev.push({t,e:'finish',i,pl:1})}}
    const st=live.filter(i=>Math.abs(B[i].getLinearVelocity().y)<.1);for(const i of st)B[i].hopNow=1};LEN=34}
  if(mode=='rain'){wall.createFixture(new P.Box(W,.5,V(0,-7.9),0),{friction:.5});C.o.push({k:'bar',x:0,y:-7.9,w:10.4,h:1,a:0});for(const[x,y,l]of[[-3.4,-4.2,2.8],[3.4,-4.2,2.8],[0,-.8,3]]){C.o.push({k:'bar',x,y,w:l,h:.36,a:0});wall.createFixture(new P.Box(l/2,.18,V(x,y),0),{friction:.5,restitution:.1})}
-  B=[];sh.forEach((i,p)=>B[i]=mk(i,(p-2.5)*1.7,-6.6));const N=54,co=[];for(let k=0;k<N;k++){const T0=.2+k*.265+R()*.1;add({coin:1},{gone:1});co.push({T0,x:(R()-.5)*9,y:10,v:3+R()*1.6,k})}
+  B=[];sh.forEach((i,p)=>B[i]=mk(i,(p-2.5)*1.7,-6.6));const N=54,co=[];for(let k=0;k<N;k++){const T0=.2+k*.265+R()*.1;add({coin:1},{gone:1});const v=3+R()*1.6,pre=T0<2.4;co.push({T0:pre?0:T0,x:(R()-.5)*9,y:pre?10-(2.4-T0)*4.5:10,v,k})}
   const hop=hopper(11.5,5.2,.42),pos={};dynPos=()=>co.map(c=>c.on?[f3(c.x),f3(c.y),0]:0);C.timer=15;
-  tick=()=>{for(const c of co){if(!c.on&&!c.d&&t>c.T0)c.on=1;if(c.on){c.y=Math.max(c.y-c.v*dt,-6.95);for(const i of live){const p=B[i].getPosition();if(t<15&&Math.hypot(p.x-c.x,p.y-c.y)<.95){c.on=0;c.d=1;sc[i]++;scT[i]=t;ev.push({t,e:'coin',i,x:c.x,y:c.y});break}}}}
+  tick=()=>{for(const c of co){if(!c.on&&!c.d&&t>=c.T0)c.on=1;if(c.on){c.y=Math.max(c.y-c.v*dt,-6.95);for(const i of live){const p=B[i].getPosition();if(t<15&&Math.hypot(p.x-c.x,p.y-c.y)<.95){c.on=0;c.d=1;sc[i]++;scT[i]=t;ev.push({t,e:'coin',i,x:c.x,y:c.y});break}}}}
    hop(i=>{const p=B[i].getPosition();const n=co.filter(c=>c.on).map(c=>[Math.abs(c.x-p.x)+Math.abs(c.y-p.y)*.5+R()*3,c]).sort((a,b)=>a[0]-b[0])[0];return n?Math.max(-1,Math.min(1,(n[1].x-p.x)/3+(R()-.5)*.7)):(R()-.5)*2});
    if(t>=15&&win<0){win=order()[0];over=t+1.3;ev.push({t,e:'finish',i:win,pl:1})}};LEN=18}
  const order=()=>mode=='ring'||mode=='tiles'?[...live].sort((a,b)=>mode=='tiles'?B[b].getPosition().y-B[a].getPosition().y||a-b:a-b).concat([...out].reverse()):[0,1,2,3,4,5].sort((a,b)=>sc[b]-sc[a]||scT[a]-scT[b]||a-b);

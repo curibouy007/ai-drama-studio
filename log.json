@@ -461,6 +461,225 @@
    },
    "metrics": {},
    "testing": "format test 28 Dec: rain"
+  },
+  {
+   "race": 7,
+   "file": "race7.mp4",
+   "mods": [
+    "rain"
+   ],
+   "format": "rain",
+   "theme": "ocean",
+   "seed": 116,
+   "winner": "ZUZU",
+   "place": [
+    "ZUZU",
+    "BOLT",
+    "MOSS",
+    "PIP",
+    "TOFU",
+    "HONEY"
+   ],
+   "gain": [
+    3,
+    5,
+    10,
+    2,
+    7,
+    1
+   ],
+   "total": [
+    41,
+    23,
+    53,
+    29,
+    45,
+    24
+   ],
+   "secs": 19.9,
+   "lead_changes": 7,
+   "status": "ready",
+   "title": "15 seconds to catch the leader \ud83e\ude99 Boxbux League #shorts",
+   "caption": "ZUZU leads the season by 5. Fifteen seconds of coins, and the top 3 finish one coin apart \ud83e\ude99 Who's your box?\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 29 Dec: 2nd rain, morning slot; hook above the boxes"
+  },
+  {
+   "race": 8,
+   "file": "race8.mp4",
+   "mods": [
+    "tiles"
+   ],
+   "format": "tiles",
+   "theme": "mint",
+   "seed": 148,
+   "winner": "BOLT",
+   "place": [
+    "BOLT",
+    "ZUZU",
+    "HONEY",
+    "TOFU",
+    "PIP",
+    "MOSS"
+   ],
+   "gain": [
+    2,
+    1,
+    7,
+    3,
+    10,
+    5
+   ],
+   "total": [
+    43,
+    24,
+    60,
+    32,
+    55,
+    29
+   ],
+   "secs": 15.0,
+   "lead_changes": 0,
+   "status": "ready",
+   "title": "Stop moving and you fall in LAVA \ud83c\udf0b Boxbux League #shorts",
+   "caption": "Every tile you touch falls. Watch how many go at the same time \ud83c\udf0b\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 29 Dec: 2nd tiles, 12:40 slot"
+  },
+  {
+   "race": 9,
+   "file": "race9.mp4",
+   "mods": [
+    "dig"
+   ],
+   "format": "dig",
+   "theme": "night",
+   "seed": 83,
+   "winner": "BOLT",
+   "place": [
+    "BOLT",
+    "TOFU",
+    "ZUZU",
+    "MOSS",
+    "PIP",
+    "HONEY"
+   ],
+   "gain": [
+    2,
+    3,
+    5,
+    7,
+    10,
+    1
+   ],
+   "total": [
+    45,
+    27,
+    65,
+    39,
+    65,
+    30
+   ],
+   "secs": 23.6,
+   "lead_changes": 7,
+   "status": "ready",
+   "title": "5 bux behind... can BOLT dig his way back? \u26cf\ufe0f Boxbux League #shorts",
+   "caption": "BOLT is 5 bux behind ZUZU. Eleven blocks each, first one through wins \u26cf\ufe0f Who are you picking?\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 29 Dec: 2nd dig, 15:40 slot"
+  },
+  {
+   "race": 10,
+   "file": "race10.mp4",
+   "mods": [
+    "bumpers",
+    "zigzag",
+    "spinners",
+    "pegs",
+    "funnel"
+   ],
+   "format": "lava",
+   "theme": "candy",
+   "seed": 12,
+   "winner": "BOLT",
+   "place": [
+    "BOLT",
+    "HONEY",
+    "MOSS",
+    "TOFU",
+    "ZUZU",
+    "PIP"
+   ],
+   "gain": [
+    1,
+    7,
+    2,
+    5,
+    12,
+    10
+   ],
+   "total": [
+    46,
+    34,
+    67,
+    44,
+    77,
+    40
+   ],
+   "secs": 24.2,
+   "lead_changes": 5,
+   "status": "ready",
+   "title": "65 vs 65: the lava breaks the tie \ud83c\udf0b Boxbux League #shorts",
+   "caption": "BOLT 65, ZUZU 65. One of them does not make it down \ud83c\udf0b\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 29 Dec: 3rd lava, first with the fast start and 5 sections, 20:40 slot"
+  },
+  {
+   "race": 11,
+   "file": "race11.mp4",
+   "mods": [
+    "ring"
+   ],
+   "format": "ring",
+   "theme": "ocean",
+   "seed": 105,
+   "winner": "PIP",
+   "place": [
+    "PIP",
+    "TOFU",
+    "BOLT",
+    "ZUZU",
+    "MOSS",
+    "HONEY"
+   ],
+   "gain": [
+    10,
+    2,
+    3,
+    7,
+    5,
+    1
+   ],
+   "total": [
+    56,
+    36,
+    70,
+    51,
+    82,
+    41
+   ],
+   "secs": 18.8,
+   "lead_changes": 0,
+   "status": "ready",
+   "title": "BOLT won 3 in a row. Who stops him? \ud83d\ude31 Boxbux League #shorts",
+   "caption": "BOLT won the last 3 rounds. Now the ring is breaking and only the last box inside wins \ud83d\ude31 Who stops him?\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "format test 29 Dec: 2nd ring, 22:35 slot"
   }
  ]
 }
