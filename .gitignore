@@ -1,6 +1,7 @@
 node_modules
 build
 scene.js
+sound.py
 *.wav
 *.onnx
 *.bin

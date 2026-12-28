@@ -1,0 +1,12 @@
+{"start":0.08,"cast":{"ann":["am_michael",1.25,1.0],"biscuit":["am_onyx",1.12,0.86],"granny":["bf_emma",1.05,1.16]},"lines":[
+["biscuit","Wait. I have to fight a grandma?",0.15],
+["granny","Finish your vegetables first, dear.",0.25],
+["ann","Round one! Fight!",0.3],
+["biscuit","Stand still!",0.85],
+["granny","Too slow, sweetheart.",0.2],
+["biscuit","Got you!",0.6],
+["ann","Oh no! Granny is in the ropes!",0.2],
+["granny","Thunder! Punch!",0.95],
+["biscuit","Is it, tea time?",0.75],
+["ann","One! Two! Three! Granny wins!",0.3,0.82],
+["granny","Who's next?",1.3]]}
