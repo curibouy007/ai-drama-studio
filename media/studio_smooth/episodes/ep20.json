@@ -1,0 +1,13 @@
+{"title":"Deleted messages float","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, every message you delete floats over your head.","pause":0.2},
+{"who":"nar","say":"Everyone's is small. Mine is forty-seven.","pause":0.25},
+{"who":"nar","say":"All to one friend, after one stupid fight.","pause":0.25},
+{"who":"nar","say":"Every night I typed sorry. And deleted it.","pause":0.3},
+{"who":"nar","say":"Today I walked past his house.","pause":0.2},
+{"who":"nar","say":"His number was fifty too.","pause":0.4},
+{"who":"byte","say":"Just send one.","pause":0.3},
+{"who":"nar","say":"So I pressed send.","pause":0.3},
+{"who":"nar","say":"Mine went to zero. And so did his.","pause":0.3},
+{"who":"nar","say":"He pressed send at the same second.","pause":0.1}],
+"cta_seconds":1.4}

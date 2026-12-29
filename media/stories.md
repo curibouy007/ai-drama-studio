@@ -1,6 +1,6 @@
 # Tech stories: ideas (best first; tick when used; keep at most 12)
 - [x] t19 "In this world, your phone battery is YOUR battery." Robot gives his own charge.
-- [ ] "In this world, everyone can see the message you typed and deleted." Words float over heads; Tino walks past a friend with "I miss you" above him. End: he presses send.
+- [x] t20 "In this world, every message you delete floats over your head." (made 29 Dec). Was: "everyone can see the message you typed and deleted." Words float over heads; Tino walks past a friend with "I miss you" above him. End: he presses send.
 - [ ] "In this world, you get ONE undo button." Tino saves it for years, small disasters go by, uses it at last to give Byte back something he broke.
 - [ ] "In this world, the mute button works on people." Fun first (barking dog, neighbour), then he mutes his robot by mistake and the house is too quiet.
 - [ ] "My robot's memory is full. To save a new day, he must delete an old one." Counter of days; Byte deletes himself learning to talk, keeps the day they met.
