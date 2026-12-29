@@ -1,6 +1,92 @@
 {
-  "videos": [
-    {"slug": "kodak", "type": "long", "topic": "Kodak", "title": "Kodak Invented the Digital Camera. So Why Did It Fail?", "id": "xkmKdQ0iJ8g", "published": "2026-12-29", "thumbnail": "pending: phone not verified"}
-  ],
-  "lessons": []
+ "videos": [
+  {
+   "slug": "kodak",
+   "type": "long",
+   "topic": "Kodak",
+   "title": "Kodak Invented the Digital Camera. So Why Did It Fail?",
+   "id": "xkmKdQ0iJ8g",
+   "published": "2026-12-29",
+   "thumbnail": "pending: phone not verified"
+  },
+  {
+   "slug": "vasa",
+   "type": "short",
+   "topic": "Warship Vasa, 1628",
+   "title": "This Warship Sank 1,300 Metres Into Its First Voyage #Shorts",
+   "id": "xEY7OdFKZWc",
+   "publish_at": "2026-12-30T12:20:00+02:00",
+   "seconds": 56,
+   "sources": [
+    "https://www.vasamuseet.se/en/vasa-history/disaster",
+    "https://www.irishtimes.com/world/europe/2023/05/16/the-vasa-was-one-of-the-most-powerful-ships-in-the-world-for-about-20-minutes",
+    "https://theworld.org/stories/2013/08/15/swedish-preservationists-document-likely-cause-sinking-ancient-sailing-ship",
+    "https://www.andrew.cmu.edu/course/67-325/vasa.html"
+   ]
+  },
+  {
+   "slug": "mars-climate-orbiter",
+   "type": "short",
+   "topic": "Mars Climate Orbiter, 1999",
+   "title": "NASA Lost a $125 Million Spacecraft to a Unit Mix-Up #Shorts",
+   "id": "OQt83pLhfwU",
+   "publish_at": "2026-12-30T16:40:00+02:00",
+   "seconds": 53,
+   "sources": [
+    "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf",
+    "https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2009-08-01-themarsclimateorbitermishap.pdf",
+    "https://spectrum.ieee.org/why-the-mars-probe-went-off-course"
+   ]
+  },
+  {
+   "slug": "blockbuster",
+   "type": "long",
+   "topic": "Blockbuster (Total Access, debt, Icahn, Keyes)",
+   "title": "Blockbuster Was Beating Netflix. Then It Switched It Off.",
+   "id": "plBPWcNKBNg",
+   "publish_at": "2026-12-30T19:30:00+02:00",
+   "seconds": 678,
+   "thumbnail": "pending: phone not verified",
+   "playlist": "PLPlRGwlWlBEI",
+   "sources": [
+    "https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html",
+    "https://dallasnews.com/business/2010/05/08/blockbuster-is-trying-to-turn-it-around",
+    "https://time.com/archive/6597696/how-blockbuster-failed-at-failing",
+    "https://www.aol.com/2013/11/14/how-blockbuster-almost-beat-netfilx/",
+    "https://www.sec.gov/Archives/edgar/data/0001085734/000119312505063510/d10k.htm",
+    "https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo",
+    "https://www.marketplace.org/story/2020/09/08/ceo-reed-hastings-on-how-netflix-beat-blockbuster",
+    "https://fortune.com/2024/03/08/netflix-did-not-kill-blockbuster-former-ceo-james-keyes/",
+    "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+    "https://www.inc.com/sam-blum/blockbusters-ending-wasnt-a-horror-show-says-the-ceo-who-tried-to-save-it.html",
+    "https://www.homemediamagazine.com/blockbuster/icahn-antioco-opine-blockbuster-fall-23394",
+    "https://www.gurufocus.com/news/128669/carl-icahn-on-his-worst-investment-ever--blockbuster",
+    "https://www.kornferry.com/insights/articles/how-blockbuster-became-house-of-cards",
+    "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens",
+    "https://en.wikipedia.org/wiki/Blockbuster_(retailer)"
+   ]
+  },
+  {
+   "slug": "blockbuster-enron",
+   "type": "short",
+   "topic": "Blockbuster and Enron video on demand, 2000",
+   "title": "Blockbuster Tried Streaming in 2000. With Enron. #Shorts",
+   "id": "rW3y9-btMAk",
+   "publish_at": "2026-12-30T23:10:00+02:00",
+   "seconds": 49,
+   "sources": [
+    "https://www.sec.gov/litigation/litreleases/lr18030.htm",
+    "https://www.soundandvision.com/content/blockbuster-baffled-enron-claims",
+    "https://www.eweek.com/small-business/freeze-frame/",
+    "https://www.inc.com/quora/how-early-streaming-video-led-to-unraveling-of-enron-scandal.html"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "date": "2026-12-29",
+   "numbers": "1 public video (Kodak), 2 views, 0 subscribers, no analytics rows yet",
+   "lesson": "Too little data to judge anything. No change made because of numbers."
+  }
+ ]
 }
