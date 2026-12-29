@@ -226,6 +226,35 @@
       "comments": 0,
       "new_followers": 1
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 1283,
+      "reach": 906,
+      "avg_watch_s": 12.0,
+      "skip_rate": 0.242,
+      "likes": 8,
+      "shares": 0,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 694,
+      "replays": 129,
+      "avg_watch_s": 7.7,
+      "reactions": 12,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 111,
+      "avg_watch_s": 13.0,
+      "full_watch_rate": 0.2595,
+      "likes": 6,
+      "comments": 0,
+      "new_followers": 1
+     }
     }
    ],
    "note": "file removed from the videos branch on 26 Dec (posted everywhere, only the newest 10 stay)"
@@ -457,6 +486,35 @@
       "comments": 0,
       "new_followers": 0
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 1278,
+      "reach": 977,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.404,
+      "likes": 13,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 301,
+      "replays": 55,
+      "avg_watch_s": 4.8,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 167,
+      "avg_watch_s": 9.75,
+      "full_watch_rate": 0.2215,
+      "likes": 4,
+      "comments": 0,
+      "new_followers": 0
+     }
     }
    ]
   },
@@ -633,6 +691,35 @@
       "views": 65,
       "avg_watch_s": 8.06,
       "full_watch_rate": 0.1196,
+      "likes": 1,
+      "comments": 0,
+      "new_followers": 1
+     }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 293,
+      "reach": 235,
+      "avg_watch_s": 8.9,
+      "skip_rate": 0.381,
+      "likes": 3,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 280,
+      "replays": 58,
+      "avg_watch_s": 6.5,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 65,
+      "avg_watch_s": 8.15,
+      "full_watch_rate": 0.123,
       "likes": 1,
       "comments": 0,
       "new_followers": 1
@@ -833,6 +920,35 @@
       "comments": 0,
       "new_followers": 0
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 153,
+      "reach": 138,
+      "avg_watch_s": 8.3,
+      "skip_rate": 0.368,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 288,
+      "replays": 40,
+      "avg_watch_s": 6.9,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 56,
+      "avg_watch_s": 10.18,
+      "full_watch_rate": 0.1479,
+      "likes": 2,
+      "comments": 0,
+      "new_followers": 0
+     }
     }
    ],
    "youtube_version": "ep03b.mp4: new looping ending without a question (25 Dec)"
@@ -986,6 +1102,35 @@
        "end": 0.3
       }
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 1977,
+      "reach": 1269,
+      "avg_watch_s": 16.2,
+      "skip_rate": 0.242,
+      "likes": 12,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 5762,
+      "replays": 1811,
+      "avg_watch_s": 13.3,
+      "reactions": 56,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 291,
+      "avg_watch_s": 14.48,
+      "full_watch_rate": 0.3323,
+      "likes": 6,
+      "comments": 0,
+      "new_followers": 0
+     }
     }
    ]
   },
@@ -1114,6 +1259,35 @@
        "10s": 0.46,
        "end": 0.15
       }
+     }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 164,
+      "reach": 129,
+      "avg_watch_s": 15.8,
+      "skip_rate": 0.391,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 252,
+      "replays": 50,
+      "avg_watch_s": 16.0,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 178,
+      "avg_watch_s": 23.96,
+      "full_watch_rate": 0.2016,
+      "likes": 9,
+      "comments": 1,
+      "new_followers": 4
      }
     }
    ]
@@ -1247,6 +1421,35 @@
        "end": 0.45
       }
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 1673,
+      "reach": 1081,
+      "avg_watch_s": 11.3,
+      "skip_rate": 0.317,
+      "likes": 13,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 301,
+      "replays": 74,
+      "avg_watch_s": 8.1,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 233,
+      "avg_watch_s": 13.1,
+      "full_watch_rate": 0.4712,
+      "likes": 7,
+      "comments": 0,
+      "new_followers": 1
+     }
     }
    ]
   },
@@ -1364,6 +1567,35 @@
        "end": 0.13
       }
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 1492,
+      "reach": 1091,
+      "avg_watch_s": 31.8,
+      "skip_rate": 0.267,
+      "likes": 62,
+      "shares": 2,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 264,
+      "replays": 33,
+      "avg_watch_s": 6.4,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 53,
+      "avg_watch_s": 19.57,
+      "full_watch_rate": 0.1429,
+      "likes": 3,
+      "comments": 0,
+      "new_followers": 0
+     }
     }
    ]
   },
@@ -1465,6 +1697,42 @@
        "end": 0.36
       }
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 141,
+      "reach": 99,
+      "avg_watch_s": 11.1,
+      "skip_rate": 0.333,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 319,
+      "replays": 68,
+      "avg_watch_s": 7.9,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 308,
+      "avg_watch_s": 15.47,
+      "full_watch_rate": 0.3752,
+      "likes": 16,
+      "comments": 0,
+      "new_followers": 4,
+      "retention": {
+       "1s": 0.9,
+       "3s": 0.74,
+       "5s": 0.64,
+       "10s": 0.52,
+       "end": 0.35
+      }
+     }
     }
    ]
   },
@@ -1548,6 +1816,42 @@
        "end": 0.09
       }
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 1254,
+      "reach": 1023,
+      "avg_watch_s": 20.6,
+      "skip_rate": 0.344,
+      "likes": 47,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 202,
+      "replays": 9,
+      "avg_watch_s": 2.3,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 43,
+      "avg_watch_s": 14.99,
+      "full_watch_rate": 0.0729,
+      "likes": 1,
+      "comments": 0,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.82,
+       "3s": 0.64,
+       "5s": 0.5,
+       "10s": 0.36,
+       "end": 0.08
+      }
+     }
     }
    ]
   },
@@ -1608,6 +1912,34 @@
       "avg_watch_s": 5.7,
       "reactions": 1
      }
+    },
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "facebook": {
+      "plays": 276,
+      "replays": 54,
+      "avg_watch_s": 5.6,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 66,
+      "avg_watch_s": 11.95,
+      "full_watch_rate": 0.3175,
+      "likes": 2,
+      "comments": 0,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.91,
+       "3s": 0.76,
+       "4s": 0.63,
+       "5s": 0.57,
+       "10s": 0.41,
+       "end": 0.29
+      }
+     }
     }
    ]
   },
@@ -1656,7 +1988,36 @@
      "id": "3426319984424481",
      "at": "2026-12-28T19:38+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "facebook": {
+      "plays": 258,
+      "replays": 38,
+      "avg_watch_s": 3.8,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0
+     },
+     "tiktok": {
+      "views": 222,
+      "avg_watch_s": 14.44,
+      "full_watch_rate": 0.3258,
+      "likes": 4,
+      "comments": 0,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.89,
+       "3s": 0.7,
+       "5s": 0.61,
+       "10s": 0.5,
+       "end": 0.31
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ep12",
@@ -1695,7 +2056,93 @@
      "id": "18672094309033538",
      "at": "2026-12-28T21:14+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-29T02:15+02:00",
+     "note": "YouTube not readable (Windsor's daily API quota used up)",
+     "instagram": {
+      "views": 1740,
+      "reach": 1280,
+      "avg_watch_s": 38.6,
+      "skip_rate": 0.3,
+      "likes": 37,
+      "shares": 0,
+      "saves": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "ep13",
+   "name": "In this town, the clock stops one minute before New Year",
+   "seconds": 65.5,
+   "style": "smooth narrated, family cast, LONG",
+   "made_for": "Instagram first (ep12, long story with feeling, is our fastest start there: 1,740 views and 38.6 s watched in 5 hours); only for 30-31 December and New Year's Day",
+   "hook": "In this town, the clock stops one minute before New Year.",
+   "caption": "In this town, the clock stops one minute before New Year, and one person can still move 🎆 Send this to somebody who should not be alone tonight.",
+   "youtube_title": "In This Town, The Clock STOPS One Minute Before New Year 🎆 #shorts",
+   "hashtags": [
+    "#inthistown",
+    "#newyear",
+    "#animation",
+    "#3danimation",
+    "#storytime"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "in this town",
+    "new year story",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "RETENTION: on TikTok every video loses 35-50% of its viewers between 1 s and 5 s. Here the picture itself changes at 1.4 s (a loud party freezes, dad hangs in the air, the clock on screen jumps from 11:58 to 11:59), and the next change comes every 2 s. A question stays open from 6.5 s (what will he fix?) to 34 s, and a second one is answered only in the last sentence. LENGTH: 65 s, a little shorter than ep12 (71 s). SEASON: first story tied to one night",
+   "pattern": "'In this town' + a limit everybody understands (one minute, one thing to fix) + hidden kindness found out later (storytelling101tv, Birthday Auction) + twist that explains the start + send-this line",
+   "ending": "twist (grandma did the same for him last year), follow line as in ep12",
+   "loop": false,
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "cast": "family + street",
+   "format": "in this town",
+   "posts": {}
+  },
+  {
+   "id": "ep14",
+   "name": "In this town, everybody can hear what dogs say",
+   "seconds": 21.7,
+   "style": "smooth narrated, new talking dog, SHORT",
+   "made_for": "TikTok first (short and visual at 11:37 is watched to the end by 33-47%), and Facebook (dog owners)",
+   "hook": "In this town, everybody can hear what dogs say.",
+   "caption": "In this town, everybody can hear what dogs say. Mine only knows one sentence 🐶 Send this to someone with a dog.",
+   "youtube_title": "In This Town, Everybody Can Hear What DOGS Say 🐶🥹 #shorts",
+   "hashtags": [
+    "#inthistown",
+    "#dog",
+    "#animation",
+    "#3danimation",
+    "#storytime"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "in this town",
+    "dog story",
+    "funny dog",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "RETENTION: ep10 fell from 76% to 63% between second 3 and 4, ep11 from 78% to 64% between 2 and 4, while the voice was still explaining. Here two talking dogs are on screen in frame one, a joke comes at 1.8 s, and a SECOND VOICE (the dog) shouts at 4.6 s and again every 2 s. Words also stand in speech bubbles, so it works without sound. Counter gets smaller each time (8 hours, 2 minutes, 0.2 seconds). FACEBOOK: ep11 (3.8 s watched) showed the counter alone does not repeat the hit; now an animal and a joke instead",
+   "pattern": "'In this town' + rule already happening in frame one + the same line again and again in a new place (ep10) + one quiet turn with feeling + send-this line",
+   "ending": "payoff, then back to the first shout",
+   "loop": true,
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "cast": "family + street",
+   "format": "in this town",
+   "posts": {}
   }
  ],
  "account_totals": [
@@ -1758,6 +2205,13 @@
    "instagram_followers": 1,
    "tiktok_followers": 9,
    "note": "YouTube and Facebook followers not read this time (YouTube quota used up)"
+  },
+  {
+   "read_at": "2026-12-29T02:15+02:00",
+   "instagram_followers": 1,
+   "tiktok_followers": 10,
+   "tiktok_likes": 61,
+   "note": "YouTube and Facebook followers not read (YouTube quota used up at 02:15 again). No comments, shares on any Facebook video"
   }
  ]
 }

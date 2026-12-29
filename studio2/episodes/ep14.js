@@ -1,0 +1,46 @@
+// EPISODE 14 (short): in this town, everybody can hear what dogs say
+const G={WCOL:{DOGS:'#ffd23e',SAY:'#ffd23e',ONE:'#ffd23e',SCHOOL:'#5ad1ff',BATHROOM:'#5ad1ff',BLINKED:'#5ad1ff',SAD:'#8fa8ff',NOTHING:'#8fa8ff',CLOSE:'#ff7fb0',BISCUIT:'#ffd23e'}};
+const X=mkStage(),{light,on,lamp}=X;const D=Math.round((NEND+.35)*10)/10;const FM=mkFamily(),Q=mkSets(),{K:KY,L,M}=FM,Y=mkCrowd(FM),{N1,N2,spark}=Y;
+const DG=mkDog(),D1=mkDog({fur:'#f4f0ea',ear:'#3a3f55',white:'#ffffff',collar:'#ff5a4a'}),D2=mkDog({fur:'#4a3a38',ear:'#2a1f22',white:'#e8c49a',collar:'#ffd23e'}),say=mkBubbles(4);
+// ball, biscuit, bathroom wall, front door
+const BL=sph(.34,std('#ff5a4a',{roughness:.35}));S.add(BL);
+const BI=new THREE.Group();S.add(BI);{const m=std('#d9944a',{bumpMap:fab,bumpScale:2,roughness:.8});put(rb(1.0,.34,.2,.1,m),0,0,0,BI);for(const s of[-1,1])for(const u of[-1,1])put(sph(.23,m),s*.5,u*.16,0,BI).scale.z=.55}
+const BT=new THREE.Group();S.add(BT);{Q.wall(BT,std('#fff',{roughness:.25,map:cv(512,512,(g,w,h)=>{g.fillStyle='#e8fbff';g.fillRect(0,0,w,h);for(let y=0;y<4;y++)for(let x=0;x<4;x++){g.fillStyle=(x+y)%2?'#7fd6e8':'#a6e6f2';g.beginPath();g.roundRect(x*128+5,y*128+5,118,118,14);g.fill()}},1,[3.2,2.4])}));Q.floor(BT,std('#fff',{roughness:.3,map:cv(256,256,(g)=>{for(let y=0;y<2;y++)for(let x=0;x<2;x++){g.fillStyle=(x+y)%2?'#fff':'#ffc9dc';g.fillRect(x*128,y*128,128,128)}},1,[5,6])}));put(rb(3.0,3.4,.2,.3,std('#fff3d8',{roughness:.3})),2.3,6.6,-3.85,BT);put(new THREE.Mesh(new THREE.PlaneGeometry(2.5,2.9),new THREE.MeshStandardMaterial({color:'#cfefff',roughness:.05,metalness:.6,envMapIntensity:1.4})),2.3,6.6,-3.73,BT);put(rb(2.6,.6,1.5,.25,std('#fff',{roughness:.15})),2.3,3.4,-3.1,BT);put(cyl(.3,.4,3.0,std('#fff',{roughness:.15})),2.3,1.6,-3.3,BT);put(rb(.7,2.2,.18,.08,std('#ff7fb0',{bumpMap:fab,bumpScale:4})),-3.2,5.2,-3.7,BT);put(rb(1.2,.1,.1,.04,std('#e8b548',{metalness:.5,roughness:.3})),-3.2,6.3,-3.6,BT)}
+const DR=new THREE.Group();S.add(DR);{put(rb(3.0,7.0,.2,.08,std('#12807a',{roughness:.5})),0,3.5,0,DR);put(rb(3.5,.3,.4,.08,frame),0,7.15,0,DR);for(const s of[-1,1])put(rb(.3,7.2,.4,.08,frame),s*1.65,3.6,0,DR);for(const s of[-1,1])for(const y of[2.0,5.0])put(rb(1.0,2.2,.1,.08,std('#16968e',{roughness:.5})),s*.68,y,.12,DR);put(sph(.15,Q.brass),1.15,3.4,.25,DR)}
+const BP=rb(1.0,1.2,.5,.2,std('#ff5a4a',{bumpMap:fab}));put(BP,0,.85,-.55,KY.T);
+const TBR=new THREE.Group();S.add(TBR);put(rb(.1,.95,.1,.04,std('#ff7fb0',{roughness:.3})),0,0,0,TBR);put(rb(.14,.26,.2,.05,std('#fff')),0,.48,.1,TBR);
+const HIDE=[BL,BI,BT,DR,BP,TBR,DG.G,D1.G,D2.G];
+const AWAY=(s,t,t0,c='#ffd23e')=>{const k=.6+.4*E.back(cl((t-t0)/.22));(G.BIG=G.BIG||[]).push(['GONE FOR',540,250,62,'#fff',1],[s,540,350,s.length>8?112:128,c,k])};
+const pop_=(t,t0,d=.22)=>E.back(cl((t-t0)/d));const room=(m='in')=>{light(m,0,3,0);on(Q.living)};const dt=t=>.35+.65*Math.abs(Math.sin(t*15));
+const CB='YOU CAME|BACK!',b0=ST[2],b1=ST[4],b2=ST[6],b3=ST[8],b4=ST[13];
+const HOLD={aL:[-1.35,-.32,0,-.75],aR:[-1.35,-.32,0,-.75]};
+const SHOTS=[
+// frame one: the rule is already happening
+[0,(u,q,t)=>{light('out',0,3,1);X.city();look(0,4.2,16.6-1.3*q,0,3.0,0,36);
+ act(KY,{x:0,z:-1.0,hy:.35*sw(t,3.2),aL:[-2.2,.45,0,-1.5],aR:[-2.2,.45,0,-1.5],f:{eye:1.15,mouth:'happy',px:.8*sw(t,3.2),py:.6,brow:-20}});
+ D1.pose(t,{x:-1.95,y:.6*Math.abs(sw(t,7)),z:1.8,ry:.3,s:1.12,hx:-.1,open:dt(t),ear:.35*Math.abs(sw(t,7)),by:.05});D2.pose(t,{x:1.95,z:1.8,ry:-.3,s:1.12,sit:1,hx:-.1,open:.6*dt(t+.5),by:.08,wv:14});on(BL);BL.position.set(-.55,.4,3);
+ say(0,'BALL!|BALL!',270,560,470,{tail:1,pop:pop_(t,-.2)});say(1,'IS THAT|CHEESE?',800,610,500,{tail:-1,pop:pop_(t,.1)})}],
+[at(0,'WHAT')-.08,(u,q,t)=>{light('out',0,2,1);X.city();look(.05,1.8,7.4-.7*q,0,1.35,1,36);D1.pose(t,{x:.25,z:1.2,s:.62,ry:-.15,open:.5*dt(t),brow:.45,wag:.2});act(N2,{x:-2.0,z:-.8,f:{mouth:'smile',px:.5,py:.8}});say(0,'I AM A|WOLF.',540,420,720,{tail:1,pop:pop_(t,at(0,'WHAT')-.05)})}],
+[ST[1],(u,q,t)=>{room();look(0,4.0,13.4-1.2*q,0,3.75,0,36);act(KY,{x:-1.05,z:.2,ry:.35,hx:.16,aL:[-.95,.35,0,-.7],aR:[-.1,.15],hand:-.4,fing:-.1,f:{mouth:'smile',px:.6,py:.5,brow:-10,open:blink(u,[.7])}});DG.pose(t,{x:1.15,z:1.0,ry:-.45,s:1.15,sit:1,hx:-.32,hy:-.15,open:.25,ear:.05})}],
+// 1: school
+[b0-.06,(u,q,t)=>{room();const k=E.out(cl(u/.3));look(0,3.9,10.8-1.6*k,0,3.95,0,36);DG.pose(t,{x:0,y:.9*Math.sin(Math.PI*cl(u/.5))+.1,z:1.2+.5*k,s:1.35,rx:-.35*k,hx:.25*k,open:dt(t),ear:.75*k,eye:1.08,legs:[-.9*k,.5*k],by:.08});say(0,CB,540,400,900,{tail:1,c:'#e2324a',pop:pop_(t,b0-.02)})}],
+[ST[3],(u,q,t)=>{room();on(DR,BP);DR.position.set(.1,0,-2.7);look(0,4.5,14.6-.6*q,0,4.2,0,36);AWAY('8 HOURS',t,ST[3]);act(KY,{x:0,z:-.6+1.0*q,y:.05*Math.abs(sw(t,8)),lL:[-.4*sw(t,8),.3],lR:[.4*sw(t,8),.3],aL:[-.9,.0,0,-1.6],aR:[-.9,.0,0,-1.6],f:{mouth:'smile',brow:-8}})}],
+[b1-.06,(u,q,t)=>{room();on(BP);const k=E.out(cl(u/.22)),j=.1*sw(t,18)*Math.exp(-u*3);look(.1,4.7,14.0-1.0*k,.05,4.7,0,36);act(KY,{x:-.85,z:-.1,ry:.35,lean:-.2*k,hx:-.05,hz:.1*k,aL:[-1.5,.75,0,-.35],aR:[-1.2,.9,0,-.5],f:{open:.1,mouth:'happy',brow:-14}});DG.pose(t,{x:.95,y:1.25,z:1.0,ry:-.75,s:1.0,rx:-.6,hx:.45,hz:j,wag:1.1,wv:26,ear:.5,open:dt(t),legs:[-.8,.35],by:.08});say(0,CB,600,380,800,{tail:-1,c:'#e2324a',pop:pop_(t,b1-.02)})}],
+// 2: bathroom
+[ST[5],(u,q,t)=>{light('in',0,3,0);on(BT,TBR);look(.1,4.6,12.6-.7*q,.05,4.35,0,36);AWAY('2 MINUTES',t,ST[5]);act(KY,{x:0,z:.4,aL:[-.2,.2],aR:[-1.0+.1*sw(t,22),-.2,0,-1.75],f:{mouth:'happy',brow:-8,px:.2}});const h=hand(KY,'aR');TBR.position.set(h.x+.15,h.y+.15,h.z+.25);TBR.rotation.z=-1.35}],
+[b2-.06,(u,q,t)=>{light('in',0,3,0);on(BT);const k=E.out(cl(u/.25));look(0,4.6,13.4-1.2*k,0,4.75,0,36);shake(t,b2+.05,.35,.08);act(KY,{x:.95,z:-.6,ry:-.2,lean:-.2,aL:[-2.6,.6,0,-.4],aR:[-2.4,.6,0,-.4],f:{eye:1.15,mouth:'o',px:-.6,py:.3,brow:-24}});DG.pose(t,{x:-.75,y:.6+1.2*Math.sin(Math.PI*cl(u/.8)),z:1.6,ry:.35,s:1.2,rx:-.3,hx:.2,open:dt(t),ear:.9,eye:1.1,legs:[-1.1,.8],by:.1,wv:26});say(0,CB,480,390,840,{tail:1,c:'#e2324a',pop:pop_(t,b2-.02)})}],
+// 3: a blink
+[ST[7],(u,q,t)=>{room();look(0,4.8,7.6-.4*q,0,4.15,0,36);AWAY('0.2 SECONDS',t,ST[7],'#ff7fb0');const c=u>.28&&u<.52;act(KY,{x:0,z:.4,hz:.03,f:{mouth:'flat',open:c?.1:1,brow:-4}})}],
+[b3-.06,(u,q,t)=>{room();const k=E.out(cl(u/.2));look(.0,3.2,10.6-1.6*k,0,3.95,1,44);shake(t,b3,.4,.07);DG.pose(t,{x:0,y:.35*Math.abs(sw(t,9)),z:1.9,s:1.5,hz:.12*sw(t,9),hx:-.05,open:dt(t),ear:.55+.4*Math.abs(sw(t,9)),eye:1.18,by:.12,wv:30});say(0,CB,540,400,980,{tail:1,c:'#e2324a',pop:pop_(t,b3-.02)})}],
+// the day he said nothing
+[ST[9],(u,q,t)=>{room('dim');on(DR,BP);DR.position.set(.1,0,-2.7);look(0,4.5,14.2-1.3*q,0,3.95,0,36);act(KY,{x:0,z:-.6+1.1*q,lean:.12,hx:.32,lL:[-.22*sw(t,5),.2],lR:[.22*sw(t,5),.2],aL:[.05,.06],aR:[.05,.06],f:{mouth:'sad',tilt:-38,py:.6,open:.7,tear:t*.9}})}],
+[at(9,'AND')-.12,(u,q,t)=>{room('dim');look(0,2.9,10.4-1.1*q,0,3.0,1,36);const k=E.io(cl((u-.15)/.5));DG.pose(t,{x:0,z:1.2,s:1.35,hx:-.12*k,hz:.2*k,open:.5*(1-k),ear:.3*(1-k),brow:-.42*k,by:.05,wag:.8*(1-k),eye:1.08});say(0,'...',560,330,560,{tail:1,pop:pop_(t,at(9,'NOTHING')-.05)})}],
+[ST[10],(u,q,t)=>{room('dim');lamp.color.set('#ffc98a');lamp.intensity=20;look(0,3.5,13.6-1.0*q,0,2.75,0,36);const k=E.io(cl((t-at(10,'VERY')+.45)/.5));act(KY,{x:-.95,z:.6,y:-1.75,hx:.28,lean:.1,lL:[-1.5,.15],lR:[-1.5,.3],aL:[-.75,-.1,0,-.6],aR:[-.75,-.1,0,-.6],f:{mouth:'sad',tilt:-34,py:.5,px:.3*k,tear:u<1?t*.9:0}});DG.pose(t,{x:1.75-.95*k,z:.75,ry:-.25,s:1.05,sit:1,hy:-.25,hz:.1+.16*k,brow:-.35,wag:.15,wv:6,shut:0})}],
+[ST[11],(u,q,t)=>{room('dim');lamp.color.set('#ffb870');lamp.intensity=30;look(-.05,3.4,10.6-1.3*q,0,3.3,.5,36);const k=E.io(cl((u-.5)/.6));act(KY,{x:-.85,z:.6,y:-1.75,hx:.1,hz:-.2*k,ry:.12,lL:[-1.5,.15],lR:[-1.5,.3],aL:[-.95,.1,0,-.7],aR:[-.6,-.1,0,-.6],f:k<.5?{mouth:'wave',tilt:-36,px:.5,py:.1,tear:.35,brow:-8}:{open:.1,mouth:'smile',tilt:-20,brow:-6,tear:.5}});DG.pose(t,{x:.72,z:.75,ry:-.2,s:1.05,sit:1,hy:-.1,hz:.3,brow:-.2,wag:.35,wv:7,shut:t>ed(11)-.1,open:t<ed(11)?.3*dt(t):0});say(0,"I'M NOT GOING|ANYWHERE.",560,400,860,{tail:-1,pop:pop_(t,ST[11])})}],
+[ST[12],(u,q,t)=>{light('in',0,3,0);on(Q.kitchen,BI);look(.05,4.6,12.0-.7*q,0,4.3,0,36);AWAY('4 SECONDS',t,ST[12]);act(KY,{x:0,z:.4,y:.12*Math.abs(sw(t,8)),aL:[-2.35,.25,0,-.55],aR:[-.3,.4,0,-1.1],f:{mouth:'happy',brow:-12,px:.3,py:-.4}});const h=hand(KY,'aL');BI.position.set(h.x,h.y+.45,h.z+.1);BI.rotation.set(0,0,.5)}],
+[b4-.06,(u,q,t)=>{room();on(BI);const k=E.out(cl(u/.28));look(0,4.6,13.6-1.2*k,0,4.85,0,36);act(KY,{x:-1.05,z:-.5,ry:.25,lean:-.15,aL:[-2.7,.3,0,-.2],aR:[-1.4,.5,0,-.6],f:{open:.1,mouth:'happy',brow:-14}});const h=hand(KY,'aL');BI.position.set(h.x,h.y+.4,h.z+.15);BI.rotation.set(0,0,.4);DG.pose(t,{x:.75,y:.5+1.3*Math.sin(Math.PI*cl(u/.85)),z:1.6,ry:-.35,s:1.2,rx:-.32,hx:.15,open:dt(t),ear:.9,eye:1.1,legs:[-1.1,.8],by:.1,wv:26});say(0,CB,600,390,840,{tail:-1,c:'#e2324a',pop:pop_(t,b4-.02)})}]
+];
+const CUT=[...SHOTS.map(s=>s[0]),D];window.CUT=CUT;
+// the dog's words stand in his bubble, not in the caption
+for(const n of[2,4,6,8,11,13])WORDS.forEach(w=>{if(w[0]>=ST[n]-.01&&w[0]<(ST[n+1]??99)-.01)w[2]=''});
+function setup(t){Q.hide();FM.hide();Y.hide();X.hide();say.hide();HIDE.forEach(o=>o.visible=false);G.BIG=[];runShots(SHOTS,CUT,t)}

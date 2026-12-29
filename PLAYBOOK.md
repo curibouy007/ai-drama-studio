@@ -185,18 +185,19 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 
 **Platform profiles** (update every "make" run)
 
-| Platform | Slots now (Harare) | Why these | Numbers on 28 Dec 2026, 02:15 |
+| Platform | Slots now (Harare) | Why these | Numbers on 29 Dec 2026, 02:15 |
 |---|---|---|---|
-| Instagram | 21:13 steady; 17:13 good twice, bad once | 21:13: ep06 1,673, ep01 1,283, ep09 1,046 in 5 h; 17:13: ep04 1,977, ep07 1,492, ep08 only 126 (short joke) | average watch 31.8 s of 59 ep07 (54%), 20.3 s of 52 ep09 (39%), 16.2 of 24 ep04 (67%), 11.2 of 24 ep08; early skips 24% ep04, 27% ep07, 33% ep08, 35% ep09; likes 62 ep07, 41 ep09, 13 or fewer the others |
-| Facebook | 19:37 (the hit's slot); 13:13 ordinary; 09:13 gave nothing extra | ep04 at 19:37: 5,708 plays; every other video 252-319 since 24 Dec, morning (ep07 264) and noon (ep10 273) alike | average watch 16.0 s ep05, 13.3 ep04, 8.1 ep06, 7.9 ep08, 6.4 ep07, 5.7 ep10 |
-| TikTok | 11:37 (best, three times); 19:37 tested on 28 Dec | 11:37: ep08 298, ep04 290, ep06 231; 15:37: ep09 35; 23:37: ep05 176, ep07 49 | to the end 48% ep06, 38% ep08, 33% ep04, 20% ep05, 14% ep07, 8% ep09. ep08: 14 likes, 3 new followers (best). 9 followers |
-| YouTube | 15:37 for the new video; vidIQ times around it | 15:38: ep03b 1,055 and ep04 1,212 in 10.6 h | not readable on 28 Dec: Windsor's daily YouTube quota was used up. Last known: ep04 94-95% watched, ep01r 114%, ep01 71% |
+| Instagram | 21:13 (four times good, never bad); 17:13 good twice, then bad twice; 09:13 first test on 29 Dec | 21:13: ep06 1,673, ep01 1,283, ep09 1,254, **ep12 1,740 in 5 h**; 17:13: ep04 1,977, ep07 1,492, ep08 141, ep05 164 | average watch 38.6 s of 71 ep12 (54%), 31.8 of 59 ep07 (54%), 20.6 of 52 ep09, 16.2 of 24 ep04, 15.8 of 61 ep05; early skips 24% ep04, 27% ep07, 30% ep12, 39% ep05; likes 62 ep07, 47 ep09, 37 ep12, 13 or fewer the others |
+| Facebook | no slot is better than another; 19:37 stays for long stories | ep04 5,762 plays; every other video 202-319 since 24 Dec, at every hour. ep11 in ep04's own slot: 258 | average watch 16.0 s ep05, 13.3 ep04, 8.1 ep06, 7.9 ep08, 5.6 ep10, 3.8 ep11, 2.3 ep09. No comments, no shares on any video |
+| TikTok | 11:37 (best, four times); the evening is weak | 11:37: ep08 308, ep04 291, ep06 233, ep11 222 in 14.6 h; 19:37: ep10 66 in 6.6 h; 15:37: ep09 43; 23:37: ep05 178, ep07 53 | to the end 47% ep06, 38% ep08, 33% ep04 and ep11, 32% ep10, 20% ep05, 14% ep07, 7% ep09. 10 followers, 61 likes |
+| YouTube | 15:37 for the new video; vidIQ times around it | 15:38: ep03b 1,055 and ep04 1,212 in 10.6 h | not readable on 28 and 29 Dec at 02:15: Windsor's daily YouTube quota was used up. Last known: ep04 94-95% watched; ep10 1,304 views in 4 h 40 min |
 
-**What the numbers say on 28 Dec.** Short and long do different jobs: on TikTok three of four videos under 25 s posted at 11:37 were finished by 33-48% and got the views, long ones were not (but they never had the good slot: ep12 gets it on 29 Dec).
-On Instagram the long family stories get the likes (62 and 41 against 1-13), the short joke ep08 failed there (126 views).
-ep09 is our warning: on TikTok 65% at 3 s, 47% at 5 s, 39% at 7 s, 33% at 10 s, faster than ep07 (71, 57, 51, 42). The quiet second sentence ("the longer the hug...") explained instead of showing. In a long story the PROBLEM must come before second 4 and be visible.
-Facebook: jokes do not carry (5.7-8 s watched). ep04 stays alone; ep11 tests on 28 Dec whether its skeleton can be repeated in the same slot.
-Now testing: ep11 (same skeleton as the hit, "In this town") and ep12 (71 s, problem at 3.7 s, a number in nearly every shot, one open question from 15 s to 47 s, small follow line at the end).
+**What the numbers say on 29 Dec.**
+- **ep12 (71 s, "In this town", grandma's last hug) is our fastest Instagram start: 1,740 views, 37 likes, 3 saves in 5 h**, watched 38.6 s. Long, warm "In this town" stories are now the first choice for Instagram at 21:13.
+- **ep04's Facebook hit was not its skeleton and not its slot.** ep11 had both and got 258 plays with 3.8 s watched. Stop copying the counter for Facebook; try other kinds (ep14: an animal, a joke, speech bubbles).
+- **Shared weak place, all TikTok videos: second 1 to 5** (of 100 viewers 89-91 are left at 1 s, 70-76 at 3 s, 57-64 at 5 s). ep10 lost 13 points between 3 s and 4 s alone. After second 10 only about 2 points a second leave. So: the picture must change in second 1, and something NEW must happen at 2, 3 and 4 s. ep13 (the party freezes at 1.4 s) and ep14 (talking dogs in frame one, a second voice at 4.6 s) test two ways.
+- Fair warning: small numbers (43-308 viewers per TikTok video).
+Now testing: ep12 on TikTok at 11:37 (long story in the best slot), ep13 (season story, 65 s), ep14 (dog, second voice, bubbles, 22 s).
 YouTube: read its numbers in a run after 10:00 when possible, or keep the pull small (few fields): Windsor's quota is shared and can be empty at 02:15. The field is `video`, not `video_id`.
 TikTok `audience_activity_hour` has numbers now, but from 6 followers: ignore it until about 50. Always pass `accounts` to `get_data`: without it TikTok and Instagram also return tech.cky.
 Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views` (with `video_post_id`, `created_time`) and `post_video_avg_time_watched` instead.
@@ -219,6 +220,15 @@ Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views
    are all done set the episode's status to "posted". Commit, `git pull --rebase`, push `blockycky`.
 
 ## Studio (`studio2/`, smooth style)
+
+**New on 29 Dec:**
+- `mkDog({fur,white,ear,collar})` in crowd.js: a dog with a real face; `d.pose(t,{x,y,z,ry,s,sit,rx,hx,hy,hz,wag,wv,ear,open,eye,shut,brow,by,legs})`. Model: ep14.js. Use it instead of the old `Y.dog`. Cky's dog is the brown one with the teal collar.
+- `const say=mkBubbles(n)`: speech bubbles in SCREEN pixels: `say(0,'YOU CAME|BACK!',540,400,900,{tail:1,c:'#e2324a',pop})`, call after `look()`; `say.hide()` first in `setup(t)`. Two-line box: about .42 x width high; faces must start below it (y 560 at width 900).
+- **Second voice** in `epNN_nar.json`: `["text", pause, {"voice":"am_puck","speed":1.1,"pitch":1.35}]` (pitch makes it a cartoon voice). Blank the caption words of that voice when a bubble shows them (see the end of ep14.js).
+- Wink: face `{wink:-1}` or `{wink:1}`. Hand on the lower back: `aR:[.6,.6,1.5,-1.6]` (`GMB` in ep13.js).
+- ep13.js: tall clock with moving hands `clock(x,z,minute)`, party hats with names `mkHat`, `wear`, `inHand`, fireworks `FW` and night sky, steps with door, broken window, table for two, chairs, frozen poses, carrying people overhead. `FZ()` is the cold light of stopped time.
+- `at()` in a sound file reads the words of ITS episode: change the file name in the first line when copying.
+- If only the sound fails, the picture goes on filming: make `mix.wav` by hand and join it (`-c:v copy`), do not film again.
 
 **New on 28 Dec: `crowd.js`** (loaded after sets.js). `const Y=mkCrowd(FM)` after `mkFamily()`, `Y.hide()` first in `setup(t)`:
 - `Y.gp` grandpa with `Y.age(n)` for any age 70..10 (hair, beard, size, freckles); `Y.girl` small girl with backpack; neighbours `Y.N1 Y.N2 Y.N3`; `Y.dog(t,x,z,ry,scale)`.
@@ -280,11 +290,17 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 28 Dec 2026: the YouTube channel "In This Town" (joined 28 Nov 2026) has 19.7K subscribers and 9.0M views from 64 videos; its biggest is a 50 s Short (2.95M views, 8 Dec), its middle Short is 1:06 long with 38.9K views (https://vidiq.com/youtube-stats/channel/@inthistown-q5v/videos/). One minute works; most videos stay small.
 - 28 Dec 2026: a review video "Ranking The BEST In This Town Youtubers" got 1.85M views in 4 days (https://trari.com/en/story/milosworldus-80126): interest in the format is still high. A trend page warns such audio trends peak in 7-10 days (https://newengen.com/insights/instagram-trends/, no source given).
 
+- 29 Dec 2026: goopie on YouTube: 67.5K subscribers, 22.2M views from 58 videos; middle Short 2:06 long with 67K views, one new video about every 16 h; its best recent one ("we are all pretending to be one giant chameleon", 25 Dec, 2:12) has 3.47M (https://vidiq.com/youtube-stats/channel/@goopie_yt/videos/). A whole town doing ONE absurd thing together is a picture you understand at once.
+- 29 Dec 2026: "In This Town" (YouTube) now 21.2K subscribers, 9.9M views, 67 videos; Shorts middle length 1:07, middle views 36K; its Santa story of 25 Dec got 36.8K, so a season story gave no extra there (https://vidiq.com/youtube-stats/channel/@inthistown-q5v/videos/).
+- 29 Dec 2026: Gneef "Old Souls" 172 s, over 17M views; Peter (@PetersGang) over 9M and almost 4M with 90-100 s (13 Dec, vendor page https://townrule.com/guides/in-this-world-roblox-stories/). Same page: "In this town" stories run 60-100 s, the law is explained very fast, the twist comes late.
+
 - 27 Dec 2026: 39 of the 50 most viewed YouTube channels in the week to 20 Dec live mainly on Shorts (35 at the end of September): https://www.tubefilter.com/2026/12/21/top-50-most-viewed-youtube-channels-worldwide-week-of-12-20-2026/
 - 27 Dec 2026: the most followed Zimbabwean skit makers exaggerate everyday life at home and on the street, with faces, timing and silence more than words (https://zimbabwenow.co.zw/articles/21362/spina-and-the-rise-of-township-comedy). Fits TikTok, where our viewers are at home.
 - 27 Dec 2026: small animation accounts (1,000-10,000 followers) get a median engagement of 9.2% on TikTok against 3.0% on Instagram and 3.1% on YouTube (https://influencers.club/index/category/entertainment-and-media/animation-and-cartoons/).
 
 ## Lessons from our own numbers
+
+- 29 Dec 2026 (12 episodes). One success is not a recipe: ep11 repeated everything of the hit ep04 on Facebook and got the usual 258 plays. Judge a kind only after 3 videos. A long warm "In this town" story starts fastest on Instagram.
 
 - 28 Dec 2026 (10 episodes). A second sentence that only explains loses a third of the viewers (ep09). Say the rule, then show the problem before second 4. Short jokes belong to TikTok at 11:37, not to Instagram.
 

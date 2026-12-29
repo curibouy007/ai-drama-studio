@@ -58,7 +58,7 @@ combine what all four sides show into ONE video that fits all our accounts. Neve
 8. **A rule that gives one person power over another** works too: 240K from 75 followers. The viewer knows at once what could go wrong. Our way: the power is used kindly, inside a family or friendship.
 9. **Length on TikTok holds:** 11 of the 12 TikTok results run 73-225 s (the other is a 45-minute compilation). Keep the long video at 80 s or more when the story carries it.
 
-Do not make: timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+Do not make (since 29 Dec also the list in the history of 29 Dec): timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
 
 **vidIQ is connected (free plan: 150 credits a month, 120 left on 28 Dec, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
 
@@ -113,6 +113,20 @@ with one impossible change said in the first line, a new place every few seconds
 Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the second episode short (18-25 s) so long against short stays a fair test.
 
 ## History
+
+### 29 Dec 2026 (same niche only)
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| YouTube | goopie (@goopie_yt) | 67.5K subscribers, 22.2M views, 58 videos; best recent 3.47M (25 Dec, 2:12), middle 67K at 2:06 | the whole town does one absurd thing together, seen in frame one |
+| YouTube | Gneef | about 2.5M subscribers; one story of 172 s over 17M views (13 Dec) | a long story carries when the twist comes late |
+| YouTube | PetersGang (Peter) | about 1.8M subscribers; over 9M and almost 4M at 90-100 s (13 Dec) | one simple law with a clear stake |
+| Instagram | _omegastudio_, hypoverse.exe, ro_bixie (from the vidIQ table above) | 850.1K, 240.2K, 85K views with 1.6K, 75 and 44 followers | a limit on something everybody has = ep13 (one minute, one thing to fix) |
+| TikTok | good_300866, kalemodyt, apki_zoniii (from the vidIQ table above) | 376.8K, 277K, 296.1K views, 114-142 s | a rule for the whole town, told from inside one family |
+| Facebook | none found with numbers | ? | search names no page of our niche; not filled up with others |
+**Pattern used tonight:** "In this town" + the rule already happening in frame one (3 platforms) in BOTH; a hidden kindness discovered at the end (Instagram, TikTok) = ep13; the same line again and again in new places, then one quiet turn (our ep10) = ep14; send-this line in every caption.
+Not made, already used by others: letters that kill, giants stealing houses, Santa giving back, giant chameleon, penguin or snowman, dollar per nail, cutting giants' hair, pay with time.
+None of the pages read tells of a clock that stops before New Year or of dogs that can be understood.
+Sources: vidiq.com/youtube-stats (goopie_yt, inthistown-q5v), townrule.com/guides/in-this-world-roblox-stories, fableclip.com, tryclico.com, storytoonai.com/block-town (vendor pages: their own claims). 3 searches and 10 pages; 5 pages could not be read (YouTube pages refused or limited).
 
 ### 28 Dec 2026 (same niche only)
 | Platform | Account | Numbers | What we take |

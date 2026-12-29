@@ -1,0 +1,16 @@
+{"voice":"am_fenrir","speed":1.07,"start":0.05,"gap":0.13,"lines":[
+["In this town, everybody can hear what dogs say.",0.2],
+["Mine only knows one sentence.",0.15],
+["You came back!",0.3,{"voice":"am_puck","speed":1.1,"pitch":1.32}],
+["I was at school.",0.08],
+["You came back!",0.25,{"voice":"am_puck","speed":1.15,"pitch":1.35}],
+["I was in the bathroom.",0.08],
+["You came back!",0.25,{"voice":"am_puck","speed":1.2,"pitch":1.38}],
+["I blinked.",0.1],
+["You came back!",0.4,{"voice":"am_puck","speed":1.2,"pitch":1.42}],
+["But one day I came home sad. And he said nothing.",0.4],
+["He just sat down. Very close.",0.4],
+["I'm not going anywhere.",0.6,{"voice":"am_puck","speed":0.92,"pitch":1.25}],
+["So I got up, to bring him a biscuit.",0.1],
+["You came back!",0.1,{"voice":"am_puck","speed":1.15,"pitch":1.38}]
+]}
