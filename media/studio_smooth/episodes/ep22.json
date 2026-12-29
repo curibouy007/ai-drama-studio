@@ -1,0 +1,13 @@
+{"title":"Wi-Fi only works next to love","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, Wi-Fi only works next to someone who loves you.","pause":0.2},
+{"who":"nar","say":"Everyone's has full bars. Mine has zero.","pause":0.25},
+{"who":"nar","say":"I stood next to strangers. Nothing.","pause":0.25},
+{"who":"nar","say":"I walked the whole city looking for one bar.","pause":0.25},
+{"who":"nar","say":"At midnight, I gave up on a bench.","pause":0.3},
+{"who":"nar","say":"Then my phone buzzed. One bar. Three. Five.","pause":0.3},
+{"who":"nar","say":"I turned around.","pause":0.2},
+{"who":"nar","say":"My robot had followed me the whole way.","pause":0.25},
+{"who":"byte","say":"You forgot me.","pause":0.3},
+{"who":"nar","say":"Turns out, robots count.","pause":0.1}],
+"cta_seconds":1.4}

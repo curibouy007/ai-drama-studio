@@ -3066,6 +3066,17 @@
    "testing": "physical rule with a body/place that changes with the number (walls close in 0h-1h-5h-9h), Byte's sacrifice-free kindness (pulls the charger), ending opens to the street; rule printed in frame 1",
    "status": "ready",
    "posts": {}
+  },
+  {
+   "story": 22,
+   "file": "t22.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep22.json",
+   "rule": "Wi-Fi only works next to someone who loves you",
+   "length_s": 24.27,
+   "testing": "feeling rule with Wi-Fi bars over heads (0 -> 1 -> 3 -> 5), night places, Byte's love as the twist; planned for 30 Dec",
+   "status": "ready",
+   "posts": {}
   }
  ],
  "numbers_snapshots": [
