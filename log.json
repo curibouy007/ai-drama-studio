@@ -498,10 +498,19 @@
    ],
    "secs": 19.9,
    "lead_changes": 7,
-   "status": "ready",
+   "status": "posted",
    "title": "15 seconds to catch the leader \ud83e\ude99 Boxbux League #shorts",
    "caption": "ZUZU leads the season by 5. Fifteen seconds of coins, and the top 3 finish one coin apart \ud83e\ude99 Who's your box?\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-29T08:41+02:00",
+     "id": "1692646222602429"
+    },
+    "tiktok": {
+     "at": "2026-12-29T08:41+02:00",
+     "id": "no id returned"
+    }
+   },
    "metrics": {},
    "testing": "format test 29 Dec: 2nd rain, morning slot; hook above the boxes"
   },
