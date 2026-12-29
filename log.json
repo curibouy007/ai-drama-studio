@@ -112,7 +112,8 @@
    "state": "ready",
    "caption_start": "Fight 6 of 15 🥊 Stormy vs Mossy",
    "seconds": 26.8,
-   "caption": "Fight 6 of 15 🥊 Stormy vs Mossy\nHe has never hit anybody. Today he has to. 😰 For everyone who is stronger than they look.\n\n#animation #3danimation #boxing #funny #thumptown"
+   "caption": "Fight 6 of 15 🥊 Stormy vs Mossy\nHe has never hit anybody. Today he has to. 😰 For everyone who is stronger than they look.\n\n#animation #3danimation #boxing #funny #thumptown",
+   "opening": "stakes"
   },
   {
    "fight": 7,
@@ -125,7 +126,8 @@
    "state": "ready",
    "caption_start": "Fight 7 of 15 🥊 Cherry Bomb vs Tangerine Tank",
    "seconds": 27.3,
-   "caption": "Fight 7 of 15 🥊 Cherry Bomb vs Tangerine Tank\nEvery punch makes you say one true thing. 🧸 Send this to someone who cannot keep a secret.\n\n#animation #3danimation #boxing #funny #thumptown"
+   "caption": "Fight 7 of 15 🥊 Cherry Bomb vs Tangerine Tank\nEvery punch makes you say one true thing. 🧸 Send this to someone who cannot keep a secret.\n\n#animation #3danimation #boxing #funny #thumptown",
+   "opening": "strange rule"
   },
   {
    "fight": 8,
@@ -138,7 +140,8 @@
    "state": "ready",
    "caption_start": "Fight 8 of 15 🥊 Scales vs Goggles",
    "seconds": 27.2,
-   "caption": "Fight 8 of 15 🥊 Scales vs Goggles\nSomething is alive in his glove, and she does not know it yet. 🐥 Send this to someone who rescues every animal.\n\n#animation #3danimation #boxing #funny #thumptown"
+   "caption": "Fight 8 of 15 🥊 Scales vs Goggles\nSomething is alive in his glove, and she does not know it yet. 🐥 Send this to someone who rescues every animal.\n\n#animation #3danimation #boxing #funny #thumptown",
+   "opening": "secret"
   },
   {
    "fight": 9,
@@ -176,14 +179,14 @@
   },
   {
    "fight": 12,
-   "a": null,
-   "b": null,
+   "a": "Cherry Bomb",
+   "b": "Goggles",
    "at": "2027-01-01T21:43+02:00",
    "winner": null,
    "trick": "",
    "file": "t1-12.mp4",
    "state": "planned",
-   "caption_start": "Fight 12 of 15, QUARTER FINAL 🥊 "
+   "caption_start": "Fight 12 of 15, QUARTER FINAL 🥊 Cherry Bomb vs Goggles"
   },
   {
    "fight": 13,
