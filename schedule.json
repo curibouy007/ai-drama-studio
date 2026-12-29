@@ -511,8 +511,10 @@
    "episode": "ep14",
    "file": "ep14.mp4",
    "text": "In this town, everybody can hear what dogs say. Mine only knows one sentence... until the day I came home sad 🐶🥹\nSend this to someone with a dog.\n\n#dogs #animation",
-   "state": "planned",
-   "why": "test of the KIND, ordinary slot (252-319 plays): counters alone did not repeat the hit (ep11 3.8 s watched), so an animal, a joke at 1.8 s and speech bubbles for people who watch without sound. Moved from 13:13 so that the same video is not on TikTok and Facebook in neighbouring slots"
+   "state": "posted",
+   "why": "test of the KIND, ordinary slot (252-319 plays): counters alone did not repeat the hit (ep11 3.8 s watched), so an animal, a joke at 1.8 s and speech bubbles for people who watch without sound. Moved from 13:13 so that the same video is not on TikTok and Facebook in neighbouring slots",
+   "posted_at": "2026-12-29T15:39+02:00",
+   "id": "2286914302242033"
   },
   {
    "at": "2026-12-29T15:37+02:00",
@@ -520,7 +522,7 @@
    "episode": "ep12",
    "file": "ep12.mp4",
    "text": "My grandma has ONE hug left. I have nine thousand, and nobody knows why 🥹\n\n#inthistown #animation #3danimation #storytime #shorts",
-   "state": "planned",
+   "state": "posted",
    "why": "number: best YouTube slot; 71 s, winners of the niche run 50 s to 2:53",
    "title": "In This Town, You Can See How Many HUGS You Have Left 🥹 #shorts",
    "tags": [
@@ -531,7 +533,9 @@
     "storytime",
     "shorts",
     "grandma"
-   ]
+   ],
+   "posted_at": "2026-12-29T15:39+02:00",
+   "id": "_XuG2kc8gGk"
   },
   {
    "at": "2026-12-29T18:43+02:00",
