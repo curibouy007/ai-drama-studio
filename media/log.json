@@ -3061,10 +3061,43 @@
     },
     "tiktok": {
      "posted_at": "2026-12-29T19:53+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7724785492432063764"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18227626651342633",
+      "age_h": 8.7,
+      "views": 1597,
+      "reach": 1062,
+      "avg_watch_s": 13.79,
+      "skip_rate": 0.339,
+      "likes": 14,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.56
+     },
+     "tiktok": {
+      "id": "7724785492432063764",
+      "age_h": 0.7,
+      "views": 15,
+      "avg_watch_s": 15.34,
+      "full_watch_rate": 0.75,
+      "likes": 0,
+      "shares": 1,
+      "saves": 0,
+      "comments": 1,
+      "new_followers": 0,
+      "profile_views": 0,
+      "watched_share": 0.63
+     },
+     "read_at": "2026-12-29T20:36+02:00",
+     "source": "Windsor get_data (cached, no refresh on plan), read 2026-12-29T20:36+02:00 Harare"
+    }
+   ]
   },
   {
    "story": 20,
@@ -3078,14 +3111,47 @@
    "posts": {
     "tiktok": {
      "posted_at": "2026-12-29T14:55+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7724708854084209921"
     },
     "instagram": {
      "posted_at": "2026-12-29T17:53+02:00",
      "id": "18113578445572976"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18113578445572976",
+      "age_h": 2.7,
+      "views": 319,
+      "reach": 216,
+      "avg_watch_s": 23.22,
+      "skip_rate": 0.296,
+      "likes": 4,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.98
+     },
+     "tiktok": {
+      "id": "7724708854084209921",
+      "age_h": 5.7,
+      "views": 200,
+      "avg_watch_s": 11.96,
+      "full_watch_rate": 0.2649,
+      "likes": 7,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "profile_views": 0,
+      "watched_share": 0.51
+     },
+     "read_at": "2026-12-29T20:36+02:00",
+     "source": "Windsor get_data (cached, no refresh on plan), read 2026-12-29T20:36+02:00 Harare"
+    }
+   ]
   },
   {
    "story": 21,
@@ -3101,7 +3167,27 @@
      "posted_at": "2026-12-29T14:55+02:00",
      "id": "18130982911928391"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18130982911928391",
+      "age_h": 5.7,
+      "views": 161,
+      "reach": 121,
+      "avg_watch_s": 10.35,
+      "skip_rate": 0.393,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.43
+     },
+     "read_at": "2026-12-29T20:36+02:00",
+     "source": "Windsor get_data (cached, no refresh on plan), read 2026-12-29T20:36+02:00 Harare"
+    }
+   ]
   },
   {
    "story": 22,
@@ -3231,6 +3317,19 @@
     ]
    },
    "best_so_far": "Instagram best of the last 7 days 134 views (Day 17; all-time Day 9 160); TikTok best 247 views (Day 14). All old show; median 98 on Instagram stands."
+  },
+  {
+   "fetched_at": "2026-12-29T20:36+02:00",
+   "source": "Windsor get_data (cached, no refresh on plan), read 2026-12-29T20:36+02:00 Harare; tech.cky accounts only",
+   "instagram_followers": 1,
+   "unusual": [
+    "IG t19 1,597 views / 1,062 reach in 8.7 h = 10x the old median of 98 and 10x the best old reel (160). Avg watch 13.8 s of 24.4 s (56%).",
+    "IG t20 has the best watch ever: 23.2 s of 23.6 s (98%, so many rewatch) and the lowest skip rate ever (29.6%), 319 views in 2.7 h. Distribution has not caught up with retention yet.",
+    "IG t21 (room gets smaller) is the weak one: 161 views in 5.7 h, 10.4 s watched (43%), skip 39%: close to old-show level.",
+    "TikTok t20: full-watch rate 26.5% vs 4-10% for every old-show video; 200 views in 5.7 h. TikTok t19: 15 views at 43 min, 75% full watch, 1 share, 1 comment (too early).",
+    "Shares 0 on all three IG reels despite the 'Send this to the friend who...' caption; IG follows not reported (null); TikTok new followers 0. Reach without follows."
+   ],
+   "best_so_far": "Instagram t19 1,597 views (new show). Retention leader: t20 (IG 98% watched, TikTok 26% full watch). Too early to judge any story (24 h rule)."
   }
  ],
  "make_runs": [
