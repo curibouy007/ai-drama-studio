@@ -3054,7 +3054,12 @@
    "length_s": 24.44,
    "testing": "new show: visible rule, counter, street, choice, warm end; compare with the old Instagram median of 98 views",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "posted_at": "2026-12-29T11:54+02:00",
+     "id": "18227626651342633"
+    }
+   }
   },
   {
    "story": 20,
