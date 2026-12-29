@@ -212,6 +212,9 @@ bloxyy.boy, arcfunny69, sillystown, aishrillll, yui_haein, giitchverse, robozam2
 rule stories, outliers 21-27 Dec, checked 29 Dec 2026; countries not stated).
 camel_story_time, onechoiceawayy, dayzero.story (Instagram), treasiktaj8, 2dguy1, capybara6413 (TikTok) (animated what-if/rule stories,
 make-run check 29 Dec 2026; countries not stated).
+alibistoriess, klotzo.tv, d.crimsonclips, bandito.sw, nurbolatgorikii, ga_0164, plotsideup, corda.app (Instagram), gamingstories83, gurujaeo4iy,
+townwithatwist, oddfordstories, toontales.media (TikTok) (animated rule/phone/robot stories, outliers 23-28 Dec, night scan 30 Dec 2026;
+countries not stated).
 
 ## What works (research, keep updating)
 
@@ -614,6 +617,38 @@ make-run check 29 Dec 2026; countries not stated).
 - Make run 29 Dec, decision (one line): no new-show numbers exist yet (t19 posts today), so tonight's change comes from the niche: rule printed on screen
   from frame 1, feeling rules over gadget rules (t20 deleted messages, t22 Wi-Fi near love), "Everyone's is X. Mine is Y." as line 2, soft piano under
   the sad half, and a different look per story (t21 shrinking room) so the 3 stories test 3 kinds of rule.
+
+- Night scan 30 Dec 2026 (00:36 Harare), 1/3: THE BIGGEST PHONE STORY OF THE WEEK IS A SMALL, TRUE ANNOYANCE BLOWN UP, not a magic rule.
+  @alibistoriess (Instagram, 1.6K followers) 14.8M views (1,395x its median), 24 Dec, and @gamingstories83 (TikTok, 2.6K) 2M (303x), 58 s,
+  25 Dec, both open on the same line "Your charger only works at one exact angle": frame 1 = a person holding the cable at an angle with a
+  battery % on screen (1 % on TikTok); each fix makes a bigger problem until the whole street/city is involved; ends on a punchline, looped.
+  (Same hook on two accounts = probably a repost; the premise is theirs, never use it.) Our t19 (also a battery %, 1,597 IG views in 8.7 h)
+  points the same way. Change: add a second KIND of rule next to the feeling rules: a real phone annoyance everyone has had (slow Wi-Fi in
+  one corner, 1 % at the worst moment, the cable that's too short, a notification that won't go away) made literal and escalated from
+  Tino's room -> the street -> the whole town in 3-4 steps, warm or funny end that loops to frame 1. Test one such story in the next make run
+  and compare it with t20/t22 (feeling rules). (vidIQ outlier search, run 30 Dec 2026: reel DhVzAGZMrMf; TikTok 7723164504850189601;
+  countries not stated)
+- Night scan 30 Dec, 2/3: "a number over every head" is still the winning frame 1, and this week the winners add a TWIST: the number turns
+  out to MEAN something else. @klotzo.tv (Instagram, 459 followers) 2.1M (85.5x), 28 Dec: walks at the camera through a street of numbers
+  (4, 6, 5) over heads, caption "She never looked at my number. I should've asked why.", ends on a reveal about one key person.
+  @d.crimsonclips (Instagram, 62.7K) 32M (54.2x), 25 Dec, AI-made: a proposal, the number over his head is misread as something bad, then
+  revealed as "lives saved". @bandito.sw (Instagram, 4.5K) 131.7K (36.9x), 27 Dec: "In this town, the number over your head is how many
+  tries until you get it", looped. On TikTok a camera/delete rule worked: @gurujaeo4iy (11.6K) 268.2K (124x), 88 s, 28 Dec, "if someone
+  takes your picture, you freeze until they delete it". Change: in every story, plant one number in frame 1 whose meaning flips in the last
+  4 s (e.g. Tino's high number was never a fault, it counts what he gave Byte); say the reveal in one short line and cut back to the
+  frame-1 street so the loop rewatches with the new meaning. (vidIQ outlier search, run 30 Dec 2026: reels DhfbCm6BcVt, DhXnxhHho5R,
+  Dhc_2FOJ19H; TikTok 7724342229539605793; countries not stated)
+- Night scan 30 Dec, 3/3: robot memory stories and a caption question. @nurbolatgorikii (Instagram, 687 followers) 1.2M (5,116x), 23 Dec,
+  cinematic 3D: first line "What is this?" "Well... this is the original processor. One of our creators.", a child robot in a museum
+  stops at a human brain in a glass case, a memory montage of the robot's human family, then back to the museum (looped), soft music, no
+  narrator. @ga_0164 (Instagram, 285) 223K (59.3x), 25 Dec, claymation: frame 1 text "KEEP YOUR PHONE AT 99%", a character plugged into a
+  cable, a % on screen that falls; caption "I'm at 3. What are you at?" invites a one-number comment. TikTok story winners this week still
+  run long: @townwithatwist 167 s (1.5M, 265x), @oddfordstories 121 s (2M, 109x, soft piano, red string on every wrist in frame 1),
+  @toontales.media 65 s (204.4K on 75 followers). Change: (a) give Byte's memory a story told FROM Byte's side (open on Byte's face and
+  one short line, montage of days with Tino, end in the same place) = stories.md idea 3, move it up; (b) every caption ends with a
+  one-number question about the viewer's own phone ("Mine's at 12 %. Yours?"), never in the video itself; (c) the TikTok 60-90 s
+  Part 1 test is still due. (vidIQ outlier search, run 30 Dec 2026: reels DhTvWWozh6S, DhYxd8XCw3D; TikTok 7722887557033282846,
+  7722374833731849503, 7723727358187834663; countries not stated)
 
 ## Lessons (one line per learning, newest last)
 
