@@ -1,0 +1,33 @@
+# Why It Failed: playbook
+YouTube channel UCbr0qPvAuDCmZWTKN4_vcCw ("why it failed", @whyitfailedstories-w3i). Owner: Curio (Zimbabwe, phone only). On 29 Dec 2026 he put Claude in charge of topics, scripts, thumbnails, times and posting, without asking him, and asked for 4 posts a day.
+Separate from BlockyCky, Boxbux, Thump Town and tech.cky: never touch those channels or their branches. Only branch `why-it-failed` of this repo.
+
+## What we post
+4 a day: 1 long video (6 to 10 minutes, 16:9) + 3 Shorts (30 to 55 seconds, 1080x1920), each Short a complete true story or one surprising fact of its own, not a trailer. At most 2 of the 3 come from that day's long video; the others are different failures.
+Topics: failed companies, inventions, products and engineering disasters. Mix eras, countries and industries. log.json lists what is done: never repeat one.
+Quality comes first. YouTube does not pay for near-identical template videos: every long video needs its own argument (a twist on the version people know), its own drawings and its own scene order. If a long video cannot be good that day, post Shorts only and say so. Never pad.
+
+## Facts
+Every date, number and quote needs a page read that day; two sources for anything surprising or damaging. No source, no claim. Living people: only what reliable sources state; no accusations beyond court or official findings. Disasters with deaths: respectful, no jokes, no graphic pictures. Sources go in the long video's description. Say in the description that AI helped, including the voice.
+Drawings of people are generic, faceless figures. No logos, no real footage, no copied pictures or characters, no copyrighted music.
+
+## How videos are made (free, no credits)
+`maker/` has the tools used for Kodak:
+- `tts.py`: narration with Kokoro (pip: kokoro-onnx soundfile). Model files: github.com/thewh1teagle/kokoro-onnx releases model-files-v1.0 (`kokoro-v1.0.onnx` saved as k.onnx, `voices-v1.0.bin` as v.bin). Voice bm_george. It reads script.py and writes voice.wav and tl.json (start time of every line). An 8 minute script takes about 7 minutes: run it in the foreground with a long timeout.
+- `lib.js`: drawing helpers (@napi-rs/canvas): people, cameras, buildings, money, charts, tags. Add new helpers for each story.
+- `kodak/scenes.js`: example of scenes timed to the lines. `render.js`: `still out.jpg id@sec ...` for checks, `go 0 1 2` for scene files; run two processes at once.
+- `mix.py`: soft music and effects, voice always on top. Final sound: loudnorm I=-14 TP=-1.5.
+They expect: a work folder with script.py, tts.py, mix.py, tl.json, and a subfolder `r` with lib.js, scenes.js, render.js and the two .ttf files.
+For Shorts use a 1080x1920 canvas, text of at least 80 px, nothing important in the bottom 350 px or the right 130 px, hook in the first 2 seconds, burnt-in short captions.
+Look: yellow F4B81C, ink 15130F, red D6311F, cream F4EAD3, teal 1F6F78; thick black outlines; Anton for headlines.
+Before rendering look at stills of every scene: no overlaps, no cut-off words, nothing invisible. After rendering check length, sound and a contact sheet.
+Thumbnail (1280x720 JPG): 2 or 3 huge words + one drawing, readable at phone size.
+
+## Publishing
+Connector "My YouTube" only, always with channel_id UCbr0qPvAuDCmZWTKN4_vcCw. Files go in `videos/<slug>/` on this branch; use raw.githubusercontent.com links with the commit hash. A file must stay under 95 MB. When the branch passes 1 GB, delete video files older than 14 days that are already on YouTube.
+Upload with publish_at, spread over the next day, from the channel's own best hours once there is data (start: Shorts 12:20, 16:40, 23:10 and the long video 19:30, Harare time). Check list_videos first and after: nothing twice, all scheduled. made_for_kids false. contains_synthetic_media false for drawn cartoons, true for anything realistic.
+Try set_thumbnail on the long video. A 403 means the owner has not verified his phone number yet (youtube.com/verify): say it once in the report and go on.
+Never delete videos. Never reply to comments. Never buy views or subscribers.
+
+## Learning
+Each night read list_videos and get_analytics. Compare topics, titles, hooks, lengths. Under about 500 views on a video is too little to judge. Change one thing at a time and write it in the "lessons" list of log.json with the numbers. Targets: 1,000 subscribers and 4,000 long-form watch hours in a year.
