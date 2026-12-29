@@ -25,21 +25,21 @@ combine what all four sides show into a separate list per platform; each new vid
 - **Facebook:** no confirmed page yet. Look for the names above on Facebook first (same makers often post there), then "in this town" reels.
 - The whole niche now uses "In this town / In this world, every..." as first line. **USE IT (owner, 27 Dec 2026: reach comes first).** The opening is a common format; the rule, story, characters and pictures stay our own.
 
-## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, 4 rows replaced and 1 updated on 28 Dec; real numbers; views against the account's own middle value)
+## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, 4 rows replaced and 1 updated on 28 Dec, 4 replaced on 29 Dec; real numbers; views against the account's own middle value)
 | Where | Account (followers) | First line / title | Views | x normal |
 |---|---|---|---|---|
 | Instagram | storytelling101tv (15.9K) | "In this town, your mum feels the cold so you never do" (caption: send this to the person who always asks if...) | **3M in 3 days** | 83x |
 | Instagram | inthistown1928 (2.3K) | "In this town, we never land" | 1.4M | 46x |
 | Instagram | _omegastudio_ (1.6K) | "In this world, you can only say I love you three times in your life" (posted 22 Dec) | **850.1K** | **150x** |
-| Instagram | oddelio_ (**38**) | "Every morning, a giant zipper pulls our town together" (mom across the street) | 119.8K | 48x |
+| Instagram | carusoinc_robloxian (5.6K) | "My dad let me live. Then I found out why" (part 2; 25 Dec; violent, not for us) | **2.4M** | **320x** |
 | Instagram | hypoverse.exe (**75**) | "In this town, if you beat someone at chess, you get to give them one command" (25 Dec) | 240.2K | 105x |
 | Instagram | ro_bixie (**44**) | "My whole city lives in one shadow" | 85K | 9x |
-| Instagram | casualrobloxstories1 (260) | "My dad broke his TV" (sad, father and son) | 58.5K | 15x |
+| Instagram | blox_tales_ (21.2K) | "In this town everyone has a red string on their wrist that goes straight up into the clouds" (24 Dec) | 1.1M | 19x |
 | TikTok | fcfcfca197 (16.4K) | name rule, 94 s (23 Dec, still growing) | 1.2M | 908x |
 | TikTok | apki_zoniii (10.8K) | "This town, there are no mirrors", 142 s (23 Dec) | 296.1K | 245x |
 | TikTok | good_300866 (11.1K) | "In this town you get whatever rhymes with your name", 114 s (26 Dec) | 376.8K | 24x |
-| TikTok | kalemodyt (5.9K) | "Every morning, the giant on our hill gives my town one gold coin", 140 s | 277K | 80x |
-| TikTok | strange_town_tales (690) | "Birthday Auction" (father's sacrifice), 148 s | 183.7K | 57x |
+| TikTok | hamzatiktokaccoun1 (11K) | "When a giant itches, we scratch", 119 s (25 Dec) | 757.3K | 107x |
+| TikTok | eaglemoneyy (11.7K) | "If your favorite colors make brown, you can never date", 178 s (24 Dec) | 687.2K | 75x |
 | YouTube | Flookus (168K) | "Mother May I", 2:33 | 8.2M | 15x |
 | YouTube | TeamDeam (1.1M) | name rule, 2:53 | 2.4M | 0.6x |
 | YouTube | FakerUp's Basement (291K) | "I Broke Down The Wall", 2:02 | 632.1K | 15x |
@@ -58,9 +58,14 @@ combine what all four sides show into a separate list per platform; each new vid
 8. **A rule that gives one person power over another** works too: 240K from 75 followers. The viewer knows at once what could go wrong. Our way: the power is used kindly, inside a family or friendship.
 9. **Length on TikTok holds:** 11 of the 12 TikTok results run 73-225 s (the other is a 45-minute compilation). Keep the long video at 80 s or more when the story carries it.
 
-Do not make (since 29 Dec also the list in the history of 29 Dec): timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+**New on 29 Dec (search of posts since 22 Dec, 24 results; pattern only):**
+10. **A bond between two people becomes a THING you can see** in frame one: 1.1M (19x), 163.2K from 1.3K followers (9.5x), and on TikTok 117.3K from 1.9K followers (429x). Our way: invent our own visible thing for a family or friendship bond, never strings or a forest.
+11. **A strange rule that turns out to have a sad or loving reason** (forgetting, a stepfather, a lost parent): 539.2K TikTok, 207.1K Instagram, but only about 1.5x those accounts' normal, so a promising idea, not proof. Test: the reason comes in the last third.
+12. **TikTok length holds again:** 11 of 12 results run 91-178 s (the other is a 45-minute compilation). Our own TikTok numbers still favour short ones, so test one 90 s+ video in the 11:37 slot before changing anything.
 
-**vidIQ is connected (free plan: 150 credits a month, 120 left on 28 Dec, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
+Do not make (since 29 Dec: red strings between people, forest from a promise, footprints in flour, giant holding the dam, half fire half ice town, happiest memory at the funeral, truth or dare at 16, people being the sun, colours that decide love, biting nutcracker for liars, people losing faces, gold and black hands, blindfold town, fountain pennies, never saying goodbye; and since 29 Dec also the list in the history of 29 Dec): timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+
+**vidIQ is connected (free plan: 150 credits a month, 53 left on 29 Dec, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
 
 ## Formula now (27 Dec 2026)
 
