@@ -132,11 +132,13 @@
    "a": "Scales",
    "b": "Goggles",
    "at": "2026-12-30T21:43+02:00",
-   "winner": null,
-   "trick": "",
+   "winner": "Goggles",
+   "trick": "a tiny chick lives in his glove; its scream knocks her over",
    "file": "t1-08.mp4",
-   "state": "planned",
-   "caption_start": "Fight 8 of 15 🥊 Scales vs Goggles"
+   "state": "ready",
+   "caption_start": "Fight 8 of 15 🥊 Scales vs Goggles",
+   "seconds": 27.2,
+   "caption": "Fight 8 of 15 🥊 Scales vs Goggles\nSomething is alive in his glove, and she does not know it yet. 🐥 Send this to someone who rescues every animal.\n\n#animation #3danimation #boxing #funny #thumptown"
   },
   {
    "fight": 9,
