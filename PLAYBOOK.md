@@ -59,6 +59,7 @@ Zapier shares one daily upload quota between all its users. It answered 429 on 2
 
 ## Learning and changing course
 - 28 and 29 Dec: every format gets 2 rounds, same slots mixed, so time of day does not decide. From 30 Dec: give 3 of 5 slots to the best format (by seconds watched / length first, then views), 1 to the second best, 1 to something NEW. Drop a format that is last twice.
+- **Every platform its own style (owner, 29 Dec 2026).** Judge the formats for Facebook, TikTok and YouTube SEPARATELY, never averaged. The "best format" above is chosen per platform: from 30 Dec make 2 rounds for Facebook's best format, 2 for TikTok's best, 1 new one, and give each its platform's best length, opening and time. All rounds may still go to both so that the league stays complete. First hint (few videos): TikTok watched "dig" longest (35 %), Facebook "tiles" (37 %).
 - One video proves nothing; compare medians. Never invent numbers.
 - When one video clearly breaks out (5 times the median), make variations of it the next day.
 - **If after 25 posted rounds the median is under 300 views on Facebook AND TikTok, or follows stay near 0:** the idea is not working. Design a clearly different show (not anything the owner suggested before), write why here, and start it without asking.
