@@ -9,7 +9,7 @@ Length (owner, 29 Dec 2026): after Kodak every long video is at least 10 minutes
 Quality comes first. YouTube does not pay for near-identical template videos: every long video needs its own argument (a twist on the version people know), its own drawings and its own scene order. If a long video cannot be good that day, finish it the next night, post Shorts meanwhile and say so. Never pad.
 
 ## Facts
-Every date, number and quote needs a page read that day; two sources for anything surprising or damaging. No source, no claim. Living people: only what reliable sources state; no accusations beyond court or official findings. Disasters with deaths: respectful, no jokes, no graphic pictures. Sources go in the long video's description. Say in the description that AI helped, including the voice.
+Every date, number and quote needs a page read that day; two sources for anything surprising or damaging. No source, no claim. Living people: only what reliable sources state; no accusations beyond court or official findings. Disasters with deaths: respectful, no jokes, no graphic pictures. Sources go in the long video's description. No web links in descriptions until the owner's phone is verified (he asked on 29 Dec 2026; set_thumbnail working is the sign): name each source by publisher and article title instead, and keep the links in log.json. Say in the description that AI helped, including the voice.
 Drawings of people are generic, faceless figures. No logos, no real footage, no copied pictures or characters, no copyrighted music.
 
 ## How videos are made (free, no credits)
