@@ -6,12 +6,20 @@ a,r=sf.read('nar.wav');x=resample_poly(a,2,1);x=sosfilt(butter(2,80,'high',fs=sr
 _ad=add
 def add(b,x,t,g=1,p=0):
     if t<D-.05:_ad(b,x,t,g,p)
-add(fx,crowd(D,.13),0,1);T1=next(s[0] for s in SH if s[1]=='talk');add(fx,crowd(1.6,.8),0,1)
+add(fx,crowd(D,.13),0,1);T1=0;add(fx,crowd(1.6,.8),0,1)
+def peep(d=.16):t=T(d);f=2300+900*np.sin(np.pi*t/d);return np.sin(6.283*np.cumsum(f)/sr)*np.sin(np.pi*t/d)**.7*.45
+def scream(d):t=T(d);f=2100+500*np.minimum(1,t*6)+130*np.sin(6.283*17*t);ph=6.283*np.cumsum(f)/sr;return np.tanh((np.sin(ph)+.4*np.sin(ph*.5)+.25*np.sin(2*ph))*1.4)*np.minimum(1,t*30)*np.minimum(1,(d-t)*12)*.42
+for a_ in globals().get('_none',[]):pass
+for t_ in json.loads(open(f'episodes/{EP}_talk.json').read()).get('peeps',[]):add(fx,peep(),t_ if t_>=0 else 0,.8)
 drums=[];moods=[]
 for i,(t0,n,k,O) in enumerate(SH):
     if n=='end':break
     L=min(SH[i+1][0],D)-t0;s=1 if k=='A' else -1;react=O.get('react',1)
-    if n=='hit':
+    if n=='hit' and O.get('slow'):
+        if react:h=t0+(.14-O.get('pre',0))/.22;add(fx,rise(max(.2,h-t0)),t0,.9);add(fx,thump(1.1,44),h,2.2);add(fx,slam(),h,1.);add(fx,crowd(1.6,.7),h,1)
+        else:add(fx,pop(520),t0+.62,1.0)
+    elif n=='fall' and O.get('drop'):t=T(.4);add(fx,np.sin(6.283*np.cumsum(1900-3200*t)/sr)*np.minimum(1,t*30)*.3,t0-.05,.9);add(fx,thump(1.2,38),t0+.36,2.6);add(fx,slam(),t0+.36,1.1);add(fx,crowd(1.8,1.0),t0+.35,1)
+    elif n=='hit':
         big=O.get('big',0);h=t0+.14-O.get('pre',0);g=(2.2 if big else 1.5)*(1 if react else .6)
         if h>.1:add(fx,whoosh(.2,300,2400),h-.16,1.1,-.4*s)
         add(fx,thump(1.1 if big else .8,44 if big else 60),h,g);add(fx,crowd(2.0 if big else 1.3,.8 if big else .5),h,1)
@@ -39,12 +47,19 @@ for i,(t0,n,k,O) in enumerate(SH):
     elif n=='fall':
         t=T(.35);add(fx,np.sin(6.283*np.cumsum(900-1700*t)/sr)*np.minimum(1,t*30)*.3,t0,.8);add(fx,thump(1.0,40),t0+.72,2.2);add(fx,slam(),t0+.72,.9);add(fx,thump(.5,60),t0+.96,.8);add(fx,crowd(1.8,1.0),t0+.7,1)
     elif n=='lie':
+        if O.get('bird'):[add(fx,peep(.2),next(q[0] for q in WD if q[0]>=ST[O['line']]-.01 and q[2].startswith(w))+.1,1.) for w in('ONE','TWO','THREE')]
         tweets(t0+.03)
         if O.get('line') is not None:
             for w in('ONE','TWO','THREE'):add(fx,thump(.25,120),next(q[0] for q in WD if q[0]>=ST[O['line']]-.01 and q[2].startswith(w)),.7)
+    elif n=='freeze':add(fx,rise(L),t0,.8);[add(fx,thump(.3,50),t0+j*.42,1.1) for j in range(int(L/.42)+1)]
+    elif n=='launch':
+        add(fx,thump(1.5,36),t0+.02,3.);add(fx,slam(),t0+.02,1.6);add(fx,crowd(2.4,1.2),t0,1);t=T(L*.62);add(fx,np.sin(6.283*np.cumsum(420+1900*(t/t[-1])**1.3)/sr)*(1-t/t[-1])**.7*.3,t0+.08,.9);add(fx,ding(96,1.),t0+L*.62+.05,.9);add(fx,ding(103,1.),t0+L*.62+.13,.6)
+    elif n=='bump':add(fx,thump(.25,140),t0+.42,.9);add(fx,ding(79,.8),t0+.44,.5);add(fx,ding(84,.9),t0+.56,.45);add(fx,crowd(min(2.2,D-t0),.6),t0+.3,.8)
+    elif n=='peek':[add(fx,peep(),t0+a,.9) for a in O.get('at',[.3])];[add(fx,rub(),t0+j*.3,.5) for j in range(int(L/.3))]
+    elif n=='scream':add(fx,scream(L),t0,1.5);add(fx,rise(.4),t0,.6);add(fx,crowd(1.2,.6),t0+.2,1)
     elif n=='win':winner(t0);add(fx,crowd(min(3.,D-t0),1.1),t0-.1,1)
     elif n=='dizzy':tweets(t0+.05)
-    if n in('talk','lie','dizzy') and L>.5 and not O.get('tense'):moods.append((t0,t0+L))
+    if n in('talk','lie','dizzy','bump') and L>.5 and not O.get('tense'):moods.append((t0,t0+L))
 A=(45,45,None,45,48,None,50,48);B=(45,None,None,45,48,None,43,None);C=(48,48,55,None,53,None,52,50);t=0
 W=next(s[0] for s in SH if s[1]=='win')
 for a0,b0 in moods+[(D,D)]:

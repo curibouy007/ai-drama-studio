@@ -1,0 +1,15 @@
+{"start":0.1,"peeps":[0.25,1.75],"cast":{"ann":["am_michael",1.15,1.0],"A":["af_jessica",1.12,1.0],"B":["bm_fable",1.12,1.04]},"lines":[
+["ann","Something is alive in his glove.",0.12],
+["ann","She does not know.",0.15],
+["ann","Round one!",1.45],
+["A","Use your other hand!",0.2],
+["B","I can't. It's, um, sleeping.",0.2],
+["ann","Round two!",2.3],
+["A","Did your glove say peep?",0.2],
+["B","No. That was me. Peep.",0.25],
+["ann","Round three!",0.2],
+["A","Show me that glove!",1.15],
+["A","Oh. He is so tiny.",2.65],
+["ann","One! Two! Three! Goggles wins!",0.45],
+["B","He fell out of his nest.",0.25],
+["A","Can I hold him?",0.85]]}

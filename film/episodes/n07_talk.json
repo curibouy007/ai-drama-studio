@@ -1,0 +1,17 @@
+{"start":0.1,"cast":{"ann":["am_michael",1.15,1.0],"A":["af_kore",1.12,1.08],"B":["am_adam",1.12,0.96]},"lines":[
+["ann","In this ring, every punch makes you say one true thing.",0.15],
+["ann","Round one!",1.5],
+["B","I sleep with a teddy bear!",0.2],
+["A","Ha! What's his name?",0.2],
+["B","Captain Fluff.",0.25],
+["ann","Round two!",1.75],
+["A","I am scared of you!",0.2],
+["B","Of me?",0.2],
+["A","Forget I said that!",0.2],
+["ann","Round three!",1.85],
+["B","You are my favourite fighter!",0.2],
+["A","Wait. Really?",0.2],
+["B","Yes. And now I fall over.",1.55],
+["ann","One! Two! Three! Cherry Bomb wins!",0.45],
+["A","Say hi to Captain Fluff.",0.2],
+["B","He is so proud of you.",0.35]]}

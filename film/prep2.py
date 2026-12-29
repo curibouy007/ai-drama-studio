@@ -18,6 +18,7 @@ def curve(p):
     o=np.array(o);return np.stack([60+o[:,0]/1.8,600+o[:,1]/1.8],1)
 M={k:poly(curve(p),14) for k,p in G.items()}
 L=np.clip((L-.2)/.7,0,1);R=np.clip((R-.2)/.7,0,1)
+if int(EP[1:3])>5:L=L*(1-M['B1'])*(1-M['B2']);R=R*(1-M['A1'])*(1-M['A2']) # from fight 6: nobody keeps a piece of the other's gloves
 if OVER: # the punching glove of A lies over B
     L[:,597:]=0;R=R*(1-M['A2']);ck=np.zeros((h,w),np.uint8);cv2.fillPoly(ck,[np.array(CHEEK)],255);R=np.maximum(R,cv2.GaussianBlur(ck.astype(np.float32)/255,(0,0),1.2)*(M['A2']>.02));R=np.maximum(R,M['B1'])
 def big(m):n,l,s,_=cv2.connectedComponentsWithStats((m>.25).astype(np.uint8));k=1+np.argmax(s[1:,4]);return m*cv2.dilate((l==k).astype(np.uint8),np.ones((9,9)))
@@ -26,6 +27,7 @@ for k,al,p in EXTRA: # parts the cut-out model missed (shoes, tail, wing)
     m=np.zeros((h,w),np.uint8);cv2.fillPoly(m,[np.array(p)],255);m=cv2.GaussianBlur(m,(0,0),1.6).astype(np.float32)/255*al
     if k=='A':L=np.maximum(L,m)
     else:R=np.maximum(R,m)
+for k,x0,y0,x1,y1 in globals().get('CLEAR',[]):(L if k=='A' else R)[y0:y1,x0:x1]=0 # background the model took for the fighter
 g1=im.copy()
 if OVER:
     hid=(M['A2']>.02);v=((M['B1']>.9)&~cv2.dilate(hid.astype(np.uint8),np.ones((9,9))).astype(bool)).astype(np.float32);n=cv2.GaussianBlur(im*v[...,None],(0,0),16);d=cv2.GaussianBlur(v,(0,0),16)[...,None]+1e-5;k=cv2.GaussianBlur(cv2.dilate(hid.astype(np.float32),np.ones((7,7))),(0,0),2)[...,None];g1=im*(1-k)+n/d*k
@@ -42,6 +44,8 @@ def off(al,k,cond):return al*(1-cv2.GaussianBlur(((cv2.dilate(M[k],np.ones((9,9)
 Lb=off(L,'A2',eval(CUTA));Rb=off(R,'B1',eval(CUTB))
 def rnd_(al,k): # round the corners the glove leaves behind
     z=cv2.GaussianBlur(cv2.dilate((M[k]>.05).astype(np.uint8),np.ones((61,61))).astype(np.float32),(0,0),8);o=cv2.morphologyEx((al*255).astype(np.uint8),cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(71,71)));o=cv2.GaussianBlur(o.astype(np.float32)/255,(0,0),2.5);return al*(1-z)+np.minimum(al,o)*z
+if 'CUTA1' in globals():Lb=off(Lb,'A1',eval(CUTA1))
+if 'CUTB2' in globals():Rb=off(Rb,'B2',eval(CUTB2))
 if not OVER:Lb=rnd_(Lb,'A2')
 Rb=rnd_(Rb,'B1')
 def clean(rgb,al):

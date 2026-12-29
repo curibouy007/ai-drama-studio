@@ -106,11 +106,13 @@
    "a": "Stormy",
    "b": "Mossy",
    "at": "2026-12-30T14:43+02:00",
-   "winner": null,
-   "trick": "",
+   "winner": "Mossy",
+   "trick": "he promised his grandma never to hit; in round three one tiny tap sends her into the ceiling lights",
    "file": "t1-06.mp4",
-   "state": "planned",
-   "caption_start": "Fight 6 of 15 🥊 Stormy vs Mossy"
+   "state": "ready",
+   "caption_start": "Fight 6 of 15 🥊 Stormy vs Mossy",
+   "seconds": 26.8,
+   "caption": "Fight 6 of 15 🥊 Stormy vs Mossy\nHe has never hit anybody. Today he has to. 😰 For everyone who is stronger than they look.\n\n#animation #3danimation #boxing #funny #thumptown"
   },
   {
    "fight": 7,

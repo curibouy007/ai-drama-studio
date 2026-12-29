@@ -1,0 +1,17 @@
+{"start":0.1,"cast":{"ann":["am_michael",1.15,1.0],"A":["af_nova",1.12,1.04],"B":["am_eric",1.1,1.12]},"lines":[
+["ann","He has never hit anybody.",0.12],
+["ann","Today, he has to.",0.15],
+["B","Can we just talk?",0.2],
+["ann","Round one!",1.35],
+["B","Sorry! Sorry! So sorry!",0.12],
+["A","Stand still!",0.2],
+["ann","Round two!",1.5],
+["A","Why don't you hit back?",0.15],
+["B","I promised my grandma.",0.2],
+["ann","Round three!",0.2],
+["A","One punch. I can take it.",0.15],
+["B","Okay. Just a tiny one.",2.9],
+["B","Oh no.",1.0],
+["ann","One! Two! Three! Mossy wins!",0.45],
+["A","Now I like your grandma.",0.15],
+["B","That is why I never hit.",0.3]]}
