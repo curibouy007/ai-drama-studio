@@ -61,6 +61,11 @@
     "tiktok": {
      "at": "2026-12-28T01:15+02:00",
      "id": "7724126158429752596"
+    },
+    "youtube": {
+     "at": "2026-12-29T10:13+02:00",
+     "id": "gtXzDxkv_Fg",
+     "privacy": "public"
     }
    },
    "metrics": {
@@ -165,6 +170,12 @@
     "tiktok": {
      "at": "2026-12-28 about 09:35",
      "id": "no id returned"
+    },
+    "youtube": {
+     "at": "2026-12-29T16:10+02:00",
+     "id": "Ph3SzjN2Ok0",
+     "privacy": "private, scheduled",
+     "uploaded": "2026-12-29T10:13+02:00"
     }
    },
    "metrics": {
@@ -705,5 +716,15 @@
    10
   ],
   "note": "Each account its own order (owner, 29 Dec 2026). The first number not yet posted there is next. Never the same round on both accounts in one slot."
- }
+ },
+ "youtube_runs": [
+  {
+   "date": "2026-12-29",
+   "uploaded": [
+    1,
+    2
+   ],
+   "note": "Round 3: Zapier 'throttled without retry' at 10:13 and again on the single retry over 1 minute later; checked with Windsor, not on the channel. Next run starts with round 3."
+  }
+ ]
 }
