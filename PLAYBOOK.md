@@ -3,9 +3,10 @@ YouTube channel UCbr0qPvAuDCmZWTKN4_vcCw ("why it failed", @whyitfailedstories-w
 Separate from BlockyCky, Boxbux, Thump Town and tech.cky: never touch those channels or their branches. Only branch `why-it-failed` of this repo.
 
 ## What we post
-4 a day: 1 long video (6 to 10 minutes, 16:9) + 3 Shorts (30 to 55 seconds, 1080x1920), each Short a complete true story or one surprising fact of its own, not a trailer. At most 2 of the 3 come from that day's long video; the others are different failures.
+4 a day: 1 long video (10 minutes or more, 16:9; see Length) + 3 Shorts (30 to 55 seconds, 1080x1920), each Short a complete true story or one surprising fact of its own, not a trailer. At most 2 of the 3 come from that day's long video; the others are different failures.
 Topics: failed companies, inventions, products and engineering disasters. Mix eras, countries and industries. log.json lists what is done: never repeat one.
-Quality comes first. YouTube does not pay for near-identical template videos: every long video needs its own argument (a twist on the version people know), its own drawings and its own scene order. If a long video cannot be good that day, post Shorts only and say so. Never pad.
+Length (owner, 29 Dec 2026): after Kodak every long video is at least 10 minutes, going up towards 20 if it is going well. Going well means the last 3 long videos with at least 500 views each hold about 40% or more average percentage viewed: then add 2 to 3 minutes. If they hold less, stay at 10 to 11 and fix the opening first. Fill the time with more story, people, turning points and evidence, never with repetition. About 150 spoken words a minute at this voice: 10 minutes is about 1,550 words. Over 15 minutes needs a phone-verified channel: keep to 14:50 at most until set_thumbnail works.
+Quality comes first. YouTube does not pay for near-identical template videos: every long video needs its own argument (a twist on the version people know), its own drawings and its own scene order. If a long video cannot be good that day, finish it the next night, post Shorts meanwhile and say so. Never pad.
 
 ## Facts
 Every date, number and quote needs a page read that day; two sources for anything surprising or damaging. No source, no claim. Living people: only what reliable sources state; no accusations beyond court or official findings. Disasters with deaths: respectful, no jokes, no graphic pictures. Sources go in the long video's description. Say in the description that AI helped, including the voice.
