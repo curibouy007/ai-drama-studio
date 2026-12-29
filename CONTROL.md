@@ -34,6 +34,8 @@ Account ids are in each playbook.
 | tech.cky | about 2,240 | TikTok 10, IG 1 | IG median 98, TikTok 127-247 |
 | Thump Town | 2 (one hour old) | FB 0 | none yet |
 
+8. **Every platform its own style (owner, 29 Dec 2026, 08:45).** Different styles work on different platforms: make and judge videos per platform, never "one video fits all". Reports compare per platform and say which style won where.
+
 ## Daily report when he asks "how are we doing"
 One block per channel: posted today, best video with real numbers, followers, what changed, problems only he can fix. Totals last. Keep it under one phone screen.
 
