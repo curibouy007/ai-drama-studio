@@ -55,6 +55,13 @@ First honest review: 5 January 2027 (one week), per account: grew, stayed or fel
 
 10. **No asking when it helps the goals (owner, 29 Dec 2026, 16:12: "your job is to maximise views, you don't have to ask if it helps us achieve our goals").** Change content, style, length, openings and times yourself, note it and tell him the result. Still ask first for: money or plans, deleting posts, profile changes, new accounts, private messages, and anything rule 4 forbids. (Public replies to comments: allowed since 16:19, see below.)
 
+## Focus from the numbers (29 Dec 2026, 16:30; tonight's making runs read this, replace it when newer numbers disagree)
+- tech.cky Instagram: the robot story "Your phone battery is YOU" got 1,573 views in under 5 hours, best before 162. Keep making this kind (one simple rule about phones/tech, one friend, a warm ending). One video is a hint, not proof.
+- BlockyCky Facebook: the last three were watched only 3.7 s, 2.5 s and 2.0 s; the best (every floor one year older) 13.3 s. Next one: show the strange rule happening in the first second, no slow set-up, a visible change every few seconds like the floors. Do not simply repeat "In this town".
+- BlockyCky TikTok: weakest growth (+112). Best so far: dad's beard 310, floors 293. Short, funny, visual change first.
+- Thump Town: 5.0 s then 4.1 s watched. Fights 6-8 test three openings; keep the winner.
+- Boxbux YouTube: race 1 got 1,087 views on day one; keep races there.
+
 ## Replying to comments (owner, 29 Dec 2026, 16:19: "Reply etc alone")
 Task "Channel replies", every day 20:45, for BlockyCky, Thump Town, Boxbux and tech.cky's TikTok. tech.cky Instagram is answered by its own daily episode run. The posting and making runs never reply.
 - Only public replies to real comments under our own posts of the last 14 days, one reply per comment, never twice (check comment_reply_count, replies list and replies.json here).
