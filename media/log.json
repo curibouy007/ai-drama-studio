@@ -3070,7 +3070,13 @@
    "length_s": 23.63,
    "testing": "feeling rule (night scan 2/3) + 'Everyone's is small. Mine is 47.' (scan 3/3) + rule printed as text in frame 1 (make-run scan 29 Dec); soft piano bed; warm twist (both pressed send)",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "posted_at": "2026-12-29T14:55+02:00",
+     "id": null,
+     "note": "TikTok returned no post id"
+    }
+   }
   },
   {
    "story": 21,
@@ -3081,7 +3087,12 @@
    "length_s": 24.1,
    "testing": "physical rule with a body/place that changes with the number (walls close in 0h-1h-5h-9h), Byte's sacrifice-free kindness (pulls the charger), ending opens to the street; rule printed in frame 1",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "posted_at": "2026-12-29T14:55+02:00",
+     "id": "18130982911928391"
+    }
+   }
   },
   {
    "story": 22,

@@ -25,16 +25,21 @@
    "platform": "instagram",
    "file": "t21.mp4",
    "caption": "Every hour on your phone, your room gets smaller 📱 At 9 hours, my robot got squeezed into the corner.\n\nSend this to the friend who is on their phone right now.\n\n#animation #3danimation #storytime #robot #tech",
-   "state": "planned",
-   "why": "midday-afternoon test; different story from TikTok in the same slot"
+   "state": "posted",
+   "why": "midday-afternoon test; different story from TikTok in the same slot",
+   "posted_at": "2026-12-29T14:55+02:00",
+   "id": "18130982911928391"
   },
   {
    "at": "2026-12-29T14:52+02:00",
    "platform": "tiktok",
    "file": "t20.mp4",
    "caption": "Every message you delete floats over your head 💬 Mine said 47… then I saw his 🥹\n\n#animation #3danimation #storytime #robot",
-   "state": "planned",
-   "why": "TikTok afternoon test; old TikTok posts were all evening"
+   "state": "posted",
+   "why": "TikTok afternoon test; old TikTok posts were all evening",
+   "posted_at": "2026-12-29T14:55+02:00",
+   "id": null,
+   "note": "TikTok returned no post id"
   },
   {
    "at": "2026-12-29T17:52+02:00",
