@@ -2,10 +2,36 @@
 
 ## Pool (looked at so far; do not use again within 7 days of the date)
 Instagram: @tokyo_mokyo, @nonaandgogi, @thebeautyandthegoof (29 Dec). TikTok: @tajwalikhan575, @ai.animated.nail, @siyashow1 (29 Dec). YouTube: Togi Animated, Emot Animation (29 Dec).
-Not looked at yet, seen in the search: IG @bawlichirkut, @zyvex0x, @nexerastudioo, @unikornz101, @stickroids.
-Not our kind (do not use): Spenn (paper cut-outs), IceToon and @mibloanimation (flat 2D), @m_wrld_d / @by_m_wrld_d (real boxers drawn), Disco Rabbit (other people's characters).
+30 Dec: Instagram @never.seen.red, @bawlichirkut, @zyvex0x. TikTok @graphilestudio, @ol.scott.12012.
+Not looked at yet, seen in the search: IG @nexerastudioo, @unikornz101, @stickroids, @tiemaho, @krea_ai, @danta.sdiogo.
+Not our kind (do not use): @k1nal1.ai, @famouspeople.ai, @bapakpreneur, @factcinity (real fighters drawn), @fightermechanics (lessons), @gametokys (blood), Spenn (paper cut-outs), IceToon and @mibloanimation (flat 2D), @m_wrld_d / @by_m_wrld_d (real boxers drawn), Disco Rabbit (other people's characters).
 
 ## History
+### 30 Dec 2026 (5 of 25 web calls; numbers from vidIQ that night, one search of 5 credits)
+| Platform | Account | Followers | Best recent video | x its normal | Length | Opening |
+|---|---|---|---|---|---|---|
+| Instagram | @never.seen.red | 23.4K | "He bet his hoodie. Then it went to the judges." 115.9K views, 20 Dec | 2.5 | 75 s | a punch in the ring at once, with a speaking voice; the bet is the reason to watch |
+| Instagram | @bawlichirkut | 89K | an old couple box, "one punch", 952.3K, 27 Dec | 2.7 | not shown | already boxing in the first picture |
+| Instagram | @zyvex0x | 14.7K | "An 85-year-old grandma just punched him into the ceiling lamp" 425.2K, 24 Dec | 2.4 | not shown | a sweet dance, then the sudden interruption |
+| TikTok | @graphilestudio | 14.6K | "He picked a fight with the smallest man" 242K, 21 Dec | 833 (its normal is only 290 views) | 45 s | face close up, then a punch towards the camera |
+| TikTok | @ol.scott.12012 | 14K | animated underdog story in the ring, 50.2K, 19 Dec | 183 (its normal is only 275 views) | 79 s | a huge rival in the ring, a voice starts the story |
+
+- TikTok: only 2 that really fit. YouTube: 0, the web search gave real boxing only and a second vidIQ search was left out because 28 credits must last all channels until 27 Jan. Facebook: 0, its pages show no numbers here. Nothing filled up.
+- The videos themselves were not opened, only their descriptions, numbers and first seconds as vidIQ gives them.
+
+**What they share:** one sentence that sets the wrong favourite ("the smallest man", "an 85-year-old", "he bet his hoodie") and then the opposite happens. Longer films (45 to 79 s) work when somebody tells a story.
+**Our own numbers (read 30 Dec 00:50):**
+| Fight | Plays | Seconds watched | Share of the film | Replays | Likes | Age |
+|---|---|---|---|---|---|---|
+| 1 names and talk | 273 | 5.0 | 17% of 30 s | 33 | 0 | 27 h |
+| 2 punch first | 257 | 4.1 | 21% of 20.2 s | 24 | 1 | 14 h |
+| 3 punch first | 204 | 3.9 | 17% of 22.9 s | 22 | 0 | 10 h |
+| 4 punch first, the giant feels nothing | 215 | **5.2** | **27%** of 19.6 s | 22 | 0 | 6 h |
+| 5 punch first | 180 | 2.9 | 15% of 18.8 s | 18 | 2 | 3 h |
+
+No comments, shares or follows yet. Fight 4 is the best: a small one against a giant, and something is wrong from the first second (he feels nothing). Same pattern as in the niche.
+**Decided before making fights 6 to 8:** (1) the first picture shows something that is not normal, with one big sentence that is also spoken; no name cards (6 stakes, 7 strange rule, 8 secret); (2) the one who looks weaker wins by surprise in 6 and 8; (3) whole short phrases as captions instead of single words, so it can be followed without sound; (4) a new knockout each time (tap into the ceiling lights, falling over by telling the truth, the scream of a chick); (5) a warm moment after the count, and the first sentence is answered in the last 3 seconds; (6) 26 to 30 s because the story needs it.
+
 ### 29 Dec 2026 (about 10 of 25 web calls; numbers from vidIQ that night)
 | Platform | Account | Followers | Best recent video | x its normal | Length | Opening |
 |---|---|---|---|---|---|---|
