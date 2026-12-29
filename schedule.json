@@ -468,8 +468,10 @@
    "episode": "ep10",
    "file": "ep10.mp4",
    "text": "My mom is missing one slipper. I know where it is 😭🩴\nSend this to somebody who knows that slipper.\n\n#animation #3danimation #funny #mom #family",
-   "state": "planned",
-   "why": "test: morning, never tried on Instagram. A short joke (ep08 only 141 views), so it must not take the good evening slot"
+   "state": "posted",
+   "why": "test: morning, never tried on Instagram. A short joke (ep08 only 141 views), so it must not take the good evening slot",
+   "posted_at": "2026-12-29T09:14+02:00",
+   "id": "18504082030129684"
   },
   {
    "at": "2026-12-30T11:37+02:00",

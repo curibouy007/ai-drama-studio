@@ -1859,7 +1859,7 @@
    "id": "ep10",
    "name": "Mom's slipper is following me",
    "seconds": 21.1,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated, family cast, SHORT",
    "made_for": "TikTok and Facebook first (ep06, short and visual, is watched to the end by 48% on TikTok and 22% on Facebook)",
    "hook": "My mom is missing one slipper. It's behind me.",
@@ -1900,6 +1900,10 @@
     "tiktok": {
      "id": "posted, no id returned",
      "at": "2026-12-28T19:38+02:00"
+    },
+    "instagram": {
+     "id": "18504082030129684",
+     "at": "2026-12-29T09:14+02:00"
     }
    },
    "metrics_history": [
