@@ -1,6 +1,10 @@
 # Thump Town (animated boxing tournament)
 Project of the owner (Curio, Zimbabwe, phone only), 28 Dec 2026. Separate from BlockyCky, tech.cky, Boxbux and storytime007: no shared characters, accounts or schedules.
 **The owner wrote "post" on 28 Dec 2026, 21:34: daily fights are on, without asking him each time. 21:44: "From now on you do all this automatically": make, check, post, learn, no questions. 29 Dec 16:12: "Your job is to maximise views, you don't have to ask if it helps us achieve our goals."**
+## Focus now (29 Dec 2026, 16:30, from real numbers; replace when newer numbers disagree)
+- Watched 5.0 s (fight 1), then 4.1 s (fight 2). Fights 6-8 test three openings: keep the one watched longest. Every fight needs a visible surprise in the first 3 seconds that makes people want the result.
+Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
+
 ## Accounts
 - Facebook Page "Thump town" = facebook_organic 1525531440645825 (Windsor). YouTube: channel not created yet (Google is checking the owner). When it exists: not made for kids.
 - Videos are stored on branch `thumptown-videos` (public link: https://raw.githubusercontent.com/curibouy007/ai-drama-studio/thumptown-videos/FILE).
