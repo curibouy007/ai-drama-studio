@@ -1956,7 +1956,7 @@
    "id": "ep11",
    "name": "In this town, birthdays make you younger",
    "seconds": 24.5,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated, family cast, SHORT",
    "made_for": "Facebook and TikTok first (skeleton of ep04, 5,708 plays on Facebook; short videos are finished most on TikTok)",
    "hook": "In this town, birthdays make you younger.",
@@ -1996,6 +1996,10 @@
     "facebook": {
      "id": "3426319984424481",
      "at": "2026-12-28T19:38+02:00"
+    },
+    "instagram": {
+     "id": "17973055770237472",
+     "at": "2026-12-29T21:16+02:00"
     }
    },
    "metrics_history": [
