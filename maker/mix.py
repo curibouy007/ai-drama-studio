@@ -1,11 +1,13 @@
 import numpy as np,soundfile as sf,json
+import sys,os
+os.chdir(sys.argv[1]);BPM=float(sys.argv[2]);TR=int(sys.argv[3]);dark=set(sys.argv[4].split(','))
 SR=48000;tl=json.load(open('tl.json'));v,sr=sf.read('voice.wav');T=len(v)/sr;N=int(T*SR)+SR
 vo=np.interp(np.arange(N)/SR,np.arange(len(v))/sr,v,right=0)
-rng=np.random.default_rng(3);m=np.zeros(N);bt=60/88
+rng=np.random.default_rng(3);m=np.zeros(N);bt=60/BPM
 def add(b,t,s,g):
     i=int(t*SR);
     if 0<=i<N: n=min(len(s),N-i);b[i:i+n]+=s[:n]*g
-f=lambda n:440*2**((n-69)/12)
+f=lambda n:440*2**((n+TR-69)/12)
 def pluck(n,d=1.4):
     t=np.arange(int(d*SR))/SR;q=f(n);return (np.sin(2*np.pi*q*t)+.35*np.sin(4*np.pi*q*t)*np.exp(-6*t)+.12*np.sin(6*np.pi*q*t)*np.exp(-10*t))*np.exp(-4*t)*np.minimum(1,t/.004)
 def bass(n,d=.9):
@@ -14,7 +16,6 @@ def pad(ns,d):
     t=np.arange(int(d*SR))/SR;e=np.minimum(1,t/1.2)*np.minimum(1,(d-t)/1.2);return sum(np.sin(2*np.pi*f(n)*t+i)+.5*np.sin(2*np.pi*f(n)*1.003*t) for i,n in enumerate(ns))*e/len(ns)
 tick=rng.standard_normal(int(.03*SR))*np.exp(-np.arange(int(.03*SR))/SR*220)
 CH={'a':[(45,[57,60,64]),(41,[57,60,65]),(48,[55,60,64]),(43,[55,59,62])],'b':[(45,[57,60,64]),(45,[57,60,65]),(38,[57,62,65]),(40,[56,59,64])]}
-dark={'trap','cliff','phone','fall','ten'}
 def sec(t):
     for s in tl:
         if s['start']<=t<s['start']+s['dur']: return s['id']
@@ -35,7 +36,8 @@ def wh(d=.45):
 def hit():
     t=np.arange(int(1.2*SR))/SR;return np.sin(2*np.pi*(48*t+18*(1-np.exp(-18*t))))*np.exp(-4*t)
 for s in tl[1:]: add(fx,s['start']-.05,wh(),.35)
-ti=[s for s in tl if s['id']=='title'][0]['start'];add(fx,ti+.1,hit(),.6);add(fx,ti+1.3,hit(),.4)
+for s in tl:
+    if s['id']=='title': add(fx,s['start']+.1,hit(),.6);add(fx,s['start']+1.3,hit(),.4)
 # duck music under voice
 e=np.abs(vo);w=int(.25*SR);e=np.convolve(e,np.ones(w)/w,'same');g=1-.5*np.clip(e/.05,0,1)
 env=np.ones(N);env[:SR]=np.linspace(0,1,SR);k=int(T*SR);env[k-3*SR:k]=np.linspace(1,0,3*SR);env[k:]=0
