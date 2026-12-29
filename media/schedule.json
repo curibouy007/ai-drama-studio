@@ -8,7 +8,7 @@
   "19:52",
   "21:52"
  ],
- "note": "The make run (03:34) adds the stories of the day. Instagram 3, TikTok 3, own times.",
+ "note": "The make run (03:34) adds the stories of the day. Instagram 3, TikTok 3, own times. Files: https://raw.githubusercontent.com/curibouy007/ai-drama-studio/techcky-videos/<file>",
  "entries": [
   {
    "at": "2026-12-29T11:52+02:00",
@@ -16,7 +16,31 @@
    "file": "t19.mp4",
    "caption": "Your phone battery is YOU. At 1%, only one friend stopped 🔋🤖\n\nSend this to the friend who always shares their charger.\n\n#animation #3danimation #storytime #robot #tech",
    "state": "planned",
-   "why": "first tech story, test slot"
+   "why": "first tech story; 11:52 tests a midday slot against the old ~17:50 posts"
+  },
+  {
+   "at": "2026-12-29T14:52+02:00",
+   "platform": "instagram",
+   "file": "t21.mp4",
+   "caption": "Every hour on your phone, your room gets smaller 📱 At 9 hours, my robot got squeezed into the corner.\n\nSend this to the friend who is on their phone right now.\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "midday-afternoon test; different story from TikTok in the same slot"
+  },
+  {
+   "at": "2026-12-29T14:52+02:00",
+   "platform": "tiktok",
+   "file": "t20.mp4",
+   "caption": "Every message you delete floats over your head 💬 Mine said 47… then I saw his 🥹\n\n#animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "TikTok afternoon test; old TikTok posts were all evening"
+  },
+  {
+   "at": "2026-12-29T17:52+02:00",
+   "platform": "instagram",
+   "file": "t20.mp4",
+   "caption": "Every message you delete floats over your head 💬 Mine said 47. Then I saw his.\n\nSend this to the friend you still owe a sorry.\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "same time as the old Instagram posts (~17:50), so it compares with Days 13-18"
   },
   {
    "at": "2026-12-29T19:52+02:00",
@@ -24,7 +48,31 @@
    "file": "t19.mp4",
    "caption": "At 1% nobody stopped... except my robot 🔋🥹\n\n#animation #3danimation #storytime #robot",
    "state": "planned",
-   "why": "close to the old TikTok time (20:21), so results compare"
+   "why": "close to the old TikTok time (20:21), so results compare with Days 14-18"
+  },
+  {
+   "at": "2026-12-29T21:52+02:00",
+   "platform": "tiktok",
+   "file": "t21.mp4",
+   "caption": "Every hour on my phone, my room got smaller 📱 My robot had a plan 🤖\n\n#animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "late slot: Day 14 (posted ~23:00) is still the best TikTok number (247)"
+  },
+  {
+   "at": "2026-12-30T11:52+02:00",
+   "platform": "instagram",
+   "file": "t22.mp4",
+   "caption": "Wi-Fi only works next to someone who loves you 📶 I walked the whole city for one bar.\n\nSend this to the one who gives you full bars.\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "30 Dec: make run of 30 Dec adds two more per platform and may move this by the first numbers"
+  },
+  {
+   "at": "2026-12-30T17:52+02:00",
+   "platform": "tiktok",
+   "file": "t22.mp4",
+   "caption": "Wi-Fi only works next to someone who loves you 📶 Zero bars all day… then my phone buzzed 🥹\n\n#animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "30 Dec: make run of 30 Dec adds two more per platform"
   }
  ]
 }

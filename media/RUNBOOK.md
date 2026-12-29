@@ -205,6 +205,8 @@ story 63.9K), larpniverse (TikTok, 'Huss Huss Huss' sound, 36M+ in six days per 
 28 Dec 2026; US only implied by caption city tags, other countries not stated).
 bloxyy.boy, arcfunny69, sillystown, aishrillll, yui_haein, giitchverse, robozam2, pockettales51 (animated in-this-town / in-this-world
 rule stories, outliers 21-27 Dec, checked 29 Dec 2026; countries not stated).
+camel_story_time, onechoiceawayy, dayzero.story (Instagram), treasiktaj8, 2dguy1, capybara6413 (TikTok) (animated what-if/rule stories,
+make-run check 29 Dec 2026; countries not stated).
 
 ## What works (research, keep updating)
 
@@ -595,6 +597,18 @@ rule stories, outliers 21-27 Dec, checked 29 Dec 2026; countries not stated).
   out); keep 20-30 s on Instagram, and test ONE story on TikTok as a 60-90 s "Part 1" that ends on a cliff, Part 2 the next day (still no
   "follow" in video or caption; "Part 1" in the title only). (vidIQ outlier search, run 29 Dec 2026: reels DhUXM4KNqMU, DhaUp_HuZMD; TikTok
   7721641109645954326, 7722048390241996046, 7723044651019570465; countries not stated)
+
+- Make-run niche check 29 Dec 2026 (04:00 Harare, 1 vidIQ outlier call, last 14 days, accounts not used before): the rule is WRITTEN on screen in
+  0-3 s by the winners, not only spoken. Instagram: @camel_story_time (36 followers) 53.7K (19.2x), frame 1 text "IN THIS WORLD YOU ONLY AGE WHEN YOU
+  SLEEP" + an AGE label on the body that jumps 24 -> 81, ends back at the status quo; @onechoiceawayy (715) 88.7K (33.7x), 3D, one-line paradox, looped;
+  @dayzero.story (65.3K) 80.3K (4.9x), a world ruled by a wearable device. TikTok: @treasiktaj8 (15K) 147.7K (6.5x), numbers over every head in a city
+  street; @2dguy1 (18.9K) 916.3K (56.3x, 50 s) and @capybara6413 (13.7K) 106.4K (119.9x, 160 s), "what if" premise with a counter/dial. Change made:
+  from t20 every story prints the rule as two big lines in the lower third for the whole first line (t19 only had the spoken caption), and the ending
+  returns to the opening picture (number back to 0/full, same street). TikTok winners still run long (50-160 s); not tested yet. (vidIQ outlier search,
+  run 29 Dec 2026: reels DhZo3Drz37q, DhbOnJhhdBc, DhKg4qXtxqS; TikTok 7719963773087403294, 7720940504573103382, 7722827639504784671; countries not stated)
+- Make run 29 Dec, decision (one line): no new-show numbers exist yet (t19 posts today), so tonight's change comes from the niche: rule printed on screen
+  from frame 1, feeling rules over gadget rules (t20 deleted messages, t22 Wi-Fi near love), "Everyone's is X. Mine is Y." as line 2, soft piano under
+  the sad half, and a different look per story (t21 shrinking room) so the 3 stories test 3 kinds of rule.
 
 ## Lessons (one line per learning, newest last)
 
