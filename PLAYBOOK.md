@@ -1,6 +1,6 @@
 # Thump Town (animated boxing tournament)
 Project of the owner (Curio, Zimbabwe, phone only), 28 Dec 2026. Separate from BlockyCky, tech.cky, Boxbux and storytime007: no shared characters, accounts or schedules.
-**The owner wrote "post" on 28 Dec 2026, 21:34: daily fights are on, without asking him each time. 21:44: "From now on you do all this automatically": make, check, post, learn, no questions.**
+**The owner wrote "post" on 28 Dec 2026, 21:34: daily fights are on, without asking him each time. 21:44: "From now on you do all this automatically": make, check, post, learn, no questions. 29 Dec 16:12: "Your job is to maximise views, you don't have to ask if it helps us achieve our goals."**
 ## Accounts
 - Facebook Page "Thump town" = facebook_organic 1525531440645825 (Windsor). YouTube: channel not created yet (Google is checking the owner). When it exists: not made for kids.
 - Videos are stored on branch `thumptown-videos` (public link: https://raw.githubusercontent.com/curibouy007/ai-drama-studio/thumptown-videos/FILE).
@@ -21,7 +21,15 @@ Plan: 4 fights a day in round one, then 2 a day down to the final (owner). Dates
 3. **Write** episodes/nXX_talk.json (who = ann, A, B; 10 to 13 short lines) and stories/nXX.py (shots). Shots in fight2.py: hit (react=0: he feels nothing, ghost=1: no glove), swing (md hit, miss, bored, fly), jab, windup, talk (mood smug, mad, afraid, bored, ow, glee, happy), stare (blink, wide, narrow, strain), round, dizzy, fall, lie, win. Either fighter can do everything. Never the same script twice.
 4. `EP=nXX python3 fight2.py sheet` (every shot, build/sheet_nXX.jpg, 2 minutes), `EP=nXX ./sheet2.sh 1.2,5.3` for bigger ones. Then `EP=nXX ./film2.sh` in the background: about 18 minutes for 20 s.
 5. `EP=nXX ./check.sh` (size, length, loudness about -15, picture sheet build/tile.jpg), then `python3 ready.py NUMBER "Winner" "trick" "caption line"`: puts the film on thumptown-videos, sets "ready" and pushes. Then the next fight.
-**Shape since 29 Dec:** first frame = a punch landing with both names; 19 to 23 s; one gag told in every round and turned around in round three; no end card, the next fight is named over the loser's last line.
+**Care first, then the punch (from fight 6, 29 Dec 16:15; goal: maximise views).** Reason, real numbers: fight 1 opened with names and talk, 5.0 s watched; fight 2 opened on a punch, 4.1 s of about 20 s. A punch between strangers holds nobody. BlockyCky stories that open with a feeling or a strange rule were watched 13 to 16 s on the same platform. So:
+- **First 2 seconds: one line, said and shown big, that makes people want one fighter to win or want to know how it ends.** No announcer names, no "round one" before it. The picture moves already (gloves up, a hit coming in slow motion that freezes).
+- Test three openings, one per fight, and write down which: fight 6 STAKES ("He has never hit anybody. Today he has to."), fight 7 STRANGE RULE ("In Thump Town, every punch makes you say one true thing."), fight 8 SECRET ("Nobody told her who is under the other gloves."). Better lines are welcome, the three types stay.
+- The promise of the first line is answered only in the last 3 seconds. Every round changes something about it: never two rounds with the same gag.
+- One warm or surprising moment between the two fighters in every fight (respect after the knockout, helping the loser up). That is what people share; BlockyCky's most shared videos are warm.
+- Names appear small in the bars, not as an opening card. Last caption line may say who to send it to ("Send this to someone who never gives up."), never a question.
+- Length 25 to 35 s when the story needs it; no filler.
+- Judge after 24 hours by seconds watched, share of the film watched, shares and follows, against 5.0 s (fight 1) and 4.1 s (fight 2). The best opening gets the next 3 of 4 fights, the fourth always tries something new. If none beats 6 s after fight 8, change the format itself (for example one ongoing story of one fighter through the tournament) and write why here. Results already shown stay.
+**Shape of fights 2 to 5 (29 Dec, replaced by the rule above):** first frame = a punch landing with both names; 19 to 23 s; one gag told in every round and turned around in round three; no end card, the next fight is named over the loser's last line.
 Voices (fixed): Mischief af_nicole, Big Blink am_fenrir, Triple Vision af_heart, Mane Event am_echo, Lil Twig af_sky, Tusk am_onyx, Uno am_liam, Sugar Wings af_bella, Viper af_bella, Big Ginger am_puck; speed and pitch are in the talk files.
 ## Effects (improved 28 Dec 22:40 after the owner asked for it; fight.py and engine.py have them, use them in EVERY fight from fight 2)
 - Pain: `hurt` 0-1 bends the smile down (strength per fighter `hurtk` in the rig, look at stills until it is no smile any more), `shut=1` squeezes the eyes > <, `sleep=1` calm closed eyes. Fear: hurt .95, brow 1.3, ang -1.2. Never a smiling face on a hit or on "no".
@@ -47,3 +55,4 @@ Caption (owner, 28 Dec 22:40: number them): ALWAYS start with the number. Format
 7. Write one dated lesson a day under "Lessons", only when real numbers show it.
 ## Lessons
 - 29 Dec: fight 1 (30 s, opens with name cards and talk) was played 238 times but watched for only 5.0 s on average (02:20); 30 replays, no likes, comments, shares or follows after about 3 hours. So fights 2 to 5 open on a punch and are 19 to 23 s. Compare their seconds watched with 5.0. Too little data for the best posting time: the four planned times stay as a test.
+- 29 Dec 16:10: fight 2 (opens on a punch, about 20 s): 251 plays, 4.1 s on average, 1 like after 5 hours. Fight 1 after 18 hours: 268 plays, 5.0 s, 0 likes. Shorter with a faster start did NOT help. Next test: a reason to care first (fights 6 to 8).
