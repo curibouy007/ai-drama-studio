@@ -564,8 +564,10 @@
    "episode": "ep12",
    "file": "ep12.mp4",
    "text": "My grandma has one hug left. I have nine thousand. That night I found out why 🥹\nSend this to the person who always hugs you first.\n\n#animation #family",
-   "state": "planned",
-   "why": "number: long stories are watched longest at 19:37 (ep05 16.0 s). ep11 in this slot got only 258 plays and 3.8 s, so the slot did not make ep04 a hit"
+   "state": "posted",
+   "why": "number: long stories are watched longest at 19:37 (ep05 16.0 s). ep11 in this slot got only 258 plays and 3.8 s, so the slot did not make ep04 a hit",
+   "posted_at": "2026-12-29T19:39+02:00",
+   "id": "3665696910254011"
   },
   {
    "at": "2026-12-29T21:13+02:00",
