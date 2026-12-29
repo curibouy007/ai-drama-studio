@@ -1,6 +1,6 @@
 {
  "tournament": 1,
- "note": "times are Harare; the make run may move times inside the posting runs 10:43, 14:43, 18:43, 21:43",
+ "note": "times are Harare; the make run may move times inside the posting runs 10:43, 14:43, 18:43, 21:43. 29 Dec: one fight with a few hours of numbers is too little to prefer an hour, so the four planned times stay and are compared (Facebook only)",
  "fights": [
   {
    "fight": 1,
@@ -65,11 +65,13 @@
    "a": "Uno",
    "b": "Sugar Wings",
    "at": "2026-12-29T21:43+02:00",
-   "winner": null,
-   "trick": "",
+   "winner": "Sugar Wings",
+   "trick": "he needs only one punch but she flies over every one; then it takes only one punch: hers",
    "file": "t1-05.mp4",
-   "state": "planned",
-   "caption_start": "Fight 5 of 15 🥊 Uno vs Sugar Wings"
+   "state": "ready",
+   "caption_start": "Fight 5 of 15 🥊 Uno vs Sugar Wings",
+   "seconds": 18.8,
+   "caption": "Fight 5 of 15 🥊 Uno vs Sugar Wings\nHe says he only needs one punch. She has wings. 🧚\n\n#animation #3danimation #boxing #funny #thumptown"
   },
   {
    "fight": 6,
@@ -106,29 +108,29 @@
   },
   {
    "fight": 9,
-   "a": null,
-   "b": null,
+   "a": "Big Ginger",
+   "b": "Big Blink",
    "at": "2026-12-31T18:43+02:00",
    "winner": null,
    "trick": "",
    "file": "t1-09.mp4",
    "state": "planned",
-   "caption_start": "Fight 9 of 15, QUARTER FINAL 🥊 "
+   "caption_start": "Fight 9 of 15, QUARTER FINAL 🥊 Big Ginger vs Big Blink"
   },
   {
    "fight": 10,
-   "a": null,
-   "b": null,
+   "a": "Triple Vision",
+   "b": "Lil Twig",
    "at": "2026-12-31T21:43+02:00",
    "winner": null,
    "trick": "",
    "file": "t1-10.mp4",
    "state": "planned",
-   "caption_start": "Fight 10 of 15, QUARTER FINAL 🥊 "
+   "caption_start": "Fight 10 of 15, QUARTER FINAL 🥊 Triple Vision vs Lil Twig"
   },
   {
    "fight": 11,
-   "a": null,
+   "a": "Sugar Wings",
    "b": null,
    "at": "2027-01-01T18:43+02:00",
    "winner": null,

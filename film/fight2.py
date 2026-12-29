@@ -82,7 +82,7 @@ def frame(fi):
         v=OP[k];p2=P[v];vx,vy=FC[v];wide=1;order=[v,k];md=O.get('md','hit');dof=0;Q=O.get('P',.3 if md in('hit','bored') else .6);j=int(q/Q);u=(q%Q)/Q;w=ss(.05,.35,u)*(1-ss(.5,.95,u));cx,cy,z=mix(576,576+14*s,K),mix(910,870,K),mix(1.1,1.2,K)
         gn=('A2','A1') if k=='A' else ('B1','B2');gn=gn[j%2];near=gn in('A2','B1');gx,gy=GC[gn];tx,ty=(vx-O.get('px',100)*s-gx,vy+25-gy)
         if not near:tx-=58*s
-        if md=='fly':ty-=150
+        if md=='fly':ty-=20;tx-=60*s
         if md=='miss':tx-=20*s
         g[gn]=dict(x=tx*w,y=ty*w,r=s*(.75 if near else .35)*w);p.update(sh=p['sh']+.10*w*s,knee=30*w,hip=44*w*s,turn=1.*w,dx=26*w*s,ang=.85,mouth=p['mouth'] if p['mouth'][0]>.03 else (.5*w,-.5));a0=SHOU[gn];pre.append(('arm',k,a0,(gx+tx*w-30*w*s,gy+ty*w+95-60*w),w))
         if EP=='n04' and gn=='A2':g[gn]['x']=tx*w-120*(1-w);g[gn]['y']=ty*w+30*(1-w)
@@ -94,7 +94,7 @@ def frame(fi):
         else:
             d=ss(.0,.3,u)*(1-ss(.6,1.,u))
             if md=='fly':
-                up=ss(0,.25,q)*(1-ss(L-.2,L,q)) if O.get('land') else ss(0,.25,q);up*=1+.05*S(t*9);p2.update(dy=-330*up,wing=S(t*46),knee=0,rot=.05*S(t*7),brow=.6,ang=.5);cy-=70*up;z*=1-.04*up
+                up=ss(0,.25,q)*(1-ss(L-.2,L,q)) if O.get('land') else ss(0,.25,q);up*=1+.05*S(t*9);p2.update(dy=-540*up,wing=S(t*46),knee=0,rot=.05*S(t*7),brow=.6,ang=.5);cy-=250*up;z*=1-.08*up
             elif j%2==0:p2.update(sh=p2['sh']+.15*d*s,rot=.12*d*s,br=-.035*d,hip=34*d*s,knee=30*d)
             else:p2.update(br=-.19*d,rot=-.07*d*s,hy=30*d)
             if md!='fly':p2.update(brow=-.2,ang=.4)
@@ -127,7 +127,7 @@ def frame(fi):
     else:o=cv2.remap(BGs[dof],((uu-540+ox*.6)/zb+bx).astype(np.float32),((vv-960+oy*.6)/zb+by+rp*S(uu*.006)).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(np.float32);o=flashes(o,t,fl)
     o*=.93+.07*S(t*2.3)
     if wide and n!='fall':
-        for x,ex,ey,ew in(('A',120,1868,130),('A',410,1772,150),('B',745,1745,160),('B',1060,1868,140)):fd=1-.5*min(1,-P[x].get('dy',0)/330);o*=(1-.55*fd*np.exp(-((X-ex)/ew)**2-((Y-ey)/20)**2))[...,None]
+        for x,ex,ey,ew in(('A',120,1868,130),('A',410,1772,150),('B',745,1745,160),('B',1060,1868,140)):fd=1-.5*min(1,-P[x].get('dy',0)/540);o*=(1-.55*fd*np.exp(-((X-ex)/ew)**2-((Y-ey)/20)**2))[...,None]
     if n=='fall':o*=(1-.5*np.exp(-((X-(F[k]['foot'][0]+p['dx']-s*600*r))/(200+650*r))**2-((Y-1880)/34)**2))[...,None]
     for x in order:
         p_,g_=P[x],GL[x];q_,rx,ry=body(o,x,X,Y,p_);ar=next((a for a in pre if isinstance(a,tuple) and a[0]=='arm' and a[1]==x),None);up=next((a for a in pre if isinstance(a,tuple) and a[0]=='up'),None);G=[(m,glove(o,m,rx,ry,g_[m])) for m in g_]

@@ -23,5 +23,5 @@ Not our kind (do not use): Spenn (paper cut-outs), IceToon and @mibloanimation (
 - Watched in full: @tokyo_mokyo, 20 s. One surprise gag, then a fast combo, he lies on his back. Hardly a word spoken.
 
 **What they share:** the fight is already going in the first second; one simple gag that turns around at the end; 10 to 32 s; the loser on his back is the last picture.
-**Our own problem:** fight 1 had 233 plays, 139 people, 4.9 s watched of 30 s, 30 replays, 0 likes, comments, shares (read 29 Dec 00:45).
-**Decided before making fights 2 to 5:** (1) the first frame is a punch landing, with both names on it, no slow introductions; (2) about 20 to 24 s instead of 30; (3) one gag per fight, told in every round and turned around in round three; (4) no end card: the loser's last line leads back to the first punch, so it can loop; (5) phone flashes in the crowd at every hit; health bars and words moved out of the parts that Facebook covers.
+**Our own problem:** fight 1 had 233 plays, 139 people, 4.9 s watched of 30 s, 30 replays, 0 likes, comments, shares (read 29 Dec 00:45). At 02:20: 238 plays, 5.0 s watched.
+**Decided before making fights 2 to 5:** (1) the first frame is a punch landing, with both names on it, no slow introductions; (2) 19 to 23 s instead of 30; (3) one gag per fight, told in every round and turned around in round three; (4) no end card: the loser's last line leads back to the first punch, so it can loop; (5) phone flashes in the crowd at every hit; health bars and words moved out of the parts that Facebook covers.
