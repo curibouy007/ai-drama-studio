@@ -4,6 +4,11 @@ The owner (Curio, Zimbabwe, phone only) handed Boxbux to Claude on 28 Dec 2026: 
 **Goal:** about 1,000 YouTube subscribers and 1,000 Facebook followers by 28 Feb 2027 (no guarantee). TikTok is a bonus.
 SEPARATE from BlockyCky and tech.cky: never use their accounts, characters, branches (`blockycky`, `blockycky-videos`, `media`) or scheduled tasks. Only branches `boxbux` (code, log) and `boxbux-videos` are ours.
 
+## Focus now (29 Dec 2026, 16:30, from real numbers; replace when newer numbers disagree)
+- YouTube: race 1 got 1,087 views on its first day. Keep races there and watch whether race 2 confirms it.
+- Facebook watch time falls with the newer videos (8 s at first, now 3 to 4 s): open on the action, not on the standings.
+Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
+
 ## Accounts (Windsor.ai for Social Media)
 | Platform | connector | account id |
 |---|---|---|
