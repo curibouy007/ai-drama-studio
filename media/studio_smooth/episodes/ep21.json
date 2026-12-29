@@ -1,0 +1,12 @@
+{"title":"Screen time shrinks the room","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, every hour on your phone makes your room smaller.","pause":0.2},
+{"who":"nar","say":"One hour. The walls moved closer.","pause":0.25},
+{"who":"nar","say":"Five hours. I could touch both walls.","pause":0.25},
+{"who":"nar","say":"Nine hours. My robot got squeezed into the corner.","pause":0.3},
+{"who":"nar","say":"He couldn't reach me, so he pulled out my charger.","pause":0.25},
+{"who":"byte","say":"Look up.","pause":0.3},
+{"who":"nar","say":"I looked up. The walls slid back.","pause":0.25},
+{"who":"nar","say":"Then he opened the door.","pause":0.2},
+{"who":"nar","say":"Outside, my friends were still playing. They saved me a spot.","pause":0.1}],
+"cta_seconds":1.4}

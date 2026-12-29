@@ -3055,6 +3055,17 @@
    "testing": "feeling rule (night scan 2/3) + 'Everyone's is small. Mine is 47.' (scan 3/3) + rule printed as text in frame 1 (make-run scan 29 Dec); soft piano bed; warm twist (both pressed send)",
    "status": "ready",
    "posts": {}
+  },
+  {
+   "story": 21,
+   "file": "t21.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep21.json",
+   "rule": "every hour on your phone makes your room smaller",
+   "length_s": 24.1,
+   "testing": "physical rule with a body/place that changes with the number (walls close in 0h-1h-5h-9h), Byte's sacrifice-free kindness (pulls the charger), ending opens to the street; rule printed in frame 1",
+   "status": "ready",
+   "posts": {}
   }
  ],
  "numbers_snapshots": [
