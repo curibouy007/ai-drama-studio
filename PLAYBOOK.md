@@ -33,7 +33,8 @@ All share the cast and the season table. Code: `sim.mjs` (lava), `games.mjs` (ot
 Facebook and TikTok each get the SAME round at each slot: 08:40, 12:40, 15:40, 20:40 (task "Boxbux posts") and 22:35 (task "Boxbux League daily race").
 
 ### Post run (every slot)
-1. Next round = lowest race number in log.json without a `facebook` / `tiktok` entry. None in stock: stop with one line.
+1. **Every account runs separately (owner, 29 Dec 2026, 08:50).** In each slot Facebook gets the next number of `queue.facebook` and TikTok the next of `queue.tiktok` in log.json (first one without an entry for that account): two DIFFERENT rounds. This wins over "the lowest round" in the task text. Queue empty: lowest round that account has not had, not the one the other gets now. Nothing in stock: stop with one line.
+   The night run writes both queues for the next day: each account's best format in its best slot, and lava (league) rounds in race order on each account.
 2. get_action_history for the account first, so nothing goes out twice. `https://raw.githubusercontent.com/curibouy007/ai-drama-studio/boxbux-videos/raceN.mp4` must answer 200.
 3. Facebook `create_reel` and TikTok `create_video_post` (is_ai_generated true) with the caption from log.json. On an error read the history before ONE retry. Never delete posts, never reply as a person.
 4. YouTube is NOT part of the post run or the night run: the task "Boxbux YouTube" does it (section below). Never use the daily Windsor YouTube upload, it belongs to BlockyCky.
