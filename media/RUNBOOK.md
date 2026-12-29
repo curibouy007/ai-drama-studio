@@ -1,5 +1,9 @@
 # tech.cky autopilot runbook
 
+## Focus now (29 Dec 2026, 16:30, from real numbers; replace when newer numbers disagree)
+- Instagram: the robot story "Your phone battery is YOU" got 1,573 views in under 5 hours; best before 162. Make more of this kind: one simple rule about phones or tech, one friend, warm ending. One video is a hint, not proof. Still never YouTube.
+Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
+
 ## NEW SHOW FROM 29 DEC 2026: "TECH STORIES", 3 A DAY. This section wins over everything below it.
 Owner, 28 Dec 2026, 22:52-22:55: tech.cky is "very poor, not impressed", "we need to work hard" on it, "always check what's trending in the niche and improve it", "three posts a day for tech from now". He is asleep / phone only: no questions, no approval per post.
 
