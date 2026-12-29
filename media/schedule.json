@@ -56,8 +56,11 @@
    "platform": "tiktok",
    "file": "t19.mp4",
    "caption": "At 1% nobody stopped... except my robot 🔋🥹\n\n#animation #3danimation #storytime #robot",
-   "state": "planned",
-   "why": "close to the old TikTok time (20:21), so results compare with Days 14-18"
+   "state": "posted",
+   "why": "close to the old TikTok time (20:21), so results compare with Days 14-18",
+   "posted_at": "2026-12-29T19:53+02:00",
+   "id": null,
+   "note": "TikTok returned no post id"
   },
   {
    "at": "2026-12-29T21:52+02:00",
