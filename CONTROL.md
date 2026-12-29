@@ -53,6 +53,8 @@ Account ids are in each playbook.
 
 First honest review: 5 January 2027 (one week), per account: grew, stayed or fell, which style won, what is dropped.
 
+10. **No asking when it helps the goals (owner, 29 Dec 2026, 16:12: "your job is to maximise views, you don't have to ask if it helps us achieve our goals").** Change content, style, length, openings and times yourself, note it and tell him the result. Still ask first for: money or plans, deleting posts, profile changes, new accounts, replying as him, and anything rule 4 forbids.
+
 ## Daily report when he asks "how are we doing"
 One block per channel: posted today, best video with real numbers, followers, what changed, problems only he can fix. Totals last. Keep it under one phone screen.
 
