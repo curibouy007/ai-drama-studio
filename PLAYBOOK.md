@@ -41,6 +41,7 @@ Caption (owner, 28 Dec 22:40: number them): ALWAYS start with the number. Format
    Per account: followers, best recent video, times its own normal, length, first line, first picture, ending. Take patterns only, never characters, stories, sounds or footage.
 3. **Own numbers every night**, per platform: views, seconds watched, replays, likes, comments, shares, follows. Each new fight fixes one problem that the numbers show. Compare short and long, talk and action, openings.
 4. **Every platform has its own times**, chosen again each day from its own numbers; never one video to all accounts at once. Facebook only for now; YouTube once the channel exists (not made for kids).
+   **Every platform its own style (owner, 29 Dec 2026):** the result of a fight is the same everywhere, but length, opening, pace and caption follow what wins on THAT platform. Learn Facebook's style from its own numbers now; when YouTube starts, make its own cut and judge it separately.
 5. **Fully automatic, no manual work and no questions** once the owner has said "post". Never late or missed on purpose; a failed post gets one retry after reading the history.
 6. No question as the ending of a video. No bought views, no follow-for-follow, no copied material, no deleting or replying without the owner.
 7. Write one dated lesson a day under "Lessons", only when real numbers show it.
