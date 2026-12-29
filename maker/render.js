@@ -1,0 +1,8 @@
+const {spawn}=require('child_process'),fs=require('fs');const lib=require('./lib'),S=require('./scenes');const TL=JSON.parse(fs.readFileSync('../tl.json'));const F=30;
+const mode=process.argv[2];
+function draw(i,t){const s=TL[i];lib.x.setTransform(1,0,0,1,0,0);lib.x.globalAlpha=1;S[s.id](t,s.dur,s.b);if(i&&t<.4){const p=lib.io(t/.4);lib.x.fillStyle=lib.C.K;lib.x.beginPath();lib.x.moveTo(2200*p-60,0);lib.x.lineTo(2200,0);lib.x.lineTo(2200,1080);lib.x.lineTo(2200*p-260,1080);lib.x.fill()}}
+if(mode==='still'){const [,,,out,...a]=process.argv;const {createCanvas}=require('@napi-rs/canvas');const c=createCanvas(1920,360*Math.ceil(a.length/3)),g=c.getContext('2d');a.forEach((q,k)=>{const [id,t]=q.split('@');draw(TL.findIndex(s=>s.id===id),+t);g.drawImage(lib.cv,(k%3)*640,Math.floor(k/3)*360,640,360)});fs.writeFileSync(out,c.toBuffer('image/jpeg',88));process.exit()}
+(async()=>{for(const i of process.argv.slice(3).map(Number)){const s=TL[i],f0=Math.round(s.start*F),f1=Math.round((s.start+s.dur)*F),out=`v${String(i).padStart(2,'0')}.mp4`;if(fs.existsSync(out))continue;
+ const p=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s','1920x1080','-r',String(F),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','veryfast','-crf','19','-threads','1','-video_track_timescale','15360','tmp_'+out],{stdio:['pipe','inherit','inherit']});
+ for(let f=f0;f<f1;f++){draw(i,(f-f0)/F);if(!p.stdin.write(Buffer.from(lib.cv.data())))await new Promise(r=>p.stdin.once('drain',r))}
+ p.stdin.end();const c=await new Promise(r=>p.on('close',r));if(c)throw Error('ffmpeg '+c);fs.renameSync('tmp_'+out,out);console.log(out,f1-f0)}})();
