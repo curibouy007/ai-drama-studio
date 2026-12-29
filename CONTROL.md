@@ -36,6 +36,23 @@ Account ids are in each playbook.
 
 8. **Every platform its own style (owner, 29 Dec 2026, 08:45).** Different styles work on different platforms: make and judge videos per platform, never "one video fits all". Reports compare per platform and say which style won where.
 
+9. **Every account runs separately (owner, 29 Dec 2026, 08:50: "you run each account separately, and we see what we have produced in the coming time").** 10 accounts, each with its own queue, times, style, numbers and lessons. Judge an account only against its own start line:
+
+| Account, start line 28 Dec 23:15 | Views | Likes | Followers | Style it tries now |
+|---|---|---|---|---|
+| BlockyCky Instagram | 11,393 | 197 | 1 | long warm family stories |
+| BlockyCky YouTube | 11,155 | 87 | 9 | clear rule in the title; long against short |
+| BlockyCky Facebook | 9,061 | 79 | 2 | open: animals, jokes, bubbles |
+| BlockyCky TikTok | 1,778 | 61 | 10 | short, visual, funny, morning |
+| tech.cky Instagram | 1,476 | 7 | 1 | tech stories (first one 29 Dec 11:52) |
+| tech.cky TikTok | 769 | 33 | 10 | tech stories (first one 29 Dec 14:52) |
+| Boxbux Facebook | 1,273 | 1 | 0 | formats compared, tiles watched longest |
+| Boxbux TikTok | 551 | 4 | 1 | formats compared, dig watched longest |
+| Boxbux YouTube | 0 | 0 | 0 | first uploads 29 Dec |
+| Thump Town Facebook | 17 | 0 | 0 | long 3-round fights |
+
+First honest review: 5 January 2027 (one week), per account: grew, stayed or fell, which style won, what is dropped.
+
 ## Daily report when he asks "how are we doing"
 One block per channel: posted today, best video with real numbers, followers, what changed, problems only he can fix. Totals last. Keep it under one phone screen.
 
