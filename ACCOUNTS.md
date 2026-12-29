@@ -1,7 +1,7 @@
 # Big accounts we study
 
 Owner's rule (24 Dec 2026): every night check **3 accounts on TikTok, 3 on YouTube, 3 on Facebook and 3 on Instagram**, never the same ones again and again, and
-combine what all four sides show into ONE video that fits all our accounts. Never build from YouTube alone or Facebook alone.
+combine what all four sides show into a separate list per platform; each new video is made FOR one platform (owner, 29 Dec 2026). Never build from YouTube alone or Facebook alone.
 
 ## How to do it every night
 1. **Pick 12 accounts, SAME CONTENT AS OURS ONLY (owner's correction, 27 Dec 2026).** That means: blocky 3D (Roblox- or Minecraft-like) characters in short NARRATED STORIES, vertical, active in the last 30 days.
