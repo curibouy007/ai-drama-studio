@@ -67,8 +67,11 @@
    "platform": "tiktok",
    "file": "t21.mp4",
    "caption": "Every hour on my phone, my room got smaller 📱 My robot had a plan 🤖\n\n#animation #3danimation #storytime #robot",
-   "state": "planned",
-   "why": "late slot: Day 14 (posted ~23:00) is still the best TikTok number (247)"
+   "state": "posted",
+   "why": "late slot: Day 14 (posted ~23:00) is still the best TikTok number (247)",
+   "posted_at": "2026-12-29T21:53+02:00",
+   "id": null,
+   "note": "TikTok returned no post id"
   },
   {
    "at": "2026-12-30T11:52+02:00",
