@@ -1,0 +1,8 @@
+maker/k.onnx
+maker/v.bin
+maker/node_modules
+maker/**/r/*.mp4
+maker/**/*.wav
+maker/**/pic.mp4
+maker/**/list.txt
+maker/**/*.mp4
