@@ -21,7 +21,7 @@ Account ids are in each playbook.
 1. Fully automatic: make, check, post, learn, improve. No approval per post. Always aim to improve.
 2. The channels stay separate: own characters, accounts, times, branches. Only the control is in one place.
 3. Reach first, honest numbers only. Niche check every night, same content only, never chosen by country. No question at the end of videos. Never one video to all accounts at once. YouTube not made for kids.
-4. Never: copy other people's characters, stories, sounds or footage; bought views; deleting posts, replying or changing profiles without his clear word; passwords in chat; force-push except on the *-videos branches where the playbook says so; anything on `main` or `episodes`.
+4. Never: copy other people's characters, stories, sounds or footage; bought views; deleting posts, private messages or changing profiles without his clear word; passwords in chat; force-push except on the *-videos branches where the playbook says so; anything on `main` or `episodes`.
 5. Shared limits: Windsor gives 1 YouTube upload a day (belongs to BlockyCky). vidIQ free plan: about 100 credits left until 27 Jan (5 a day for BlockyCky). Zapier free plan: about 100 tasks a month, 2 per upload, shared by BlockyCky (spare) and Boxbux.
 6. Changes go into the channel's playbook on its branch, so that the scheduled runs know them. A running task may push at the same time: pull --rebase first.
 
@@ -53,7 +53,17 @@ Account ids are in each playbook.
 
 First honest review: 5 January 2027 (one week), per account: grew, stayed or fell, which style won, what is dropped.
 
-10. **No asking when it helps the goals (owner, 29 Dec 2026, 16:12: "your job is to maximise views, you don't have to ask if it helps us achieve our goals").** Change content, style, length, openings and times yourself, note it and tell him the result. Still ask first for: money or plans, deleting posts, profile changes, new accounts, replying as him, and anything rule 4 forbids.
+10. **No asking when it helps the goals (owner, 29 Dec 2026, 16:12: "your job is to maximise views, you don't have to ask if it helps us achieve our goals").** Change content, style, length, openings and times yourself, note it and tell him the result. Still ask first for: money or plans, deleting posts, profile changes, new accounts, private messages, and anything rule 4 forbids. (Public replies to comments: allowed since 16:19, see below.)
+
+## Replying to comments (owner, 29 Dec 2026, 16:19: "Reply etc alone")
+Task "Channel replies", every day 20:45, for BlockyCky, Thump Town, Boxbux and tech.cky's TikTok. tech.cky Instagram is answered by its own daily episode run. The posting and making runs never reply.
+- Only public replies to real comments under our own posts of the last 14 days, one reply per comment, never twice (check comment_reply_count, replies list and replies.json here).
+- Speak as the channel, not as Curio and not as an invented private person: warm, short (at most 15 words), about the video, in the language of the comment. If somebody asks whether AI is used: yes, honestly.
+- Thump Town: a favourite named by a viewer may be noted, but results are fixed and votes are never invented.
+- Do NOT answer: insults, baiting, politics, religion, race, sex, health or money questions, spam, links, stickers or single emojis, anything unclear. Accusations of copying, complaints, business offers and legal words go to the owner in the report.
+- Never promise anything, never ask for personal data, never give contact details, no links, no "follow back", no private messages, no hiding or deleting. Somebody in danger or a child sharing private details: no public reply, tell the owner at once.
+- At most 20 replies a day over all channels, never the same text twice.
+- Good questions and wishes go as ideas into the channel's own notes (one line).
 
 ## Daily report when he asks "how are we doing"
 One block per channel: posted today, best video with real numbers, followers, what changed, problems only he can fix. Totals last. Keep it under one phone screen.
