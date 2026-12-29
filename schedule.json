@@ -472,13 +472,13 @@
    "why": "test: morning, never tried on Instagram. A short joke (ep08 only 141 views), so it must not take the good evening slot"
   },
   {
-   "at": "2026-12-29T11:37+02:00",
+   "at": "2026-12-30T11:37+02:00",
    "platform": "tiktok",
    "episode": "ep12",
    "file": "ep12.mp4",
    "text": "In this town you can see how many hugs you have LEFT 🥹 Grandma has 1\n\n#inthistown #animation #3danimation #storytime #grandma",
    "state": "planned",
-   "why": "test, kept: a long story in the BEST slot for the first time (11:37 gave 291, 233, 308 and yesterday ep11 222). ep10 in the evening slot 19:37 got 66 in 6.6 h"
+   "why": "FALLBACK only: tonight's make run replaces it with the new short story made for TikTok, or a short cut of ep12 (20-28 s, new first 5 seconds)"
   },
   {
    "at": "2026-12-29T11:41+02:00",
@@ -500,13 +500,13 @@
    "via": "vidiq"
   },
   {
-   "at": "2026-12-29T13:13+02:00",
+   "at": "2026-12-29T15:37+02:00",
    "platform": "facebook",
    "episode": "ep14",
    "file": "ep14.mp4",
    "text": "In this town, everybody can hear what dogs say. Mine only knows one sentence... until the day I came home sad 🐶🥹\nSend this to someone with a dog.\n\n#dogs #animation",
    "state": "planned",
-   "why": "test of the KIND, ordinary slot (252-319 plays): counters alone did not repeat the hit (ep11 3.8 s watched), so an animal, a joke at 1.8 s and speech bubbles for people who watch without sound"
+   "why": "test of the KIND, ordinary slot (252-319 plays): counters alone did not repeat the hit (ep11 3.8 s watched), so an animal, a joke at 1.8 s and speech bubbles for people who watch without sound. Moved from 13:13 so that the same video is not on TikTok and Facebook in neighbouring slots"
   },
   {
    "at": "2026-12-29T15:37+02:00",
@@ -576,13 +576,13 @@
    "why": "season: must run before the night of the 31st. The hour hardly matters on Facebook (morning 264, noon 276-319, evening 252-258), so the morning gives it the longest run"
   },
   {
-   "at": "2026-12-30T11:37+02:00",
+   "at": "2026-12-29T11:37+02:00",
    "platform": "tiktok",
    "episode": "ep14",
    "file": "ep14.mp4",
    "text": "In this town you can hear what dogs say 🐶 Mine knows ONE sentence\nSend this to someone with a dog\n\n#inthistown #dog #animation #3danimation #storytime",
    "state": "planned",
-   "why": "number: 11:37 is our best TikTok slot (291, 233, 308, 222 views) and short visual jokes are finished most there (33-47%)"
+   "why": "owner, 29 Dec 08:45: each platform its own style. Short visual joke in TikTok's best slot (short ones are finished by 33-47%, long ones by 7-20%). Was ep12, 71 s"
   },
   {
    "at": "2026-12-30T15:37+02:00",

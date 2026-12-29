@@ -44,7 +44,7 @@ Suitable for every age: danger is fine, no blood, gore, weapons used on people, 
 2. **Learn.** Windsor: `get_fields`, then `get_data` per platform for the last 14 days: views, watch time / average view
    percentage, likes, comments, shares, saves, followers. Save under each episode in `log.json`. Never invent numbers.
    With fewer than about 6 posts, treat differences as noise.
-3. **Study the big accounts.** Follow and update `ACCOUNTS.md` every night (owner asked for this, 24 Dec 2026); 12 accounts each night, 3 per platform, ONLY accounts that make the same content as us (blocky 3D narrated stories), never chosen by country; its combined formula applies to both new episodes, and every episode must fit all four platforms, and the summary says which account pattern was used. Also: Searches (web calls: limit in `ACCOUNTS.md`): what successful block-animation,
+3. **Study the big accounts.** Follow and update `ACCOUNTS.md` every night (owner asked for this, 24 Dec 2026); 12 accounts each night, 3 per platform, ONLY accounts that make the same content as us (blocky 3D narrated stories), never chosen by country; findings are kept PER PLATFORM and each episode follows those of the platform it is made for (see "Every platform its own style"), and the summary says which account pattern was used. Also: Searches (web calls: limit in `ACCOUNTS.md`): what successful block-animation,
    3D-skit and gaming-short accounts anywhere in the world posted lately, which hooks, lengths, topics and trends work.
    Add only useful, sourced lines to "What works". Take the pattern, never the characters, script, joke-for-joke plot, footage or audio.
 4. **Write** the next 2 episodes (keep 2 ready in stock as a buffer when possible). Choose from `ideas.md`, update it, keep at most 12 ideas.
@@ -179,8 +179,16 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
    retention curve per second. YouTube: `average_view_percentage`, `average_view_duration`, `engaged_views` (arrive 2-3 days late).
 2. Find what they share (fix that in both new episodes) and where they differ (use that to choose which episode goes where, its caption, its first words).
 3. Study the niche per platform too: what works in animated stories on TikTok is not the same as on Facebook.
-4. One video serves all four accounts (owner, 24 Dec 2026): combine the retention of all four and fix the shared weak second in both videos. Only times, order, captions and titles differ per platform.
-   Write in `log.json` for each new episode "testing" (the retention problem it tries to fix) and "pattern". No separate platform cuts.
+4. **EVERY PLATFORM ITS OWN STYLE (owner, 29 Dec 2026, 08:45: "I told you that different styles work differently on platforms"). This replaces "one video serves all four accounts" of 24 Dec, everywhere in this file and in ACCOUNTS.md.**
+   Every new video is made FOR one platform, in the kind that wins there; another platform gets it only when the kind fits there too, or as its own cut (other length, new first 5 seconds). Study the niche per platform and never average platforms.
+   | Platform | Make this for it | Evidence on 29 Dec | How sure |
+   |---|---|---|---|
+   | Instagram | warm family stories, "In this town", 50-70 s | likes 62, 47, 37 on the long family stories, 13 or fewer on the rest; ep12 fastest start. But ep05 (56 s) got 164 | fair |
+   | TikTok | short and visual, 17-28 s, joke or magic, something new at 1, 2, 3 and 4 s, morning | watched to the end: 32-47% short ones, 7-20% long ones | fair (the slot plays a part too) |
+   | YouTube | clear rule in the title, any length so far | nearly every Short gets 1,100-1,370 | no difference seen yet: test long against short |
+   | Facebook | still open: test animals, jokes, speech bubbles, feeling | one hit (ep04, 5,766), all others 200-320 (first one 694) | unknown, keep testing a new kind every day |
+   Each night: one video made for Instagram, one made for TikTok; Facebook and YouTube take the better fitting one, and at least twice a week one is made for them first. Write "made_for" and the result per platform, and update this table when 3 or more videos show it.
+   Write in `log.json` for each new episode "testing" (the retention problem it tries to fix) and "pattern".
 5. Captions, hashtags and titles are written per platform: YouTube a searchable title; TikTok short, 3-5 tags; Instagram up to 5 tags; Facebook a short statement with feeling, 0-3 tags.
 
 **Platform profiles** (update every "make" run)
