@@ -25,8 +25,10 @@ Before rendering look at stills of every scene: no overlaps, no cut-off words, n
 Thumbnail (1280x720 JPG): 2 or 3 huge words + one drawing, readable at phone size.
 
 ## Publishing
+Lead time (owner, 29 Dec 2026): every video is uploaded and scheduled about 24 hours or more before it goes public, so YouTube can finish its checks and HD processing first. Each run therefore makes the 4 posts for the TARGET DAY: the first day from tomorrow (Harare date) that does not yet have its 4 posts scheduled. Look at list_videos and log.json to find it. If the target day is more than 2 days ahead, make nothing and say so. If it already has some of its 4, make only the missing ones. If a run was missed and today has no posts left, do not rush: carry on with the target day.
+At the start of each run also check the videos already waiting: if one shows a rejection, a failed upload or the wrong time, fix it or report it.
 Connector "My YouTube" only, always with channel_id UCbr0qPvAuDCmZWTKN4_vcCw. Files go in `videos/<slug>/` on this branch; use raw.githubusercontent.com links with the commit hash. A file must stay under 95 MB. When the branch passes 1 GB, delete video files older than 14 days that are already on YouTube.
-Upload with publish_at, spread over the next day, from the channel's own best hours once there is data (start: Shorts 12:20, 16:40, 23:10 and the long video 19:30, Harare time). Check list_videos first and after: nothing twice, all scheduled. made_for_kids false. contains_synthetic_media false for drawn cartoons, true for anything realistic.
+Upload with publish_at, spread over the target day, from the channel's own best hours once there is data (start: Shorts 12:20, 16:40, 23:10 and the long video 19:30, Harare time). Check list_videos first and after: nothing twice, all scheduled. made_for_kids false. contains_synthetic_media false for drawn cartoons, true for anything realistic.
 Try set_thumbnail on the long video. A 403 means the owner has not verified his phone number yet (youtube.com/verify): say it once in the report and go on.
 Playlists: long videos about companies go in "Why Big Companies Failed" (PLPlRGwlWlBEI) with add_to_playlist; make a new playlist when 3 or more videos share another theme.
 Never delete videos. Never reply to comments. Never buy views or subscribers.
