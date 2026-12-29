@@ -7,6 +7,11 @@ and never touch its scheduled tasks. Only branches `blockycky` and `blockycky-vi
 The owner (Curio, Zimbabwe) asked for: 2 posts a day, no approval needed, posting times that move with the numbers,
 and reels that keep improving by studying successful accounts in the niche.
 
+## Focus now (29 Dec 2026, 16:30, from real numbers; replace when newer numbers disagree)
+- Facebook: the last three were watched only 3.7, 2.5 and 2.0 s; the best (floors, one year older each) 13.3 s. Next: the strange rule happens in the first second, no slow set-up, a visible change every few seconds. Do not just repeat "In this town".
+- TikTok: weakest growth (+112 views in 17 hours). Best: dad's beard 310, floors 293. Short, funny, visual change first.
+Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
+
 ## Accounts (Windsor.ai for Social Media)
 
 | Platform | connector | account id |
