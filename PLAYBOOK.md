@@ -4,9 +4,10 @@ The owner (Curio, Zimbabwe, phone only) handed Boxbux to Claude on 28 Dec 2026: 
 **Goal:** about 1,000 YouTube subscribers and 1,000 Facebook followers by 28 Feb 2027 (no guarantee). TikTok is a bonus.
 SEPARATE from BlockyCky and tech.cky: never use their accounts, characters, branches (`blockycky`, `blockycky-videos`, `media`) or scheduled tasks. Only branches `boxbux` (code, log) and `boxbux-videos` are ours.
 
-## Focus now (29 Dec 2026, 16:30, from real numbers; replace when newer numbers disagree)
-- YouTube: race 1 got 1,087 views on its first day. Keep races there and watch whether race 2 confirms it.
-- Facebook watch time falls with the newer videos (8 s at first, now 3 to 4 s): open on the action, not on the standings.
+## Focus now (29 Dec 2026, 23:00, from real numbers; replace when newer numbers disagree)
+- **YouTube is our strongest place:** lava race 1 has 1,118 views after 12 h, race 2 has 831 after 6 h (Facebook about 280 per video, TikTok about 134). Every night make at least 1 lava round, and upload in the order of `queue.youtube`.
+- **New format "split"** (1 touch = 1 more box) starts 30 Dec, rounds 15 and 16. If it beats dig and tiles in seconds watched or views, make 2 to 3 a day.
+- Hooks say the RULE in 4 to 6 words, not the standings. Something must happen in the first second.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## Accounts (Windsor.ai for Social Media)
@@ -31,7 +32,8 @@ Why this: vidIQ on 28 Dec 2026 showed physics/colour races from channels with 10
 | ring | rotating ring loses pieces, last box inside wins | `./race.sh N ring THEME "H1" "H2"` | about 18 s |
 | tiles | touched tiles fall into lava, last one wins | `./race.sh N tiles ...` | about 14 s |
 | dig | six lanes, break 11 blocks first | `./race.sh N dig ...` | about 21 s |
-| rain | 15 s timer, most coins wins | `./race.sh N rain ...` | 20 s |
+| rain | 15 s timer, most coins wins | `./race.sh N rain ...` | 19 s |
+| split | every touch of a bumper (LAYOUT=0) or the turning cross (LAYOUT=1) makes one more small box of that colour; most boxes after 14 s, or when 170 small ones are out, wins | `TRIES=80 LAYOUT=0 ./race.sh N split ...` | about 17 s |
 All share the cast and the season table. Code: `sim.mjs` (lava), `games.mjs` (others), `scene.mjs` (look), `sound.py`.
 
 ## Five posts a day
@@ -48,7 +50,7 @@ Facebook and TikTok each get the SAME round at each slot: 08:40, 12:40, 15:40, 2
 ### YouTube run (10:12, task "Boxbux YouTube")
 Zapier shares one daily upload quota between all its users. It answered 429 on 28 Dec at 17:27 and 17:28 (and the evening before for BlockyCky) but worked at 10:52, so upload right after the reset at 10:00 Harare, never later in the day.
 1. Zapier connection for Boxbux: `025b80da-73ca-8fef-a43c-2e29868bacb6` (checked: channel UCL8bK6DZTZ857qRysm2j56Q). ALWAYS pass it as connection_id: the default connection is BlockyCky. First run `youtube_get_my_channel` with it; if the id is not UCL8bK6DZTZ857qRysm2j56Q, stop.
-2. Up to 5 January 2027: upload the 3 lowest rounds without a `youtube` entry. From 6 January the free plan is about 100 tasks a month at 2 per call: 1 upload a day, no channel check, and pick the round with the best Facebook/TikTok numbers.
+2. Up to 5 January 2027: upload the next 3 numbers of `queue.youtube` in log.json that have no `youtube` entry (this replaces "the 3 lowest rounds", also where the task text says that; changed 29 Dec because lava works there). Queue empty: lowest round without an entry. From 6 January the free plan is about 100 tasks a month at 2 per call: 1 upload a day, no channel check, and pick the round with the best Facebook/TikTok numbers.
 3. execute_zapier_write_action, selected_api YouTubeV4CLIAPI, action `upload_video`: title, description (caption), video (raw GitHub URL), tags, category_id "24", made_for_kids "false". First one privacy_status public. The others private, then Windsor `youtube_update_video_details` (account 280183) with privacy_status private and publish_at: 16:10 and 21:10 Harare the same day.
 4. On 429 wait 60 seconds, check that nothing arrived, retry ONCE, then leave it for tomorrow. Never upload a round twice: check the channel's videos with Windsor get_data (connector youtube, account 280183: video, video_title, privacy_status) first.
 5. Write the `youtube` entry (id, time) in log.json, commit, pull --rebase, push `boxbux`.
@@ -60,7 +62,7 @@ Zapier shares one daily upload quota between all its users. It answered 429 on 2
 3. Make 5 rounds for the next day: `race.sh`, one at a time (1.5-3 minutes each, 10 minute timeout, never two at once), look at `build/contactN.jpg` (hook fits, names readable, no dead time), then `python3 commit_race.py N` ONCE and fill in title, caption, testing. "WEAK RACE" or "NO GOOD": other sections or lava time.
    - Lava sections: pegs, zigzag, spinners, crates, bumpers, funnel, slides; 5 of them, new order each time. Good: "bumpers,zigzag,spinners,pegs,funnel", "zigzag,crates,bumpers,spinners,funnel". Not pegs last, not pegs then crates.
    - Hooks: two short lines, true, new each time, use the standings or the last result. Themes candy, ocean, mint, night: change.
-4. Store: `boxbux-videos` holds ONE commit with the newest 12 files: amend and `git push --force-with-lease` on that branch ONLY; never remove a round a platform still needs. Normal push for `boxbux`.
+4. Store: `boxbux-videos` holds ONE commit with the newest 12 files (plus older ones that YouTube still needs): amend and `git push --force-with-lease` on that branch ONLY; never remove a round a platform still needs. Normal push for `boxbux`.
 5. Owner update: 3 short phone lines.
 
 ## Learning and changing course
@@ -84,3 +86,18 @@ Zapier shares one daily upload quota between all its users. It answered 429 on 2
 - Rain (from the next rain round, not round 7) starts with coins already in the air: in rounds 6 and 7 the first 2.5 s have no coin to catch. The rain hook now sits above the boxes, not over their names.
 - 29 Dec slots: 08:40 rain, 12:40 tiles, 15:40 dig, 20:40 lava, 22:35 ring (mixed against 28 Dec). In the night run of 29 Dec compare again, then apply the 3/1/1 rule.
 - Plan B is due at 25 posted rounds (about 1 Jan evening) if the 300-view / follows rule is not met: have the new show designed by then.
+
+- **29 Dec 22:38, per FORMAT and per platform** (medians; views / seconds watched / share of the length):
+  | format | rounds | Facebook | TikTok | YouTube |
+  |---|---|---|---|---|
+  | dig | 5, 9 | 298 / 6.3 s / 28 % | 118 / 7.5 s / 33 % | - |
+  | tiles | 4, 8 | 280 / 4.5 s / 31 % | 162 and 28 (2 h old) / 4.9 s / 33 % | - |
+  | lava | 1, 2, 10 | 271 / 6.1 s / 21 % | 159 / 6.0 s / 21 % (rounds 1, 2) | 1,118 and 831 views |
+  | rain | 6, 7 | 279 / 5.6 s / 28 % (8.4 s, then 2.8 s) | 94 / 3.3 s / 17 % (round 7 only) | - |
+  | ring | 3 (11 just posted) | 222 / 5.2 s / 26 % | 134 / 4.0 s / 21 % | - |
+  Follows: 1 on Facebook (round 7). In total Facebook 1, TikTok 2, YouTube 1. Dig is best on TikTok; on Facebook tiles (share) and dig (views, seconds) are close. Rain and ring rest from 30 Dec.
+- A guess to test, not proven: standings in the hook may push strangers away on Facebook. Rounds 7 and 10 (standings) were watched 2.8 s and 3.8 s, but round 9 (also standings) 6.6 s, and round 8 (plain rule) only 3.7 s. Rounds 12 to 16 all use plain rule hooks: compare.
+- Changed 29 Dec for rounds 12 to 16: rule hooks, tiles fall from second 1, season table 2.6 s instead of 3.6 s (about 96 % leave before the end), last line "FOLLOW YOUR BOX!" instead of a question (owner's rule: no question at the end). Lava hook sits lower from round 17, in 14 it touches the names once.
+- TikTok rounds 6 and 11 show 0 views in Windsor although later posts already have views. Check again; if still 0 ask the owner to look in the app. Never post them again.
+- **Why not exactly 2/2/1 on 30 Dec:** 1 dig, 1 tiles, 1 lava (for YouTube), 2 split, because one split round alone would prove nothing.
+- **Plan B, prepared 29 Dec (decide at 25 posted rounds, about 1 Jan):** if Facebook and TikTok medians are still under 300, stop the league THERE and run "Boxbux Fill": every video fills one new shape with multiplying boxes, one open question from the first frame (does it fill in time?), 14 to 17 s, no table, no standings, loops into itself, viewers' requested shapes next. The code of split is the base. YouTube keeps lava as long as its median stays above 500.

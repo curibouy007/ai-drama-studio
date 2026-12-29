@@ -16,3 +16,10 @@ YouTube: @pickamarble3d ("pick a marble before it starts", daily), @Marbleleague
 - "Will the ball escape?" is the lasting format of this niche: balls inside a shape that breaks, notes of a melody that speed up (knowyourmeme.com/memes/will-the-ball-escape-ball-bouncing-brainrot). Our ring format is the nearest: test one round with rising ORIGINAL notes on every hit and one open question from frame 1.
 - Opinion of a tool seller, no data (ballengine.app/blog/viral-growth-blueprint-tiktok-satisfying-content): open at the moment of danger, let it speed up on a curve, near-misses in the middle, last frame leads into the first.
 - Our numbers: 5-8 s watched of 14-29 s, so the first seconds are the problem. Test first: start at the most dangerous moment, not at the start line.
+
+## 29 Dec 2026, 22:45 (8 pages read, no vidIQ credits)
+- **Closest example, YouTube @satisfyingphysicssimulation** (vidiq.com page, data of 9 Dec): 13,400 subscribers, +2.7K in 28 days, median 45,267 views over 48 uploads, Shorts median 16 s. Its best five are nearly all "multiplying balls inside a shape" (193K to 257K, 4 to 6 times its median; one title is "1 bounce = 2 balls", one was a viewer request). Tested by OUR rounds 15 and 16 (format split) with our own boxes, look and notes.
+- YouTube MIKAN (3.14M subscribers): long elimination races, 10 to 85 minutes, median 8.7M. Idea for later: a long video that joins our rounds.
+- YouTube @crazymarblerace: 258K subscribers, +1K in 28 days, 24-marble elimination and survival; video numbers not shown.
+- TikTok realsimball (tokportal, 13 Oct): 45,414 followers, last 10 videos 216,374 views on average. music.bouncing.ba: 259,999 followers, 14.75M on average. Lengths and titles not shown. The second one is built on music: so split plays one step higher for every new box (original scale).
+- Facebook: no account of this kind with readable numbers found.

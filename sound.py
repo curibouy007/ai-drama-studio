@@ -47,6 +47,8 @@ for e in D['ev']:
         for j,m in enumerate((88,93)):put(fx,e['t']+j*.065,marimba(m,.35),.3)
     if e['e']=='out':put(fx,e['t'],boom(),.85);[put(fx,e['t']+.1+j*.09,pluck(67-j*3,.2),.3) for j in range(4)]
     if e['e']=='smash':put(fx,e['t'],noise(.16,22),.42);q=T(.12);put(fx,e['t'],np.sin(2*np.pi*(230*q-500*q*q))*np.exp(-q*24),.4)
+    if e['e']=='split':  # original rising scale: every new box is one step higher
+        P=[0,2,4,7,9];k=(e['n']-1)//2%25;put(fx,e['t'],marimba(55+KEY+12*(k//5)+P[k%5],.35),.3,max(-1,min(1,e['x']/6)))
     if e['e']=='go':put(fx,e['t'],whoosh(),.6)
     if e['e']=='hop':q=T(.13);put(fx,e['t'],np.sin(2*np.pi*(330*q+1300*q*q))*np.exp(-q*10),.13)
     if e['e']=='finish':

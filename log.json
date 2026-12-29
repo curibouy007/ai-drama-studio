@@ -129,6 +129,9 @@
       "full_watch_rate": 0.0361,
       "likes": 0,
       "follows": 0
+     },
+     "youtube": {
+      "views": 1118
      }
     }
    },
@@ -190,7 +193,7 @@
     "youtube": {
      "at": "2026-12-29T16:10+02:00",
      "id": "Ph3SzjN2Ok0",
-     "privacy": "private, scheduled",
+     "privacy": "public",
      "uploaded": "2026-12-29T10:13+02:00"
     }
    },
@@ -240,6 +243,9 @@
       "full_watch_rate": 0.0246,
       "likes": 5,
       "follows": 0
+     },
+     "youtube": {
+      "views": 831
      }
     }
    },
@@ -898,22 +904,259 @@
     }
    },
    "testing": "format test 29 Dec: 2nd ring, 22:35 slot"
+  },
+  {
+   "race": 12,
+   "file": "race12.mp4",
+   "mods": [
+    "tiles"
+   ],
+   "format": "tiles",
+   "theme": "candy",
+   "seed": 37,
+   "winner": "PIP",
+   "place": [
+    "PIP",
+    "BOLT",
+    "HONEY",
+    "ZUZU",
+    "TOFU",
+    "MOSS"
+   ],
+   "gain": [
+    10,
+    1,
+    3,
+    2,
+    7,
+    5
+   ],
+   "total": [
+    66,
+    37,
+    73,
+    53,
+    89,
+    46
+   ],
+   "secs": 12.1,
+   "lead_changes": 0,
+   "status": "ready",
+   "title": "Touch a tile and it FALLS 🌋 Boxbux League #shorts",
+   "caption": "Touch a tile and it falls. Four boxes go in under two seconds 🌋\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "tiles, 3rd: shortest video so far (12 s), tiles fall from the first second, hook without standings"
+  },
+  {
+   "race": 13,
+   "file": "race13.mp4",
+   "mods": [
+    "dig"
+   ],
+   "format": "dig",
+   "theme": "mint",
+   "seed": 180,
+   "winner": "HONEY",
+   "place": [
+    "HONEY",
+    "PIP",
+    "TOFU",
+    "MOSS",
+    "BOLT",
+    "ZUZU"
+   ],
+   "gain": [
+    7,
+    3,
+    1,
+    5,
+    2,
+    10
+   ],
+   "total": [
+    73,
+    40,
+    74,
+    58,
+    91,
+    56
+   ],
+   "secs": 22.5,
+   "lead_changes": 7,
+   "status": "ready",
+   "title": "11 blocks deep, fastest digger wins ⛏️ Boxbux League #shorts",
+   "caption": "11 blocks deep. The one in front the longest does not win ⛏️\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "dig, 3rd: rule in the hook, no standings"
+  },
+  {
+   "race": 14,
+   "file": "race14.mp4",
+   "mods": [
+    "zigzag",
+    "crates",
+    "bumpers",
+    "spinners",
+    "funnel"
+   ],
+   "format": "lava",
+   "theme": "night",
+   "seed": 29,
+   "winner": "HONEY",
+   "place": [
+    "HONEY",
+    "BOLT",
+    "MOSS",
+    "PIP",
+    "ZUZU",
+    "TOFU"
+   ],
+   "gain": [
+    3,
+    7,
+    2,
+    1,
+    7,
+    15
+   ],
+   "total": [
+    76,
+    47,
+    76,
+    59,
+    98,
+    71
+   ],
+   "secs": 19.8,
+   "lead_changes": 4,
+   "status": "ready",
+   "title": "Outrun the lava... two boxes don't make it 🌋 Boxbux League #shorts",
+   "caption": "Six boxes start. Four reach the bottom 🌋\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "lava, 4th: under 20 s, mainly for YouTube where lava works"
+  },
+  {
+   "race": 15,
+   "file": "race15.mp4",
+   "mods": [
+    "split"
+   ],
+   "format": "split",
+   "theme": "ocean",
+   "seed": 50,
+   "winner": "TOFU",
+   "place": [
+    "TOFU",
+    "MOSS",
+    "PIP",
+    "ZUZU",
+    "BOLT",
+    "HONEY"
+   ],
+   "gain": [
+    5,
+    7,
+    3,
+    10,
+    2,
+    1
+   ],
+   "total": [
+    81,
+    54,
+    79,
+    69,
+    100,
+    72
+   ],
+   "secs": 17.2,
+   "lead_changes": 3,
+   "status": "ready",
+   "title": "1 touch = 1 more box. It ends 48 - 47 - 46 😱 #shorts",
+   "caption": "1 touch = 1 more box. It ends 48 - 47 - 46 😱\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "NEW format split, bumper version, from the niche check 29 Dec (multiplying balls); rising original notes"
+  },
+  {
+   "race": 16,
+   "file": "race16.mp4",
+   "mods": [
+    "split"
+   ],
+   "format": "split",
+   "theme": "candy",
+   "seed": 76,
+   "winner": "PIP",
+   "place": [
+    "PIP",
+    "BOLT",
+    "ZUZU",
+    "TOFU",
+    "MOSS",
+    "HONEY"
+   ],
+   "gain": [
+    10,
+    2,
+    5,
+    3,
+    7,
+    1
+   ],
+   "total": [
+    91,
+    56,
+    84,
+    72,
+    107,
+    73
+   ],
+   "secs": 17.9,
+   "lead_changes": 5,
+   "status": "ready",
+   "title": "Touch the cross, get a copy. Who gets the most? #shorts",
+   "caption": "Every touch of the cross makes a copy. PIP and BOLT both get 25, and PIP got there first 😱\n\n#simulation #satisfying #physics #animation",
+   "posts": {},
+   "metrics": {},
+   "testing": "NEW format split, rotating cross version, against round 15"
   }
  ],
  "queue": {
   "facebook": [
-   8,
-   9,
-   10,
-   11
+   15,
+   12,
+   13,
+   16,
+   14
   ],
   "tiktok": [
-   9,
-   11,
-   8,
-   10
+   13,
+   15,
+   16,
+   14,
+   12
   ],
-  "note": "Each account its own order (owner, 29 Dec 2026). The first number not yet posted there is next. Never the same round on both accounts in one slot."
+  "youtube": [
+   10,
+   15,
+   14,
+   4,
+   9,
+   16,
+   13,
+   3,
+   5,
+   12,
+   8,
+   6,
+   7,
+   11
+  ],
+  "note": "For 30 Dec, in slot order 08:40 12:40 15:40 20:40 22:35. The first number not yet posted on that account is next. Never the same round on Facebook and TikTok in one slot. YouTube: lava and split first."
  },
  "youtube_runs": [
   {
@@ -924,5 +1167,12 @@
    ],
    "note": "Round 3: Zapier 'throttled without retry' at 10:13 and again on the single retry over 1 minute later; checked with Windsor, not on the channel. Next run starts with round 3."
   }
- ]
+ ],
+ "followers": {
+  "2026-12-29 22:38": {
+   "facebook": 1,
+   "tiktok": 2,
+   "youtube": 1
+  }
+ }
 }
