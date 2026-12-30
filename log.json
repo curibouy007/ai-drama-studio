@@ -183,12 +183,14 @@
    "a": "Triple Vision",
    "b": "Lil Twig",
    "at": "2026-12-31T21:43+02:00",
-   "winner": null,
-   "trick": "",
+   "winner": "Lil Twig",
+   "trick": "she sees every punch ten seconds before it comes, but never looks at now; Twig asks what she sees now and hits",
    "file": "t1-10.mp4",
-   "state": "planned",
+   "state": "ready",
    "caption_start": "Fight 10 of 15, QUARTER FINAL 🥊 Triple Vision vs Lil Twig",
-   "opening": "stakes, she sees that she loses"
+   "opening": "stakes, she sees that she loses",
+   "seconds": 22.5,
+   "caption": "Fight 10 of 15, QUARTER FINAL 🥊 Triple Vision vs Lil Twig\nShe sees the future, and today she does not like it. 👁️👁️👁️ Send this to someone who always knows how it ends.\n\n#animation #3danimation #boxing #funny #thumptown"
   },
   {
    "fight": 11,
@@ -214,14 +216,15 @@
   },
   {
    "fight": 13,
-   "a": null,
-   "b": null,
+   "a": "Big Ginger",
+   "b": "Lil Twig",
    "at": "2027-01-02T18:43+02:00",
    "winner": null,
    "trick": "",
    "file": "t1-13.mp4",
    "state": "planned",
-   "caption_start": "Fight 13 of 15, SEMI FINAL 🥊 "
+   "caption_start": "Fight 13 of 15, SEMI FINAL 🥊 Big Ginger vs Lil Twig",
+   "note": "winners 9 and 10. Story: Ginger promised Big Blink to win it for both. Both are cut for the left side: flip one (mix2.py)"
   },
   {
    "fight": 14,
