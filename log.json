@@ -2793,7 +2793,7 @@
  "long_test": {
   "title": "The night our house stood up",
   "file": "long01",
-  "status": "filming",
+  "status": "uploaded, scheduled",
   "chapters_total": 7,
   "chapters_done": [
    "a",
@@ -2806,7 +2806,15 @@
   ],
   "started": "2026-12-30",
   "length": "about 5:50",
-  "left": "film b-g with studio2-wide/film.sh, ./mux.sh X for each, then join, check, upload",
-  "video_id": null
+  "left": "nothing to make or upload. After 1 January 11:41 check with list_videos that it is public. Judge on 8 January.",
+  "video_id": "Jmt9QgXXGZU",
+  "seconds": 351,
+  "link": "https://youtu.be/Jmt9QgXXGZU",
+  "publish_at": "2027-01-01T11:41+02:00",
+  "file_url": "https://raw.githubusercontent.com/curibouy007/ai-drama-studio/blockycky-long/long01.mp4",
+  "judge_on": "2027-01-08",
+  "testing": "do our viewers watch a long story? 5:51, 16:9, narrator plus six voices, calmer pace",
+  "pattern": "goal with a clock, three swallowed things that come back, lie and truth, last line turns the title round",
+  "story": "The night before a family has to move away, their house stands up and walks off; it was moving with them, and the whole street follows."
  }
 }
