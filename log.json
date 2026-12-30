@@ -2581,7 +2581,7 @@
    "pattern": "'In this town' + rule already happening in frame one + the same line again and again in a new place (ep10) + one quiet turn with feeling + send-this line",
    "ending": "payoff, then back to the first shout",
    "loop": true,
-   "status": "ready",
+   "status": "posted",
    "metrics": {},
    "youtube": "posted",
    "cast": "family + street",
@@ -2599,6 +2599,10 @@
      "id": "F_SiI5KQmco",
      "at": "2026-12-30T21:43+02:00",
      "via": "vidiq"
+    },
+    "instagram": {
+     "id": "18254363953312331",
+     "at": "2026-12-30T17:15+02:00"
     }
    },
    "metrics_history": [
