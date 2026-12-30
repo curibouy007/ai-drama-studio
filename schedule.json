@@ -687,8 +687,10 @@
    "episode": "ep12",
    "file": "ep12.mp4",
    "text": "In this town you can see how many hugs you have LEFT 🥹 Grandma has 1\nSend this to the person who always hugs you first\n\n#inthistown #animation #3danimation #storytime #grandma",
-   "state": "planned",
-   "why": "number: the only long story that worked on TikTok went out at 23:37 (ep05: 178 views, 4 new followers). Second test of long and late; ep07 there got 53"
+   "state": "posted",
+   "why": "number: the only long story that worked on TikTok went out at 23:37 (ep05: 178 views, 4 new followers). Second test of long and late; ep07 there got 53",
+   "posted_at": "2026-12-30T23:39+02:00",
+   "id": "posted, no id returned"
   },
   {
    "at": "2026-12-31T09:13+02:00",

@@ -2427,7 +2427,7 @@
    "id": "ep12",
    "name": "In this town, everybody can see how many hugs they have left",
    "seconds": 71.0,
-   "status": "ready",
+   "status": "posted",
    "style": "smooth narrated, family cast, LONG",
    "made_for": "Instagram first (family stories get our likes there: ep07 62, ep09 41)",
    "hook": "In this town, everybody can see how many hugs they have left.",
@@ -2467,6 +2467,10 @@
     "facebook": {
      "id": "3665696910254011",
      "at": "2026-12-29T19:39+02:00"
+    },
+    "tiktok": {
+     "id": "posted, no id returned",
+     "at": "2026-12-30T23:39+02:00"
     }
    },
    "metrics_history": [
