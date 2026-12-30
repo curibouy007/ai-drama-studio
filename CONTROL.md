@@ -55,6 +55,8 @@ First honest review: 5 January 2027 (one week), per account: grew, stayed or fel
 
 10. **No asking when it helps the goals (owner, 29 Dec 2026, 16:12: "your job is to maximise views, you don't have to ask if it helps us achieve our goals").** Change content, style, length, openings and times yourself, note it and tell him the result. Still ask first for: money or plans, deleting posts, profile changes, new accounts, private messages, and anything rule 4 forbids. (Public replies to comments: allowed since 16:19, see below.)
 
+11. **Money plan (owner: "Follow the plan", 30 Dec 2026, 14:28).** (a) Shorts are for reach and subscribers; (b) most effort goes into the long videos of Why It Failed (branch `why-it-failed`, its own tasks), quality before quantity; (c) one BlockyCky long story of 5 to 8 minutes as a test. Details: "Money plan" in the playbooks of `why-it-failed` and `blockycky`. YouTube ad money from 1 Feb 2027: 1,000 subscribers plus 8,000 long-form watch hours in 365 days or 20 million Shorts views in 90 days; no 500-subscriber level in Zimbabwe. No near-identical videos on any YouTube channel.
+
 ## Focus from the numbers (29 Dec 2026, 16:30; tonight's making runs read this, replace it when newer numbers disagree)
 - tech.cky Instagram: the robot story "Your phone battery is YOU" got 1,573 views in under 5 hours, best before 162. Keep making this kind (one simple rule about phones/tech, one friend, a warm ending). One video is a hint, not proof.
 - BlockyCky Facebook: the last three were watched only 3.7 s, 2.5 s and 2.0 s; the best (every floor one year older) 13.3 s. Next one: show the strange rule happening in the first second, no slow set-up, a visible change every few seconds like the floors. Do not simply repeat "In this town".
