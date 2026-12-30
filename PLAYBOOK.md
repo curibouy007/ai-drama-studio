@@ -14,6 +14,24 @@ and reels that keep improving by studying successful accounts in the niche.
 - YouTube: ep12 (71 s, "In this town") 1,715 views in 10.5 h, best start so far. Long works here.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
+## Money plan (owner said "Follow the plan", 30 Dec 2026)
+Shorts bring views but almost no followers: about 47,000 views and 29 followers on the four accounts on 30 Dec. From the night of 30-31 Dec:
+1. **Subscribers are the number to improve on YouTube.** Every night write new subscribers per 1,000 views per video in log.json, next to views.
+2. **"In this town" stays allowed, never a template.** At most ONE of the two nightly videos opens with it, and on YouTube never more than two titles in a row start with it (new videos only; leave what is already scheduled). Each story needs its own problem, place, shape and kind of ending, different from the last 5: write in log.json under "different" what is new. YouTube refuses money to templated, repetitive channels.
+3. **A reason to come back.** The plain follow line in ep12 brought no new followers. So make the two-part test (idea H in ideas.md) by 3 January: part 1 has its own payoff and a new surprise in the last second, part 2 the next day on the same account. Compare subscribers per 1,000 views with single stories.
+4. **One long story as a test:** a separate task makes it, see "Long story test". The nightly make run does NOT make, upload, move or count it. When it is public (log.json, "long_test"), one new Short per week may tell a complete small story from the same world and say "The full story is on our channel".
+5. Ad money needs 1,000 subscribers plus 20 million Shorts views in 90 days or 8,000 long-form watch hours in 365 days (rule for applications from 1 February 2027). The 500-subscriber level is not open in Zimbabwe.
+
+## Long story test (separate one-time task; owner's plan of 30 Dec 2026)
+One BlockyCky story of 5 to 8 minutes, 16:9, YouTube only, channel UClVpuWcQi5iaW19Y6aE74Lw. Question: do our viewers watch a long story? One video, then judge.
+- **Story:** new, for all ages, the family cast, one strange rule, but a real story: a goal, 3 or 4 turns, a low point, a warm payoff that was prepared early. NOT a chain of old Shorts and not a stretched Short. First 20 seconds: the strange thing happens and the open question is clear. No question at the end.
+- **Work in chapters** of 50 to 80 seconds, each its own episode file `long01a`, `long01b` ... (narr.py holds at most 170 s per file). Voices: narrator plus character voices. Calmer than the Shorts: about 160 to 180 words a minute, shots of 3 to 6 seconds.
+- **Wide picture:** work in a copy, `studio2-wide/`, never change `studio2/` (the nightly run uses it). 1920x1080 in film.mjs, index.html, the renderer and camera in kit.js and every fixed pixel position (tail.js captions, bubbles, BIG). Captions small, near the bottom, whole phrases instead of one big word. Check stills of every shot: faces free, sets wide enough that no edge of a room shows.
+- **Render time:** at 1080x1920 about 30 minutes per minute of film. Film at 24 frames a second if it helps (set FPS, film.mjs and film.sh alike). Finish, check and PUSH each chapter before the next, so a later run can carry on.
+- **Files:** code on branch `blockycky` in `studio2-wide/`; chapters and the finished `long01.mp4` on branch `blockycky-long` (normal pushes, no force; each file under 95 MB). State in log.json under "long_test": chapters done, status, video id.
+- **Upload** with the My YouTube connector (it supports exact scheduling; the "read only" note elsewhere is for the nightly run): check list_videos first, privacy private with publish_at, at least 18 hours ahead and at least 3 hours from any other BlockyCky video, made_for_kids false, category_id "1", contains_synthetic_media false, title without #shorts, description that says AI helped, including the voice. Never upload twice.
+- **Judge** 7 days after it is public: views, average percentage viewed, watch hours, subscribers gained. Good: 35% or more watched and more subscribers per 1,000 views than the Shorts. Under 200 views is too little to judge. Then decide: one a week, or stop.
+
 ## Accounts (Windsor.ai for Social Media)
 
 | Platform | connector | account id |
