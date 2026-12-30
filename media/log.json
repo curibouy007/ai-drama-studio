@@ -3310,7 +3310,12 @@
    "length_s": 24.27,
    "testing": "feeling rule with Wi-Fi bars over heads (0 -> 1 -> 3 -> 5), night places, Byte's love as the twist; planned for 30 Dec",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "posted_at": "2026-12-30T14:54+02:00",
+     "id": "18519608185100851"
+    }
+   }
   },
   {
    "story": 23,
@@ -3339,7 +3344,13 @@
    "testing": "t19 skeleton #2 (5G blur -> 3G walk -> 1 bar slow motion -> no service frozen on the road; Byte gives his hotspot and freezes instead; Tino carries him, both on 3G, slow together); motion speed is the counter's body",
    "made_for": "both",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "posted_at": "2026-12-30T14:54+02:00",
+     "id": null,
+     "note": "TikTok returned no post id"
+    }
+   }
   },
   {
    "story": 25,
