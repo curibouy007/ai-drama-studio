@@ -3324,6 +3324,18 @@
    "made_for": "both",
    "status": "ready",
    "posts": {}
+  },
+  {
+   "story": 25,
+   "file": "t25.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep25.json",
+   "rule": "every notification you ignore ties a balloon to you",
+   "length_s": 24.23,
+   "testing": "different kind from the t19 skeleton: a real phone annoyance escalated room -> street -> sky (night scan 30 Dec 1/3) with a number-meaning twist (most of the 500 were Byte saying hi, scan 2/3); funny pops, Byte catches him, loop to 'ALL READ 0'",
+   "made_for": "both",
+   "status": "ready",
+   "posts": {}
   }
  ],
  "numbers_snapshots": [
@@ -3485,6 +3497,25 @@
     "treasiktaj8",
     "2dguy1",
     "capybara6413"
+   ],
+   "web_calls": 1
+  },
+  {
+   "date": "2026-12-30",
+   "decision": "t19 skeleton won on Instagram AND TikTok (and a 368x outlier this week shares its give-your-last-charge heart): two more on it (t23 brightness, t24 signal) + one escalation test (t25 notification balloons); skeleton stories in t19's best slots; captions end on a one-number question about the viewer's phone.",
+   "numbers": "IG t19 1,601 views (16x the old median 98), t20 328, t21 161 (IG cached); TikTok t19 443 (best ever), t20 301, t21 76",
+   "made": [
+    "t23",
+    "t24",
+    "t25"
+   ],
+   "niche_accounts": [
+    "turkishsupply",
+    "zerosecond.tv",
+    "hisytstory",
+    "fruitcriestoo",
+    "stickdaddy.me",
+    "oscfilmsx"
    ],
    "web_calls": 1
   }

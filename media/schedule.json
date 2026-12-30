@@ -120,6 +120,22 @@
    "caption": "Your phone signal is how fast you move 📶 No service = frozen. My robot had a hotspot.\n\nSend this to the friend who always shares their hotspot. Mine has 2 bars right now. Yours?\n\n#animation #3danimation #storytime #robot #tech",
    "state": "planned",
    "why": "new Instagram evening slot test (19:52 untried on Instagram); t19-skeleton story so the slot is judged on a strong story"
+  },
+  {
+   "at": "2026-12-31T11:52+02:00",
+   "platform": "instagram",
+   "file": "t25.mp4",
+   "caption": "Every notification you ignore ties a balloon to you 🎈 At 500, I was over the whole street.\n\nSend this to the friend with 999+ unread. How many do you have right now?\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "31 Dec: escalation test in the best Instagram slot; the make run of 31 Dec adds two more per platform and may move it by the 24 h numbers"
+  },
+  {
+   "at": "2026-12-31T19:52+02:00",
+   "platform": "tiktok",
+   "file": "t25.mp4",
+   "caption": "I ignored 500 notifications and floated over the whole street 🎈 Then my robot texted me #animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "31 Dec: best TikTok slot so far (t19 443 views); make run of 31 Dec adds two more per platform"
   }
  ]
 }

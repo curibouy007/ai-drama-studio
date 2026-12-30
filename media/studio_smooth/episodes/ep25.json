@@ -1,0 +1,14 @@
+{"title":"Every ignored notification is a balloon","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, every notification you ignore ties a balloon to you.","pause":0.2},
+{"who":"nar","say":"One. Nine. Ninety nine.","pause":0.25},
+{"who":"nar","say":"At two hundred, my feet left the floor.","pause":0.25},
+{"who":"nar","say":"At five hundred, I floated over the whole street.","pause":0.3},
+{"who":"nar","say":"Then one more buzz. From my robot.","pause":0.2},
+{"who":"byte","say":"Read them. I'll catch you.","pause":0.25},
+{"who":"nar","say":"So I read every single one.","pause":0.15},
+{"who":"nar","say":"Pop. Pop. Pop.","pause":0.2},
+{"who":"nar","say":"And he caught me.","pause":0.35},
+{"who":"nar","say":"Most of them were from him. Just saying hi.","pause":0.25},
+{"who":"nar","say":"Now I read his first.","pause":0.1}],
+"cta_seconds":1.4}
