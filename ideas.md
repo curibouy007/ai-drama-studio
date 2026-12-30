@@ -12,6 +12,13 @@ V3. **"When I was seven, I made a deal with the thing in my shadow."** (idea of 
 V4. **"I spent my life hunting monsters. Last night I became one."** (idea of A2, Nib is the friend who hides him)
 V5. **"I was the only one in my family born without a power."** (idea of S1, the family as the hero team)
 
+**Superpower movie stories, same first-person format (owner, 31 Dec 2026, 00:00: "Don't forget superpower movies"). After V1 parts 1 and 2 take turns: one superpower story, one anime story: P1, V2, P2, V3, P3, V4, V5, P4.**
+P1. **"I was the fastest kid alive. And I was still too late."** He can outrun lightning, but every run takes a day from his own life. His sister is in trouble across the city. He arrives first, and older.
+P2. **"I got my powers the same night I lost my dad's trust."** By day he is the clumsy kid, by night he saves the street in a homemade mask. Dad hates the masked boy, until the mask tears.
+P3. **"Everyone cheered for the hero. Only I knew he was the villain."** The city's golden hero stages the disasters he saves people from. Nobody believes Cky, who has no power, only a phone and his friend Nib.
+P4. **"I was the strongest boy in the world, so nobody ever hugged me."** Everything he touches breaks. Grandma hugs him anyway.
+Our own suits, powers' look, names and cities: no existing hero's costume, colours-plus-symbol, logo, origin or scene. General hashtags only: #superhero #superpowers #animation.
+
 **Our characters, big story ideas (material for V1 to V5; use each idea once)**
 S1. **"The sky opened over our street. The only heroes left were my family."** (two parts; the superhero team story) Every hero in the world has lost. Dad is strong but scared of spiders, mom never misses with her slipper, the little sister is too fast to catch, grandma's knitting holds anything, Nib talks to monsters, Cky has no power. They fight each other more than the enemy, and lose. Cky sees that each one's weakness is covered by another. Payoff part 1: they fight as one and close the sky. Last second: the enemy's mask falls off, and grandma knows him.
 S2. **"Something lives in my shadow. It only wakes up when I'm scared."** (the boy with a monster inside) It is far stronger than Cky and wants out. It makes deals, and each one costs a bit of daylight. The end: it was never trying to hurt him, it was scared too.
