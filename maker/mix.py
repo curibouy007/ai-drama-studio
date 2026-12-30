@@ -38,6 +38,15 @@ def hit():
 for s in tl[1:]: add(fx,s['start']-.05,wh(),.35)
 for s in tl:
     if s['id']=='title': add(fx,s['start']+.1,hit(),.6);add(fx,s['start']+1.3,hit(),.4)
+def tt(d): return np.arange(int(d*SR))/SR
+def gulp(): t=tt(.22);return np.sin(2*np.pi*(420*t-900*t*t))*np.sin(np.pi*t/.22)
+def gurg(d=1.3): t=tt(d);return np.sin(2*np.pi*(70*t)+6*np.sin(2*np.pi*7*t)+3*np.sin(2*np.pi*11.3*t))*np.sin(np.pi*t/d)*(.6+.4*np.sin(2*np.pi*9*t))
+def popf(): t=tt(.12);return np.sin(2*np.pi*(300*t+2600*t*t))*np.exp(-22*t)
+def beep(): t=tt(.13);return np.sin(2*np.pi*880*t)*np.sin(np.pi*t/.13)
+G=dict(gulp=gulp,gurg=gurg,pop=popf,beep=beep,hit=hit,wh=wh)
+if os.path.exists('fx.json'):
+    D={s['id']:s for s in tl}
+    for id,o,n,g in json.load(open('fx.json')): add(fx,D[id]['start']+o*D[id]['dur'],G[n](),g)
 # duck music under voice
 e=np.abs(vo);w=int(.25*SR);e=np.convolve(e,np.ones(w)/w,'same');g=1-.5*np.clip(e/.05,0,1)
 env=np.ones(N);env[:SR]=np.linspace(0,1,SR);k=int(T*SR);env[k-3*SR:k]=np.linspace(1,0,3*SR);env[k:]=0
