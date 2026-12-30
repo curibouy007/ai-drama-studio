@@ -2,8 +2,15 @@
 
 ## Anime and movie stock (one every night from 30-31 Dec; our own worlds, see PLAYBOOK "ANIME AND MOVIE ACTION STORIES")
 
-**Our characters, big story ideas (order: S1, A1, S2, A2, A3)**
-S1. **"The sky opened over our street. The only heroes left were my family."** (FIRST, two parts; the superhero team story) Every hero in the world has lost. Dad is strong but scared of spiders, mom never misses with her slipper, the little sister is too fast to catch, grandma's knitting holds anything, Nib talks to monsters, Cky has no power. They fight each other more than the enemy, and lose. Cky sees that each one's weakness is covered by another. Payoff part 1: they fight as one and close the sky. Last second: the enemy's mask falls off, and grandma knows him.
+**FIRST: life stories in first person (owner's own format, 30 Dec; order V1 to V5)**
+V1. **"I was born in a village where magic was everything. And I was born with none."** (FIRST, two parts; uses the idea of A3) At five every child lights a lantern with their magic. Mine stayed dark. They made me carry water for the ones who shone. Then something came that eats magic, and one by one every lantern went out. It walked past me: it couldn't see me. Payoff part 1: the only boy without magic is the only one who can touch it, and he wins with his hands and a water bucket. Last second: his dark lantern lights up, in black. Part 2: what it was waiting for.
+V2. **"I was the weakest hunter in the world. Then I died in there. Almost."** (idea of A1: a number that climbs)
+V3. **"When I was seven, I made a deal with the thing in my shadow."** (idea of S2)
+V4. **"I spent my life hunting monsters. Last night I became one."** (idea of A2, Nib is the friend who hides him)
+V5. **"I was the only one in my family born without a power."** (idea of S1, the family as the hero team)
+
+**Our characters, big story ideas (material for V1 to V5; use each idea once)**
+S1. **"The sky opened over our street. The only heroes left were my family."** (two parts; the superhero team story) Every hero in the world has lost. Dad is strong but scared of spiders, mom never misses with her slipper, the little sister is too fast to catch, grandma's knitting holds anything, Nib talks to monsters, Cky has no power. They fight each other more than the enemy, and lose. Cky sees that each one's weakness is covered by another. Payoff part 1: they fight as one and close the sky. Last second: the enemy's mask falls off, and grandma knows him.
 S2. **"Something lives in my shadow. It only wakes up when I'm scared."** (the boy with a monster inside) It is far stronger than Cky and wants out. It makes deals, and each one costs a bit of daylight. The end: it was never trying to hurt him, it was scared too.
 
 **Legend stories: famous heroes nobody owns (reserve)**
@@ -32,7 +39,7 @@ L. **Mom's slipper** stays a running joke inside other stories (ep13: on dad's h
 C. **My mom gets one year younger every time she laughs.** Cky is the funniest person in the house. He has to stop being funny. (LONG, emotional)
 F. **"My dad was known as the scariest man in our street."** Picture: he is asleep with a kitten on his beard. Every night he sneaks out... to feed every stray cat. (LONG, evening light, warm ending; cats fill the house)
 G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
-H. (The two-part test is now S1; keep this for later.) **TWO-PART:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
+H. (The two-part test is now V1; keep this for later.) **TWO-PART:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
 M. **Every time my sister says "just five more minutes", she gets smaller.** At school time she fits in dad's shirt pocket; dad likes it there. (SHORT for TikTok: something grows or shrinks step by step, numbers on screen)
 O. **In our street it is illegal to say goodbye without waving twice.** Small everyday law with a loving reason found out at the end. (LONG; an everyday thing made illegal was the best recent pattern of the niche; our own law and reason)
 **Used on 28 Dec:** birthdays make you younger (ep11, short) and hugs you have left (ep12, 71 s).
