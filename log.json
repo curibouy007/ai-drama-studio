@@ -831,6 +831,11 @@
     "tiktok": {
      "at": "2026-12-29T22:37+02:00",
      "id": "no id returned"
+    },
+    "youtube": {
+     "at": "2026-12-30T10:13+02:00",
+     "id": "gX2uziMy2Jc",
+     "privacy": "public"
     }
    },
    "metrics": {
@@ -1039,7 +1044,14 @@
    "status": "ready",
    "title": "Outrun the lava... two boxes don't make it 🌋 Boxbux League #shorts",
    "caption": "Six boxes start. Four reach the bottom 🌋\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "youtube": {
+     "at": "2026-12-30T21:10+02:00",
+     "id": "8tx4Osy94Z8",
+     "privacy": "private, scheduled",
+     "uploaded": "2026-12-30T10:13+02:00"
+    }
+   },
    "metrics": {},
    "testing": "lava, 4th: under 20 s, mainly for YouTube where lava works"
   },
@@ -1086,6 +1098,12 @@
     "facebook": {
      "at": "2026-12-30T08:43+02:00",
      "id": "1191016816753100"
+    },
+    "youtube": {
+     "at": "2026-12-30T16:10+02:00",
+     "id": "YpUtVqQr5Vo",
+     "privacy": "private, scheduled",
+     "uploaded": "2026-12-30T10:13+02:00"
     }
    },
    "metrics": {},
@@ -1176,6 +1194,15 @@
     2
    ],
    "note": "Round 3: Zapier 'throttled without retry' at 10:13 and again on the single retry over 1 minute later; checked with Windsor, not on the channel. Next run starts with round 3."
+  },
+  {
+   "date": "2026-12-30",
+   "uploaded": [
+    10,
+    15,
+    14
+   ],
+   "note": "No 429. Checked with Windsor: right channel, titles and privacy. Views at about 10:15: race 1 1120, race 2 1040; channel 2158 views, 1 subscriber. Next in queue.youtube: 4, 9, 16."
   }
  ],
  "followers": {
