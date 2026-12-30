@@ -185,8 +185,8 @@
    "type": "short",
    "topic": "Barry Marshall drinks H. pylori, 1984 (the stress theory of ulcers)",
    "title": "He Drank Live Bacteria to Prove the Experts Wrong #Shorts",
-   "id": null,
-   "status": "made, not uploaded",
+   "id": "h6RaAHBnjUk",
+   "status": "scheduled",
    "publish_at": "2027-01-01T14:30:00+02:00",
    "seconds": 59,
    "format_test": "true-story cartoon, hard cuts, expressive cast",
@@ -198,6 +198,25 @@
     "https://www.psu.edu/news/research/story/gut-instincts-profile-nobel-laureate-barry-marshall"
    ],
    "by": "chat"
+  },
+  {
+   "slug": "windcart",
+   "type": "short",
+   "by": "chat",
+   "topic": "Blackbird wind cart, 2010 (the 'impossible' downwind claim) and the 2021 bet",
+   "title": "This Cart Has No Engine. It Outran the Wind. #Shorts",
+   "id": null,
+   "status": "made",
+   "publish_at": "2027-01-01T21:20:00+02:00",
+   "seconds": 56,
+   "format_test": "true-story cartoon, hard cuts, expressive cast",
+   "sources": [
+    "https://makezine.com/article/science/downwind-faster-than-the-wind-black/",
+    "https://www.sciencealert.com/a-youtuber-just-won-10-000-from-a-scientist-in-a-crazy-bet-over-the-laws-of-physics",
+    "https://en.wikipedia.org/wiki/Blackbird_(wind-powered_vehicle)",
+    "https://autos.yahoo.com/blogs/motoramic/wind-powered-blackbird-sale-rewriting-physics-134230233.html"
+   ],
+   "note": "The professor paid but still disputed the details, so he is not named and the script only says he paid up."
   }
  ],
  "lessons": [
