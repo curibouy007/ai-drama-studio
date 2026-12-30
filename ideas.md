@@ -2,7 +2,14 @@
 
 ## Anime and movie stock (one every night from 30-31 Dec; our own worlds, see PLAYBOOK "ANIME AND MOVIE ACTION STORIES")
 
-A1. **"Everyone has a number over their head. Mine is 1."** (FIRST, two parts) Numbers show how strong you are. A giant with 900 walks into town and every strong person runs. Cky, level 1, stays because his little sister is behind him; each time he gets up again, his number climbs by one. Payoff part 1: the giant stops, not because of Cky: grandma has come out in her pink slippers, and her number does not fit on the screen. Part 2: why she hid it.
+**Legend stories: famous heroes nobody owns (these come first)**
+L1. **"Thor, Hercules and the Monkey King just landed in my street."** (FIRST, two parts) A shadow giant swallows the light of every town. The three strongest heroes ever keep arguing over who is the leader, and lose. Cky, who has no power, gets them to fight as one team. Payoff part 1: the giant falls. Last second: Loki is standing in Cky's kitchen, wearing mom's apron.
+L2. **"Thor versus Hercules. Only one can lift my grandma's pot."** A strength contest that wrecks the street, step by step; grandma lifts it with one hand. (SHORT)
+L3. **"I sat next to Medusa on my first day of school."** Everybody looks away from her. Cky finds out why she wears dark glasses, and stays.
+L4. **"I pulled the sword out of the stone. By accident."** Now a whole army of knights follows Cky to the shop.
+
+**Our own worlds**
+A1. **"Everyone has a number over their head. Mine is 1."** (after L1) Numbers show how strong you are. A giant with 900 walks into town and every strong person runs. Cky, level 1, stays because his little sister is behind him; each time he gets up again, his number climbs by one. Payoff part 1: the giant stops, not because of Cky: grandma has come out in her pink slippers, and her number does not fit on the screen. Part 2: why she hid it.
 A2. **"The horns on my best friend's hood are not a costume."** The night guard hunts the Horned Ones. Nib is one. Cky finds out in the middle of the chase, and puts on a horned hood too. Then the whole street does.
 A3. **"In my town every umbrella holds a storm. Mine has a hole."** Others throw lightning, snow and wind; he has nothing. But whatever hits his umbrella goes straight through the hole and comes out twice as strong.
 A4. **"My power always works. It just costs one memory."** The hero saves the town again and again and forgets a little more each time. In the last fight only his friend's name is left to pay.
@@ -21,7 +28,7 @@ L. **Mom's slipper** stays a running joke inside other stories (ep13: on dad's h
 C. **My mom gets one year younger every time she laughs.** Cky is the funniest person in the house. He has to stop being funny. (LONG, emotional)
 F. **"My dad was known as the scariest man in our street."** Picture: he is asleep with a kitten on his beard. Every night he sneaks out... to feed every stray cat. (LONG, evening light, warm ending; cats fill the house)
 G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
-H. (The two-part test is now A1; keep this for later.) **TWO-PART:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
+H. (The two-part test is now L1; keep this for later.) **TWO-PART:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
 M. **Every time my sister says "just five more minutes", she gets smaller.** At school time she fits in dad's shirt pocket; dad likes it there. (SHORT for TikTok: something grows or shrinks step by step, numbers on screen)
 O. **In our street it is illegal to say goodbye without waving twice.** Small everyday law with a loving reason found out at the end. (LONG; an everyday thing made illegal was the best recent pattern of the niche; our own law and reason)
 **Used on 28 Dec:** birthdays make you younger (ep11, short) and hugs you have left (ep12, 71 s).

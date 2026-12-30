@@ -18,6 +18,10 @@ Before making a video also read "Focus from the numbers" in CONTROL.md on branch
 The owner sent "The Fastest Man Alive, Part 2" (TikTok, 109 s) and wants this energy on BlockyCky, with the feeling of Solo Leveling, Jujutsu Kaisen, Black Clover, Tokyo Ghoul and big action films.
 **From now on ONE of the two nightly videos is an action story from "Anime and movie stock" in ideas.md; the other stays a family/town story.** After 6 action videos compare both kinds per platform (views at 24 h, seconds watched, shares, new subscribers per 1,000 views) and move the work to the winner.
 **Our own heroes, as in his example (its hero and villain are original designs too).** Take what fans love: ranks, hidden powers, a price for power, the weakest one who refuses to give up, the friend who is secretly a monster. Never draw or name an existing character, costume, power name, symbol, scene or theme tune, not even slightly changed. No show or film names in titles, captions or tags, because the video is not about that show; "anime style" and "animation" are fine.
+**Famous names (owner, 30 Dec 2026, 22:28: "use things that are already there").** He asked for Avengers, Justice League and real anime characters. Those are protected, so never draw them. Use the famous heroes nobody owns, from myths and old books: Thor, Loki, Zeus, Hercules, Medusa, Anubis, Sun Wukong the Monkey King, King Arthur, Robin Hood. Their real names go in the first sentence, title and tags.
+- Design them ourselves from the old stories, never from a film, comic, game or anime. Thor: red beard, iron gloves, a cart pulled by two goats; no winged helmet, no film armour. Wukong: a real monkey face, tiger skin, gold headband; no orange fighting suit. Loki: no horned helmet.
+- **These come first:** the action story of the night is a legend story (L1 first, two parts) and A1 follows after it.
+- Gods from living religions are not used as fighters or jokes.
 **What his video does (seen in stills and cuts; the words were not transcribed):**
 - About 68 hard cuts in 109 s: a new shot about every 1.6 s. Starts in the middle of the chase, no set-up.
 - Two colours tell the whole fight: hero yellow with lightning, villain red with a tall burning aura, dark red sky. The villain is far taller than the hero and has a detailed, realistic body next to our blocky one.
@@ -30,7 +34,7 @@ The owner sent "The Fastest Man Alive, Part 2" (TikTok, 109 s) and wants this en
 - Put effects in a new file `studio2/fx.js` and reuse them: aura (moving transparent layers), lightning, light trail, shock ring, ground crack with flying blocks, speed lines, flash, floating rank number. Test them in stills first. Keep each effect cheap enough to film.
 - 45 to 60 s to begin with, 1.5-2 s per shot, 3 places, 2 fighters. Hero = Cky, Nib or a new design of ours. Voices: narrator plus a deep villain voice.
 - Shape: chase or danger in second 1 > the rule > hero loses > why it matters (family or friend) > the clever way to win > a new surprise.
-- **The first one is also the two-part test** (due by 3 January, replaces idea H): part 1 has its own payoff and a new surprise in the last second, part 2 the next night.
+- **The first one (L1) is also the two-part test** (due by 3 January, replaces idea H): part 1 has its own payoff and a new surprise in the last second, part 2 the next night.
 - All ages: hits are light, wind and flying blocks. No blood, no eating people, nobody shown dying.
 - If the effects are not good enough by the end of the run, ship the family story alone and keep the action story for the next night. Never a weak one.
 
@@ -38,7 +42,7 @@ The owner sent "The Fastest Man Alive, Part 2" (TikTok, 109 s) and wants this en
 Shorts bring views but almost no followers: about 47,000 views and 29 followers on the four accounts on 30 Dec. From the night of 30-31 Dec:
 1. **Subscribers are the number to improve on YouTube.** Every night write new subscribers per 1,000 views per video in log.json, next to views.
 2. **"In this town" stays allowed, never a template.** At most ONE of the two nightly videos opens with it, and on YouTube never more than two titles in a row start with it (new videos only; leave what is already scheduled). Each story needs its own problem, place, shape and kind of ending, different from the last 5: write in log.json under "different" what is new. YouTube refuses money to templated, repetitive channels.
-3. **A reason to come back.** The plain follow line in ep12 brought no new followers. So make the two-part test (idea A1 in ideas.md) by 3 January: part 1 has its own payoff and a new surprise in the last second, part 2 the next day on the same account. Compare subscribers per 1,000 views with single stories.
+3. **A reason to come back.** The plain follow line in ep12 brought no new followers. So make the two-part test (idea L1 in ideas.md) by 3 January: part 1 has its own payoff and a new surprise in the last second, part 2 the next day on the same account. Compare subscribers per 1,000 views with single stories.
 4. **One long story as a test:** a separate task makes it, see "Long story test". The nightly make run does NOT make, upload, move or count it. When it is public (log.json, "long_test"), one new Short per week may tell a complete small story from the same world and say "The full story is on our channel".
 5. Ad money needs 1,000 subscribers plus 20 million Shorts views in 90 days or 8,000 long-form watch hours in 365 days (rule for applications from 1 February 2027). The 500-subscriber level is not open in Zimbabwe.
 
