@@ -23,3 +23,10 @@ YouTube: @pickamarble3d ("pick a marble before it starts", daily), @Marbleleague
 - YouTube @crazymarblerace: 258K subscribers, +1K in 28 days, 24-marble elimination and survival; video numbers not shown.
 - TikTok realsimball (tokportal, 13 Oct): 45,414 followers, last 10 videos 216,374 views on average. music.bouncing.ba: 259,999 followers, 14.75M on average. Lengths and titles not shown. The second one is built on music: so split plays one step higher for every new box (original scale).
 - Facebook: no account of this kind with readable numbers found.
+
+## 30 Dec 2026, 22:50 (8 pages read, 4 searches, no vidIQ credits)
+- **YouTube @satisfyingphysicssimulation** (vidiq.com page, still data of 9 Dec: 13.4K subscribers, median 45,267): the best titles are one ball multiplying inside a KNOWN shape (138K to 257K), filling a shape 193K. Block breaking ("Breakout ...") 23K to 29K, under its median. Lesson we test: the known shape, not the multiplying, because our own split is weak and our own breaking format is best.
+- **TikTok, average of the last 10 videos (tokportal.com):** Tinycollider 5,911 followers, only 17 videos, 2,196,564 views (22 Oct); bbounce3000 52,694 followers, 7,789,599, ball escapes (19 Jul); eggsimulation 86,078 followers, 223,460 (13 Sep): one egg "facing impossible odds", so ONE hero against danger; elemental.balls 547 followers, 220 videos, 602 views: many videos alone do not help. Titles and lengths not shown.
+- YouTube @satisfying2dsims (vidanalyze.com): 28.3K subscribers, 444 videos since July, average 82.8K views. Titles not shown.
+- Facebook: again no account with readable numbers found.
+- **Tested by round 21:** format smash, a known shape (2026, then 2027). **Idea for the next nights:** one box as the hero against a growing danger (like the egg), all others watch.

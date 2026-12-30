@@ -4,10 +4,13 @@ The owner (Curio, Zimbabwe, phone only) handed Boxbux to Claude on 28 Dec 2026: 
 **Goal:** about 1,000 YouTube subscribers and 1,000 Facebook followers by 28 Feb 2027 (no guarantee). TikTok is a bonus.
 SEPARATE from BlockyCky and tech.cky: never use their accounts, characters, branches (`blockycky`, `blockycky-videos`, `media`) or scheduled tasks. Only branches `boxbux` (code, log) and `boxbux-videos` are ours.
 
-## Focus now (29 Dec 2026, 23:00, from real numbers; replace when newer numbers disagree)
-- **YouTube is our strongest place:** lava race 1 has 1,118 views after 12 h, race 2 has 831 after 6 h (Facebook about 280 per video, TikTok about 134). Every night make at least 1 lava round, and upload in the order of `queue.youtube`.
-- **New format "split"** (1 touch = 1 more box) starts 30 Dec, rounds 15 and 16. If it beats dig and tiles in seconds watched or views, make 2 to 3 a day.
-- Hooks say the RULE in 4 to 6 words, not the standings. Something must happen in the first second.
+## Focus now (30 Dec 2026, 23:30, from real numbers; replace when newer numbers disagree)
+- **YouTube = lava.** All three older lava rounds are at 1,000 to 1,117 views, the newest had 228 after 1.5 h; split had only 138 after 6.5 h. At least 2 lava rounds a night.
+- **Facebook and TikTok = dig (breaking blocks).** Best median on both; round 9 has 642 Facebook plays, our best there. Make 2 a night with a twist each time.
+- **New format "smash"** (all boxes break one big known shape, round 21 = 2026) starts 31 Dec. Compare with dig, then more shapes.
+- Split rests (last in seconds watched on Facebook). Rain and ring rest too.
+- **Views come, followers do not:** about 9,700 views, 7 followers in total (FB 1, TikTok 5, YouTube 1).
+- Hooks say the RULE in 4 to 6 words. Something must happen in the first second.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## Accounts (Windsor.ai for Social Media)
@@ -34,6 +37,8 @@ Why this: vidIQ on 28 Dec 2026 showed physics/colour races from channels with 10
 | dig | six lanes, break 11 blocks first | `./race.sh N dig ...` | about 21 s |
 | rain | 15 s timer, most coins wins | `./race.sh N rain ...` | 19 s |
 | split | every touch of a bumper (LAYOUT=0) or the turning cross (LAYOUT=1) makes one more small box of that colour; most boxes after 14 s, or when 170 small ones are out, wins | `TRIES=80 LAYOUT=0 ./race.sh N split ...` | about 17 s |
+| smash | a wall of 46 blocks in the shape of 4 digits (code: `cell('2026')`, afterwards `C.reveal`), most blocks broken wins, ends when the last one is gone | `TRIES=300 ./race.sh N smash ...` | about 14 s |
+Dig with `LAYOUT=1`: the last block is gold and takes 8 hits, with a counter (27 s).
 All share the cast and the season table. Code: `sim.mjs` (lava), `games.mjs` (others), `scene.mjs` (look), `sound.py`.
 
 ## Five posts a day
@@ -101,3 +106,19 @@ Zapier shares one daily upload quota between all its users. It answered 429 on 2
 - TikTok rounds 6 and 11 show 0 views in Windsor although later posts already have views. Check again; if still 0 ask the owner to look in the app. Never post them again.
 - **Why not exactly 2/2/1 on 30 Dec:** 1 dig, 1 tiles, 1 lava (for YouTube), 2 split, because one split round alone would prove nothing.
 - **Plan B, prepared 29 Dec (decide at 25 posted rounds, about 1 Jan):** if Facebook and TikTok medians are still under 300, stop the league THERE and run "Boxbux Fill": every video fills one new shape with multiplying boxes, one open question from the first frame (does it fill in time?), 14 to 17 s, no table, no standings, loops into itself, viewers' requested shapes next. The code of split is the base. YouTube keeps lava as long as its median stays above 500.
+
+- **30 Dec 22:40, per FORMAT and per platform** (medians; views / seconds watched / share of the length; videos of different age):
+  | format | rounds | Facebook | TikTok | YouTube views |
+  |---|---|---|---|---|
+  | dig | 5, 9, 13 | 357 / 7.6 s / 32 % | 135 / 7.0 s / 31 % | - |
+  | lava | 1, 2, 10, 14 | 311 / 6.1 s / 21 % (without 14) | 134 / 6.6 s / 25 % (without 14) | 1,117, 1,030, 1,000, and 228 after 1.5 h |
+  | tiles | 4, 8, 12 | 285 / 4.9 s / 37 % | 124 / 4.7 s / 32 % (without 12) | - |
+  | rain | 6, 7 | 280 / 5.6 s / 28 % | 114 / 3.4 s / 17 % (only 7) | - |
+  | split | 15, 16 | 271 / 3.9 s / 22 % | 81 / 4.0 s / 23 % | 138 after 6.5 h |
+  | ring | 3, 11 | 254 / 4.9 s / 25 % | 134 / 4.0 s / 20 % (only 3) | - |
+  All rounds: Facebook median 286, TikTok median 114.
+- Rule hooks (rounds 12, 13, 15, 16) were watched 4.9, 8.0, 3.5 and 4.3 s on Facebook: the format decides, not the kind of hook. The guess about standings in the hook is NOT confirmed.
+- Multiplying is the best mechanic at another channel, but not for us (3.9 s). Copying a trend's mechanic is not enough; breaking things keeps our viewers longest.
+- TikTok rounds 6 and 11 still show 1 and 0 views after two days / one day, the others 71 to 183: something is wrong with these two. Owner asked to look in the app. Never post them again.
+- 31 Dec: 2 dig (one with the gold block), 2 lava, 1 smash (new, for New Year's Eve). Lava needs the right sections: compare the score from `sim.mjs` first (above 3 is good, the first try for 18 had -21.7). Each check takes about 25 s, so check at most 6 orders per call. `race.sh` takes 2 to 3.5 minutes: always use the 10 minute timeout.
+- **Plan B changed 30 Dec** (decide at 25 posted rounds, about 1 Jan evening; 21 will be posted after 31 Dec): it is no longer "Fill" with multiplying boxes, because split is our weakest. If Facebook and TikTok medians are still under 300 or follows stay near 0: "Boxbux Smash" THERE: every video the boxes break one new big shape (numbers, letters, things viewers ask for), about 14 s, no season table, the next shape shown at the end as the reason to follow. YouTube keeps lava as long as its median stays above 500.
