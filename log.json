@@ -100,6 +100,83 @@
    "publish_at": "2026-12-29T23:10:00+02:00",
    "seconds": 47,
    "sources": []
+  },
+  {
+   "slug": "tacoma-insurance",
+   "type": "short",
+   "topic": "Tacoma Narrows Bridge insurance agent Hallett French, 1940",
+   "title": "He Kept the Bridge's Insurance Money. Then It Fell Down. #Shorts",
+   "id": "WwccHi42CW4",
+   "publish_at": "2026-12-31T12:20:00+02:00",
+   "seconds": 55,
+   "sources": [
+    "https://wsdot.wa.gov/tnbhistory/stories-aftermath.htm",
+    "https://wsdot.wa.gov/tnbhistory/aftermath.htm",
+    "https://www.americanheritage.com/content/tacoma-narrows-bridge-falling-down",
+    "https://content.time.com/time/magazine/article/0,9171,884265,00.html"
+   ],
+   "note": "Sources disagree on the premium ($8,000 or $70,000), so no figure is given."
+  },
+  {
+   "slug": "groundnut",
+   "type": "long",
+   "topic": "Tanganyika groundnut scheme, 1946-51",
+   "title": "Britain Turned Army Tanks Into Tractors to Grow Peanuts. It Was a Disaster.",
+   "id": "Jzw73zZQ4gc",
+   "publish_at": "2026-12-31T16:40:00+02:00",
+   "seconds": 638,
+   "thumbnail": "pending: phone not verified",
+   "sources": [
+    "https://environmentandsociety.org/sites/default/files/key_docs/ge11_esselborn.pdf",
+    "https://eprints.soas.ac.uk/12959/1/Rizzo_P20.pdf",
+    "https://www.erdkunde.uni-bonn.de/article/download/1472/1461/1475",
+    "https://api.parliament.uk/historic-hansard/commons/1949/jul/27/east-african-groundnuts-scheme",
+    "https://api.parliament.uk/historic-hansard/commons/1950/jul/18/overseas-food-corporation",
+    "https://time.com/archive/6867389/great-britain-groundnuts-on-the-rocks",
+    "https://www.historytoday.com/node/51982",
+    "https://merl.reading.ac.uk/?p=17293",
+    "https://www.sjsu.edu/faculty/watkins/groundnt.htm",
+    "https://en.wikipedia.org/wiki/Tanganyika_groundnut_scheme"
+   ]
+  },
+  {
+   "slug": "mars-orbiter-long",
+   "type": "long",
+   "topic": "Mars Climate Orbiter, 1999 (owner request)",
+   "title": "NASA Had 5 Months to Save This Spacecraft. The Warning Got Lost.",
+   "id": null,
+   "status": "NOT UPLOADED YET: YouTube uploadLimitExceeded at 04:08 Harare on 30 Dec. Finished file and all upload fields: videos/mars-orbiter-long/upload.json. Upload after 14:53 Harare on 30 Dec (check list_videos first).",
+   "publish_at": "2026-12-31T19:30:00+02:00",
+   "seconds": 675,
+   "thumbnail": "pending: phone not verified",
+   "sources": [
+    "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf",
+    "https://nssdc.gsfc.nasa.gov/planetary/text/mco_pr_19991110.txt",
+    "https://nssdc.gsfc.nasa.gov/planetary/text/nasa_pr_20000328.txt",
+    "https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2009-08-01-themarsclimateorbitermishap.pdf",
+    "https://spectrum.ieee.org/why-the-mars-probe-went-off-course",
+    "https://www.cs.washington.edu/homes/leveson/accidents/mpl_report_1.pdf",
+    "https://www.cs.washington.edu/homes/leveson/accidents/mpiat_report_1.pdf",
+    "https://www.sciencenews.org/article/reviewers-see-red-over-recent-mars-programs",
+    "https://www.cbsnews.com/news/mars-lander-reports-rip-nasa",
+    "https://www.nasa.gov/history/15-years-ago-phoenix-mars-lander-launches-to-the-red-planet",
+    "https://www.space.com/5393-phoenix-mars-lander-risky-business-red-planet.html"
+   ]
+  },
+  {
+   "slug": "juicero",
+   "type": "short",
+   "topic": "Juicero, 2016-17",
+   "title": "This $699 Machine Lost to a Pair of Hands #Shorts",
+   "id": "H76Fv-uRj3U",
+   "publish_at": "2026-12-31T23:10:00+02:00",
+   "seconds": 51,
+   "sources": [
+    "https://fortune.com/2017/09/01/juicero-is-shutting-down/",
+    "https://techcrunch.com/2017/09/01/rip-juicero-the-400-venture-backed-juice-machine",
+    "https://www.bloomberg.com/news/features/2017-09-08/inside-juicero-s-demise-from-prized-startup-to-fire-sale",
+    "https://consumerist.com/2017/09/08/the-juicero-was-a-terrible-idea-that-became-a-money-losing-business"
+   ]
   }
  ],
  "lessons": [
@@ -107,6 +184,11 @@
    "date": "2026-12-29",
    "numbers": "1 public video (Kodak), 2 views, 0 subscribers, no analytics rows yet",
    "lesson": "Too little data to judge anything. No change made because of numbers."
+  },
+  {
+   "date": "2026-12-30",
+   "numbers": "3 public videos: Kodak long 2 views, Kodak camera Short 4, Fujifilm Short 5 (1 like). 0 subscribers. No analytics rows yet, so no watch time.",
+   "lesson": "Too little data to judge anything. No change made because of numbers. Upload limit: YouTube refused the 11th upload inside 24 hours (uploadLimitExceeded). Keep to 4 uploads a day and never catch up two days in one."
   }
  ]
 }
