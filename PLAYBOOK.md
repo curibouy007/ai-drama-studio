@@ -1,8 +1,10 @@
 # Thump Town (animated boxing tournament)
 Project of the owner (Curio, Zimbabwe, phone only), 28 Dec 2026. Separate from BlockyCky, tech.cky, Boxbux and storytime007: no shared characters, accounts or schedules.
 **The owner wrote "post" on 28 Dec 2026, 21:34: daily fights are on, without asking him each time. 21:44: "From now on you do all this automatically": make, check, post, learn, no questions. 29 Dec 16:12: "Your job is to maximise views, you don't have to ask if it helps us achieve our goals."**
-## Focus now (30 Dec 2026, 01:00, from real numbers; replace when newer numbers disagree)
-- Watched on average: fight 4 5.2 s of 19.6 (27%, best), fight 1 5.0 s of 30, fight 2 4.1 s, fight 3 3.9 s, fight 5 2.9 s (only 3 hours old). Fight 4 = a small one against a giant who feels nothing: something is not normal from the first second. Fights 6 (stakes), 7 (strange rule), 8 (secret in the glove) test three openings without name cards: compare with 5.2 s and 27%, after 24 hours.
+## Focus now (31 Dec 2026, 01:00, from real numbers; replace when newer numbers disagree)
+- Seconds watched: fight 6 STAKES 5.7 (best), fight 4 5.2 (27%, best share), 1 5.0, 7 STRANGE RULE 4.5, 2 4.1, 3 3.9, 8 SECRET 3.1, 5 3.1. 6 to 8 were only 3 to 10 hours old: read them again on 1 Jan.
+- No opening beat 6 s, so the format changes from fight 9: ONE story through the tournament. Each winner carries something of the loser into the next fight; openings are stakes about a person; 22 to 25 s. Story so far: Big Ginger and Big Blink are best friends, Ginger promised to win it for both. Judge fights 9 and 10 against 5.7 s and 27%.
+- vidIQ has 0 credits until 27 Jan: the niche check has no numbers from it until then (see ACCOUNTS.md, 31 Dec).
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## Accounts
@@ -62,3 +64,4 @@ Caption (owner, 28 Dec 22:40: number them): ALWAYS start with the number. Format
 - 29 Dec: fight 1 (30 s, opens with name cards and talk) was played 238 times but watched for only 5.0 s on average (02:20); 30 replays, no likes, comments, shares or follows after about 3 hours. So fights 2 to 5 open on a punch and are 19 to 23 s. Compare their seconds watched with 5.0. Too little data for the best posting time: the four planned times stay as a test.
 - 29 Dec 16:10: fight 2 (opens on a punch, about 20 s): 251 plays, 4.1 s on average, 1 like after 5 hours. Fight 1 after 18 hours: 268 plays, 5.0 s, 0 likes. Shorter with a faster start did NOT help. Next test: a reason to care first (fights 6 to 8).
 - 30 Dec 00:50: fight 4 is watched longest (5.2 s, 27% of the film) although it is as short and fast as 2, 3 and 5. The difference is the idea, not the speed: a giant who feels nothing. Shorter and faster alone does not help. Fights 6 to 8 therefore open with something that is not normal. Still 0 comments, shares and follows, 3 likes in total. Hours: too few days to prefer one; 21:43 to 21:58 filled fastest (238 plays in 4.5 hours, 180 in 3 hours).
+- 31 Dec 00:55: the opening with stakes about a person (fight 6, 5.7 s after 10 hours) is watched longer than a strange rule (4.5 s after 6 hours) and a secret (3.1 s after 3 hours). Longer films lowered the share watched (12 to 21% of 27 s, against 27% of 19.6 s). 1,690 plays in total, 5 reactions, still 0 comments, shares and follows.

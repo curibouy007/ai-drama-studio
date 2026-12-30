@@ -7,6 +7,27 @@ Not looked at yet, seen in the search: IG @nexerastudioo, @unikornz101, @stickro
 Not our kind (do not use): @k1nal1.ai, @famouspeople.ai, @bapakpreneur, @factcinity (real fighters drawn), @fightermechanics (lessons), @gametokys (blood), Spenn (paper cut-outs), IceToon and @mibloanimation (flat 2D), @m_wrld_d / @by_m_wrld_d (real boxers drawn), Disco Rabbit (other people's characters).
 
 ## History
+### 31 Dec 2026 (23 of 25 web calls; vidIQ has 0 credits until 27 Jan)
+**0 accounts with real numbers tonight: Facebook 0, YouTube 0, Instagram 0, TikTok 0.** Nothing filled up. Why: vidIQ (used the last two nights) is empty until 27 Jan 2027; TikTok refuses the page reader, YouTube pages come back empty, Instagram and Facebook results were real boxing only.
+- Seen by title only, no followers or views readable, so no pattern is proved: YouTube "The Giant Thought This Boxing Match Was Easy" (shorts/ry-ZWWZFOt8), "BOING vs CRUNCH! The Funniest Monster Fight Ever!" (shorts/0OsEh949oU4), channels Crazy Fight Club and @BoxinginCartoon.
+- Not our kind: Comickey (353K on YouTube, fan films of other people's anime characters).
+- Next nights until 27 Jan: do not spend calls on TikTok discover pages, youtube.com pages or vidiq.com pages of channels that a search did not return: they cannot be read.
+
+**Our own numbers (read 31 Dec 00:55):**
+| Fight | Plays | Seconds watched | Share of the film | Replays | Reactions | Age |
+|---|---|---|---|---|---|---|
+| 1 names and talk | 273 | 5.0 | 17% of 30 s | 33 | 0 | 51 h |
+| 2 punch first | 258 | 4.1 | 20% of 20.2 s | 24 | 1 | 38 h |
+| 3 punch first | 209 | 3.9 | 17% of 22.9 s | 23 | 0 | 34 h |
+| 4 the giant feels nothing | 217 | 5.2 | **27%** of 19.6 s | 22 | 0 | 30 h |
+| 5 punch first | 206 | 3.1 | 16% of 18.8 s | 22 | 2 | 27 h |
+| 6 STAKES "He has never hit anybody" | 190 | **5.7** | 21% of 26.8 s | 18 | 1 | 10 h |
+| 7 STRANGE RULE | 173 | 4.5 | 16% of 27.3 s | 17 | 1 | 6 h |
+| 8 SECRET in the glove | 164 | 3.1 | 12% of 27.2 s | 20 | 0 | 3 h |
+
+Total 1,690 plays. No comments, shares or follows. Stakes is watched longest in seconds (6 to 8 are younger than 24 hours, so this is a first reading).
+**Decided before making fights 9 and 10:** (1) both open with STAKES about a person, in the shot that opened fight 6 (a slow punch that stops before a frightened face): fight 9 "He has to hit his best friend.", fight 10 "She sees the future. Today, she loses."; (2) no opening beat 6 s, so the format changes as the playbook says: from now on ONE story runs through the tournament. The winner carries something from the loser into the next fight (Big Ginger promises Big Blink to win it for both), and the last words point to it; (3) shorter than 6 to 8 (22 to 25 s instead of 27), because the share watched fell when the films got longer; (4) new endings: a friendly fist bump that knocks him out, and a future-seer who does not look at the present; (5) fight 9 goes out at 10:43: the only fight ever posted then (fight 2) had 251 plays after 5 hours, more than any other hour. Second test of that hour.
+
 ### 30 Dec 2026 (5 of 25 web calls; numbers from vidIQ that night, one search of 5 credits)
 | Platform | Account | Followers | Best recent video | x its normal | Length | Opening |
 |---|---|---|---|---|---|---|
