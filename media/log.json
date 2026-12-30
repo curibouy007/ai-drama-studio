@@ -2993,6 +2993,17 @@
     "Robot memory Part 1 moved to 3 (TikTok 60-90 s test still due); robot wish dropped; 12 open"
    ],
    "source": "log.json stories numbers, RUNBOOK What works (night scan 30 Dec 00:36, make-run checks 29-30 Dec); 0 web calls"
+  },
+  {
+   "date": "2026-12-30",
+   "time_harare": "20:36",
+   "job": "early_numbers",
+   "findings": [
+    "t23 brightness (t19 skeleton) IG 1,566 views in 8.8 h + first save: skeleton 2/2 on IG",
+    "t24 signal TikTok 112 / 33 % full watch in 5.8 h; t22 Wi-Fi and t23 on TikTok weak or half-filled so far",
+    "TikTok ids of t22-t24 filled in from Windsor"
+   ],
+   "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count); 0 web calls"
   }
  ],
  "unlogged_posts": [
@@ -3139,6 +3150,38 @@
      },
      "read_at": "2026-12-30T03:50+02:00",
      "source": "Windsor get_data read 2026-12-30T03:50+02:00 Harare (Instagram from cache, no refresh on plan; TikTok rows dated). account_name tech.cky only"
+    },
+    {
+     "instagram": {
+      "id": "18227626651342633",
+      "age_h": 32.8,
+      "views": 1614,
+      "reach": 1075,
+      "avg_watch_s": 13.73,
+      "skip_rate": 0.34,
+      "interactions": 14,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.56
+     },
+     "tiktok": {
+      "id": "7724785492432063764",
+      "age_h": 24.8,
+      "views": 707,
+      "avg_watch_s": 16.98,
+      "full_watch_rate": 0.4262,
+      "likes": 20,
+      "shares": 1,
+      "saves": 0,
+      "comments": 2,
+      "new_followers": 0,
+      "length_s": 24.434,
+      "watched_share": 0.69
+     },
+     "read_at": "2026-12-30T20:40+02:00",
+     "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count)"
     }
    ]
   },
@@ -3225,6 +3268,38 @@
      },
      "read_at": "2026-12-30T03:50+02:00",
      "source": "Windsor get_data read 2026-12-30T03:50+02:00 Harare (Instagram from cache, no refresh on plan; TikTok rows dated). account_name tech.cky only"
+    },
+    {
+     "instagram": {
+      "id": "18113578445572976",
+      "age_h": 24.8,
+      "views": 369,
+      "reach": 259,
+      "avg_watch_s": 21.36,
+      "skip_rate": 0.307,
+      "interactions": 4,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.9
+     },
+     "tiktok": {
+      "id": "7724708854084209921",
+      "age_h": 29.8,
+      "views": 306,
+      "avg_watch_s": 12.26,
+      "full_watch_rate": 0.2915,
+      "likes": 10,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "length_s": 23.634,
+      "watched_share": 0.52
+     },
+     "read_at": "2026-12-30T20:40+02:00",
+     "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count)"
     }
    ]
   },
@@ -3298,6 +3373,38 @@
      },
      "read_at": "2026-12-30T03:50+02:00",
      "source": "Windsor get_data read 2026-12-30T03:50+02:00 Harare (Instagram from cache, no refresh on plan; TikTok rows dated). account_name tech.cky only"
+    },
+    {
+     "instagram": {
+      "id": "18130982911928391",
+      "age_h": 29.8,
+      "views": 161,
+      "reach": 121,
+      "avg_watch_s": 10.35,
+      "skip_rate": 0.393,
+      "interactions": 0,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.43
+     },
+     "tiktok": {
+      "id": "7724816378909265172",
+      "age_h": 22.8,
+      "views": 188,
+      "avg_watch_s": 11.65,
+      "full_watch_rate": 0.2511,
+      "likes": 3,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 1,
+      "length_s": 24.107,
+      "watched_share": 0.48
+     },
+     "read_at": "2026-12-30T20:40+02:00",
+     "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count)"
     }
    ]
   },
@@ -3317,10 +3424,44 @@
     },
     "tiktok": {
      "posted_at": "2026-12-30T17:53+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7725125736725630215",
+     "note": "id found in Windsor get_data 30 Dec 20:40 (post call returned none)"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18519608185100851",
+      "age_h": 5.8,
+      "views": 300,
+      "reach": 219,
+      "avg_watch_s": 12.21,
+      "skip_rate": 0.314,
+      "interactions": 0,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.5
+     },
+     "tiktok": {
+      "id": "7725125736725630215",
+      "age_h": 2.8,
+      "views": 20,
+      "avg_watch_s": 15.38,
+      "full_watch_rate": 0.2683,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "length_s": 24.267,
+      "watched_share": 0.63
+     },
+     "read_at": "2026-12-30T20:40+02:00",
+     "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count)"
+    }
+   ]
   },
   {
    "story": 23,
@@ -3339,10 +3480,45 @@
     },
     "tiktok": {
      "posted_at": "2026-12-30T19:55+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7725156806921653525",
+     "note": "id found in Windsor get_data 30 Dec 20:40 (post call returned none)"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18120801431024833",
+      "age_h": 8.8,
+      "views": 1566,
+      "reach": 1100,
+      "avg_watch_s": 15.35,
+      "skip_rate": 0.328,
+      "interactions": 13,
+      "shares": 0,
+      "saves": 1,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.56
+     },
+     "tiktok": {
+      "id": "7725156806921653525",
+      "age_h": 0.8,
+      "views": 46,
+      "avg_watch_s": 8.48,
+      "full_watch_rate": 0.0,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "length_s": 27.367,
+      "watched_share": 0.31,
+      "note": "looks half-filled: total_time_watched 67 s for 46 views, 0 % full watch while avg says 8.5 s; recheck at 03:34"
+     },
+     "read_at": "2026-12-30T20:40+02:00",
+     "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count)"
+    }
+   ]
   },
   {
    "story": 24,
@@ -3357,14 +3533,49 @@
    "posts": {
     "tiktok": {
      "posted_at": "2026-12-30T14:54+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7725079615416388884",
+     "note": "id found in Windsor get_data 30 Dec 20:40 (post call returned none)"
     },
     "instagram": {
      "posted_at": "2026-12-30T19:55+02:00",
      "id": "18440066362150133"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18440066362150133",
+      "age_h": 0.75,
+      "views": 126,
+      "reach": 31,
+      "avg_watch_s": 12.98,
+      "skip_rate": 0.134,
+      "interactions": 0,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.49,
+      "note": "45 min old: 126 views on 31 reach, skip rate 13 % (best ever, tiny sample)"
+     },
+     "tiktok": {
+      "id": "7725079615416388884",
+      "age_h": 5.8,
+      "views": 112,
+      "avg_watch_s": 14.0,
+      "full_watch_rate": 0.3265,
+      "likes": 3,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "length_s": 26.534,
+      "watched_share": 0.53
+     },
+     "read_at": "2026-12-30T20:40+02:00",
+     "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count)"
+    }
+   ]
   },
   {
    "story": 25,
@@ -3519,6 +3730,19 @@
     "Same order on both platforms: t19 (battery = body, robot gives his own) > t20 (deleted messages) > t21 (shrinking room)."
    ],
    "best_so_far": "Instagram t19 1,601 views; TikTok t19 443 views. Old show: IG median 98, TikTok best 248."
+  },
+  {
+   "fetched_at": "2026-12-30T20:40+02:00",
+   "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count)",
+   "followers_note": "Instagram follows_count and TikTok followers_count both read 0 for tech.cky (follows_count is likely accounts followed; TikTok t21 shows 1 new follower); not used",
+   "unusual": [
+    "t23 (brightness, t19 skeleton) Instagram 1,566 views / 1,100 reach in 8.8 h: almost t19's 1,614 at 33 h, best avg watch of a skeleton story (15.3 s, 56 %) and the FIRST save ever. Skeleton is 2 for 2 on Instagram.",
+    "t24 (signal) Instagram skip rate 13 % at 45 min (all others 30-39 %), 126 views on 31 reach: too early to trust; TikTok t24 112 views in 5.8 h, 33 % full watch (2nd best after t19).",
+    "TikTok t23 only 46 views, 0 % full watch, 67 s total watch time in 0.8 h: data looks half-filled, recheck; TikTok t22 Wi-Fi 20 views in 2.8 h (weak start).",
+    "TikTok t19 kept growing 443 -> 707 views (42.6 % full watch, 20 likes); Instagram t19-t21 almost flat (cache).",
+    "t22 (Wi-Fi/love, not skeleton) Instagram 300 views in 5.8 h: same level as t20 (feeling rule), 5x below the skeleton stories."
+   ],
+   "best_so_far": "Instagram t19 1,614 views, t23 1,566 (8.8 h); TikTok t19 707 views. Old show: IG median 98, TikTok best 248."
   }
  ],
  "make_runs": [
