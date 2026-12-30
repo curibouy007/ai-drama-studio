@@ -1,0 +1,15 @@
+{"start":0.1,"cast":{"ann":["am_michael",1.15,1.0],"A":["am_puck",1.12,0.98],"B":["am_fenrir",1.12,1.02]},"lines":[
+["ann","He has to hit his best friend.",0.15],
+["A","I can't do it.",0.15],
+["ann","Round one!",0.15],
+["B","You go first.",0.12],
+["A","No, you go first.",1.95],
+["ann","Round two!",1.4],
+["B","Ouch. You got me!",0.15],
+["A","I didn't touch you!",0.2],
+["ann","Round three!",0.2],
+["B","Fine. Just a fist bump.",0.15],
+["A","Best friends!",2.6],
+["ann","One! Two! Three! Big Ginger wins!",0.35],
+["B","Now win it for both of us.",0.15],
+["A","I promise.",0.55]]}

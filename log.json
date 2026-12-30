@@ -1,6 +1,6 @@
 {
  "tournament": 1,
- "note": "times are Harare; the make run may move times inside the posting runs 10:43, 14:43, 18:43, 21:43. 30 Dec: three fights, so 14:43, 18:43 and 21:43; evening posts filled fastest (238 plays in 4.5 hours, 180 in 3 hours), 10:43 stays free today (Facebook only)",
+ "note": "times are Harare; the make run may move times inside the posting runs 10:43, 14:43, 18:43, 21:43. 31 Dec, Facebook only: fight 9 at 10:43 (the only fight ever posted at that hour had 251 plays after 5 hours, the most; second test), fight 10 at 21:43 (180 and 164 plays after about 3 hours, fastest start in the evening)",
  "fights": [
   {
    "fight": 1,
@@ -168,13 +168,15 @@
    "fight": 9,
    "a": "Big Ginger",
    "b": "Big Blink",
-   "at": "2026-12-31T18:43+02:00",
-   "winner": null,
-   "trick": "",
+   "at": "2026-12-31T10:43+02:00",
+   "winner": "Big Ginger",
+   "trick": "best friends miss on purpose and he falls over by himself; in round three a friendly fist bump slips and knocks him out; Ginger promises to win it for both",
    "file": "t1-09.mp4",
-   "state": "planned",
+   "state": "ready",
    "caption_start": "Fight 9 of 15, QUARTER FINAL 🥊 Big Ginger vs Big Blink",
-   "note": "winners 1 and 2, both stand on the right in their pictures: flip one"
+   "opening": "stakes, best friends",
+   "seconds": 21.4,
+   "caption": "Fight 9 of 15, QUARTER FINAL 🥊 Big Ginger vs Big Blink\nHe has to hit his best friend. 🥺 Send this to the friend you could never hit.\n\n#animation #3danimation #boxing #funny #thumptown"
   },
   {
    "fight": 10,
@@ -185,7 +187,8 @@
    "trick": "",
    "file": "t1-10.mp4",
    "state": "planned",
-   "caption_start": "Fight 10 of 15, QUARTER FINAL 🥊 Triple Vision vs Lil Twig"
+   "caption_start": "Fight 10 of 15, QUARTER FINAL 🥊 Triple Vision vs Lil Twig",
+   "opening": "stakes, she sees that she loses"
   },
   {
    "fight": 11,

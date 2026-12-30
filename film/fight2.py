@@ -85,7 +85,7 @@ def frame(fi):
         if m_=='afraid':p.update(ang=-1.2,brow=1.3,hurt=.95,lid=0,hx=5*S(t*36));dof=2
         if m_=='bored':p.update(lid=.42,brow=.3,rot=p['rot']+.08*s)
         if m_=='ow':p.update(ang=-1.,brow=1.1,hurt=.9,lid=.3+.2*S(t*4),rot=p['rot']-.1*s);xs,ys=scr(fx_+10*s,fy_-300);post.append(lambda o:stars(o,t,xs,ys,165*z,34*z,z,5))
-        if m_=='happy':p.update(brow=1.,lid=0);post.append(lambda o:confetti(o,q+1.3))
+        if m_=='happy':p.update(brow=1.,lid=0);post.append((lambda o:confetti(o,q+1.3)) if O.get('conf',1) else (lambda o:o))
     elif n=='stare':
         ey=F[k]['eyes'];ex_=np.mean([np.mean(a[0]) for a in ey]);ey_=np.mean([np.mean(a[1]+a[2]) for a in ey]);cx,cy,z=ex_,ey_+12,mix(O.get('z',2.7),O.get('z',2.7)*1.16,K);dof=2;p.update(rot=0,hy=0,lag=0);b=O.get('blink');v=O.get('v','')
         if v=='wide':p.update(lid=0,brow=1.2,ang=-.4)
@@ -138,7 +138,7 @@ def frame(fi):
             elif j%2==0:p2.update(sh=p2['sh']+.15*d*s,rot=.12*d*s,br=-.035*d,hip=34*d*s,knee=30*d)
             else:p2.update(br=-.19*d,rot=-.07*d*s,hy=30*d)
             if md!='fly':p2.update(brow=-.2,ang=.4)
-            W_=O.get('words',['MISS!','WHIFF!']);post.append(lambda o:pow_(o,(q%Q)-.18,W_[j%len(W_)],540+s*[-230,-130][j%2],[430,400][j%2],74,(150,120,90),'#ffffff'))
+            W_=O.get('words',['MISS!','WHIFF!']);post.append(lambda o:pow_(o,(q%Q)-.18,W_[j%len(W_)],540+s*[-230,-130][j%2],O.get('wy',[430,400][j%2]),74,(150,120,90),'#ffffff'))
     elif n=='windup':
         cx,cy,z=mix(fx_-10*s,fx_+25*s,K),mix(fy_+60,fy_+120,K),mix(1.7,1.45,K);w=ss(0,.6,K);gn='A2' if k=='A' else 'B1';p.update(ang=1.1,brow=-.6,sh=-.10*w*s,rot=-.10*w*s,mouth=p['mouth'] if p['mouth'][0]>.03 else (.35+.4*w,-.6),lid=.1);g[gn]=dict(x=-55*w*s+4*S(t*60)*w,y=70*w+4*S(t*47)*w,r=-.4*w*s,s=1+.12*w);dof=2;pre.append(lambda o:lines(o,fi,540,960,.4*K,520));sh=4*w
     elif n=='dizzy':
@@ -179,6 +179,7 @@ def frame(fi):
         wide=1;order=['A','B'];dof=1;w=ss(.05,.45,q);b=S(q*9)*.5*np.exp(-max(q-.45,0)*3);cx,cy,z=576,mix(930,880,K),mix(1.12,1.3,K);yb=min(GC['A2'][1],GC['B1'][1])-10+14*b+(75 if CHICK is not None else 0)
         for x,gn in(('A','A2'),('B','B1')):
             sg=SG[x];r_=(GC[gn][0]-LAY_X[gn][0]) if x=='B' else (LAY_X[gn][1]-GC[gn][0]);GL[x][gn].update(x=(584-sg*(r_-6)-GC[gn][0])*w,y=(yb-GC[gn][1])*w,r=0);P[x].update(brow=.8,lid=P[x]['lid'],hurt=-F[x].get('smile',0),rot=.05*sg*S(t*3),knee=8*abs(S(t*4)))
+        for x in O.get('arm',''):gn={'A':'A2','B':'B1'}[x];pre.append(('arm',x,SHOU[gn],(GC[gn][0]+GL[x][gn]['x'],GC[gn][1]+GL[x][gn]['y']+88),w)) # sleeve up to a glove that is lifted far
         dz=O.get('dizzy')
         if dz:P[dz].update(lid=(.4+.1*S(t*4),.25+.1*S(t*4+1),.3),rot=P[dz]['rot']+.06*S(t*3));xs,ys=scr(FC[dz][0],FC[dz][1]-250);post.append(lambda o:stars(o,t,xs,ys,150*z,30*z,z,5))
         xb,yb_=scr(584,yb-60)

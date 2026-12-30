@@ -1,0 +1,15 @@
+{"start":0.1,"cast":{"ann":["am_michael",1.15,1.0],"A":["af_sky",1.15,1.12],"B":["af_heart",1.12,1.02]},"lines":[
+["ann","She sees the future. Today, she loses.",0.15],
+["B","No. Not today.",0.15],
+["ann","Round one!",1.4],
+["B","I see every punch.",0.2],
+["ann","Round two!",1.55],
+["A","Ow! How do you do that?",0.15],
+["B","I see it before it comes.",0.2],
+["ann","Round three!",0.2],
+["B","I see you, on the floor, in ten seconds.",0.15],
+["A","And what do you see now?",0.15],
+["B","Now?",1.95],
+["ann","One! Two! Three! Lil Twig wins!",0.4],
+["A","What do you see now?",0.15],
+["B","A friend.",0.7]]}
