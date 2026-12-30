@@ -3314,6 +3314,11 @@
     "instagram": {
      "posted_at": "2026-12-30T14:54+02:00",
      "id": "18519608185100851"
+    },
+    "tiktok": {
+     "posted_at": "2026-12-30T17:53+02:00",
+     "id": null,
+     "note": "TikTok returned no post id"
     }
    }
   },
