@@ -130,11 +130,18 @@
    "winner": "Cherry Bomb",
    "trick": "every punch makes you say one true thing; his last truth is: and now I fall over",
    "file": "t1-07.mp4",
-   "state": "ready",
+   "state": "posted",
    "caption_start": "Fight 7 of 15 🥊 Cherry Bomb vs Tangerine Tank",
    "seconds": 27.3,
    "caption": "Fight 7 of 15 🥊 Cherry Bomb vs Tangerine Tank\nEvery punch makes you say one true thing. 🧸 Send this to someone who cannot keep a secret.\n\n#animation #3danimation #boxing #funny #thumptown",
-   "opening": "strange rule"
+   "opening": "strange rule",
+   "posted": {
+    "facebook": {
+     "post_id": "1525531440645825_122095408155612504",
+     "video_id": "1225696916657995",
+     "at": "2026-12-30T18:44+02:00"
+    }
+   }
   },
   {
    "fight": 8,
