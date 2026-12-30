@@ -2982,6 +2982,17 @@
     "Old open ideas (undo, memory full, mute, skip 5 s, robot wish) rewritten as rule/frame 1/counter/choice/ending; memory-full marked as the TikTok 60-90 s Part 1 test; 9 open"
    ],
    "source": "RUNBOOK What works (night scans 28-29 Dec), log.json stories; 0 web calls"
+  },
+  {
+   "date": "2026-12-30",
+   "time_harare": "04:36",
+   "job": "story_ideas_new_show",
+   "findings": [
+    "Numbers (Windsor 30 Dec 03:50): t19 battery leads on both (IG 1,601 / TikTok 443), t20 holds best on IG (96 % of length watched), t21 weakest; t23-t25 not posted yet",
+    "4 new ideas: overheating phone = overheating you (top, t19 skeleton + number flip), screen time over your head (flip: it was Byte), loading freezes the world (escalation kind), updates happen to you",
+    "Robot memory Part 1 moved to 3 (TikTok 60-90 s test still due); robot wish dropped; 12 open"
+   ],
+   "source": "log.json stories numbers, RUNBOOK What works (night scan 30 Dec 00:36, make-run checks 29-30 Dec); 0 web calls"
   }
  ],
  "unlogged_posts": [
