@@ -1059,6 +1059,10 @@
      "id": "8tx4Osy94Z8",
      "privacy": "private, scheduled",
      "uploaded": "2026-12-30T10:13+02:00"
+    },
+    "tiktok": {
+     "at": "2026-12-30T20:41+02:00",
+     "id": "no id returned"
     }
    },
    "metrics": {},
@@ -1165,6 +1169,10 @@
     "tiktok": {
      "at": "2026-12-30T15:41+02:00",
      "id": "no id returned"
+    },
+    "facebook": {
+     "at": "2026-12-30T20:41+02:00",
+     "id": "2325816904862929"
     }
    },
    "metrics": {},
