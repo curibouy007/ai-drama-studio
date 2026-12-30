@@ -3,7 +3,10 @@
 ## Anime and movie stock (one every night from 30-31 Dec; our own worlds, see PLAYBOOK "ANIME AND MOVIE ACTION STORIES")
 
 **FIRST: life stories in first person (owner's own format, 30 Dec; order V1 to V5)**
-V1. **"I was born in a village where magic was everything. And I was born with none."** (FIRST, two parts; uses the idea of A3) At five every child lights a lantern with their magic. Mine stayed dark. They made me carry water for the ones who shone. Then something came that eats magic, and one by one every lantern went out. It walked past me: it couldn't see me. Payoff part 1: the only boy without magic is the only one who can touch it, and he wins with his hands and a water bucket. Last second: his dark lantern lights up, in black. Part 2: what it was waiting for.
+V1. **"I was born in a village where everyone had magic. Everyone except me."** (FIRST, two parts; replaces the lantern version)
+   At fifteen every child gets a magic book, and it chooses its owner. Fire books, wind books, a book of thunder for Nib. Mine came last. I opened it: every page was empty. The whole hall laughed; only my little sister clapped. I went to the test for the Night Knights anyway, and trained every day with my hands. I failed it. That night something came that reads books, and every spell it read was gone. The knights fell one by one, their pages white. It took my sister's book, then it reached for mine. There was nothing to read. So I took a pencil and wrote my own first spell. One word: "ENOUGH."
+   Payoff part 1: the empty book shuts on the monster and holds it. The knights kneel. Last second: a second word appears on his page, and it is not his handwriting. Part 2: who is writing back.
+   Book design ours: plain grey cloth with a yellow wool band (his mom's), no symbol. Knights: long teal coats with lantern badges.
 V2. **"I was the weakest hunter in the world. Then I died in there. Almost."** (idea of A1: a number that climbs)
 V3. **"When I was seven, I made a deal with the thing in my shadow."** (idea of S2)
 V4. **"I spent my life hunting monsters. Last night I became one."** (idea of A2, Nib is the friend who hides him)
