@@ -3096,6 +3096,38 @@
      },
      "read_at": "2026-12-29T20:36+02:00",
      "source": "Windsor get_data (cached, no refresh on plan), read 2026-12-29T20:36+02:00 Harare"
+    },
+    {
+     "instagram": {
+      "id": "18227626651342633",
+      "age_h": 15.9,
+      "views": 1601,
+      "reach": 1067,
+      "avg_watch_s": 13.76,
+      "skip_rate": 0.339,
+      "likes": 14,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.56,
+      "note": "cache, barely changed since 20:36 read"
+     },
+     "tiktok": {
+      "id": "7724785492432063764",
+      "age_h": 7.9,
+      "views": 443,
+      "avg_watch_s": 15.32,
+      "full_watch_rate": 0.4378,
+      "likes": 12,
+      "shares": 1,
+      "saves": 0,
+      "comments": 2,
+      "new_followers": 0,
+      "watched_share": 0.63
+     },
+     "read_at": "2026-12-30T03:50+02:00",
+     "source": "Windsor get_data read 2026-12-30T03:50+02:00 Harare (Instagram from cache, no refresh on plan; TikTok rows dated). account_name tech.cky only"
     }
    ]
   },
@@ -3150,6 +3182,38 @@
      },
      "read_at": "2026-12-29T20:36+02:00",
      "source": "Windsor get_data (cached, no refresh on plan), read 2026-12-29T20:36+02:00 Harare"
+    },
+    {
+     "instagram": {
+      "id": "18113578445572976",
+      "age_h": 10.0,
+      "views": 328,
+      "reach": 228,
+      "avg_watch_s": 22.74,
+      "skip_rate": 0.3,
+      "likes": 4,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.96,
+      "note": "cache, barely changed since 20:36 read"
+     },
+     "tiktok": {
+      "id": "7724708854084209921",
+      "age_h": 12.9,
+      "views": 301,
+      "avg_watch_s": 12.45,
+      "full_watch_rate": 0.294,
+      "likes": 10,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "watched_share": 0.53
+     },
+     "read_at": "2026-12-30T03:50+02:00",
+     "source": "Windsor get_data read 2026-12-30T03:50+02:00 Harare (Instagram from cache, no refresh on plan; TikTok rows dated). account_name tech.cky only"
     }
    ]
   },
@@ -3169,7 +3233,7 @@
     },
     "tiktok": {
      "posted_at": "2026-12-29T21:53+02:00",
-     "id": null,
+     "id": "7724816378909265172",
      "note": "TikTok returned no post id"
     }
    },
@@ -3191,6 +3255,38 @@
      },
      "read_at": "2026-12-29T20:36+02:00",
      "source": "Windsor get_data (cached, no refresh on plan), read 2026-12-29T20:36+02:00 Harare"
+    },
+    {
+     "instagram": {
+      "id": "18130982911928391",
+      "age_h": 12.9,
+      "views": 161,
+      "reach": 121,
+      "avg_watch_s": 10.35,
+      "skip_rate": 0.393,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.43,
+      "note": "cache, barely changed since 20:36 read"
+     },
+     "tiktok": {
+      "id": "7724816378909265172",
+      "age_h": 5.9,
+      "views": 76,
+      "avg_watch_s": 11.19,
+      "full_watch_rate": 0.2469,
+      "likes": 3,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 1,
+      "watched_share": 0.46
+     },
+     "read_at": "2026-12-30T03:50+02:00",
+     "source": "Windsor get_data read 2026-12-30T03:50+02:00 Harare (Instagram from cache, no refresh on plan; TikTok rows dated). account_name tech.cky only"
     }
    ]
   },
@@ -3202,6 +3298,18 @@
    "rule": "Wi-Fi only works next to someone who loves you",
    "length_s": 24.27,
    "testing": "feeling rule with Wi-Fi bars over heads (0 -> 1 -> 3 -> 5), night places, Byte's love as the twist; planned for 30 Dec",
+   "status": "ready",
+   "posts": {}
+  },
+  {
+   "story": 23,
+   "file": "t23.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep23.json",
+   "rule": "your screen brightness is how bright your world is",
+   "length_s": 27.37,
+   "testing": "t19 skeleton #1 (a phone meter is your world, it falls step by step, Byte gives his own until he goes dark, warm end that loops to the frame-1 street); the whole picture darkens with Tino's number",
+   "made_for": "both (t19 skeleton won on both platforms)",
    "status": "ready",
    "posts": {}
   }
@@ -3335,6 +3443,17 @@
     "Shares 0 on all three IG reels despite the 'Send this to the friend who...' caption; IG follows not reported (null); TikTok new followers 0. Reach without follows."
    ],
    "best_so_far": "Instagram t19 1,597 views (new show). Retention leader: t20 (IG 98% watched, TikTok 26% full watch). Too early to judge any story (24 h rule)."
+  },
+  {
+   "fetched_at": "2026-12-30T03:50+02:00",
+   "source": "Windsor get_data read 2026-12-30T03:50+02:00 Harare (Instagram from cache, no refresh on plan; TikTok rows dated). account_name tech.cky only",
+   "instagram_followers": 1,
+   "unusual": [
+    "IG t19 1,601 views / 1,067 reach (16x the old median of 98), 14 likes, 0 shares; Instagram rows are cached and almost unchanged since 20:36.",
+    "TikTok t19 443 views in 7.9 h, 43.8% full watch, 12 likes, 1 share, 2 comments: best TikTok number ever (old best 248, Day 14). TikTok t20 301 views, 29% full watch. TikTok t21 76 views, 1 new follower.",
+    "Same order on both platforms: t19 (battery = body, robot gives his own) > t20 (deleted messages) > t21 (shrinking room)."
+   ],
+   "best_so_far": "Instagram t19 1,601 views; TikTok t19 443 views. Old show: IG median 98, TikTok best 248."
   }
  ],
  "make_runs": [

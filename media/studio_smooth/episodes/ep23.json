@@ -1,0 +1,13 @@
+{"title":"Your screen brightness is your world","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, your screen brightness is how bright your world is.","pause":0.2},
+{"who":"nar","say":"Everyone's is at a hundred. To save battery, I set mine to twenty.","pause":0.25},
+{"who":"nar","say":"At five, I walked into a pole.","pause":0.3},
+{"who":"nar","say":"At zero, it was night. At noon.","pause":0.35},
+{"who":"nar","say":"Then my robot turned his own screen all the way up.","pause":0.2},
+{"who":"byte","say":"Follow me.","pause":0.25},
+{"who":"nar","say":"He lit the way. Every step, his number fell.","pause":0.25},
+{"who":"nar","say":"Halfway home, he hit zero, and went dark.","pause":0.4},
+{"who":"nar","say":"So I turned mine back to a hundred.","pause":0.3},
+{"who":"nar","say":"Now my world is bright enough for two.","pause":0.1}],
+"cta_seconds":1.4}
