@@ -1,0 +1,3 @@
+const D=2;const TX=grp();
+function setup(t){begin(t);street(t,'night',{skip:[2],notree:1,nolamp:1});G.NOCAP=1;HO.pose(t,{x:2.6,z:3.2,ry:-.22,...wk(2.3,{st:1.3,up:1.3}),lamp:1.2,px:-.35,py:-.25,pupil:1.05,brow:.16,att:1});lamp.position.set(0,6,14);lamp.intensity=70;lamp.color.set('#ffe2b0');lamp.distance=60;sz(.62);const y=0;act(KY,{x:-4.3,z:9.6,ry:.55,aL:[-2.5,.6,0,-1.5],aR:[-2.5,.6,0,-1.5],f:{...SCARED,eye:1.25,px:.5,py:-.4}});act(L,{x:-6.6,z:9.4,ry:.5,aL:[-2.7,.5,0,-.2],aR:[-2.7,.5,0,-.2],f:{...HAP,eye:1.15,px:.4,py:-.4}});moon(-11,17,-60,6.5);look(-1.0,2.4,21.5,-.6,4.6,2,38);G.BIG.push(['IT STOOD',500,150,170,'#fff',1],['UP!',420,340,230,'#ffd23e',1])}
+window.INFO={CUT:[0,D],D};

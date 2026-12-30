@@ -2791,7 +2791,8 @@
   "status": "filming",
   "chapters_total": 7,
   "chapters_done": [
-   "a"
+   "a",
+   "b"
   ],
   "started": "2026-12-30",
   "length": "about 5:50",
