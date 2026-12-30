@@ -109,11 +109,18 @@
    "winner": "Mossy",
    "trick": "he promised his grandma never to hit; in round three one tiny tap sends her into the ceiling lights",
    "file": "t1-06.mp4",
-   "state": "ready",
+   "state": "posted",
    "caption_start": "Fight 6 of 15 🥊 Stormy vs Mossy",
    "seconds": 26.8,
    "caption": "Fight 6 of 15 🥊 Stormy vs Mossy\nHe has never hit anybody. Today he has to. 😰 For everyone who is stronger than they look.\n\n#animation #3danimation #boxing #funny #thumptown",
-   "opening": "stakes"
+   "opening": "stakes",
+   "posted": {
+    "facebook": {
+     "post_id": "1525531440645825_122095272525612504",
+     "video_id": "1543591870917896",
+     "at": "2026-12-30T14:45+02:00"
+    }
+   }
   },
   {
    "fight": 7,
