@@ -2538,13 +2538,17 @@
    "loop": false,
    "status": "ready",
    "metrics": {},
-   "youtube": "waiting",
+   "youtube": "posted",
    "cast": "family + street",
    "format": "in this town",
    "posts": {
     "facebook": {
      "id": "1209481115098493",
      "at": "2026-12-30T09:14+02:00"
+    },
+    "youtube": {
+     "id": "fKMNOICO4IE",
+     "at": "2026-12-30T15:38+02:00"
     }
    }
   },
