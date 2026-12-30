@@ -1,7 +1,7 @@
 # tech.cky autopilot runbook
 
-## Focus now (29 Dec 2026, 16:30, from real numbers; replace when newer numbers disagree)
-- Instagram: the robot story "Your phone battery is YOU" got 1,573 views in under 5 hours; best before 162. Make more of this kind: one simple rule about phones or tech, one friend, warm ending. One video is a hint, not proof. Still never YouTube.
+## Focus now (30 Dec 2026, 03:50, from real numbers; replace when newer numbers disagree)
+- The t19 skeleton wins on BOTH platforms: a phone meter that is your body or world, it falls step by step (100, 50, 10, 1), nobody helps, Byte gives his own until he goes dark, warm end back on the frame-1 street. t19: Instagram 1,601 views (16x the old median of 98), TikTok 443 (best ever, 44 % full watch). Order is the same on both: t19 > t20 (deleted messages) > t21 (shrinking room). Make most stories in this skeleton until it stops winning; keep one other kind per night as a test. Still never YouTube.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## NEW SHOW FROM 29 DEC 2026: "TECH STORIES", 3 A DAY. This section wins over everything below it.
@@ -212,6 +212,8 @@ bloxyy.boy, arcfunny69, sillystown, aishrillll, yui_haein, giitchverse, robozam2
 rule stories, outliers 21-27 Dec, checked 29 Dec 2026; countries not stated).
 camel_story_time, onechoiceawayy, dayzero.story (Instagram), treasiktaj8, 2dguy1, capybara6413 (TikTok) (animated what-if/rule stories,
 make-run check 29 Dec 2026; countries not stated).
+turkishsupply, zerosecond.tv, hisytstory (Instagram), fruitcriestoo, stickdaddy.me, oscfilmsx (TikTok) (animated tech/what-if stories, make-run check
+30 Dec 2026; countries not stated).
 alibistoriess, klotzo.tv, d.crimsonclips, bandito.sw, nurbolatgorikii, ga_0164, plotsideup, corda.app (Instagram), gamingstories83, gurujaeo4iy,
 townwithatwist, oddfordstories, toontales.media (TikTok) (animated rule/phone/robot stories, outliers 23-28 Dec, night scan 30 Dec 2026;
 countries not stated).
@@ -618,6 +620,21 @@ countries not stated).
   from frame 1, feeling rules over gadget rules (t20 deleted messages, t22 Wi-Fi near love), "Everyone's is X. Mine is Y." as line 2, soft piano under
   the sad half, and a different look per story (t21 shrinking room) so the 3 stories test 3 kinds of rule.
 
+- Make-run niche check 30 Dec 2026 (03:50 Harare, 1 vidIQ outlier call, posted after 16 Dec, accounts not used before): Instagram: @turkishsupply
+  (190K) "LOW BATTERY: he had one charge left. He gave it to her." 494.7K (368x its median), 17 Dec, AI-made: the same give-your-last-charge
+  heart as our t19, which confirms the skeleton (their story and characters are theirs: never a cyborg couple, never their caption);
+  @zerosecond.tv (141 followers) 29.7K (15.3x), 27 Dec, a counting ritual (knocks) whose meaning flips at the end, caption "Send this to
+  the person who always forgets to count themselves"; @hisytstory (816K) 101K, 26 Dec, first-person 3D story "I was performing...", fast cuts.
+  TikTok: @fruitcriestoo (628) 155.1K (136.9x), 94 s, "EP. 1", a timer over every forehead; @stickdaddy.me (14K) 683.9K (71x), 384 s "What if";
+  @oscfilmsx (17K) 293.3K, 46 s looped twist. Change made: two of tonight's three stories (t23 brightness, t24 signal) reuse the t19 skeleton
+  with new rules, places and pictures; the third (t25 notification balloons) tests the night scan's "annoyance escalated room -> street -> sky"
+  with a number-meaning twist ("most of them were from him"). Captions end on a one-number question about the viewer's own phone. TikTok
+  winners still run long (46-384 s); the long Part 1 test is still open. (vidIQ outlier search, run 30 Dec 2026: reels DhC7FfSorh2, Dhd7cXYqZ24,
+  DhZNPjUptAv; TikTok 7720011474814520609, 7722451762338123021, 7720697765591878925; countries not stated)
+- Make run 30 Dec, decision (one line): t19 (battery = body, robot gives his own) beat t20 and t21 on Instagram AND TikTok, and a 368x outlier
+  this week has the same give-your-last-charge heart, so tonight makes two more stories on that skeleton (t23 screen brightness = how bright
+  your world is, t24 signal = how fast you move) plus one test of a different kind (t25 ignored notifications = balloons), all with one-number
+  caption questions, and puts the skeleton stories in t19's best slots (Instagram 11:52, TikTok 19:52).
 - Night scan 30 Dec 2026 (00:36 Harare), 1/3: THE BIGGEST PHONE STORY OF THE WEEK IS A SMALL, TRUE ANNOYANCE BLOWN UP, not a magic rule.
   @alibistoriess (Instagram, 1.6K followers) 14.8M views (1,395x its median), 24 Dec, and @gamingstories83 (TikTok, 2.6K) 2M (303x), 58 s,
   25 Dec, both open on the same line "Your charger only works at one exact angle": frame 1 = a person holding the cable at an angle with a

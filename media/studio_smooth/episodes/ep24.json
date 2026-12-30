@@ -1,0 +1,14 @@
+{"title":"Your signal is your speed","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, your phone signal is how fast you move.","pause":0.2},
+{"who":"nar","say":"On five G, I'm a blur.","pause":0.2},
+{"who":"nar","say":"Then my signal dropped. Three G. Walking.","pause":0.25},
+{"who":"nar","say":"One bar. Every step took a minute.","pause":0.25},
+{"who":"nar","say":"No service. I froze in the middle of the road.","pause":0.35},
+{"who":"nar","say":"My robot came back, and turned on his hotspot.","pause":0.2},
+{"who":"byte","say":"Go.","pause":0.25},
+{"who":"nar","say":"I ran. And he froze instead.","pause":0.4},
+{"who":"nar","say":"So I came back, and picked him up.","pause":0.25},
+{"who":"nar","say":"Close together, we both get three G.","pause":0.25},
+{"who":"nar","say":"We're slow now. But we're slow together.","pause":0.1}],
+"cta_seconds":1.4}

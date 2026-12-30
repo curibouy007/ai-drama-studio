@@ -1,6 +1,6 @@
 # Tech stories: ideas (best first; tick when used; keep at most 12 open)
 Each open idea: RULE (one sentence, spoken + printed in frame 1) | FRAME 1 | COUNTER | CHOICE | ENDING | why.
-Updated 29 Dec 2026, 04:36 Harare. No new-show numbers yet (t19 posts at 11:52 today), so the order comes from the night scans of 28-29 Dec in
+RE-RANKED 30 Dec 2026, 03:50: t19 won on both platforms, so ideas in the t19 skeleton (a meter that is your body/world falls, Byte gives his own) go first; idea 1 (cloud) and 2 (undo) fit it. Older note: updated 29 Dec 2026, 04:36 Harare. No new-show numbers yet (t19 posts at 11:52 today), so the order comes from the night scans of 28-29 Dec in
 RUNBOOK "What works": feeling rules beat gadget rules, a number ABOVE every head in frame 1 with Tino's the odd one, line 2 "Everyone's is X.
 Mine is Y.", the end gives the counted thing away and returns to the opening picture. Re-rank after the first 24 h numbers (t19, t20, t21).
 Kept clear of other creators' rules (no "waiting timer", no "float when missed", no "years transfer", no "age when you sleep").
@@ -10,6 +10,9 @@ Kept clear of other creators' rules (no "waiting timer", no "float when missed",
 - [x] t20 "In this world, every message you delete floats over your head." (made 29 Dec)
 - [x] t21 "In this world, every hour on your phone makes your room smaller." (made 29 Dec)
 - [x] t22 "In this world, Wi-Fi only works next to someone who loves you." (made 29 Dec, for 30 Dec)
+- [x] t23 "In this world, your screen brightness is how bright your world is." t19 skeleton; the picture darkens with the number. (made 30 Dec)
+- [x] t24 "In this world, your phone signal is how fast you move." t19 skeleton; 5G blur -> 3G walk -> 1 bar slow -> frozen; Byte's hotspot. (made 30 Dec)
+- [x] t25 "In this world, every notification you ignore ties a balloon to you." Escalation test room -> street -> sky; twist: most were from Byte. (made 30 Dec)
 
 ## Open (9)
 1. [ ] **The cloud is a real cloud.** RULE: "In this world, your phone's cloud is a real cloud over your head, and when it's full, it rains."

@@ -2407,10 +2407,10 @@
   "YouTube: connected channel is 'Curious Kudakwashe Goza', not tech.cky; Shorts not posted"
  ],
  "comments_checked": {
-  "at_utc": "2026-12-28T15:40:00",
+  "at_utc": "2026-12-30T01:55:00",
   "new_comments": 0,
   "replied": [],
-  "note": "only comments still Day 7 (william__cool + our reply); nothing new"
+  "note": "Instagram: only Day 7 has comments (2 = william__cool + our reply); t19-t21 have 0. TikTok comments are answered by the 'Channel replies' task."
  },
  "research_runs": [
   {
@@ -3310,6 +3310,18 @@
    "length_s": 27.37,
    "testing": "t19 skeleton #1 (a phone meter is your world, it falls step by step, Byte gives his own until he goes dark, warm end that loops to the frame-1 street); the whole picture darkens with Tino's number",
    "made_for": "both (t19 skeleton won on both platforms)",
+   "status": "ready",
+   "posts": {}
+  },
+  {
+   "story": 24,
+   "file": "t24.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep24.json",
+   "rule": "your phone signal is how fast you move",
+   "length_s": 26.53,
+   "testing": "t19 skeleton #2 (5G blur -> 3G walk -> 1 bar slow motion -> no service frozen on the road; Byte gives his hotspot and freezes instead; Tino carries him, both on 3G, slow together); motion speed is the counter's body",
+   "made_for": "both",
    "status": "ready",
    "posts": {}
   }
