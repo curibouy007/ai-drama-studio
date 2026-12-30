@@ -949,7 +949,12 @@
    "status": "ready",
    "title": "Touch a tile and it FALLS 🌋 Boxbux League #shorts",
    "caption": "Touch a tile and it falls. Four boxes go in under two seconds 🌋\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-30T12:41+02:00",
+     "id": "1478045257308059"
+    }
+   },
    "metrics": {},
    "testing": "tiles, 3rd: shortest video so far (12 s), tiles fall from the first second, hook without standings"
   },
@@ -1104,6 +1109,10 @@
      "id": "YpUtVqQr5Vo",
      "privacy": "private, scheduled",
      "uploaded": "2026-12-30T10:13+02:00"
+    },
+    "tiktok": {
+     "at": "2026-12-30T12:41+02:00",
+     "id": "no id returned"
     }
    },
    "metrics": {},
