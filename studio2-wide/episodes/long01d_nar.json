@@ -1,0 +1,86 @@
+{
+"start": 0.35,
+"gap": 0.12,
+"lines": [
+[
+"N",
+"I had told nobody. Only the wall.",
+0.5
+],
+[
+"B",
+"Is that your house?",
+0.4
+],
+[
+"K",
+"Yes.",
+0.4
+],
+[
+"B",
+"Does it bite?",
+0.7
+],
+[
+"N",
+"For a whole week, I had been hiding from Nib. Because I didn't know how to say goodbye.",
+0.5
+],
+[
+"K",
+"I'm leaving tomorrow.",
+0.4
+],
+[
+"B",
+"I know. Me too.",
+0.7
+],
+[
+"N",
+"Then he gave me his flashlight.",
+0.3
+],
+[
+"B",
+"When you get there, blink three times. I'll see it.",
+0.4
+],
+[
+"K",
+"It's too far, Nib.",
+0.4
+],
+[
+"B",
+"Then blink hard.",
+0.9
+],
+[
+"N",
+"Our house looked at Nib for a long time. But you can't just take a friend. So it walked on.",
+0.6
+],
+[
+"N",
+"Out of the town. Over the bridge. Away from the truck, and away from eight o'clock.",
+0.5
+],
+[
+"N",
+"At three, the rain came. Our house had stood still for ninety years. It had never walked before.",
+0.4
+],
+[
+"N",
+"Its feet were bare. And it began to limp.",
+0.5
+],
+[
+"N",
+"At five, in the middle of nowhere, it fell.",
+1.2
+]
+]
+}

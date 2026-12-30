@@ -1,0 +1,22 @@
+tTh=nth(1,'THROUGH')-.08;tWi=nth(1,'WITH')-.08;tSi=nth(5,'AND')-.02;tA=nth(9,'THE')-.05;tB=nth(9,'THE',1)-.05;tC=nth(9,'AND',1)-.05
+steps(0,ST[2]-.1,1,6.2,.6,0)
+theme(.12,138,pz,.6,0,16,style='full',oc=0);theme(.12,138,mb,.3,0,16,ch=0,oc=12)
+add(fx,whoosh(.8,300,1500),tTh-.1,.6)
+pad(ST[2]-.1,'G7',2.9,.6);add(fx,bp(nz(.18),1500,5000)*np.sin(np.pi*T(.18)/.18),nth(2,'SMELLED')-.05,.5);add(fx,bp(nz(.18),1500,5000)*np.sin(np.pi*T(.18)/.18),nth(2,'SMELLED')+.22,.5)
+s=ST[3]-.35;swell(s+.1,.9,.8);seabed(s,ST[10]-.1,.75,.4,.8);seabed(ST[11],D,.45,.6,.02)
+theme(s+.05,84,mb,.7,0,8,style='full',oc=0);pad(s+.05,'C+',3.2,.7);add(fx,shim(2.0,660),s+.05,.8)
+theme(ST[4]-.05,92,pn,.52,16,24,style='slow')
+b=60/150;t=ST[5]
+for i,n in enumerate((60,64,67,72,64,67,72,76,67,72,76,79)):add(mu,pz(n),t+i*.165+.1,.5,.3*(-1)**i)
+for i in range(9):add(fx,step(),t+.2+i*.2,.6);
+add(fx,creak(.6,150,280),tSi,.6);add(fx,thud(1.2),tSi+.47,1.3);add(fx,pop(300),tSi+.5,.5);add(fx,bp(nz(.8),300,1800)*np.exp(-T(.8)*5)*.6,tSi+.6,.4)
+theme(ST[6]-.05,72,mb,.6,0,8,style='pad')
+add(mu,pz(67),ST[7],.4);notes(EN[8]+.05,(76,79,84),.09,mb,.55);blinkS(EN[8]+.55,1,.7)
+add(fx,creak(.35,220,360),nth(9,'DOOR')-.1,.6)
+for T_,m in((tA,360),(tB,440),(tC,520)):add(fx,pop(m),T_-.02,1.0);add(fx,whoosh(.55,500,2600),T_,.55);add(fx,thud(),T_+.62,.55)
+theme(ST[9]-.05,112,pz,.55,16,26,style='walk')
+birds(ST[10],ST[11],.09);add(fx,hum_(1.9,85,55),ST[10]-.05,1.2,-.3);add(fx,squeak(.35,900,700),ST[10]+1.45,.3)
+sneak(ST[10]+.2,EN[10],100,['C','Am'],.45);notes(EN[10]+.15,(67,64,60),.2,pz,.55);add(fx,pop(330),EN[10]+.75,.4)
+q=T(1.0);add(fx,bp(nz(1.0),200,900)*np.sin(np.pi*q)**1.2*.9,ST[11]+.5,.5)
+add(fx,pop(700),EN[12]+.12,.45);add(mu,pz(55),EN[12]+.5,.5)
+theme(ST[13]-.4,104,pz,.5,0,4,style='walk');notes(ST[14]+.55,(72,76,79,84),.12,mb,.55);pad(ST[14]+.5,'C',1.6,.5);blinkS(ST[14]+.15,1,.5)

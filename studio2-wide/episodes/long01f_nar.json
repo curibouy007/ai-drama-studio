@@ -1,0 +1,81 @@
+{
+"start": 0.35,
+"gap": 0.12,
+"lines": [
+[
+"N",
+"At twenty to eight, our house was running.",
+0.5
+],
+[
+"N",
+"Over the hills. Through the fog. With the sun coming up behind us.",
+0.5
+],
+[
+"N",
+"And then I smelled something. Salt.",
+0.7
+],
+[
+"N",
+"The sea.",
+1.6
+],
+[
+"N",
+"There was a little piece of grass, with nothing on it. Only a mailbox. Nine, Sea Road.",
+0.5
+],
+[
+"N",
+"Our house turned around three times. Like a dog. And sat down.",
+1.0
+],
+[
+"N",
+"It wasn't running away. It was moving. With us.",
+0.7
+],
+[
+"K",
+"But how did it know the way?",
+0.5
+],
+[
+"L",
+"I gave it the address.",
+0.9
+],
+[
+"N",
+"Then it opened its door, and gave everything back. The lemon tree. The lamp. And the bench.",
+0.6
+],
+[
+"N",
+"At eight o'clock, the truck came to our old street. It found a hole. And a note.",
+1.6
+],
+[
+"N",
+"And then, dad woke up.",
+0.4
+],
+[
+"D",
+"I slept like a stone.",
+0.8
+],
+[
+"D",
+"Wait. Did I build this?",
+0.7
+],
+[
+"N",
+"We said yes.",
+1.1
+]
+]
+}

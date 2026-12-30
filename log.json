@@ -2784,5 +2784,18 @@
    "youtube_views": 12157,
    "note": "YouTube read through the My_YouTube connector (Windsor's daily quota was used up again). Facebook followers not read"
   }
- ]
+ ],
+ "long_test": {
+  "title": "The night our house stood up",
+  "file": "long01",
+  "status": "filming",
+  "chapters_total": 7,
+  "chapters_done": [
+   "a"
+  ],
+  "started": "2026-12-30",
+  "length": "about 5:50",
+  "left": "film b-g with studio2-wide/film.sh, ./mux.sh X for each, then join, check, upload",
+  "video_id": null
+ }
 }
