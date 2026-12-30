@@ -1,0 +1,13 @@
+{"voice":"am_fenrir","speed":1.09,"start":0.05,"gap":0.12,"lines":[
+["In this town, every whisper makes mom's ears grow.",0.1],
+["My sister broke the vase.",0.08],
+["Don't tell mom!",0.35,{"voice":"af_heart","speed":1.1,"pitch":1.32}],
+["So we whispered behind a door.",0.08],
+["Blame the dog!",0.5,{"voice":"af_heart","speed":1.1,"pitch":1.32}],
+["So we whispered on the roof.",0.08],
+["She can't hear us up here!",0.75,{"voice":"af_heart","speed":1.12,"pitch":1.32}],
+["So I stopped talking. Until that night.",0.35],
+["Love you, mom.",0.55,{"voice":"am_puck","speed":0.9,"pitch":1.2}],
+["Love you too.",0.45,{"voice":"af_bella","speed":0.95}],
+["And I know about the vase.",0.15,{"voice":"af_bella","speed":1.0}]
+]}

@@ -6,14 +6,16 @@ Used on 26 Dec: A (clouds for hair = ep07) and B (dad's beard = ep08). Used on 2
 
 **Used on 29 Dec:** New Year, the clock stops at 11:59 (ep13, 65 s) and T3, what dogs say (ep14, 22 s; new talking dog).
 
-K. **When the lights go out in our street, my little sister glows.** The whole street comes to our house to do homework, cook and read; then one evening the power stays on and nobody comes. (LONG, warm, night picture; everyday life at home for TikTok)
+**Used on 30 Dec:** K (the glowing sister = ep15, 55 s) and J (mom's ears = ep16, 18.5 s).
+
 L. **Mom's slipper** stays a running joke inside other stories (ep13: on dad's head), no story of its own.
 
 C. **My mom gets one year younger every time she laughs.** Cky is the funniest person in the house. He has to stop being funny. (LONG, emotional)
 F. **"My dad was known as the scariest man in our street."** Picture: he is asleep with a kitten on his beard. Every night he sneaks out... to feed every stray cat. (LONG, evening light, warm ending; cats fill the house)
 G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
 H. **TWO-PART TEST:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
-J. **Mom hears everything, so her ears grow every time we whisper.** (SHORT, works without sound)
+M. **Every time my sister says "just five more minutes", she gets smaller.** At school time she fits in dad's shirt pocket; dad likes it there. (SHORT for TikTok: something grows or shrinks step by step, numbers on screen)
+O. **In our street it is illegal to say goodbye without waving twice.** Small everyday law with a loving reason found out at the end. (LONG; an everyday thing made illegal was the best recent pattern of the niche; our own law and reason)
 **Used on 28 Dec:** birthdays make you younger (ep11, short) and hugs you have left (ep12, 71 s).
 
 **"In this town" stock (our own rules; draw it in one frame first):**

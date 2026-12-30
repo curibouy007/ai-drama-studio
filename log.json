@@ -255,6 +255,38 @@
       "comments": 0,
       "new_followers": 1
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 1283,
+      "reach": 906,
+      "avg_watch_s": 12.0,
+      "skip_rate": 0.242,
+      "likes": 8,
+      "shares": 0,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 694,
+      "replays": 129,
+      "avg_watch_s": 7.7,
+      "reactions": 12
+     },
+     "tiktok": {
+      "views": 111,
+      "avg_watch_s": 12.79,
+      "full_watch_rate": 0.255,
+      "likes": 6,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1367,
+      "likes": 5,
+      "comments": 0,
+      "avg_view_s": 19,
+      "avg_view_pct": 70.8
+     }
     }
    ],
    "note": "file removed from the videos branch on 26 Dec (posted everywhere, only the newest 10 stay)"
@@ -515,6 +547,38 @@
       "comments": 0,
       "new_followers": 0
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 1278,
+      "reach": 977,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.404,
+      "likes": 13,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 301,
+      "replays": 55,
+      "avg_watch_s": 4.8,
+      "reactions": 2
+     },
+     "tiktok": {
+      "views": 167,
+      "avg_watch_s": 9.66,
+      "full_watch_rate": 0.219,
+      "likes": 4,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1293,
+      "likes": 10,
+      "comments": 0,
+      "avg_view_s": 23,
+      "avg_view_pct": 109.8
+     }
     }
    ]
   },
@@ -723,6 +787,36 @@
       "likes": 1,
       "comments": 0,
       "new_followers": 1
+     }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 293,
+      "reach": 235,
+      "avg_watch_s": 8.9,
+      "skip_rate": 0.381,
+      "likes": 3,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 280,
+      "replays": 58,
+      "avg_watch_s": 6.5,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 65,
+      "avg_watch_s": 8.08,
+      "full_watch_rate": 0.122,
+      "likes": 1,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1128,
+      "likes": 12,
+      "comments": 0
      }
     }
    ],
@@ -949,6 +1043,38 @@
       "comments": 0,
       "new_followers": 0
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 153,
+      "reach": 138,
+      "avg_watch_s": 8.3,
+      "skip_rate": 0.368,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 288,
+      "replays": 40,
+      "avg_watch_s": 6.8,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 56,
+      "avg_watch_s": 10.18,
+      "full_watch_rate": 0.148,
+      "likes": 2,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1320,
+      "likes": 11,
+      "comments": 0,
+      "avg_view_s": 18,
+      "avg_view_pct": 78.0
+     }
     }
    ],
    "youtube_version": "ep03b.mp4: new looping ending without a question (25 Dec)"
@@ -1131,6 +1257,38 @@
       "comments": 0,
       "new_followers": 0
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 1977,
+      "reach": 1269,
+      "avg_watch_s": 16.2,
+      "skip_rate": 0.242,
+      "likes": 12,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 5771,
+      "replays": 1813,
+      "avg_watch_s": 13.3,
+      "reactions": 56
+     },
+     "tiktok": {
+      "views": 293,
+      "avg_watch_s": 14.42,
+      "full_watch_rate": 0.33,
+      "likes": 6,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1214,
+      "likes": 4,
+      "comments": 0,
+      "avg_view_s": 23,
+      "avg_view_pct": 95.0
+     }
     }
    ]
   },
@@ -1288,6 +1446,36 @@
       "likes": 9,
       "comments": 1,
       "new_followers": 4
+     }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 164,
+      "reach": 129,
+      "avg_watch_s": 15.7,
+      "skip_rate": 0.391,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 252,
+      "replays": 50,
+      "avg_watch_s": 16.0,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 178,
+      "avg_watch_s": 23.82,
+      "full_watch_rate": 0.2,
+      "likes": 9,
+      "new_followers": 4
+     },
+     "youtube": {
+      "views": 1296,
+      "likes": 12,
+      "comments": 0
      }
     }
    ]
@@ -1455,6 +1643,43 @@
       "comments": 0,
       "new_followers": 1
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 1673,
+      "reach": 1081,
+      "avg_watch_s": 11.3,
+      "skip_rate": 0.317,
+      "likes": 13,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 301,
+      "replays": 74,
+      "avg_watch_s": 8.1,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 233,
+      "avg_watch_s": 12.77,
+      "full_watch_rate": 0.46,
+      "likes": 7,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.86,
+       "3s": 0.7,
+       "5s": 0.63,
+       "10s": 0.53,
+       "15s": 0.45
+      }
+     },
+     "youtube": {
+      "views": 1474,
+      "likes": 8,
+      "comments": 0
+     }
     }
    ]
   },
@@ -1601,6 +1826,38 @@
       "comments": 0,
       "new_followers": 0
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 1493,
+      "reach": 1091,
+      "avg_watch_s": 31.7,
+      "skip_rate": 0.268,
+      "likes": 62,
+      "shares": 2,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 267,
+      "replays": 35,
+      "avg_watch_s": 6.4,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 53,
+      "avg_watch_s": 19.84,
+      "full_watch_rate": 0.148,
+      "likes": 3,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1413,
+      "likes": 19,
+      "comments": 0,
+      "avg_view_s": 37,
+      "avg_view_pct": 62.2
+     }
     }
    ]
   },
@@ -1738,6 +1995,43 @@
        "end": 0.35
       }
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 141,
+      "reach": 100,
+      "avg_watch_s": 11.1,
+      "skip_rate": 0.333,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 319,
+      "replays": 68,
+      "avg_watch_s": 7.9,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 310,
+      "avg_watch_s": 15.33,
+      "full_watch_rate": 0.371,
+      "likes": 16,
+      "new_followers": 4,
+      "retention": {
+       "1s": 0.89,
+       "3s": 0.73,
+       "5s": 0.63,
+       "10s": 0.52,
+       "20s": 0.38
+      }
+     },
+     "youtube": {
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+     }
     }
    ]
   },
@@ -1857,6 +2151,36 @@
        "end": 0.08
       }
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 1254,
+      "reach": 1023,
+      "avg_watch_s": 20.6,
+      "skip_rate": 0.344,
+      "likes": 47,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 208,
+      "replays": 10,
+      "avg_watch_s": 2.5,
+      "reactions": 2
+     },
+     "tiktok": {
+      "views": 43,
+      "avg_watch_s": 14.99,
+      "full_watch_rate": 0.073,
+      "likes": 1,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1205,
+      "likes": 19,
+      "comments": 0
+     }
     }
    ]
   },
@@ -1949,6 +2273,36 @@
        "end": 0.29
       }
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 168,
+      "reach": 130,
+      "avg_watch_s": 9.5,
+      "skip_rate": 0.295,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 278,
+      "replays": 55,
+      "avg_watch_s": 5.7,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 79,
+      "avg_watch_s": 12.11,
+      "full_watch_rate": 0.332,
+      "likes": 3,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1598,
+      "likes": 9,
+      "comments": 0
+     }
     }
    ]
   },
@@ -2029,6 +2383,43 @@
        "end": 0.31
       }
      }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 203,
+      "reach": 141,
+      "avg_watch_s": 13.1,
+      "skip_rate": 0.388,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 261,
+      "replays": 38,
+      "avg_watch_s": 3.7,
+      "reactions": 1
+     },
+     "tiktok": {
+      "views": 228,
+      "avg_watch_s": 14.38,
+      "full_watch_rate": 0.329,
+      "likes": 4,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.89,
+       "3s": 0.7,
+       "5s": 0.61,
+       "10s": 0.5,
+       "20s": 0.38
+      }
+     },
+     "youtube": {
+      "views": 1545,
+      "likes": 3,
+      "comments": 0
+     }
     }
    ]
   },
@@ -2090,6 +2481,29 @@
       "likes": 37,
       "shares": 0,
       "saves": 3
+     }
+    },
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "instagram": {
+      "views": 1766,
+      "reach": 1295,
+      "avg_watch_s": 38.6,
+      "skip_rate": 0.301,
+      "likes": 37,
+      "shares": 0,
+      "saves": 3
+     },
+     "facebook": {
+      "plays": 268,
+      "replays": 25,
+      "avg_watch_s": 15.6,
+      "reactions": 5
+     },
+     "youtube": {
+      "views": 1715,
+      "likes": 20,
+      "comments": 1
      }
     }
    ]
@@ -2172,7 +2586,103 @@
      "id": "2286914302242033",
      "at": "2026-12-29T15:39+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-30T02:15+02:00",
+     "facebook": {
+      "plays": 263,
+      "replays": 33,
+      "avg_watch_s": 3.5,
+      "reactions": 0
+     },
+     "tiktok": {
+      "views": 142,
+      "avg_watch_s": 12.24,
+      "full_watch_rate": 0.321,
+      "likes": 6,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.85,
+       "3s": 0.66,
+       "5s": 0.55,
+       "10s": 0.4,
+       "20s": 0.3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "style": "smooth narrated, family cast",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "in this town",
+    "little sister",
+    "family story",
+    "storytime",
+    "shorts"
+   ],
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "cast": "family + street",
+   "format": "in this town",
+   "posts": {},
+   "id": "ep15",
+   "name": "In this town, when the lights go out, my little sister turns on",
+   "seconds": 55.2,
+   "made_for": "Instagram first (long warm stories: 1,254-1,766 views and 37-62 likes; short jokes there 141-203). Also Facebook, where long stories with feeling are watched 15.6-16.0 s and short ones 3.5-3.7 s",
+   "hook": "In this town, when the lights go out, my little sister turns on.",
+   "caption": "In this town, when the lights go out, my little sister turns ON 💡 Send this to the person who lights up your house.",
+   "youtube_title": "In This Town, When The Lights Go Out My Sister TURNS ON 💡🥹 #shorts",
+   "hashtags": [
+    "#inthistown",
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#family"
+   ],
+   "testing": "RETENTION: ep07 on YouTube falls from 131% to 77% in its first 12 s, ep12 and ep09 on TikTok 35-50% before second 5. Here the whole picture changes at 0.4 s (lights out) and again at 2.7 s (she lights up); the trouble (the power is fixed) comes at 12 s; an open question (what did he ask for?) runs from 31 to 40 s. LENGTH: 55 s against ep12 71 s and ep13 65 s. No follow line this time: ep12 with the line brought no new followers",
+   "pattern": "'In this town' + rule already happening in frame one (YouTube, Instagram, TikTok) + a hidden kindness of the whole street + the last line explains the first (loop) + send-this line",
+   "ending": "twist: grandma holds the switch",
+   "loop": true
+  },
+  {
+   "style": "smooth narrated, family cast",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "in this town",
+    "funny mom",
+    "storytime",
+    "shorts"
+   ],
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "cast": "family + street",
+   "format": "in this town",
+   "posts": {},
+   "id": "ep16",
+   "name": "In this town, every whisper makes mom's ears grow",
+   "seconds": 18.5,
+   "made_for": "TikTok first (short, visual, funny, morning: ep08, also a body part that grows, is our best there with 310), then Facebook (change in the first second)",
+   "hook": "In this town, every whisper makes mom's ears grow.",
+   "caption": "In this town, every whisper makes mom's ears GROW 👂 Send this to a mom who hears everything.",
+   "youtube_title": "In This Town, Every Whisper Makes MOM'S EARS Grow 👂😂 #shorts",
+   "hashtags": [
+    "#inthistown",
+    "#animation",
+    "#3danimation",
+    "#funny",
+    "#mom"
+   ],
+   "testing": "RETENTION: ep14 fell to 55% at 5 s, weaker than ep08 and ep06 (63%). Here the ears grow at 0.3 s and 1.7 s, a new place at 2.8 s, a second voice at 4.2 s and bigger ears at 5.1 s. LENGTH: 18.5 s, near ep06 (17.6 s), which 46% watched to the end. A number that grows on screen (1, 3, 9 metres), words also in bubbles",
+   "pattern": "'In this town' + one body part grows step by step (our ep08) + the same thing again in a new place (ep10) + one quiet turn with feeling + dry last line",
+   "ending": "payoff, then comeback (she knows about the vase)",
+   "loop": true
   }
  ],
  "account_totals": [
@@ -2242,6 +2752,14 @@
    "tiktok_followers": 10,
    "tiktok_likes": 61,
    "note": "YouTube and Facebook followers not read (YouTube quota used up at 02:15 again). No comments, shares on any Facebook video"
+  },
+  {
+   "read_at": "2026-12-30T02:15+02:00",
+   "instagram_followers": 1,
+   "tiktok_followers": 10,
+   "youtube_subscribers": 10,
+   "youtube_views": 12157,
+   "note": "YouTube read through the My_YouTube connector (Windsor's daily quota was used up again). Facebook followers not read"
   }
  ]
 }

@@ -474,13 +474,15 @@
    "id": "18504082030129684"
   },
   {
-   "at": "2026-12-30T11:37+02:00",
+   "at": "2026-12-29T11:37+02:00",
    "platform": "tiktok",
-   "episode": "ep12",
-   "file": "ep12.mp4",
-   "text": "In this town you can see how many hugs you have LEFT 🥹 Grandma has 1\n\n#inthistown #animation #3danimation #storytime #grandma",
-   "state": "planned",
-   "why": "FALLBACK only: tonight's make run replaces it with the new short story made for TikTok, or a short cut of ep12 (20-28 s, new first 5 seconds)"
+   "episode": "ep14",
+   "file": "ep14.mp4",
+   "text": "In this town you can hear what dogs say 🐶 Mine knows ONE sentence\nSend this to someone with a dog\n\n#inthistown #dog #animation #3danimation #storytime",
+   "state": "posted",
+   "why": "owner, 29 Dec 08:45: each platform its own style. Short visual joke in TikTok's best slot (short ones are finished by 33-47%, long ones by 7-20%). Was ep12, 71 s",
+   "posted_at": "2026-12-29T11:38+02:00",
+   "id": "posted, no id returned"
   },
   {
    "at": "2026-12-29T11:41+02:00",
@@ -587,18 +589,16 @@
    "file": "ep13.mp4",
    "text": "In this town, the clock stops one minute before New Year, and only one person can still move. He could fix one thing... and he carried his friend home 🎆🥹\nSend this to somebody who should not be alone on New Year's Eve.\n\n#newyear #animation",
    "state": "planned",
-   "why": "season: must run before the night of the 31st. The hour hardly matters on Facebook (morning 264, noon 276-319, evening 252-258), so the morning gives it the longest run"
+   "why": "season: must run before the night of the 31st. The hour hardly matters on Facebook (morning 264, noon 276-319, evening 252-258), so the morning gives it the longest run. 30 Dec: long stories are watched 15.6-16.0 s here, short ones 3.5 s"
   },
   {
-   "at": "2026-12-29T11:37+02:00",
+   "at": "2026-12-30T11:37+02:00",
    "platform": "tiktok",
-   "episode": "ep14",
-   "file": "ep14.mp4",
-   "text": "In this town you can hear what dogs say 🐶 Mine knows ONE sentence\nSend this to someone with a dog\n\n#inthistown #dog #animation #3danimation #storytime",
-   "state": "posted",
-   "why": "owner, 29 Dec 08:45: each platform its own style. Short visual joke in TikTok's best slot (short ones are finished by 33-47%, long ones by 7-20%). Was ep12, 71 s",
-   "posted_at": "2026-12-29T11:38+02:00",
-   "id": "posted, no id returned"
+   "episode": "ep16",
+   "file": "ep16.mp4",
+   "text": "In this town every whisper makes mom's ears GROW 👂😂\nSend this to a mom who hears everything\n\n#inthistown #animation #3danimation #funny #mom",
+   "state": "planned",
+   "why": "number: 11:37 gave our four best on TikTok (310, 293, 233, 228); made for TikTok. Replaces ep12"
   },
   {
    "at": "2026-12-30T15:37+02:00",
@@ -607,7 +607,7 @@
    "file": "ep13.mp4",
    "text": "One minute before New Year, everything stops and only I can move. I could fix one thing... then I saw who was sitting alone 🎆🥹\n\n#inthistown #newyear #animation #storytime #shorts",
    "state": "planned",
-   "why": "number: 15:37 is our reference slot (1,055 and 1,212 in 10.6 h); one day before New Year's Eve",
+   "why": "number: ep12, also long and 'In this town', got 1,715 views in 10.5 h at 15:37, our best YouTube start",
    "title": "In This Town, The Clock STOPS One Minute Before New Year 🎆😱 #shorts",
    "tags": [
     "3d animation",
@@ -625,7 +625,16 @@
    "file": "ep14.mp4",
    "text": "In this town, everybody can hear what dogs say. Mine only knows one sentence 🐶🥹\nSend this to someone who has a dog waiting at home.\n\n#inthistown #dog #animation #3danimation #storytime",
    "state": "planned",
-   "why": "test: 17:13 gave 1,977 and 1,492, then 141 and 164 with two videos of the older kind. Same slot with an 'In this town' video shows whether slot or video was weak"
+   "why": "checked 30 Dec, kept: short videos got 141-203 on Instagram in every slot (ep08 and ep05 at 17:13, ep10 at 09:13, ep11 at 21:13), so the kind is weak there, not only the hour. ep14 must not take the evening slot from the long story"
+  },
+  {
+   "at": "2026-12-30T19:37+02:00",
+   "platform": "facebook",
+   "episode": "ep15",
+   "file": "ep15.mp4",
+   "text": "When the power went out, my little sister lit up the whole street. Then they fixed the power, and nobody needed her anymore... until every window went dark on purpose 💡🥹\nSend this to the person who lights up your house.\n\n#animation #family",
+   "state": "planned",
+   "why": "number: long stories with feeling are watched longest on Facebook, both at 19:37 (ep05 16.0 s, ep12 15.6 s)"
   },
   {
    "at": "2026-12-30T21:13+02:00",
@@ -634,7 +643,7 @@
    "file": "ep13.mp4",
    "text": "In this town, the clock stops one minute before New Year, and one person can still move 🎆 This year, it's me.\nSend this to somebody who should not be alone tomorrow night.\n\n#inthistown #newyear #animation #3danimation #storytime",
    "state": "planned",
-   "why": "number: best Instagram slot and best kind: ep12 (long, 'In this town', feeling) got 1,740 views and 38.6 s watched in 5 h here"
+   "why": "number: long warm stories at 21:13 got 1,254 (ep09) and 1,766 (ep12); the short ep11 got only 203 in the same slot last night"
   },
   {
    "at": "2026-12-30T21:43+02:00",
@@ -643,7 +652,7 @@
    "file": "ep14.mp4",
    "text": "In this town, everybody can hear what dogs say. Mine only knows one sentence... until the day I came home sad 🐶🥹\n\n#inthistown #dog #animation #storytime #shorts",
    "state": "vidiq",
-   "why": "second video of the day through vidIQ; one slot after Instagram's ep14, six hours after ep13. Late times are allowed (owner)",
+   "why": "second video of the day (vidIQ), six hours after ep13. YouTube viewers so far: Germany 1,763, USA 1,163, Philippines 487 views, so the late evening here is evening in Germany and daytime in the USA",
    "title": "In This Town, Everybody Can Hear What DOGS Say 🐶🥹 #shorts",
    "tags": [
     "3d animation",
@@ -657,13 +666,87 @@
    "via": "vidiq"
   },
   {
+   "at": "2026-12-30T23:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep12",
+   "file": "ep12.mp4",
+   "text": "In this town you can see how many hugs you have LEFT 🥹 Grandma has 1\nSend this to the person who always hugs you first\n\n#inthistown #animation #3danimation #storytime #grandma",
+   "state": "planned",
+   "why": "number: the only long story that worked on TikTok went out at 23:37 (ep05: 178 views, 4 new followers). Second test of long and late; ep07 there got 53"
+  },
+  {
+   "at": "2026-12-31T09:13+02:00",
+   "platform": "facebook",
+   "episode": "ep16",
+   "file": "ep16.mp4",
+   "text": "In this town, every whisper makes mom's ears grow. They reached the roof... and that night they tucked me in 👂🥹\nSend this to a mom who hears everything.\n\n#animation #family",
+   "state": "planned",
+   "why": "test of the focus of 29 Dec: the strange thing happens in the first second and grows every few seconds, like the floors (13.3 s watched)"
+  },
+  {
    "at": "2026-12-31T11:37+02:00",
    "platform": "tiktok",
    "episode": "ep13",
    "file": "ep13.mp4",
    "text": "In this town the clock STOPS at 11:59 🎆 and only I can move\nSend this to someone who shouldn't be alone tonight\n\n#inthistown #newyear #animation #3danimation #storytime",
    "state": "planned",
-   "why": "number and season: best slot, on New Year's Eve itself; most of our TikTok viewers are at home in Zimbabwe"
+   "why": "season: New Year's Eve itself, in the best slot. Long stories are finished by few on TikTok (7-20%), so this one is for the day, not for the length"
+  },
+  {
+   "at": "2026-12-31T13:13+02:00",
+   "platform": "instagram",
+   "episode": "ep16",
+   "file": "ep16.mp4",
+   "text": "In this town, every whisper makes mom's ears GROW 👂 We tried the roof. It did not help.\nSend this to a mom who hears everything.\n\n#inthistown #animation #3danimation #funny #mom",
+   "state": "planned",
+   "why": "test: 13:13 was never tried on Instagram; short videos are weak there anyway, so the evening stays free for ep15"
+  },
+  {
+   "at": "2026-12-31T15:37+02:00",
+   "platform": "youtube",
+   "episode": "ep15",
+   "file": "ep15.mp4",
+   "text": "When the power goes out, my little sister lights up. Then they fixed the power, and nobody came anymore... 💡🥹\n\n#inthistown #animation #3danimation #storytime #shorts",
+   "state": "planned",
+   "why": "number: 15:37 with a long 'In this town' story gave our best start (ep12: 1,715 in 10.5 h)",
+   "title": "In This Town, When The Lights Go Out My Sister TURNS ON 💡🥹 #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "in this town",
+    "little sister",
+    "family story",
+    "storytime",
+    "shorts"
+   ]
+  },
+  {
+   "at": "2026-12-31T19:41+02:00",
+   "platform": "youtube",
+   "episode": "ep16",
+   "file": "ep16.mp4",
+   "text": "Every whisper makes mom's ears grow. We tried the door. We tried the roof 👂😂\n\n#inthistown #funny #animation #storytime #shorts",
+   "state": "vidiq",
+   "why": "second video of the day through vidIQ, four hours after ep15; early evening in Germany, where most of our YouTube views come from",
+   "title": "In This Town, Every Whisper Makes MOM'S EARS Grow 👂😂 #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "in this town",
+    "funny mom",
+    "storytime",
+    "shorts"
+   ],
+   "via": "vidiq"
+  },
+  {
+   "at": "2026-12-31T21:13+02:00",
+   "platform": "instagram",
+   "episode": "ep15",
+   "file": "ep15.mp4",
+   "text": "In this town, when the lights go out, my little sister turns ON 💡 Then they fixed the power, and nobody needed her anymore 🥹\nSend this to the person who lights up your house.\n\n#inthistown #animation #3danimation #storytime #family",
+   "state": "planned",
+   "why": "number: long warm story in the best Instagram slot (ep12 1,766, ep09 1,254)"
   }
  ]
 }

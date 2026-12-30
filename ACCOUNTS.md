@@ -119,6 +119,24 @@ Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the se
 
 ## History
 
+### 30 Dec 2026 (same niche only)
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| YouTube | In This Town (@inthistownq5v0; seen on 28 and 29 Dec too, no other channel page could be read) | 22.5K subscribers, 10.65M views, 70 videos; best recent Short 1.16M (19 Dec, 1:06), middle 36K at 1:09 | an everyday thing with one strange rule beats fantasy; about a minute |
+| YouTube | blockotown | 162K followers, 7M views on average (Virlo, 3 Dec, vendor) | ? |
+| YouTube | TheTownSays | one Short 402.2K (same source) | people turn into a thing you can see at once |
+| TikTok | vette_tv | one video 5M (same source) | the whole town must do one thing |
+| TikTok | ujpupp | 1.8K followers, 387.3K views on average (same source) | small accounts can break out |
+| TikTok | beantalesclips | one video 579.4K (same source) | a power everybody can check on himself |
+| Instagram | kipstoriess | 23.9K followers, 2.1M views on average (same source) | ? |
+| Instagram | jeon.ruaxx | one reel 805K (Virlo, 29 Dec, vendor) | ? |
+| Instagram | bellhollow.stories | one reel 1.5M (Virlo, 3 Dec; horror, not for us) | the danger comes at night, when all is quiet: the setting, not the story |
+| Facebook | none found with numbers | ? | search names no page of our niche; not filled up with others |
+**Pattern used tonight:** "In this town" + the rule already happening in frame one in BOTH; a hidden kindness of the whole street (Instagram, TikTok) = ep15; one thing grows step by step in new places, a number on screen (our ep08 and ep04) = ep16; send-this line in every caption.
+None of the pages read tells of a mother whose ears grow or a sister who glows when the power goes out.
+Do not make, already used by others: shadow that disappears the day before death, wall between rich and poor, gold statues, town that must dance, power from your initial, town on a ceiling fan, train town, the sea that disappeared.
+Sources: vidiq.com/youtube-stats (inthistownq5v0), virlo.ai (two trend pages and agents/roblox-storytelling-cg2spb), makeviral.ai/tools/in-this-town-ai-video-generator, tryclico.com/blog, getkeyframes.com/blogs, kapwing.com (vendor pages: their own claims). 6 searches and 14 pages, 6 of the pages could not be read.
+
 ### 29 Dec 2026 (same niche only)
 | Platform | Account | Numbers | What we take |
 |---|---|---|---|

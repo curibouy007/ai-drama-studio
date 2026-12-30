@@ -1,0 +1,20 @@
+{"voice":"am_fenrir","speed":1.06,"start":0.05,"gap":0.13,"lines":[
+["In this town, when the lights go out, my little sister turns on.",0.1],
+["Like a lamp, but with opinions.",0.25],
+["So on dark nights, one neighbour came to read. Two came to cook. Then the whole street came.",0.1],
+["She had never been so happy.",0.3],
+["Then they fixed the power.",0.2],
+["Everybody cheered. And everybody went home.",0.25],
+["The next night, she put out twelve chairs. Nobody came.",0.5],
+["On Tuesday, her hair went dark. On Wednesday, her hands. By Thursday, only her nose was left.",0.25],
+["They don't need me anymore.",0.45,{"voice":"af_heart","speed":0.95,"pitch":1.3}],
+["So I ran out, and I knocked on every door in our street. And I asked for one thing.",0.3],
+["At eight o'clock, she was already in bed.",0.25],
+["Then one window went dark. Then the next one. Then all of them.",0.6],
+["The power was fine. They switched it off themselves.",0.2],
+["And somebody knocked.",0.2],
+["We can't see a thing. Is she home?",0.3,{"voice":"bm_george","speed":1.0}],
+["That night, you could see our house from the moon.",0.7],
+["Now the lights go out every Friday. The power company checked the cables four times.",0.2],
+["They never checked my grandma.",0.3]
+]}

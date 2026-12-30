@@ -7,9 +7,11 @@ and never touch its scheduled tasks. Only branches `blockycky` and `blockycky-vi
 The owner (Curio, Zimbabwe) asked for: 2 posts a day, no approval needed, posting times that move with the numbers,
 and reels that keep improving by studying successful accounts in the niche.
 
-## Focus now (29 Dec 2026, 16:30, from real numbers; replace when newer numbers disagree)
-- Facebook: the last three were watched only 3.7, 2.5 and 2.0 s; the best (floors, one year older each) 13.3 s. Next: the strange rule happens in the first second, no slow set-up, a visible change every few seconds. Do not just repeat "In this town".
-- TikTok: weakest growth (+112 views in 17 hours). Best: dad's beard 310, floors 293. Short, funny, visual change first.
+## Focus now (30 Dec 2026, 02:15, from real numbers; replace when newer numbers disagree)
+- Instagram: long warm stories (50-70 s) get 1,254-1,766 views and 37-62 likes; the last five other ones got 141-203, in every slot, 21:13 included (ep11: 203). Give the evening to the long story.
+- Facebook: long stories with feeling are watched 15.6-16.0 s (ep12, ep05), the last short ones 3.5-3.7 s (ep14, ep11). ep16 tests once more whether a strange change in the first second can do what ep04 did (13.3 s).
+- TikTok: best ep08 310, ep04 293. ep14 (dog) weaker: 142 in 14.6 h. ep16 copies the kind of ep08 (one body part grows, step by step).
+- YouTube: ep12 (71 s, "In this town") 1,715 views in 10.5 h, best start so far. Long works here.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## Accounts (Windsor.ai for Social Media)
@@ -188,29 +190,36 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
    Every new video is made FOR one platform, in the kind that wins there; another platform gets it only when the kind fits there too, or as its own cut (other length, new first 5 seconds). Study the niche per platform and never average platforms.
    | Platform | Make this for it | Evidence on 29 Dec | How sure |
    |---|---|---|---|
-   | Instagram | warm family stories, "In this town", 50-70 s | likes 62, 47, 37 on the long family stories, 13 or fewer on the rest; ep12 fastest start. But ep05 (56 s) got 164 | fair |
+   | Instagram | warm family stories, "In this town", 50-70 s | 30 Dec: ep07, ep09, ep12 got 1,254-1,766 views and 37-62 likes; the last short ones 141, 168, 203. But ep05 (56 s, no family) got 164 | good |
    | TikTok | short and visual, 17-28 s, joke or magic, something new at 1, 2, 3 and 4 s, morning | watched to the end: 32-47% short ones, 7-20% long ones | fair (the slot plays a part too) |
-   | YouTube | clear rule in the title, any length so far | nearly every Short gets 1,100-1,370 | no difference seen yet: test long against short |
-   | Facebook | still open: test animals, jokes, speech bubbles, feeling | one hit (ep04, 5,766), all others 200-320 (first one 694) | unknown, keep testing a new kind every day |
+   | YouTube | clear rule in the title, any length so far | nearly every Short gets 1,100-1,370 | 30 Dec: ep12 (71 s) started best, 1,715 in 10.5 h: long is safe here |
+   | Facebook | still open: test animals, jokes, speech bubbles, feeling | one hit (ep04, 5,766), all others 200-320 (first one 694) | 30 Dec: long stories with feeling hold 15.6-16.0 s, short ones 3.5 s, but plays stay the same: fair for watching, unknown for reach |
    Each night: one video made for Instagram, one made for TikTok; Facebook and YouTube take the better fitting one, and at least twice a week one is made for them first. Write "made_for" and the result per platform, and update this table when 3 or more videos show it.
    Write in `log.json` for each new episode "testing" (the retention problem it tries to fix) and "pattern".
 5. Captions, hashtags and titles are written per platform: YouTube a searchable title; TikTok short, 3-5 tags; Instagram up to 5 tags; Facebook a short statement with feeling, 0-3 tags.
 
 **Platform profiles** (update every "make" run)
 
-| Platform | Slots now (Harare) | Why these | Numbers on 29 Dec 2026, 02:15 |
+| Platform | Slots now (Harare) | Why these | Numbers on 30 Dec 2026, 02:15 |
 |---|---|---|---|
-| Instagram | 21:13 (four times good, never bad); 17:13 good twice, then bad twice; 09:13 first test on 29 Dec | 21:13: ep06 1,673, ep01 1,283, ep09 1,254, **ep12 1,740 in 5 h**; 17:13: ep04 1,977, ep07 1,492, ep08 141, ep05 164 | average watch 38.6 s of 71 ep12 (54%), 31.8 of 59 ep07 (54%), 20.6 of 52 ep09, 16.2 of 24 ep04, 15.8 of 61 ep05; early skips 24% ep04, 27% ep07, 30% ep12, 39% ep05; likes 62 ep07, 47 ep09, 37 ep12, 13 or fewer the others |
-| Facebook | no slot is better than another; 19:37 stays for long stories | ep04 5,762 plays; every other video 202-319 since 24 Dec, at every hour. ep11 in ep04's own slot: 258 | average watch 16.0 s ep05, 13.3 ep04, 8.1 ep06, 7.9 ep08, 5.6 ep10, 3.8 ep11, 2.3 ep09. No comments, no shares on any video |
-| TikTok | 11:37 (best, four times); the evening is weak | 11:37: ep08 308, ep04 291, ep06 233, ep11 222 in 14.6 h; 19:37: ep10 66 in 6.6 h; 15:37: ep09 43; 23:37: ep05 178, ep07 53 | to the end 47% ep06, 38% ep08, 33% ep04 and ep11, 32% ep10, 20% ep05, 14% ep07, 7% ep09. 10 followers, 61 likes |
-| YouTube | 15:37 for the new video; vidIQ times around it | 15:38: ep03b 1,055 and ep04 1,212 in 10.6 h | not readable on 28 and 29 Dec at 02:15: Windsor's daily YouTube quota was used up. Last known: ep04 94-95% watched; ep10 1,304 views in 4 h 40 min |
+| Instagram | 21:13 for the long story; 13:13 first test on 31 Dec; 17:13 for short ones | 21:13: ep12 1,766, ep06 1,673, ep01 1,283, ep09 1,254, **but ep11 (short) 203 in 5 h**; 17:13: 1,977, 1,493, 141, 164; 09:13: ep10 168 | views are either about 1,250-1,980 or about 140-290, nothing between. Average watch 38.6 s ep12, 31.7 ep07, 20.6 ep09, 13.1 ep11, 9.5 ep10; early skips 30% ep12, 39% ep11 |
+| Facebook | 19:37 for long stories; 09:13 for the other | ep04 5,771 plays, every other one 208-319 since 24 Dec, at every hour | average watch 16.0 s ep05, 15.6 ep12, 13.3 ep04, 8.1 ep06, 3.7 ep11, 3.5 ep14, 2.5 ep09. Reactions 56 ep04, 5 ep12, 0-2 the rest |
+| TikTok | 11:37 (best, five times); 23:37 test for long ones | 11:37: ep08 310, ep04 293, ep06 233, ep11 228, ep14 142 in 14.6 h; 23:37: ep05 178 with 4 followers, ep07 53 | to the end 46% ep06, 37% ep08, 33% ep04, ep10 and ep11, 32% ep14, 20% ep05, 7% ep09. Left at 5 s: 63% ep06 and ep08, 61% ep11, 55% ep14. 10 followers |
+| YouTube | 15:37 for the long one; vidIQ 19:41-21:43 for the other | ep12 1,715 in 10.5 h; ep11 1,545, ep10 1,598, ep06 1,474, ep02b 1,128 in 7.5 h | 12,157 views, 10 subscribers. Watched: ep04 95%, ep03 78%, ep07 62% (37 s of 59). Viewers: Germany 1,763, USA 1,163, Philippines 487, India 332, UK 257 (to 28 Dec) |
 
-**What the numbers say on 29 Dec.**
+**What the numbers say on 30 Dec.**
+- **Long and warm wins on three platforms now** (ep12): best YouTube start, best recent Instagram, second longest watched on Facebook. TikTok is the exception: short.
+- **The slot did not save a short one on Instagram:** ep11 at 21:13 got 203, ep12 the evening before 1,740. Judge the kind first, then the hour.
+- **ep07 on YouTube loses most viewers in its first 12 s** (131% at the start, 101% at 6 s, 77% at 12 s) and then few (56% at 30 s, 46% at 51 s): get to the trouble before second 10.
+- ep08 on YouTube still has 3 views after two days while all others have 1,100-1,700.
+- **YouTube can be read at 02:15 after all:** connector My_YouTube, `list_videos` (views, likes) and `get_analytics` (retention curve with dimension elapsedVideoTimeRatio, country; about 2 days late), channel_id UClVpuWcQi5iaW19Y6aE74Lw. READ only: uploads stay with Windsor and vidIQ. Windsor's YouTube quota was empty again.
+Now testing: ep15 (55 s, Instagram and Facebook), ep16 (18.5 s, TikTok, then Facebook), ep12 on TikTok at 23:37, ep16 on Instagram at 13:13.
+
+**What the numbers said on 29 Dec.**
 - **ep12 (71 s, "In this town", grandma's last hug) is our fastest Instagram start: 1,740 views, 37 likes, 3 saves in 5 h**, watched 38.6 s. Long, warm "In this town" stories are now the first choice for Instagram at 21:13.
 - **ep04's Facebook hit was not its skeleton and not its slot.** ep11 had both and got 258 plays with 3.8 s watched. Stop copying the counter for Facebook; try other kinds (ep14: an animal, a joke, speech bubbles).
 - **Shared weak place, all TikTok videos: second 1 to 5** (of 100 viewers 89-91 are left at 1 s, 70-76 at 3 s, 57-64 at 5 s). ep10 lost 13 points between 3 s and 4 s alone. After second 10 only about 2 points a second leave. So: the picture must change in second 1, and something NEW must happen at 2, 3 and 4 s. ep13 (the party freezes at 1.4 s) and ep14 (talking dogs in frame one, a second voice at 4.6 s) test two ways.
 - Fair warning: small numbers (43-308 viewers per TikTok video).
-Now testing: ep12 on TikTok at 11:37 (long story in the best slot), ep13 (season story, 65 s), ep14 (dog, second voice, bubbles, 22 s).
 YouTube: read its numbers in a run after 10:00 when possible, or keep the pull small (few fields): Windsor's quota is shared and can be empty at 02:15. The field is `video`, not `video_id`.
 TikTok `audience_activity_hour` has numbers now, but from 6 followers: ignore it until about 50. Always pass `accounts` to `get_data`: without it TikTok and Instagram also return tech.cky.
 Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views` (with `video_post_id`, `created_time`) and `post_video_avg_time_watched` instead.
@@ -233,6 +242,12 @@ Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views
    are all done set the episode's status to "posted". Commit, `git pull --rebase`, push `blockycky`.
 
 ## Studio (`studio2/`, smooth style)
+
+**New on 30 Dec:**
+- ep15.js: `glow(t,k,{hair,hand,body,nose,rays,hs,st})` makes the little sister shine (call right after `act(L,...)`; `st` puts a stool under her; `deskL` does both); `NL()` night light with stars and dark windows, `DAY()`; the night street `SX` with 8 houses and ours at the end, `wins(i=>0..1, own)` switches windows one by one; house front with a door that opens `FA`; twelve stools `STO`, wall switch `SWI`, power worker `WK` with pole `PO`, moon and Earth `MO`, lampshade `SHD`.
+- ep16.js: `ears(size,t,tilt)` big ears on mom (.4 normal, 2.2 fills the picture, 3.7 behind a roof), one free ear `FE` as a blanket (`tuck`), broken vase `VS`, door `DR` that opens (`DR.p.rotation.y`), Cky lying in bed `bedK`.
+- At night keep the added light low (point light about 30, not 95): bright skin turns white at once. People in the back row stand on y 1.6-2.3, or the front row hides them.
+- Whole night's work: both films in about 45 minutes; the short one first, so the long one can be drawn while it films.
 
 **New on 29 Dec:**
 - `mkDog({fur,white,ear,collar})` in crowd.js: a dog with a real face; `d.pose(t,{x,y,z,ry,s,sit,rx,hx,hy,hz,wag,wv,ear,open,eye,shut,brow,by,legs})`. Model: ep14.js. Use it instead of the old `Y.dog`. Cky's dog is the brown one with the teal collar.
@@ -307,11 +322,17 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 29 Dec 2026: "In This Town" (YouTube) now 21.2K subscribers, 9.9M views, 67 videos; Shorts middle length 1:07, middle views 36K; its Santa story of 25 Dec got 36.8K, so a season story gave no extra there (https://vidiq.com/youtube-stats/channel/@inthistown-q5v/videos/).
 - 29 Dec 2026: Gneef "Old Souls" 172 s, over 17M views; Peter (@PetersGang) over 9M and almost 4M with 90-100 s (13 Dec, vendor page https://townrule.com/guides/in-this-world-roblox-stories/). Same page: "In this town" stories run 60-100 s, the law is explained very fast, the twist comes late.
 
+- 30 Dec 2026: "In This Town" (YouTube): 22.5K subscribers, 10.65M views, 70 videos, middle Short 1:09 and 36K views; best of the last weeks 1.16M (19 Dec, 1:06, something everyday is ILLEGAL), 32 times its middle; a whole town living on one absurd object got 232K (23 Dec, 1:09) (https://vidiq.com/youtube-stats/channel/@inthistownq5v0/videos/).
+- 30 Dec 2026: warning: a trend scanner calls the TikTok "in this town" trend archived: 2 creators posted in 7 days against 68 the week before, in its own sample of 269 videos (https://virlo.ai/trends/in-this-town-roblox-story, vendor). Our own "In this town" titles still start best on YouTube, so keep it, but review on 31 Dec as planned and have openings without it ready.
+- 30 Dec 2026: 30 scripts measured by a third party: rule 0-3 s, "me" 9-14 s, trouble 16-20 s, idea 36-40 s, twist about 44 s, new normal 56-60 s (https://getkeyframes.com/blogs/guides/in-this-town-claude-skill, vendor, second hand). ep15 follows it, with the trouble earlier (12 s).
+
 - 27 Dec 2026: 39 of the 50 most viewed YouTube channels in the week to 20 Dec live mainly on Shorts (35 at the end of September): https://www.tubefilter.com/2026/12/21/top-50-most-viewed-youtube-channels-worldwide-week-of-12-20-2026/
 - 27 Dec 2026: the most followed Zimbabwean skit makers exaggerate everyday life at home and on the street, with faces, timing and silence more than words (https://zimbabwenow.co.zw/articles/21362/spina-and-the-rise-of-township-comedy). Fits TikTok, where our viewers are at home.
 - 27 Dec 2026: small animation accounts (1,000-10,000 followers) get a median engagement of 9.2% on TikTok against 3.0% on Instagram and 3.1% on YouTube (https://influencers.club/index/category/entertainment-and-media/animation-and-cartoons/).
 
 ## Lessons from our own numbers
+
+- 30 Dec 2026 (14 episodes). The kind decides more than the hour: a short video in Instagram's best slot stayed at 203, the long one before it reached 1,740. Long warm stories go to Instagram, YouTube and Facebook first; short growing things to TikTok first.
 
 - 29 Dec 2026 (12 episodes). One success is not a recipe: ep11 repeated everything of the hit ep04 on Facebook and got the usual 258 plays. Judge a kind only after 3 videos. A long warm "In this town" story starts fastest on Instagram.
 
