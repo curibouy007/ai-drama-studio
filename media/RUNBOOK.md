@@ -666,6 +666,36 @@ countries not stated).
   one-number question about the viewer's own phone ("Mine's at 12 %. Yours?"), never in the video itself; (c) the TikTok 60-90 s
   Part 1 test is still due. (vidIQ outlier search, run 30 Dec 2026: reels DhTvWWozh6S, DhYxd8XCw3D; TikTok 7722887557033282846,
   7722374833731849503, 7723727358187834663; countries not stated)
+- Night scan 31 Dec 2026 (00:36 Harare). LIMITS: vidIQ had no credits left (outlier search refused, nothing charged), so this scan used web
+  trend pages only. None of them named a NEW animated what-if/robot/phone story posted 24-31 Dec with its followers, length, first line or
+  ending, so there are no new accounts tonight and nothing below is a single-post outlier. Owner: vidIQ needs credits for the next scans.
+- Night scan 31 Dec, 1/3: THE "IN THIS TOWN" MEME SOUNDS ARE DYING; THE STORY FORMAT IS NOT THE SAME THING. Virlo creator counts, updated
+  28 Dec 2026 (TikTok): "In this town everybody's easy except me and my bros" 36 creators in the last 7 days vs 197 the week before (-82 %),
+  daily 10 (22 Dec) -> 1 (28 Dec), 329 videos, 10.2M views, top @nayyspamm22 1.4M (photo post); "In this town the monster dances first"
+  (Roblox edit, giant red monster, 'Relax' sped up) 3 vs 23 (-87 %), 0 new creators 23-28 Dec, 22M views, top @z01nk5_ 2.6M; "...goes out
+  partying except me" (sound by @larpniverse, first seen 27 Oct) 5 vs 14, marked Fading, 594.2M views in all. Growthcurve (9 Dec) gives the
+  origin: @larpniverse 75 s animated story, 13 Nov, about 106M plays; copy account @synelite1 ("In this town... You see,", just over a minute)
+  out-posted it 20 videos to 8 in week two. Change: never lean on "in this town" wording, the Huss chant or those sounds for reach; their
+  wave is over. Keep our own opener "In this world, your phone's X is ___" and win on the story (visible rule, counter, Byte's gift), which
+  is what kept t19-type stories (our 1,601 IG views) working while the sound faded. Posting more often than a copycat beat the original
+  in week two: keep 3 a day. (virlo.ai/trends/in-this-town-everybodys-easy-except-me-and, .../in-this-town-the-monster-dances-first,
+  .../in-this-town-everybody-goes-out-partying-except, all updated 28 Dec 2026; growthcurve.co/huss-huss-huss-in-this-town-meme, 9 Dec 2026)
+- Night scan 31 Dec, 2/3: MEMORY MONTAGES THAT LOOP BACK TO THE FIRST PICTURE LEAD INSTAGRAM AT YEAR END. New Engen's Instagram list
+  (updated 25 Dec 2026): #1 "Losing our baby faces together" (frame 1 text "losing our baby faces together", earliest photo first, today's
+  last, 8-15 photos at about 0.5 s each; sound Masud Khan "Yenabi (Radio Edit)" past 28K Reels; new versions every day that week) and
+  "Photo inside a photo" (each picture sits inside the next, the last lands back on the first; past 28K Reels). Lightreel (19-26 Dec):
+  @255.tm opens "my favorite moment this year?" -> "all of them" -> fast montage, own track, "vastly" over its baseline (no number given).
+  Change: make stories.md idea 3 (Byte's memory) the next Instagram test told as a montage: frame 1 Byte's face + "MEMORY 100 %", the day-cards
+  flash past at about 0.5 s each from the day they met to today, the last card IS frame 1 so the loop restarts; no date or year words, never
+  their sounds or text. (newengen.com/insights/instagram-trends, updated 25 Dec 2026; lightreel.ai/blogs/whats-trending-on-instagram,
+  updated 26 Dec 2026)
+- Night scan 31 Dec, 3/3: A NARRATOR'S OWN VOICE OVER THE STORY BEATS MUSIC-LED REELS, AND A LITTLE LONGER CAN WIN. Lightreel's week of 19-26 Dec
+  names "original voice audio carrying narrative Reels over music" as a top-3 Instagram trend, plus series framing ("Day 11", "20 ways").
+  The same page (undated FAQ, so weaker evidence) reports phone-app alarm Reels: @biancawakesup 1.4M views on 456 followers, @ecoamyb from 138
+  average views to 520K, breakouts averaging 43-48 s vs 35-37 s for shorter ones. Change: keep the narrator loud and first, the music bed
+  quiet under it (no trend sound on top); on Instagram test ONE skeleton story at 40-45 s (five counter steps instead of four, a second
+  place before the choice) against the 24-27 s ones, and keep the TikTok 60-90 s Part 1 test due. (lightreel.ai/blogs/whats-trending-on-instagram,
+  updated 26 Dec 2026)
 
 ## Lessons (one line per learning, newest last)
 
