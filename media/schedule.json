@@ -120,16 +120,21 @@
    "platform": "tiktok",
    "file": "t23.mp4",
    "caption": "At 0 % brightness it was night for me… then my robot turned his screen all the way up ☀️🤖 Mine's at 40 %. Yours? #animation #3danimation #storytime #robot",
-   "state": "planned",
-   "why": "t19 skeleton in t19's TikTok slot (19:52 gave 443 views, best TikTok ever)"
+   "state": "posted",
+   "why": "t19 skeleton in t19's TikTok slot (19:52 gave 443 views, best TikTok ever)",
+   "posted_at": "2026-12-30T19:55+02:00",
+   "id": null,
+   "note": "TikTok returned no post id"
   },
   {
    "at": "2026-12-30T19:52+02:00",
    "platform": "instagram",
    "file": "t24.mp4",
    "caption": "Your phone signal is how fast you move 📶 No service = frozen. My robot had a hotspot.\n\nSend this to the friend who always shares their hotspot. Mine has 2 bars right now. Yours?\n\n#animation #3danimation #storytime #robot #tech",
-   "state": "planned",
-   "why": "new Instagram evening slot test (19:52 untried on Instagram); t19-skeleton story so the slot is judged on a strong story"
+   "state": "posted",
+   "why": "new Instagram evening slot test (19:52 untried on Instagram); t19-skeleton story so the slot is judged on a strong story",
+   "posted_at": "2026-12-30T19:55+02:00",
+   "id": "18440066362150133"
   },
   {
    "at": "2026-12-31T11:52+02:00",
