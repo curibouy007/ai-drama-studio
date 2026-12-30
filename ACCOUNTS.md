@@ -25,18 +25,18 @@ combine what all four sides show into a separate list per platform; each new vid
 - **Facebook:** no confirmed page yet. Look for the names above on Facebook first (same makers often post there), then "in this town" reels.
 - The whole niche now uses "In this town / In this world, every..." as first line. **USE IT (owner, 27 Dec 2026: reach comes first).** The opening is a common format; the rule, story, characters and pictures stay our own.
 
-## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, 4 rows replaced and 1 updated on 28 Dec, 4 replaced on 29 Dec; real numbers; views against the account's own middle value)
+## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, 4 rows replaced and 1 updated on 28 Dec, 4 replaced on 29 Dec, 4 replaced and 1 updated on 30 Dec; real numbers; views against the account's own middle value)
 | Where | Account (followers) | First line / title | Views | x normal |
 |---|---|---|---|---|
-| Instagram | storytelling101tv (15.9K) | "In this town, your mum feels the cold so you never do" (caption: send this to the person who always asks if...) | **3M in 3 days** | 83x |
-| Instagram | inthistown1928 (2.3K) | "In this town, we never land" | 1.4M | 46x |
+| Instagram | storytelling101tv (16.8K) | "In this town, your mum feels the cold so you never do" (24 Dec; caption: send this to the person who always asks if...) | **3.1M in 6 days** (nearly stopped growing) | 86x |
+| TikTok | inmytownstoriesz (18.3K) | seven seals in order, each gives power, 483 s (26 Dec) | 1.3M | 323x |
 | Instagram | _omegastudio_ (1.6K) | "In this world, you can only say I love you three times in your life" (posted 22 Dec) | **850.1K** | **150x** |
 | Instagram | carusoinc_robloxian (5.6K) | "My dad let me live. Then I found out why" (part 2; 25 Dec; violent, not for us) | **2.4M** | **320x** |
 | Instagram | hypoverse.exe (**75**) | "In this town, if you beat someone at chess, you get to give them one command" (25 Dec) | 240.2K | 105x |
-| Instagram | ro_bixie (**44**) | "My whole city lives in one shadow" | 85K | 9x |
+| Instagram | almostgoodbyetv (**140**) | "I'm not nine. I'm eighty-one" (29 Dec) | 80.2K in 1 day | 3.6x |
 | Instagram | blox_tales_ (21.2K) | "In this town everyone has a red string on their wrist that goes straight up into the clouds" (24 Dec) | 1.1M | 19x |
-| TikTok | fcfcfca197 (16.4K) | name rule, 94 s (23 Dec, still growing) | 1.2M | 908x |
-| TikTok | apki_zoniii (10.8K) | "This town, there are no mirrors", 142 s (23 Dec) | 296.1K | 245x |
+| TikTok | bmnoq.hocpc (16.7K) | "In my house, a marker that runs dry goes straight into the trash", told by the marker, 153 s (27 Dec) | **1.9M** | **2,098x** |
+| TikTok | in_this_town_hq (16K) | "I love pickles" (one story from "her side"), 98 s (27 Dec) | **1.5M** | **441x** |
 | TikTok | good_300866 (11.1K) | "In this town you get whatever rhymes with your name", 114 s (26 Dec) | 376.8K | 24x |
 | TikTok | hamzatiktokaccoun1 (11K) | "When a giant itches, we scratch", 119 s (25 Dec) | 757.3K | 107x |
 | TikTok | eaglemoneyy (11.7K) | "If your favorite colors make brown, you can never date", 178 s (24 Dec) | 687.2K | 75x |
@@ -63,9 +63,14 @@ combine what all four sides show into a separate list per platform; each new vid
 11. **A strange rule that turns out to have a sad or loving reason** (forgetting, a stepfather, a lost parent): 539.2K TikTok, 207.1K Instagram, but only about 1.5x those accounts' normal, so a promising idea, not proof. Test: the reason comes in the last third.
 12. **TikTok length holds again:** 11 of 12 results run 91-178 s (the other is a 45-minute compilation). Our own TikTok numbers still favour short ones, so test one 90 s+ video in the 11:37 slot before changing anything.
 
-Do not make (since 29 Dec: red strings between people, forest from a promise, footprints in flour, giant holding the dam, half fire half ice town, happiest memory at the funeral, truth or dare at 16, people being the sun, colours that decide love, biting nutcracker for liars, people losing faces, gold and black hands, blindfold town, fountain pennies, never saying goodbye; and since 29 Dec also the list in the history of 29 Dec): timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+**New on 30 Dec (search of posts since 23 Dec, 24 results; pattern only):**
+13. **An ordinary THING or small habit with feelings beats the big fantasy rule**: the two strongest against their own accounts (1.9M, 2,098x; 1.5M, 441x) open with a small object in close-up and one plain sentence about home, not with a rule about the whole town. Our way: one household thing of our family tells the story itself; choose our own thing.
+14. **The first sentence can turn the picture around** (what we see is not what is true): 80.2K in a day from 140 followers. One clip, a promising idea, not proof. Our way: a warm family surprise, no illness.
+15. **TikTok length holds a third time:** all 12 TikTok results run 94-483 s, 10 of them 94-163 s. The 90 s+ test in the 11:37 slot is still open.
 
-**vidIQ is connected (free plan: 150 credits a month, 53 left on 29 Dec, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
+Do not make (since 30 Dec: marker that runs dry, pickles and the stranger on the train, seven seals, man who thinks he is nine, floating when somebody misses you, never say mom to the giant baby, boat made of people, one wing each, stone hand against the avalanche, town where it always rains, grandma who trains you in secret, monster that adds a word, town that never lands, city inside one shadow; since 29 Dec: red strings between people, forest from a promise, footprints in flour, giant holding the dam, half fire half ice town, happiest memory at the funeral, truth or dare at 16, people being the sun, colours that decide love, biting nutcracker for liars, people losing faces, gold and black hands, blindfold town, fountain pennies, never saying goodbye; and since 29 Dec also the list in the history of 29 Dec): timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+
+**vidIQ is connected (free plan: 150 credits a month, 18 left on 30 Dec after the search, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
 
 ## Formula now (27 Dec 2026)
 

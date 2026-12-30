@@ -2579,7 +2579,7 @@
    "loop": true,
    "status": "ready",
    "metrics": {},
-   "youtube": "waiting",
+   "youtube": "posted",
    "cast": "family + street",
    "format": "in this town",
    "posts": {
@@ -2590,6 +2590,11 @@
     "facebook": {
      "id": "2286914302242033",
      "at": "2026-12-29T15:39+02:00"
+    },
+    "youtube": {
+     "id": "F_SiI5KQmco",
+     "at": "2026-12-30T21:43+02:00",
+     "via": "vidiq"
     }
    },
    "metrics_history": [
