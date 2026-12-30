@@ -1001,6 +1001,10 @@
     "tiktok": {
      "at": "2026-12-30T08:43+02:00",
      "id": "no id returned"
+    },
+    "facebook": {
+     "at": "2026-12-30T15:41+02:00",
+     "id": "1203766098831526"
     }
    },
    "metrics": {},
@@ -1157,7 +1161,12 @@
    "status": "ready",
    "title": "Touch the cross, get a copy. Who gets the most? #shorts",
    "caption": "Every touch of the cross makes a copy. PIP and BOLT both get 25, and PIP got there first 😱\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "at": "2026-12-30T15:41+02:00",
+     "id": "no id returned"
+    }
+   },
    "metrics": {},
    "testing": "NEW format split, rotating cross version, against round 15"
   }
