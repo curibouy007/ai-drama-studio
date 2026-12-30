@@ -79,7 +79,8 @@
     "https://www.soundandvision.com/content/blockbuster-baffled-enron-claims",
     "https://www.eweek.com/small-business/freeze-frame/",
     "https://www.inc.com/quora/how-early-streaming-video-led-to-unraveling-of-enron-scandal.html"
-   ]
+   ],
+   "leads_to": "plBPWcNKBNg"
   },
   {
    "slug": "kodak-why",
@@ -89,7 +90,8 @@
    "id": "VjYQRHDofz4",
    "publish_at": "2026-12-29T20:30:00+02:00",
    "seconds": 52,
-   "sources": []
+   "sources": [],
+   "leads_to": "xkmKdQ0iJ8g"
   },
   {
    "slug": "fujifilm",
@@ -99,7 +101,8 @@
    "id": "j-hbF6yVSco",
    "publish_at": "2026-12-29T23:10:00+02:00",
    "seconds": 47,
-   "sources": []
+   "sources": [],
+   "leads_to": "xkmKdQ0iJ8g"
   },
   {
    "slug": "tacoma-insurance",
