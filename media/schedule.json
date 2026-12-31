@@ -151,16 +151,21 @@
    "platform": "instagram",
    "file": "t25.mp4",
    "caption": "Every notification you ignore ties a balloon to you 🎈 At 500, I was over the whole street.\n\nSend this to the friend with 999+ unread. How many do you have right now?\n\n#animation #3danimation #storytime #robot #tech",
-   "state": "planned",
-   "why": "escalation test (other kind) moved from 11:52 to 14:52 so the skeleton story gets the best slot; compares with t21/t22 (14:52, 161/305)"
+   "state": "posted",
+   "why": "escalation test (other kind) moved from 11:52 to 14:52 so the skeleton story gets the best slot; compares with t21/t22 (14:52, 161/305)",
+   "posted_at": "2026-12-31T14:54+02:00",
+   "id": "18105875381084250"
   },
   {
    "at": "2026-12-31T14:52+02:00",
    "platform": "tiktok",
    "file": "t26.mp4",
    "caption": "My phone hit 70° and so did I 🥵 Then my robot opened his chest… #animation #3danimation #storytime #robot",
-   "state": "planned",
-   "why": "TikTok afternoon slot (t20 306, t24 219 there); different story from Instagram's 14:52"
+   "state": "posted",
+   "why": "TikTok afternoon slot (t20 306, t24 219 there); different story from Instagram's 14:52",
+   "posted_at": "2026-12-31T14:54+02:00",
+   "id": null,
+   "note": "TikTok returned no post id"
   },
   {
    "at": "2026-12-31T17:52+02:00",

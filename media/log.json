@@ -3790,7 +3790,12 @@
    "testing": "different kind from the t19 skeleton: a real phone annoyance escalated room -> street -> sky (night scan 30 Dec 1/3) with a number-meaning twist (most of the 500 were Byte saying hi, scan 2/3); funny pops, Byte catches him, loop to 'ALL READ 0'",
    "made_for": "both",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "posted_at": "2026-12-31T14:54+02:00",
+     "id": "18105875381084250"
+    }
+   }
   },
   {
    "story": 26,
@@ -3806,6 +3811,11 @@
     "instagram": {
      "posted_at": "2026-12-31T11:54+02:00",
      "id": "18674367070027773"
+    },
+    "tiktok": {
+     "posted_at": "2026-12-31T14:54+02:00",
+     "id": null,
+     "note": "TikTok returned no post id"
     }
    }
   },
