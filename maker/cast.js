@@ -20,6 +20,8 @@ function dude(X,Y,s,o={}){const {sk=C.S,top=C.W,hair='curl',hc='#5B3A22',mood='c
  else if(hair==='bald'){ci(-106,-112,24,hc,8);ci(106,-112,24,hc,8)}
  else if(hair==='side'){x.beginPath();x.moveTo(-112,-130);x.quadraticCurveTo(-100,-262,20,-258);x.quadraticCurveTo(116,-240,112,-140);x.quadraticCurveTo(60,-206,-50,-196);x.quadraticCurveTo(-96,-180,-112,-130);x.fill();x.stroke()}
  else if(hair==='cap'){x.beginPath();x.moveTo(-116,-150);x.quadraticCurveTo(-104,-268,0,-268);x.quadraticCurveTo(104,-268,116,-150);x.closePath();x.fill();x.stroke();rr(20,-172,150,30,14,hc,9);ci(0,-268,12,hc,7)}
+ else if(hair==='helmet'){x.beginPath();x.moveTo(-118,-158);x.quadraticCurveTo(-112,-282,0,-282);x.quadraticCurveTo(112,-282,118,-158);x.closePath();x.fill();x.stroke();rr(-140,-176,280,32,16,hc,9);rr(-20,-290,40,120,16,hc,8)}
+ else if(hair==='crop'){x.beginPath();x.moveTo(-110,-140);x.lineTo(-104,-262);x.lineTo(104,-262);x.lineTo(110,-140);x.lineTo(78,-196);x.lineTo(-78,-196);x.closePath();x.fill();x.stroke()}
  else if(hair==='spike'){pl([[-112,-140],[-128,-230],[-76,-214],[-58,-290],[-8,-232],[34,-296],[58,-222],[122,-240],[112,-140],[60,-196],[-50,-196]],hc,9)}
  else if(hair==='long'){x.beginPath();x.moveTo(-122,-10);x.quadraticCurveTo(-150,-264,0,-266);x.quadraticCurveTo(150,-264,122,-10);x.lineTo(86,-20);x.quadraticCurveTo(108,-140,60,-186);x.quadraticCurveTo(-30,-170,-86,-150);x.quadraticCurveTo(-106,-90,-86,-20);x.closePath();x.fill();x.stroke()}
  const [u,v]=look,ey=-116+v,ex=38;const br=(a,b)=>{pl([[-62+u,-160+v+a],[-18+u,-160+v+b]],null,11,C.K,false);pl([[62+u,-160+v+a],[18+u,-160+v+b]],null,11,C.K,false)};

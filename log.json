@@ -314,6 +314,43 @@
     "https://www.mhlnews.com/technology-amp-automation/new-inspiration-old-denver-airport-disaster",
     "https://www.govinfo.gov/content/pkg/GAOREPORTS-RCED-95-35BR/html/GAOREPORTS-RCED-95-35BR.htm"
    ]
+  },
+  {
+   "slug": "whale",
+   "type": "short",
+   "by": "chat",
+   "topic": "Exploding whale, Florence, Oregon, 1970",
+   "title": "They Blew Up a Whale With Half a Ton of Dynamite #Shorts",
+   "id": null,
+   "status": "made",
+   "publish_at": "2027-01-02T14:30:00+02:00",
+   "seconds": 51,
+   "format_test": "true-story cartoon, hard cuts, expressive cast",
+   "sources": [
+    "https://oregonencyclopedia.org/articles/florence_whale_explosion/",
+    "https://www.mentalfloss.com/article/625499/florence-oregon-exploding-whale-1970",
+    "https://www.popsci.com/science/exploding-whale/",
+    "https://www.todayifoundout.com/index.php/2020/12/the-curious-case-of-exploding-whales/",
+    "https://komonews.com/news/local/exploding-whale-turns-50-should-a-whale-ever-was-ashore-in-lane-county-again"
+   ],
+   "note": "Sources disagree on the make of the car, so none is given."
+  },
+  {
+   "slug": "deathray",
+   "type": "short",
+   "by": "chat",
+   "topic": "20 Fenchurch Street (Walkie Talkie) glare, London 2013, and the Vdara hotel, 2010",
+   "title": "This Skyscraper Melted a Parked Car #Shorts",
+   "id": null,
+   "status": "made",
+   "publish_at": "2027-01-02T21:20:00+02:00",
+   "seconds": 54,
+   "format_test": "true-story cartoon, hard cuts, expressive cast",
+   "sources": [
+    "https://www.todayifoundout.com/index.php/2024/08/englands-giant-death-ray/",
+    "https://www.discovermagazine.com/cars-started-to-melt-on-the-street-underneath-a-skyscraper-because-of-this-design-flaw-49970",
+    "https://www.npr.org/sections/thetwo-way/2015/09/02/436953192/-walkie-talkie-tower-roasts-competition-for-uk-s-worst-building"
+   ]
   }
  ],
  "lessons": [

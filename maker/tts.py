@@ -1,13 +1,13 @@
 import json,sys,os,soundfile as sf,numpy as np
 from kokoro_onnx import Kokoro
 d=sys.argv[1];ns={};exec(open(d+"/script.py").read(),ns);S=ns['S'];sp=ns.get('SPEED',1.0);short=sp!=1.0
-FIX=[("Desbarats","Dezbarrah"),("Merthyr Tydfil","Merthur Tidvil"),("Merthyr","Merthur"),("Huizenga","High-zenga")]
+FIX=[("Huizenga","High-zenga")]
 k=Kokoro("k.onnx","v.bin");SR=24000;out=[];tl=[];t=0.0
 def sil(s):return np.zeros(int(SR*s),np.float32)
 first,gap,end=(.12,.2,.25) if short else (.55,.42,.75)
 for id,ls in S:
   st=t;b=[];e=[]
-  if not ls: out.append(sil(3.4));t+=3.4
+  if not ls: q_=ns.get("SILENT",3.4); out.append(sil(q_));t+=q_
   for i,l in enumerate(ls):
     if i==0: out.append(sil(first));t=t+first
     q=l
