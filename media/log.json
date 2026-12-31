@@ -3797,10 +3797,48 @@
     },
     "tiktok": {
      "posted_at": "2026-12-31T19:54+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7725527917819678004",
+     "note": "id found in Windsor get_data 31 Dec 20:39 (post call returned none)"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18105875381084250",
+      "age_h": 5.7,
+      "views": 145,
+      "reach": 115,
+      "avg_watch_s": 7.15,
+      "skip_rate": 0.504,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.29,
+      "note": "skip rate 50 % (worst of the new show, others 30-39 %), avg watch 7.1 s (29 %): balloons opening loses people in the first seconds"
+     },
+     "tiktok": {
+      "id": "7725527917819678004",
+      "age_h": 0.7,
+      "views": 12,
+      "avg_watch_s": 11.17,
+      "full_watch_rate": 0.3333,
+      "total_time_watched_s": 33,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "profile_views": 0,
+      "length_s": 24.234,
+      "watched_share": 0.46,
+      "note": "50 min old, 12 views"
+     },
+     "read_at": "2026-12-31T20:39+02:00",
+     "source": "Windsor get_data read 2026-12-31T20:39+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count; TikTok reach null)"
+    }
+   ]
   },
   {
    "story": 26,
@@ -3819,10 +3857,48 @@
     },
     "tiktok": {
      "posted_at": "2026-12-31T14:54+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7725450682475564306",
+     "note": "id found in Windsor get_data 31 Dec 20:39 (post call returned none)"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18674367070027773",
+      "age_h": 8.8,
+      "views": 1558,
+      "reach": 1163,
+      "avg_watch_s": 13.77,
+      "skip_rate": 0.338,
+      "likes": 11,
+      "shares": 0,
+      "saves": 1,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.46,
+      "note": "skeleton #4: 1,558 views / 1,163 reach (best reach so far) in 9 h"
+     },
+     "tiktok": {
+      "id": "7725450682475564306",
+      "age_h": 5.7,
+      "views": 117,
+      "avg_watch_s": 15.91,
+      "full_watch_rate": 0.2723,
+      "total_time_watched_s": 3213,
+      "likes": 3,
+      "shares": 0,
+      "saves": 1,
+      "comments": 0,
+      "new_followers": 1,
+      "profile_views": 0,
+      "length_s": 29.718,
+      "watched_share": 0.54,
+      "note": "117 views in 6 h, 1 new follower, 1 save"
+     },
+     "read_at": "2026-12-31T20:39+02:00",
+     "source": "Windsor get_data read 2026-12-31T20:39+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count; TikTok reach null)"
+    }
+   ]
   },
   {
    "story": 27,
@@ -3837,14 +3913,52 @@
    "posts": {
     "tiktok": {
      "posted_at": "2026-12-31T17:53+02:00",
-     "id": null,
-     "note": "TikTok returned no post id"
+     "id": "7725496822625537298",
+     "note": "id found in Windsor get_data 31 Dec 20:39 (post call returned none)"
     },
     "instagram": {
      "posted_at": "2026-12-31T19:54+02:00",
      "id": "18002269782045561"
     }
-   }
+   },
+   "numbers": [
+    {
+     "instagram": {
+      "id": "18002269782045561",
+      "age_h": 0.8,
+      "views": 132,
+      "reach": 39,
+      "avg_watch_s": 12.97,
+      "skip_rate": 0.128,
+      "likes": 2,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "follows": null,
+      "watched_share": 0.49,
+      "note": "50 min old: 132 views on 39 reach, skip 12.8 % - same early shape as t24 (126 on 31, 13 %) which reached 1,493"
+     },
+     "tiktok": {
+      "id": "7725496822625537298",
+      "age_h": 2.8,
+      "views": 22,
+      "avg_watch_s": 11.41,
+      "full_watch_rate": 0.2364,
+      "total_time_watched_s": 627,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0,
+      "comments": 0,
+      "new_followers": 0,
+      "profile_views": 0,
+      "length_s": 26.506,
+      "watched_share": 0.43,
+      "note": "22 views in 2.9 h (17:52 TikTok slot; t22 there had 20 at 2.8 h)"
+     },
+     "read_at": "2026-12-31T20:39+02:00",
+     "source": "Windsor get_data read 2026-12-31T20:39+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count; TikTok reach null)"
+    }
+   ]
   },
   {
    "story": 28,
@@ -4012,6 +4126,19 @@
     "t22 (Wi-Fi/love, not skeleton) Instagram 300 views in 5.8 h: same level as t20 (feeling rule), 5x below the skeleton stories."
    ],
    "best_so_far": "Instagram t19 1,614 views, t23 1,566 (8.8 h); TikTok t19 707 views. Old show: IG median 98, TikTok best 248."
+  },
+  {
+   "fetched_at": "2026-12-31T20:39+02:00",
+   "source": "Windsor get_data read 2026-12-31T20:39+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count; TikTok reach null)",
+   "scope": "early numbers of 31 Dec stories t25, t26, t27 (older stories read too, barely changed: IG t19 1,614, t23 1,569, t24 1,503, t22 346, t20 369, t21 161; TikTok t19 714, t20 308, t24 232, t21 189, t23 158, t22 42)",
+   "unusual": [
+    "t26 (heat, t19 skeleton #4) Instagram 1,558 views / 1,163 reach in 9 h: skeleton is now 4 of 4 on Instagram (t19 1,614, t23 1,569, t26 1,558, t24 1,503) and t26 has the best reach yet. Non-skeleton stories all stay 145-369.",
+    "t25 (balloons, a different kind) Instagram skip rate 50.4 % and 7.1 s avg watch (29 %) in 6 h: worst opening of the new show (others 30-39 %). The balloon rule does not hold the first seconds; keep new kinds inside the skeleton.",
+    "t27 (screen time) Instagram at 50 min: 132 views on 39 reach, skip 12.8 %: the same early shape as t24 at 45 min (126 on 31, 13 %), which ended at 1,493. Likely another ~1,500; check at 03:34.",
+    "TikTok is weak for all three today: t26 117 in 6 h (27 % full watch, 1 follower), t27 22 in 2.9 h, t25 12 in 50 min. TikTok 17:52 slot is 2 for 2 weak (t22 20 at 2.8 h, t27 22 at 2.9 h). TikTok best is still t19 (714, 42 % full watch); the feeling-flip test t27 does not break out there so far.",
+    "All three TikTok post calls returned no id; ids found in get_data and saved under each story."
+   ],
+   "best_so_far": "Instagram t19 1,614, t23 1,569, t26 1,558 (9 h), t24 1,503; TikTok t19 714. Old show: IG median 98, TikTok best 248."
   }
  ],
  "make_runs": [
