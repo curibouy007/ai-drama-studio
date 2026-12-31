@@ -13,6 +13,10 @@ Why fights 1 to 9 were watched only 3 to 5.7 s: one ring, two poses, the same "r
 6. **One idea that decides it,** planted in round one (fight 10: her third eye sees every punch; a leaf from his head lands on it; "Good night!").
 7. First 2 seconds: three huge punches in the three rings, with the number big. Talk: 10 to 15 very short lines, funny. 25 to 35 s.
 8. End: winner, one last joke of the loser, and a question for the comments: "WHICH RING NEXT?" with three rings. **Read the comments and use the ring people ask for**, and say so in the caption.
+**9. SUPERPOWERS (31 Dec 18:46, owner: "Why don't we start with the bigger change?"; 18:47: "From now you do your own thing. Don't give up on these fights, just make them better." He only watches now: never wait for him, never ask).** Every fighter has ONE power that nobody else has, seen in the FIRST two seconds ("LASER EYE vs GIANT"), used in every fight, bigger every time he moves on:
+Triple Vision: sees every punch, laser from the third eye (out). Lil Twig: a tree, grows into a giant (`grow`). Big Ginger: hair of fire, fire punches. Mane Event (out). Sugar Wings: flies, sugar dust that makes others slip or sneeze. Mossy: vines that hold, grows back. Cherry Bomb: explodes and comes back black with soot. Goggles: rocket chick out of the glove. Mischief (out). Tusk: strongest punch, now the scared referee.
+A power has a weak point that the other one finds (the leaf on the eye). New powers need a new effect in brawl.py: model `laser()` and `fx('laser',t0,t1,k='B',charge=.3,to=(x,y),to2=(x,y))`, kind 'laser' in P_, `mv(who,'grow',...)` with both fighters at z -1.6 and `auto=0` cameras (see `giant()` in stories/n10.py).
+**10. Shorter:** 20 to 27 s, talk under 12 s of it. The first punch or power hits before second 0.4.
 Results stay as fixed in log.json, winner moves on. Caption as before: number and names first, then one line, #animation #3danimation #boxing #funny #thumptown.
 ### How (tools; model: `stories/n10.py` + `episodes/n10_talk.json`)
 - Once per machine: `film/setup.sh`; cut the fighters as described below (prep2, bgfix, mix2) and always also n04 (Tusk); `python3 refmake.py`; `cd arena && node arena.mjs NAME` for the three rings of the fight (add `still` for three test pictures).
@@ -31,7 +35,7 @@ This loop runs every night and never stops by itself. Good or bad numbers, the n
 4. **Change ONE big thing** for the next fight against that point and write it as `test` in log.json ("shorter: 18 s, round one starts at second 1"), so we know what worked. Keep what won, drop what lost. Always also try one thing nobody asked for: a new ring, knockout, camera move or joke.
 5. **Steps:** 7 s watched, then 10 s, then 13 s; plays over 300, then 1,000, then 5,000. When a step is reached, the next one is the goal. Three fights without progress = a bigger change (tempo, length, look of the fighters, opening), but it stays a FIGHT with rings and a referee.
 Write one line per night here:
-- 31 Dec: fight 10 is the first with the new engine. Test: three rings, referee, real combinations. Before: 5.7 s at best.
+- 31 Dec: fight 10 is the first with the new engine. Test: three rings, referee, real combinations, superpowers (laser eye against giant), 27 s. Before: 5.7 s at best.
 
 ## Accounts
 - Facebook Page "Thump town" = facebook_organic 1525531440645825 (Windsor). YouTube: channel not created yet (Google is checking the owner). When it exists: not made for kids.

@@ -24,7 +24,7 @@ for i,e in enumerate(EV):
     add=lambda b,x,t,g=1,p=0,k_=k_:_a2(b,x,t,g*k_,p)
     t=e['t'];s=1 if e['who']=='A' else -1;K=e.get('slow',1);big=e.get('big',0)
     if K>1:add(fx,rise(.45*K**.5),t-.45*K**.5,1.1)
-    add(fx,whoosh(.17*K**.6,350,2800+300*(i%4)),t-.15*K**.6,1.2,-.5*s)
+    if e['kind']!='laser':add(fx,whoosh(.17*K**.6,350,2800+300*(i%4)),t-.15*K**.6,1.2,-.5*s)
     if e['res']=='slip':add(fx,whoosh(.26,700,4200),t-.02,1.1,.5*s);add(fx,squeak(.13,900+90*(i%5),1500),t+.03,.16)
     elif e['res']=='block':add(fx,thump(.22,150),t,.9,.3*s);add(fx,pop(260),t,.5)
     else:
@@ -38,11 +38,14 @@ for k,a_,b_ in FXS:
     if k=='leaf' and d>1:[add(fx,ding(84+[0,4,7,11,7][j%5],.4),a_+j*.17,.14) for j in range(7)]
     if k=='stars':[add(fx,ding(86+3*(j%3),.3),a_+j*.16,.12) for j in range(int(d/.16))]
     if k=='twinkle':add(fx,ding(96,1.1),a_+.1,.7);add(fx,ding(103,1.),a_+.17,.5)
+    if k=='laser':q=T(d);f_=np.where(q<.3,300+2200*(q/.3)**2,1500*np.exp(-(q-.3)*2.2)+240)+40*np.sin(6.283*47*q);p_=6.283*np.cumsum(f_)/sr;add(fx,fade(np.sign(np.sin(p_))*.35+np.sin(p_*.5)*.6,.02)*np.where(q<.3,.25+q,1.),a_,.62)
     if k=='dust':add(fx,thump(.9,40),a_,2.);add(fx,slam(),a_,.8)
     if k=='confetti':add(fx,crowd(min(2.4,d),1.),a_,1);[add(fx,pop(420+130*j),a_+j*.09,.6) for j in range(4)]
 for w in WD:
     if w[3]=='R' and w[2].strip('!') in('ONE','TWO','THREE') and w[0]>5 and not any(0<=w[0]-q[1]<.4 and q[2]=='ROUND' for q in WD):add(fx,thump(.35,105),w[0],1.1);add(fx,bell(.5),w[0],.22)
 for a_,k in J_['SFX']:
+    if k=='grow':q=T(1.0);add(fx,(np.sin(6.283*np.cumsum(55+190*q**1.6)/sr)+.5*bp(nz(1.0),90,500))*np.minimum(1,q*6)*(1-q)**.3,a_,1.7);add(fx,squeak(.9,260,900),a_,.4)
+    if k=='stomp':add(fx,thump(1.2,34),a_,2.6);add(fx,slam(),a_,1.)
     if k=='fly':q=T(1.1);add(fx,np.sin(6.283*np.cumsum(520+1500*(q/1.1)**1.5+60*np.sin(6.283*9*q))/sr)*np.minimum(1,q*14)*(1-q/1.1)**.8,a_,.32)
 # music: a drum line for every round, a little faster and higher each time
 RD=[c['t'] for c in CUT if c['thru']]+[D]

@@ -55,10 +55,9 @@ def front(ar):
 TINT={'rooftop':(1.05,.95,1.0),'lava':(.84,.95,1.07),'moon':(1.10,1.02,.95),'ice':(1.09,1.02,.95),'candy':(1.03,1.0,1.03),'haunted':(1.08,1.0,.93)};RIM={'rooftop':((190,80,255),(255,215,60)),'lava':((40,130,255),(40,150,255)),'moon':((255,240,110),(255,110,160)),'ice':((200,255,110),(255,190,120)),'candy':((210,130,255),(255,215,120)),'haunted':((150,255,80),(60,150,255))}
 tint=lambda a:TINT.get(a,(1,1,1));rim=lambda a:RIM.get(a,((255,220,160),(255,200,200)))
 def reach(k,w,gn,kind,x,y): # how far the glove travels to the other one's face (or belly)
-    v=OP[k];sg=SG[k];gx,gy=GC[gn];vx=FC[v][0]+kf(MV[v].get('x'),0)*0+(X_(v)-X_(k))*800;vy=FC[v][1]+30
-    if kind=='body':vy+=330
-    if kind=='upper':vy+=95
-    return vx-sg*96-gx,vy-gy
+    v=OP[k];sg=SG[k];gx,gy=GC[gn];t=_T[0];gr=lambda q:kf(MV[q].get('grow'),t,1.);ga,gv=gr(k),gr(v);fa,fv=F[k]['foot'][0],F[v]['foot'][0]
+    xw=fv+(FC[v][0]-fv)*gv+X_(v)*800;yw=1862-(1862-FC[v][1]-30-(330 if kind=='body' else 95 if kind=='upper' else 0))*gv-kf(MV[v].get('y'),t)*800 # the target in the ring
+    return fa+(xw-fa-X_(k)*800)/ga-sg*96-gx,1862-(1862-yw-kf(MV[k].get('y'),t)*800)/ga-gy
 _T=[0.]
 def X_(k):return kf(MV[k].get('x'),_T[0])
 FRESH=[-9.]
@@ -74,7 +73,9 @@ def pose(k,t,arms):
         K_=e.get('slow',1);a=(t-e['t'])/K_
         if not -.34<a<.95 or e['t']<FRESH[0]:continue
         kd=e['kind'];big=e.get('big',0)
-        if e['who']==k:
+        if e['who']==k and kd=='laser':
+            p['ang']=1.;p['brow']=-.5;p['lid']=0;w_=ss(-.3,-.05,a)*(1-ss(.1,.4,a));p['rot']+=.10*s*w_-.05*s*S(t*60)*w_;p['sh']-=.04*s*w_;p['mouth']=(.7*w_,-.6) if p['mouth'][0]<.1 else p['mouth']
+        elif e['who']==k:
             gn=k+('2' if (kd in('jab','upper') if k=='A' else kd in('cross','hook')) else '1') if 'g' not in e else k+e['g']
             an=ss(-.30,-.10,a)*(1-ss(-.10,-.03,a));w=ss(-.105,0,a)**1.4*(1-ss(.07,.27,a));tx,ty=reach(k,w,gn,kd,0,0)
             if e['res']=='slip':w*=1.0;tx-=30*s
@@ -119,7 +120,8 @@ def pose(k,t,arms):
         for gn,hx_,hy_ in(((k+'2',175,-540),) if k=='R' else ((k+'2',10*s,-380),(k+'1',-60*s,-430))):
             if gn=='A2' and 'A' in STR:hy_=-350
             g[gn].update(x=g[gn]['x']+hx_*up,y=g[gn]['y']+hy_*up,r=g[gn]['r']+(.5 if k=='R' else .3*s)*up);arms.append((gn,abs(up)))
-    return p,g,dx+X_(k),dy+kf(MV[k].get('y'),t),rr,kf(MV[k].get('s'),t,1.),kf(MV[k].get('z'),t),fl
+    gw=kf(MV[k].get('grow'),t,1.)
+    return p,g,dx*gw+X_(k),dy+kf(MV[k].get('y'),t)+1.0475*(gw-1),rr,kf(MV[k].get('s'),t,1.)*gw,kf(MV[k].get('z'),t),fl
 def cam(t):
     c=CUT[max(i for i,c in enumerate(CUT) if t>=c['t'])] if t>=CUT[0]['t'] else CUT[0];u=float(cl((t-c['t'])/max(.05,c['end']-c['t'])));E=c.get('ease','io');v={'io':float(ss(0,1,u)),'out':1-(1-u)**3,'in':u**2.4,'lin':u}[E];a,b=c['cam'];return c,u,v,[mix(x,y,v) for x,y in zip(a,b)],mix(*c['yaw'],v if E!='io' else u),mix(*c['roll'],v)
 def rp(k,t):
@@ -198,6 +200,11 @@ def flame(o,x,y,sz,t,dr=1):
     for i in range(26):
         u=(t*2.6+rnd(i))%1;r=sz*(1-u)*(.5+.5*rnd(i*3));xx=x+(rnd(i*7)-.5)*sz*1.1+18*S(t*20+i);yy=y+u*sz*4.2*dr;cv2.circle(q,(int(xx/4),int(yy/4)),max(1,int(r/4)),(20+150*(1-u)**4,60+190*(1-u),255),-1,cv2.LINE_AA)
     q=cv2.GaussianBlur(q,(0,0),max(1.5,sz/40));return 255-(255-o.clip(0,255))*(1-(cv2.resize(q,(W,H))/255*1.15).clip(0,1))
+def laser(o,x0,y0,x1,y1,w,fi,col,z): # w = 0..1 charging, then 1..2 firing
+    r=np.hypot(uu-x0,vv-y0);c_=np.array(col,np.float32)
+    if w<1:return o+(np.exp(-(r/(26*z*(.3+w)))**2)*300+np.exp(-(r/(95*z*w+1))**2)*150*w)[...,None]*(c_/255*.7+.3)
+    k=float(cl((w-1)/.08))*(1-float(ss(.75,1,w-1)));dx,dy=x1-x0,y1-y0;L=np.hypot(dx,dy)+1;u=((uu-x0)*dx+(vv-y0)*dy)/L;v=np.abs(-(uu-x0)*dy+(vv-y0)*dx)/L;m=ss(-4,10,u);wb=(17+5*S(fi*2.7)+4*S(u*.05-fi*1.9))*z*k+.5
+    return o+((np.exp(-(v/wb)**4)*330)[...,None]+(np.exp(-(v/(wb*3.4))**2)*230)[...,None]*c_/255+(np.exp(-(v/(wb*9))**2)*70)[...,None]*c_/255)*(m*k)[...,None]+(np.exp(-(r/(70*z))**2)*260*k)[...,None]*(c_/255*.6+.4)
 def spark(o,a,x,y,sz,col,n=1): # the flash where the glove lands: a star, a ring, flying sparks
     if not 0<=a<.4:return o
     dx,dy=uu-x,vv-y;r=np.hypot(dx,dy);th=np.arctan2(dy,dx);k=cl(1-a/.13);R0=sz*(.5+1.2*ss(0,.1,a));st=cl((R0*(.45+.55*np.abs(S(th*4.5+n))**3)-r)/10)*k;ring_=np.exp(-((r-sz*(.5+7*a))/(13+30*a))**2)*cl(1-a/.32);o=mix(o,np.array([235.,252,255]),st[...,None]);o=o+(ring_*190)[...,None]*np.array(col)/255.;u=np.zeros((H//2,W//2,3),np.float32)
@@ -208,7 +215,7 @@ def warp(o,a,x,y,pw): # a big hit bends the whole picture outwards like a drop i
     dx,dy=uu-x,vv-y;r=np.hypot(dx,dy)+1;d=pw*np.exp(-((r-a*3600)/130)**2)*(1-a/.42);return cv2.remap(o.astype(np.float32),(uu-.5-dx/r*d).astype(np.float32),(vv-.5-dy/r*d).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
 def figure(o,k,t,X,Y,c,yaw,z,ar,info):
     arms=[];p,g,wx,wy,rr,sc,wz,fl=pose(k,t,arms);rx_,rz=rp(k,t);wx+=rx_;wz+=rz
-    f=F[k];fx0,fy0=f['foot'];root=(576 if k=='R' else fx0);root=870 if k=='R' else fx0;px,s=proj((0 if k=='R' else (fx0-576)/800)+wx,wz,yaw);s*=sc
+    WY=wy;f=F[k];fx0,fy0=f['foot'];root=(576 if k=='R' else fx0);root=870 if k=='R' else fx0;px,s=proj((0 if k=='R' else (fx0-576)/800)+wx,wz,yaw);s*=sc
     if 'only' in c:pass
     lx=(X-px)/s;ly=(Y-1024)/s+1024/1.+wy*800;piv=1150 if (kf(MV[k].get('piv'),t)) else fy0
     if sc!=1:ly=(Y-1024+wy*800*s/sc)/s+1024
@@ -231,16 +238,17 @@ def figure(o,k,t,X,Y,c,yaw,z,ar,info):
             gh=cv2.warpAffine(q,np.float32([[1,0,SG[k]*ofs*zz*fl],[0,1,0]]),(W,H));gh[...,:3]=(gh[...,:3]*.45+np.array([255,120,190])*.55*(gh[...,3:]/255))*aa*fl;gh[...,3]*=aa*fl;o=over(o,gh)
     if k=='R' and wz<-.5:q[...,:3]=cv2.GaussianBlur(q[...,:3],(0,0),1.2)
     # shadow on the floor
-    if sc==1:
-        gy=1024+(1862-1024)*(3.5/(3.5-wz*C(np.radians(yaw))));w=(1-.6*min(1,max(0,wy)/.6));lie=min(1,abs(rr)/1.3);mx=px-SG[k]*560*lie*s if k!='R' else px;o*=(1-.55*w*np.exp(-((X-mx)/((210+420*lie)*s))**2-((Y-gy+8)/(30*s))**2))[...,None]
+    gw=kf(MV[k].get('grow'),t,1.)
+    if abs(sc-gw)<1e-6:
+        wy=wy-1.0475*(gw-1);gy=1024+(1862-1024)*(3.5/(3.5-wz*C(np.radians(yaw))));w=(1-.6*min(1,max(0,wy)/.6));lie=min(1,abs(rr)/1.3);mx=px-SG[k]*560*lie*s if k!='R' else px;o*=(1-.55*w*np.exp(-((X-mx)/((210+420*lie)*s))**2-((Y-gy+8)/(30*s))**2))[...,None]
     o=over(o,q)
     for m,gq in G:
         if m in am and am[m]>.03:
             u=am[m];x0,y0=SHOU[m];x1=GC[m][0]+g[m]['x'];y1=GC[m][1]+g[m]['y'];up=kf(MV[k].get('arm'),t)>.05;ex,ey=(0,95) if up else (-34*SG[k]*u,mix(95,30,u));o=sleeve(o,rx,ry,(x0,y0),(x1+ex,y1+ey),68,50,k,(26 if not up else 12*SG[k]))
     for m,gq in G:gq[...,:3]*=tn;o=over(o,gq)
-    info[k]=(px,s,root,rr,piv,wy,sc);return o
+    info[k]=(px,s,root,rr,piv,WY,sc);return o
 def frame(fi):
-    t=fi/30;c,u,v,(cx,cy,z),yaw,roll=cam(t);ar=c['ar'];q=t-c['t'];sh=0;zk=1;tw=0;neg=0;act=None
+    t=fi/30;c,u,v,(cx,cy,z),yaw,roll=cam(t);ar=c['ar'];q=t-c['t'];sh=0.;zk=1;tw=0;neg=0;act=None
     for e in EV: # every punch shakes the camera and kicks the zoom
         a=(t-e['t'])/e.get('slow',1)
         if e['res']!='slip' and 0<=a<.5:
@@ -254,7 +262,7 @@ def frame(fi):
         for k in 'AB':pp,_,wx,_,rr_,sc_,wz_,_=pose(k,t,[]);fo=F[k]['foot'][0];h_,s_s=proj((fo-576)/800+wx,wz_,yaw);q_.append((h_+s_s*(FC[k][0]-fo+pp['sh']*(1860-FC[k][1])+.8*pp.get('hx',0)),rr_,sc_))
         if all(abs(r_)<.5 and s_c==1 for _,r_,s_c in q_):
             l_,r_=sorted(a_ for a_,_,_ in q_);m_=c.get('room',215);z=min(z,1080/(r_-l_+2*m_));lo,hi=r_+m_-540/z,l_-m_+540/z;cx=float(np.clip(mix(cx,(l_+r_)/2,.6),min(lo,hi),max(lo,hi)))
-    z*=zk;ro=np.radians(roll)+sh*.0006*S(t*71);ox,oy=sh*S(t*97),sh*S(t*121+1);wh=c.get('whip',0);bl=0
+    sh+=c.get('shake',0)*(1-.5*u);z*=zk;ro=np.radians(roll)+sh*.0006*S(t*71);ox,oy=sh*S(t*97),sh*S(t*121+1);wh=c.get('whip',0);bl=0
     if wh and q<.17:ox+=wh*1500*(1-q/.17)**2;bl=int(260*(1-q/.17)**1.3)|1
     nx=next((d for d in CUT if d['t']==c['end']),None)
     if nx and nx.get('whip') and c['end']-t<.10:k_=1-(c['end']-t)/.10;ox-=nx['whip']*900*k_**2;bl=max(bl,int(220*k_)|1)
@@ -287,6 +295,12 @@ def frame(fi):
             ey=min(F['B']['eyes'],key=lambda E:np.mean(E[1]));xe,ye=np.mean(ey[0]),np.mean(ey[1]+ey[2]);l=O.get('land',1.);w=cl((t-a)/l);sz=62*z*mix(.8,1.12,w)
             if 'B' in info:
                 x1,y1=at('B',xe,ye);x0,y0=at('A',330,300) if 'A' in info else (-100,300);k_=float(ss(0,1,w));x=mix(x0,x1,k_)+70*S(w*13)*(1-w)*z;y=mix(y0,y1,k_)-230*z*np.sin(np.pi*k_)**1.;o=leaf(o,x,y,sz,(1-w)*5+.25+.05*S(t*5))
+        elif kd=='laser': # from the third eye to a point (to) or to his face
+            ey=min(F[O['k']]['eyes'],key=lambda E:np.mean(E[1]));x0,y0=at(O['k'],np.mean(ey[0]),np.mean(ey[1]+ey[2]));ch=O.get('charge',.3);q_=t-a;v_=OP[O['k']]
+            if 'to' in O:x1,y1=scr(*[mix(p_,r_,float(cl((q_-ch)/(b-a-ch)))) for p_,r_ in zip(O['to'],O.get('to2',O['to']))])
+            elif v_ in info:x1,y1=at(v_,FC[v_][0]+50*SG[v_],FC[v_][1]+20)
+            else:x1,y1=-600,y0
+            o=laser(o,x0,y0,x1,y1,q_/ch if q_<ch else 1+(q_-ch)/(b-a-ch),fi,O.get('col',(255,70,220)),z*info[O['k']][1])
         elif kd=='stars':x,y=at(O['k'],FC[O['k']][0],FC[O['k']][1]-300);o=stars(o,t,x,y,160*z*info[O['k']][1],34*z,max(.6,z*info[O['k']][1]),6)
         elif kd=='twinkle':
             x,y=scr(O['x'],O['y']);k_=np.sin(np.pi*w);d=np.abs(uu-x)*np.abs(vv-y);r=np.hypot(uu-x,vv-y);o=o+((np.exp(-d/(80*k_+1))*np.exp(-r/(170*k_+1))+np.exp(-(r/(30*k_+1))**2))*330*k_)[...,None]*np.array([.9,.96,1.])
@@ -321,7 +335,7 @@ if __name__=='__main__':
         for t in sys.argv[2].split(','):cv2.imwrite(f'build/s_{t}.jpg',cv2.resize(frame(int(round(float(t)*30))),(432,768),interpolation=cv2.INTER_AREA))
     elif sys.argv[1]=='sheet':
         st=float(sys.argv[2]) if len(sys.argv)>2 else .5;a=float(sys.argv[3]) if len(sys.argv)>3 else 0;b=float(sys.argv[4]) if len(sys.argv)>4 else D;ims=[]
-        for t in np.arange(a,b-.02,st):g=cv2.resize(frame(int(round(t*30))),(216,384),interpolation=cv2.INTER_AREA);cv2.putText(g,f'{t:.2f}',(5,14),0,.42,(255,255,255),1);ims.append(g)
+        for t in np.arange(a,min(b,D)-.02,st):g=cv2.resize(frame(int(round(t*30))),(216,384),interpolation=cv2.INTER_AREA);cv2.putText(g,f'{t:.2f}',(5,14),0,.42,(255,255,255),1);ims.append(g)
         n=int(sys.argv[5]) if len(sys.argv)>5 else 9
         while len(ims)%n:ims.append(ims[0]*0)
         cv2.imwrite(sys.argv[6] if len(sys.argv)>6 else 'build/bsheet.jpg',np.vstack([np.hstack(ims[i:i+n]) for i in range(0,len(ims),n)]))
