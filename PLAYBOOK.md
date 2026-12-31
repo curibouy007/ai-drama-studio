@@ -23,6 +23,16 @@ Results stay as fixed in log.json, winner moves on. Caption as before: number an
 **Improve one thing in every fight** and write it here. Next: new knockout every time, fighters who cross over and change sides, a crowd that throws things, a hurt and a winner face if the owner sends pictures.
 **Per day:** 2 fights, 10:43 and 18:43 (fight 10: 31 Dec 21:43). **Judge after 24 h:** seconds watched first (old best 5.7 s, goal 10 s), then plays (old 178 to 273), shares, follows. Under 7 s after three fights = change the opening and the tempo, not the show.
 
+### IMPROVE UNTIL IT IS BETTER (owner, 31 Dec 18:42: "Run them and see how they do. Keep improving until we reach the point where they do better.")
+This loop runs every night and never stops by itself. Good or bad numbers, the next fight is better than the last.
+1. **Measure** every posted fight about 24 h after it went out (and again at 72 h), real numbers only, in log.json under `result`: {"hours":24,"plays":..,"avg_seconds":..,"length":..,"share_watched":..,"likes":..,"comments":..,"shares":..,"follows":..}. Fresh numbers under 12 h are only a hint: write "early" and change nothing because of them. A number that cannot be read stays empty, never a guess.
+2. **Compare** with the old fights 1 to 9 (178 to 273 plays, 3 to 5.7 s) and with the last three new ones. Seconds watched counts first, then plays, then shares and comments.
+3. **Find the weakest point,** one sentence. Watched under 4 s = the first two seconds. 4 to 8 s = round one is too slow or too much talk. Watched well but few plays = first picture, caption, time of day. Plays but no shares or comments = the ending and the joke.
+4. **Change ONE big thing** for the next fight against that point and write it as `test` in log.json ("shorter: 18 s, round one starts at second 1"), so we know what worked. Keep what won, drop what lost. Always also try one thing nobody asked for: a new ring, knockout, camera move or joke.
+5. **Steps:** 7 s watched, then 10 s, then 13 s; plays over 300, then 1,000, then 5,000. When a step is reached, the next one is the goal. Three fights without progress = a bigger change (tempo, length, look of the fighters, opening), but it stays a FIGHT with rings and a referee.
+Write one line per night here:
+- 31 Dec: fight 10 is the first with the new engine. Test: three rings, referee, real combinations. Before: 5.7 s at best.
+
 ## Accounts
 - Facebook Page "Thump town" = facebook_organic 1525531440645825 (Windsor). YouTube: channel not created yet (Google is checking the owner). When it exists: not made for kids.
 - Videos are stored on branch `thumptown-videos` (public link: https://raw.githubusercontent.com/curibouy007/ai-drama-studio/thumptown-videos/FILE).
