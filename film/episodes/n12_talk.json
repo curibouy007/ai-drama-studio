@@ -1,0 +1,14 @@
+{"start":0.1,"cast":{"ann":["am_michael",1.2,1.0],"R":["am_onyx",1.18,1.0],"A":["af_kore",1.12,1.06],"B":["bm_fable",1.15,1.04]},"lines":[
+["ann","She explodes in fifteen seconds!",0.35],
+["R","Round one! Do not make her angry!",0.05],
+["B","Oops! Sorry!",1.2],
+["A","I feel warm!",1.55],
+["R","Round two! Nobody touch her!",0.7],
+["B","It was my chick! Sorry! Sorry!",1.5],
+["R","Round three! I quit!",0.15],
+["R","Three! Two! One!",0.95],
+["B","Ha! The rain!",0.7],
+["A","Thank you!",1.9],
+["R","I already counted!",0.3],
+["ann","Cherry Bomb wins!",0.4],
+["B","Who gave him matches?",0.7]]}

@@ -52,7 +52,7 @@ def body(o,k,X,Y,p):
     # hair and snakes follow a little later
     up=ss(470,250,y);x=x-p.get('lag',0)*up**1.5*9
     if p.get('wing'): # wings flutter: everything beside the body stretches and folds
-        g=ss(150,215,np.abs(x-868))*ss(560,640,y)*(1-ss(900,960,y));x=x+np.sign(x-868)*g*p['wing']*70;y=y-g*p['wing']*40
+        g=ss(150,215,np.abs(x-p.get('wingc',868)))*ss(560,640,y)*(1-ss(900,960,y));x=x+np.sign(x-p.get('wingc',868))*g*p['wing']*70;y=y-g*p['wing']*40
     if k=='A' and EP=='n01':
         T=p['t']
         for cx,cy,r,q in((405,235,48,0.),(452,318,30,1.7),(150,395,48,3.1)):g=np.exp(-((x-cx)**2+(y-cy)**2)/(2*(r*.8)**2));x=x-g*7*S(T*3.1+q);y=y-g*5*S(T*2.3+q*2)

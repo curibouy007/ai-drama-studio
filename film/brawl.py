@@ -31,7 +31,7 @@ def ref(t,x,z=-1.1):RF.append((t,x,z)) # where the referee stands: x in metres f
 exec(open(f'stories/{EP}.py').read())
 CUT.sort(key=lambda c:c['t']);EV.sort(key=lambda e:e['t'])
 for i,c in enumerate(CUT):c['end']=CUT[i+1]['t'] if i+1<len(CUT) else D
-if __name__=='__main__' and sys.argv[1]=='list':print(json.dumps(dict(D=D,EV=EV,CUT=[dict(t=c['t'],ar=c['ar'],whip=c.get('whip',0),thru=c.get('thru',0),slow=c.get('slow',0)) for c in CUT],FXS=[(a,b,c) for a,b,c,_ in FXS],TXT=[x[:3] for x in TXT],BELL=globals().get('BELL',[]),SFX=globals().get('SFX',[]))));sys.exit()
+if __name__=='__main__' and sys.argv[1]=='list':print(json.dumps(dict(D=D,EV=EV,CUT=[dict(t=c['t'],ar=c['ar'],whip=c.get('whip',0),thru=c.get('thru',0),slow=c.get('slow',0)) for c in CUT],FXS=[(a,b,c) for a,b,c,_ in FXS],TXT=[x[:3] for x in TXT],BELL=globals().get('BELL',[]),SFX=globals().get('SFX',[]),TIMER=globals().get('TIMER'))));sys.exit()
 def kf(l,t,d=0.):
     if not l:return d
     if t<=l[0][0]:return l[0][1]
@@ -52,7 +52,7 @@ FRONT={}
 def front(ar):
     if ar not in FRONT:q=cv2.imread(f'lay/arena/{ar}/front.png',-1).astype(np.float32);q=cv2.GaussianBlur(q,(0,0),3);FRONT[ar]=q
     return FRONT[ar]
-TINT={'rooftop':(1.05,.95,1.0),'lava':(.84,.95,1.07),'moon':(1.10,1.02,.95),'ice':(1.09,1.02,.95),'candy':(1.03,1.0,1.03),'haunted':(1.08,1.0,.93)};RIM={'rooftop':((190,80,255),(255,215,60)),'lava':((40,130,255),(40,150,255)),'moon':((255,240,110),(255,110,160)),'ice':((200,255,110),(255,190,120)),'candy':((210,130,255),(255,215,120)),'haunted':((150,255,80),(60,150,255))}
+TINT={'rooftop':(1.05,.95,1.0),'lava':(.84,.95,1.07),'moon':(1.10,1.02,.95),'ice':(1.09,1.02,.95),'candy':(1.03,1.0,1.03),'haunted':(1.08,1.0,.93),'sea':(1.12,1.03,.88),'toys':(1.03,.98,1.02)};RIM={'rooftop':((190,80,255),(255,215,60)),'lava':((40,130,255),(40,150,255)),'moon':((255,240,110),(255,110,160)),'ice':((200,255,110),(255,190,120)),'candy':((210,130,255),(255,215,120)),'haunted':((150,255,80),(60,150,255)),'sea':((255,240,120),(190,150,255)),'toys':((90,190,255),(255,150,130))}
 tint=lambda a:TINT.get(a,(1,1,1));rim=lambda a:RIM.get(a,((255,220,160),(255,200,200)))
 def reach(k,w,gn,kind,x,y): # how far the glove travels to the other one's face (or belly)
     v=OP[k];sg=SG[k];gx,gy=GC[gn];t=_T[0];gr=lambda q:kf(MV[q].get('grow'),t,1.);ga,gv=gr(k),gr(v);fa,fv=F[k]['foot'][0],F[v]['foot'][0]
@@ -61,9 +61,11 @@ def reach(k,w,gn,kind,x,y): # how far the glove travels to the other one's face 
 _T=[0.]
 def X_(k):return kf(MV[k].get('x'),_T[0])
 FRESH=[-9.]
+exec(open('fxmore.py').read())
 def pose(k,t,arms):
     _T[0]=t;i='ABR'.index(k);s=SG[k];b=t*7.4+i*1.9
     p=dict(t=t,br=.0065*S(t*3.4+i),sh=.014*S(t*2.1+i*2),rot=.03*S(t*2.6+.6+i),hy=3*S(t*3.4+i),lag=S(t*2.2+i),mouth=talk(k,t),lid=lid(t,BL.get(k,[])),brow=.15*S(t*2.3+i),ang=.5 if k!='R' else .1,knee=(16 if k!='R' else 5)*abs(S(b)),hip=(13 if k!='R' else 5)*s*S(b),turn=.35*S(b*.5) if k!='R' else 0)
+    if k in WING:p['wing']=(.9 if kf(MV[k].get('y'),t)>.03 else .35)*S(t*(46 if kf(MV[k].get('y'),t)>.03 else 9));p['wingc']=WING[k]
     r1=S(t*8.3+i);g={k+'1':dict(x=6*S(t*8.1+i),y=9*r1,r=.05*S(t*7+i)),k+'2':dict(x=6*S(t*7.7+2+i),y=9*S(t*8.3+3+i),r=.05*S(t*7.3+2+i))}
     dx=0.;dy=0.;rr=kf(MV[k].get('rr'),t);p['sh']+=kf(MV[k].get('lean'),t);p['knee']+=kf(MV[k].get('knee'),t)
     if p['mouth'][0]>.05:p['brow']+=.4*env(t);p['rot']+=.04*S(t*6)*env(t)
@@ -73,7 +75,8 @@ def pose(k,t,arms):
         K_=e.get('slow',1);a=(t-e['t'])/K_
         if not -.34<a<.95 or e['t']<FRESH[0]:continue
         kd=e['kind'];big=e.get('big',0)
-        if e['who']==k and kd=='laser':
+        if e['who']==k and kd=='chick':pass
+        elif e['who']==k and kd=='laser':
             p['ang']=1.;p['brow']=-.5;p['lid']=0;w_=ss(-.3,-.05,a)*(1-ss(.1,.4,a));p['rot']+=.10*s*w_-.05*s*S(t*60)*w_;p['sh']-=.04*s*w_;p['mouth']=(.7*w_,-.6) if p['mouth'][0]<.1 else p['mouth']
         elif e['who']==k:
             gn=k+('2' if (kd in('jab','upper') if k=='A' else kd in('cross','hook')) else '1') if 'g' not in e else k+e['g']
@@ -119,6 +122,7 @@ def pose(k,t,arms):
     if up:
         for gn,hx_,hy_ in(((k+'2',175,-540),) if k=='R' else ((k+'2',10*s,-380),(k+'1',-60*s,-430))):
             if gn=='A2' and 'A' in STR:hy_=-350
+            if k in globals().get('ARMUP',{}):hx_,hy_=ARMUP[k][gn[1]]
             g[gn].update(x=g[gn]['x']+hx_*up,y=g[gn]['y']+hy_*up,r=g[gn]['r']+(.5 if k=='R' else .3*s)*up);arms.append((gn,abs(up)))
     gw=kf(MV[k].get('grow'),t,1.)
     return p,g,dx*gw+X_(k),dy+kf(MV[k].get('y'),t)+1.0475*(gw-1),rr,kf(MV[k].get('s'),t,1.)*gw,kf(MV[k].get('z'),t),fl
@@ -187,6 +191,14 @@ def weather(o,ar,t,z,yaw):
         for i in range(34):
             x=((rnd(i)*1300+80*S(t*.8+i)-yaw*16)%1300)/2-40;y=(500+1100*rnd(i*7)+60*S(t*1.1+i*2))/2;b=max(0,S(t*2.2+i*3));cv2.circle(q,(int(x),int(y)),2,(90*b,255*b,170*b),-1,cv2.LINE_AA)
         q=q+cv2.GaussianBlur(q,(0,0),7)*3;m_=np.exp(-((hv-1700)/230)**2)*(.5+.5*S(hu*.006+t*.8)*S(hu*.0023-t*.5));q+=m_[...,None]*np.array([70,110,60.])
+    elif ar=='sea': # bubbles go up, light moves
+        for i in range(70):
+            d=.4+rnd(i*3)*1.2;x=((rnd(i)*1400+50*S(t*2+i)-yaw*16*d)%1400)/2-60;y=(2100-(rnd(i*7)*2200+t*(190+280*d))%2200)/2;r=int(1+9*rnd(i*5)**2*d);cv2.circle(q,(int(x),int(y)),r,(170,150,110),1,cv2.LINE_AA);cv2.circle(q,(int(x-r*.35),int(y-r*.35)),max(1,r//4),(255,255,240),-1,cv2.LINE_AA)
+        q+=(np.exp(-hv/900)*(.5+.5*S(hu*.013+hv*.004+t*.7)*S(hu*.021-t*.5)))[...,None]*np.array([70,62,30.])
+    elif ar=='toys': # little stars drift in lamp light
+        for i in range(46):
+            d=.4+rnd(i*3);x=((rnd(i)*1300+40*S(t*.7+i)-yaw*16*d)%1300)/2-40;y=((rnd(i*7)*2100+t*46*d)%2100)/2;b=max(0,S(t*3+i*2));cv2.circle(q,(int(x),int(y)),1+int(3*rnd(i*5)),(110*b,190*b,235*b),-1,cv2.LINE_AA)
+        q=cv2.GaussianBlur(q,(0,0),1.)
     else:return o
     return o+cv2.resize(q,(W,H))
 def leaf(o,x,y,sz,an): # the leaf of Lil Twig
@@ -220,9 +232,9 @@ def figure(o,k,t,X,Y,c,yaw,z,ar,info):
     lx=(X-px)/s;ly=(Y-1024)/s+1024/1.+wy*800;piv=1150 if (kf(MV[k].get('piv'),t)) else fy0
     if sc!=1:ly=(Y-1024+wy*800*s/sc)/s+1024
     if rr:lx,ly=rot(lx,ly,0,piv,rr)
-    X_l=lx+root;q,rx,ry=body(o,k,X_l,ly,p);tn=np.array(tint(ar),np.float32);zz=z*s;G=[]
+    X_l=lx+root;q,rx,ry=body(o,k,X_l,ly,p);q=paint(q,k,t,0,rx,ry);tn=np.array(tint(ar),np.float32);zz=z*s;G=[]
     for m in g:
-        gq=glove(o,m,rx,ry,g[m])
+        gq=paint(glove(o,m,rx,ry,g[m]),k,t,1,rx,ry)
         if g[m].get('bl'):gq=cv2.blur(gq,(int(38*zz)|1,int(9*zz)|1))
         G.append((m,gq))
     am={a:u for a,u in arms}
@@ -282,12 +294,13 @@ def frame(fi):
     for kd,a,b,O in FXS:
         if kd=='flames' and a<=t<b:
             k=O['k'];_T[0]=t;px,s=proj((F[k]['foot'][0]-576)/800+X_(k),0,yaw);x,y=scr(px,1024+(1240-1024)*s-kf(MV[k].get('y'),t)*800) if 'x' not in O else scr(O['x'],O['y']);o=flame(o,x,y,O.get('sz',120)*z,t,O.get('dr',1))
+    o=under(o,t,scr,yaw,z)
     for k in who:o=figure(o,k,t,X,Y,c,yaw,z,ar,info)
     def at(k,x,y): # from a point on a fighter to the screen
         px,s,root,rr,piv,wy,sc=info[k];a,b=x-root,y
         if rr:a,b=a*C(rr)-(b-piv)*S(rr),piv+a*S(rr)+(b-piv)*C(rr)
         return scr(px+a*s,1024+(b-1024)*s-wy*800*(s/sc))
-    if ar in('rooftop','lava','moon','ice','candy','haunted'):o=weather(o,ar,t,z,yaw)
+    if ar in('rooftop','lava','moon','ice','candy','haunted','sea','toys'):o=weather(o,ar,t,z,yaw)
     for kd,a,b,O in FXS:
         if not a<=t<b or O.get('k','A') not in info:continue
         w=(t-a)/(b-a)
@@ -305,6 +318,7 @@ def frame(fi):
         elif kd=='twinkle':
             x,y=scr(O['x'],O['y']);k_=np.sin(np.pi*w);d=np.abs(uu-x)*np.abs(vv-y);r=np.hypot(uu-x,vv-y);o=o+((np.exp(-d/(80*k_+1))*np.exp(-r/(170*k_+1))+np.exp(-(r/(30*k_+1))**2))*330*k_)[...,None]*np.array([.9,.96,1.])
         elif kd=='confetti':o=confetti(o,t-a+.25)
+        elif kd in MORE:o=MORE[kd](o,t,a,b,O,at,scr,z,info,fi)
         elif kd=='sweat':x,y=at(O['k'],FC[O['k']][0],FC[O['k']][1]);o=sweat(o,t-a,x,y,-SG[O['k']],z,24)
         elif kd=='dust':x,y=scr(O['x'],1855);o=ringdust(o,t-a,x,y,z)
     big=None
@@ -315,7 +329,7 @@ def frame(fi):
         o=spark(o,a,x,y,(150 if B_ else 88 if hit else 60)*z,(60,215,255) if hit else (255,225,170),n_)
         if hit:o=sweat(o,a,x,y,SG[e['who']],z,30 if B_ else 12)
         if B_:o=warp(o,a/e.get('slow',1)**.5,x,y,52)
-        if e.get('word'):zs=(104 if B_ else 80)*min(1,9/len(e['word']));hw=(24*len(e['word'])+22)*zs/92*1.95;o=pow_(o,a,e['word'],float(np.clip(x+e.get('wx',150)*SG[e['who']],min(hw,540),max(1080-hw,540))),float(np.clip(y-e.get('wy',330)*z,350,1250)),zs,(40,60,235) if e['who']=='A' else (190,60,150))
+        if e.get('word'):zs=(104 if B_ else 80)*min(1,9/len(e['word']));hw=(24*len(e['word'])+22)*zs/92*1.95;o=pow_(o,a,e['word'],float(np.clip(x+e.get('wx',150)*SG[e['who']],min(hw,540),max(1080-hw,540))),float(np.clip(y-e.get('wy',330)*z,470 if globals().get('TIMER') else 350,1250)),zs,(40,60,235) if e['who']=='A' else (190,60,150))
     th=c.get('thru',0)
     if th and q<th: # the camera dives through the ropes
         w=q/th;k_=1.02+3.4*w**1.7;fr=front(ar);M=np.float32([[k_*.9375,0,540-576*k_*.9375],[0,k_*.9375,960-1024*k_*.9375]]);g=cv2.warpAffine(fr,M,(W,H));g=cv2.GaussianBlur(g,(0,0),1+9*w);g[...,3]*=1-ss(.75,1,w);o=over(o,g)
@@ -326,6 +340,7 @@ def frame(fi):
     if neg: # one single picture in two colours at the moment of the big hit
         g=o.mean(-1,keepdims=True);o=np.where(g>105,np.array([20,10,24.]),np.array([70,225,255.]))
     if t>=globals().get('TITLE',0) and not c.get('nobars'):o=bars(o,t)
+    o=timer(o,t)
     for a,b,s,y,sz,col in TXT:
         if a<=t<b:o=text(o,s,540,y,sz,col,max(.3,float(back(cl((t-a)/.14+(.3 if a==0 else 0))))))
     o=phrase(o,t);o=mix(o,255.,tw);ix,iy=int(rnd(fi)*63),int(rnd(fi*3)*63);o=o+GR[iy:iy+H,ix:ix+W][...,None]*3.4;return o.clip(0,255).astype(np.uint8)
