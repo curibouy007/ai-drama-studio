@@ -217,6 +217,103 @@
     "https://autos.yahoo.com/blogs/motoramic/wind-powered-blackbird-sale-rewriting-physics-134230233.html"
    ],
    "note": "The professor paid but still disputed the details, so he is not named and the script only says he paid up."
+  },
+  {
+   "slug": "denver-baggage",
+   "type": "long",
+   "topic": "Denver International Airport automated baggage system, 1990-2005",
+   "title": "This Airport Sat Empty for 16 Months. Because of Its Luggage.",
+   "id": "RD9qcARDLds",
+   "status": "scheduled",
+   "publish_at": "2027-01-01T19:30:00+02:00",
+   "seconds": 720,
+   "thumbnail": "pending: phone not verified",
+   "check": {
+    "a_argument": "Three written warnings lost to one convincing demonstration; the fault was having no plan B, not the robots.",
+    "b_first_30s": "A suitcase flies off a cart in a tunnel; why is a finished airport empty?",
+    "c_turns": "A new warning, test, cost or twist in every scene of 20 to 55 seconds.",
+    "d_order": "Opens on an object in motion, not a date; tells three noes, one yes, then the demonstration.",
+    "e_no_filler": "All drawings new."
+   },
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GAOREPORTS-RCED-95-35BR/html/GAOREPORTS-RCED-95-35BR.htm",
+    "https://calleam.com/WTPF/wp-content/uploads/Denver-International-Airport-Baggage-System-Case-Study_V2.0.pdf",
+    "https://www.westword.com/?p=40608031",
+    "https://www.umsl.edu/~sauterv/analysis/27denver.html",
+    "https://www5.in.tum.de/persons/huckle/Drexel_DIA.htm",
+    "https://www.aviationpros.com/home/news/10438713/united-will-abandon-troubled-baggage-system-in-denver",
+    "https://www.aviationpros.com/airports/airports-municipalities/news/21127662/denver-international-airport-at-25-from-boondoggle-to-boon",
+    "https://csmonitor.com/1994/0302/02063.html",
+    "https://www.mhlnews.com/technology-amp-automation/new-inspiration-old-denver-airport-disaster"
+   ]
+  },
+  {
+   "slug": "sinclair-c5",
+   "type": "long",
+   "topic": "Sinclair C5 electric tricycle, 1985",
+   "title": "This Electric Car Was Legal for 14-Year-Olds. It Lasted 8 Months.",
+   "id": "MmNX39gh0FU",
+   "status": "scheduled",
+   "publish_at": "2027-01-01T16:40:00+02:00",
+   "seconds": 681,
+   "thumbnail": "pending: phone not verified",
+   "check": {
+    "a_argument": "He designed the vehicle to fit a law instead of a rider; the same machine sold well once it was called a toy.",
+    "b_first_30s": "Six boxes open and six women drive out; which question did he forget to ask?",
+    "c_turns": "New fact or turn in every scene of 25 to 49 seconds (motor myth, 63 families, snow launch, second life).",
+    "d_order": "Opens on the launch stage, then goes back to the idea and the law; ends in the present.",
+    "e_no_filler": "All drawings new."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sinclair_C5",
+    "https://www.hagerty.co.uk/articles/automotive-history/freeze-frame-the-sinclair-c5-experiment-fails",
+    "https://www.hagerty.co.uk/articles/the-sinclair-c5-turning-40-at-fotu/",
+    "https://theengineer.co.uk/sir-clive-sinclair",
+    "https://www.autocar.co.uk/node/69807",
+    "https://autoexpress.co.uk/news/356059/sinclair-c5-history-sir-clive-sinclairs-electric-car",
+    "https://thecourier.co.uk/fp/nostalgia/1271329/35-years-on-we-remember-the-day-sir-clive-sinclairs-future-of-transport-c5-electric-car-spluttered-to-a-halt-during-dundee-demo-disaster",
+    "https://thevintagent.com/?p=83982",
+    "https://retromotor.co.uk/?p=661",
+    "https://www.footmanjames.co.uk/blog/sinclair-c5-electric-car-the-future-too-soon",
+    "https://www.lancasterinsurance.co.uk/news/2021/september/23/the-sinclair-c5-remembered/",
+    "https://gracesguide.co.uk/Sinclair_Vehicles",
+    "https://oldwww.nvg.ntnu.no/sinclair/vehicles/c5.htm",
+    "https://www.gov.uk/electric-bike-rules"
+   ],
+   "note": "Sources disagree on sales (4,500 to 9,000) and total built; the most common figures are used and the description says so."
+  },
+  {
+   "slug": "tank-tractor",
+   "type": "short",
+   "topic": "The Shervick tank-tractor of the groundnut scheme",
+   "title": "Why Britain Put Bulldozer Blades on Its Old Tanks #Shorts",
+   "id": "VMX0nrMcxwM",
+   "status": "scheduled",
+   "publish_at": "2027-01-01T12:20:00+02:00",
+   "seconds": 54,
+   "leads_to": "Jzw73zZQ4gc",
+   "sources": [
+    "https://www.environmentandsociety.org/arcadia/enemy-nature-military-machines-and-technological-bricolage-britains-great-agricultural",
+    "https://merl.reading.ac.uk/?p=17293",
+    "https://en.wikipedia.org/wiki/Tanganyika_groundnut_scheme"
+   ],
+   "note": "The playbook gave this slot to the Marshall Short, but that one was moved to 14:30, so the slot follows the normal test rule."
+  },
+  {
+   "slug": "denver-demo",
+   "type": "short",
+   "topic": "Denver airport press demonstration, April 1994",
+   "title": "They Invited TV to See a Luggage Robot. It Ate the Luggage. #Shorts",
+   "id": "SldamA5lpyI",
+   "status": "scheduled",
+   "publish_at": "2027-01-01T23:10:00+02:00",
+   "seconds": 56,
+   "leads_to": "RD9qcARDLds",
+   "sources": [
+    "https://calleam.com/WTPF/wp-content/uploads/Denver-International-Airport-Baggage-System-Case-Study_V2.0.pdf",
+    "https://www.mhlnews.com/technology-amp-automation/new-inspiration-old-denver-airport-disaster",
+    "https://www.govinfo.gov/content/pkg/GAOREPORTS-RCED-95-35BR/html/GAOREPORTS-RCED-95-35BR.htm"
+   ]
   }
  ],
  "lessons": [
@@ -229,6 +326,11 @@
    "date": "2026-12-30",
    "numbers": "3 public videos: Kodak long 2 views, Kodak camera Short 4, Fujifilm Short 5 (1 like). 0 subscribers. No analytics rows yet, so no watch time.",
    "lesson": "Too little data to judge anything. No change made because of numbers. Upload limit: YouTube refused the 11th upload inside 24 hours (uploadLimitExceeded). Keep to 4 uploads a day and never catch up two days in one."
+  },
+  {
+   "date": "2026-12-31",
+   "numbers": "7 public videos (2 long, 5 Shorts). Views per list_videos: Fujifilm Short 9, Vasa Short 4, Kodak camera Short 4, Mars Short 2, Enron Short 2, Kodak long 1, Blockbuster long 0; channel total shown as 16. 1 subscriber (was 0). Long-form watch hours: 0 reported. Average percentage viewed of each long video: no analytics rows yet.",
+   "lesson": "Too little data to judge anything (all under 500 views). No change made because of numbers. Thumbnails still refused with 403."
   }
  ]
 }
