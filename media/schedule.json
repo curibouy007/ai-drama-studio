@@ -183,16 +183,21 @@
    "platform": "instagram",
    "file": "t27.mp4",
    "caption": "Your screen time floats over your head 📱 Mine said 17 hours… then I found out why 🥹\n\nSend this to the one who is your screen time. What's yours today?\n\n#animation #3danimation #storytime #robot #tech",
-   "state": "planned",
-   "why": "19:52 Instagram gave t24 1,493; a feeling-flip story there tests whether the slot or the skeleton carried it"
+   "state": "posted",
+   "why": "19:52 Instagram gave t24 1,493; a feeling-flip story there tests whether the slot or the skeleton carried it",
+   "posted_at": "2026-12-31T19:54+02:00",
+   "id": "18002269782045561"
   },
   {
    "at": "2026-12-31T19:52+02:00",
    "platform": "tiktok",
    "file": "t25.mp4",
    "caption": "I ignored 500 notifications and floated over the whole street 🎈 Then my robot texted me #animation #3danimation #storytime #robot",
-   "state": "planned",
-   "why": "TikTok's best slot (t19 709 at 19:52)"
+   "state": "posted",
+   "why": "TikTok's best slot (t19 709 at 19:52)",
+   "posted_at": "2026-12-31T19:54+02:00",
+   "id": null,
+   "note": "TikTok returned no post id"
   },
   {
    "at": "2027-01-01T11:52+02:00",
