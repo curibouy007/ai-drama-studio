@@ -195,10 +195,10 @@
    "file": "t1-10.mp4",
    "state": "ready",
    "caption_start": "Fight 10 of 15, QUARTER FINAL 🥊 Triple Vision vs Lil Twig",
-   "opening": "STORY: a town where everybody is born wearing boxing gloves",
+   "opening": "three big punches in three rings, 2 seconds",
    "seconds": 30.9,
    "caption": "Fight 10 of 15, QUARTER FINAL 🥊 Triple Vision vs Lil Twig\n3 rounds, 3 crazy rings: a rooftop, a lava cave and the moon. Which ring next: ice, candy or haunted?\n\n#animation #3danimation #boxing #funny #thumptown",
-   "format": "story",
+   "format": "arena fight (3D rings, referee)",
    "note": "New fight format (PLAYBOOK, top section): three rings, referee, brawl.py"
   },
   {
@@ -235,7 +235,7 @@
    "file": "t1-13.mp4",
    "state": "planned",
    "caption_start": "Fight 13 of 15, SEMI FINAL 🥊 Big Ginger vs Lil Twig",
-   "note": "winners 9 and 10. Story: Ginger promised Big Blink to win it for both. Both are cut for the left side: flip one (mix2.py)"
+   "note": "winners 9 and 10. Idea: Ginger promised Big Blink to win it for both. Both are cut for the left side: flip one (mix2.py)"
   },
   {
    "fight": 14,
