@@ -3025,13 +3025,17 @@
    ],
    "status": "ready",
    "metrics": {},
-   "youtube": "waiting",
+   "youtube": "posted",
    "cast": "family + street",
    "format": "in this town",
    "posts": {
     "facebook": {
      "id": "1505829041638255",
      "at": "2026-12-30T19:40+02:00"
+    },
+    "youtube": {
+     "id": "CDEHjNmjnKY",
+     "at": "2026-12-31T15:38+02:00"
     }
    },
    "id": "ep15",
