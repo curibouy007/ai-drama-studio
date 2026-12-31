@@ -751,8 +751,10 @@
    "episode": "ep17",
    "file": "ep17.mp4",
    "text": "In this town one wave is a crime 👋👋 Wave twice to 2026\nSend this to someone who always waves back\n\n#inthistown #newyear #animation #3danimation #storytime",
-   "state": "planned",
-   "why": "test of the slot: 17:13 was never tried on TikTok. The late 23:37 failed again (ep12: 9 views in 2.6 h, ep07 53), 19:37 gave 79, 15:37 43. Last goodbye of the year fits the day"
+   "state": "posted",
+   "why": "test of the slot: 17:13 was never tried on TikTok. The late 23:37 failed again (ep12: 9 views in 2.6 h, ep07 53), 19:37 gave 79, 15:37 43. Last goodbye of the year fits the day",
+   "posted_at": "2026-12-31T17:16+02:00",
+   "id": "posted, no id returned"
   },
   {
    "at": "2026-12-31T19:37+02:00",
