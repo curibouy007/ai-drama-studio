@@ -1276,7 +1276,7 @@
     "youtube": {
      "at": "2026-12-30T21:10+02:00",
      "id": "8tx4Osy94Z8",
-     "privacy": "private, scheduled",
+     "privacy": "public",
      "uploaded": "2026-12-30T10:13+02:00"
     },
     "tiktok": {
@@ -1352,7 +1352,7 @@
     "youtube": {
      "at": "2026-12-30T16:10+02:00",
      "id": "YpUtVqQr5Vo",
-     "privacy": "private, scheduled",
+     "privacy": "public",
      "uploaded": "2026-12-30T10:13+02:00"
     },
     "tiktok": {
@@ -1548,6 +1548,11 @@
     "facebook": {
      "at": "2026-12-31T08:41+02:00",
      "id": "1692033399288232"
+    },
+    "youtube": {
+     "at": "2026-12-31T10:13+02:00",
+     "id": "rtDksBt7PNo",
+     "privacy": "public"
     }
    },
    "metrics": {},
@@ -1639,7 +1644,14 @@
    "status": "ready",
    "title": "Too slow? The lava gets you \ud83c\udf0b Boxbux League #shorts",
    "caption": "Too slow? The lava gets you. Two of the six do not make it \ud83c\udf0b\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "youtube": {
+     "at": "2026-12-31T16:10+02:00",
+     "id": "vUUuX8AyWco",
+     "privacy": "private, scheduled",
+     "uploaded": "2026-12-31T10:13+02:00"
+    }
+   },
    "metrics": {},
    "testing": "lava, 6th: hook with a danger instead of a rule, 19 s"
   },
@@ -1682,7 +1694,14 @@
    "status": "ready",
    "title": "6 boxes smash 2026 to pieces \ud83d\udca5 #shorts",
    "caption": "Six boxes smash 2026 to pieces. It ends 10 - 10 - 10, and PIP got there first \ud83d\udca5 Hello 2027!\n\n#simulation #satisfying #physics #newyear",
-   "posts": {},
+   "posts": {
+    "youtube": {
+     "at": "2026-12-31T21:10+02:00",
+     "id": "EDB1779_RmI",
+     "privacy": "private, scheduled",
+     "uploaded": "2026-12-31T10:13+02:00"
+    }
+   },
    "metrics": {},
    "testing": "NEW format smash: breaking (our best format) plus a shape everybody knows (niche check 30 Dec: known shapes lead), for New Year's Eve, 14 s"
   }
@@ -1739,6 +1758,15 @@
     14
    ],
    "note": "No 429. Checked with Windsor: right channel, titles and privacy. Views at about 10:15: race 1 1120, race 2 1040; channel 2158 views, 1 subscriber. Next in queue.youtube: 4, 9, 16."
+  },
+  {
+   "date": "2026-12-31",
+   "uploaded": [
+    18,
+    20,
+    21
+   ],
+   "note": "No 429. Checked with Windsor: right channel, titles and privacy; rounds 14 and 15 went public on time. Views at about 10:15: race 1 1337, race 2 1032, race 10 1004, race 14 1050, race 15 174; channel 4129 views, 4 subscribers. Next in queue.youtube: 9, 17, 13."
   }
  ],
  "followers": {
