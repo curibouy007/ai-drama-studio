@@ -3004,6 +3004,17 @@
     "TikTok ids of t22-t24 filled in from Windsor"
    ],
    "source": "Windsor get_data read 2026-12-30T20:40+02:00 Harare (both from cache, no refresh on plan; account_name tech.cky only; TikTok views = video_views_count); 0 web calls"
+  },
+  {
+   "date": "2026-12-31",
+   "time_harare": "04:36",
+   "job": "story_ideas_new_show",
+   "findings": [
+    "Numbers (Windsor 31 Dec 03:53): Instagram skeleton 3/3 (t19 1,614, t23 1,566, t24 1,493) vs other kinds 161-369; TikTok only t19 broke out (709), skeleton repeats faded (219, 144, 40); t25-t28 not posted yet",
+    "3 new ideas: volume is your voice (IG skeleton, 40-45 s five-step test, flip: voice sent to Byte), GPS circle (IG skeleton, flip not about Byte: a sticker over the antenna), apps move out (TikTok, phone objects with faces, torch app lights the street)",
+    "Robot memory Part 1 moved to 1 (TikTok 60-90 s + IG looping montage, asked for by scans 30 Dec 3/3 and 31 Dec 2/3); 'mute works on people' dropped as a duplicate of the volume idea; 11 open; t25/t27/t28 all flip to 'it was Byte', so watch for flip fatigue at 24 h"
+   ],
+   "source": "log.json stories numbers (Windsor read 2026-12-31T03:53+02:00), RUNBOOK What works (night scans 30-31 Dec, make-run note 31 Dec); 0 web calls"
   }
  ],
  "unlogged_posts": [
