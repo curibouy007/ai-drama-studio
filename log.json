@@ -1553,6 +1553,10 @@
      "at": "2026-12-31T10:13+02:00",
      "id": "rtDksBt7PNo",
      "privacy": "public"
+    },
+    "tiktok": {
+     "at": "2026-12-31T12:41+02:00",
+     "id": "no id returned"
     }
    },
    "metrics": {},
@@ -1594,10 +1598,15 @@
    ],
    "secs": 20.9,
    "lead_changes": 7,
-   "status": "ready",
+   "status": "posted",
    "title": "Break all 11 blocks before the others \u26cf\ufe0f Boxbux League #shorts",
    "caption": "Break all 11 blocks before the others. PIP leads almost to the last block... \u26cf\ufe0f\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-31T12:41+02:00",
+     "id": "28810034585336709"
+    }
+   },
    "metrics": {},
    "testing": "dig, 5th: standard rules, compare with the gold block in round 17"
   },
