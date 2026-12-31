@@ -327,6 +327,7 @@ Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views
 - `mkBook(colour,{gem,band,em})`: `open(0..1)`, `pages(key,left,right)`, `glow(k)`; the closed book lies on the right half, so place it at x -0.5. `runes(colour,n)` magic writing; `hw(g,'WORD',...)` in ep18.js writes a word stroke by stroke (letters E N O U G H L P M so far).
 - ep18.js: the word eater `mon(t,{x,y,z,s,h,a,b,hx,hz})` with `mface(t,scan,'?')`, Lantern Guard `GDS`, book hall `HALL`, training yard `YARD`, floating lanterns `lant(t)`, pencil `PEN`.
 - ep17.js: train with open windows `TR` (stand people at the x of the train, y .95), station `STN`, court `CT` with judge, house front with a real window `HW`, bus, cat `CAT`, tickets, police cap for the little sister `CAPO`, young grandma `YG` with `yg(0|1)` (Rosa at nine or at twenty), grandpa as a boy with `age(10)`.
+- **Sound: the voice now always wins.** `soundend.py` turns music and effects down while somebody speaks (before, action sounds were as loud as the voice, up to 6 dB louder). `python3 voicelevel.py SECONDS` shows it per sentence: 4 dB or more everywhere. Changing only the sound: join a new `mix.wav` with `-c:v copy`.
 - Coloured lamps above about 16 near a face turn the skin orange or green.
 - A word with a question mark keeps it: `at(17,'WAVE?')`. Read word times BEFORE words are blanked.
 
