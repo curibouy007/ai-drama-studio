@@ -4,7 +4,7 @@ The owner (Curio, Zimbabwe, phone only) handed Boxbux to Claude on 28 Dec 2026: 
 **Goal:** about 1,000 YouTube subscribers and 1,000 Facebook followers by 28 Feb 2027 (no guarantee). TikTok is a bonus.
 SEPARATE from BlockyCky and tech.cky: never use their accounts, characters, branches (`blockycky`, `blockycky-videos`, `media`) or scheduled tasks. Only branches `boxbux` (code, log) and `boxbux-videos` are ours.
 
-## Focus now (31 Dec 2026, 23:59, from real numbers; replace when newer numbers disagree)
+## Focus now (31 Dec 2026, 22:55, from real numbers; replace when newer numbers disagree)
 - **Facebook = dig, clearly.** Median 442 plays and 7.6 s, all other formats 254 to 290. Rounds 19 (713) and 9 (645) are our best two there. Gold block (17) was watched longest: 9.5 s.
 - **YouTube = lava, and smash is a serious rival.** Lava 1,005 to 1,339 after a day or more; smash (21) had 414 after 1.5 h, lava 14 had 228 after the same time (New Year's Eve may have helped). Split only 220.
 - **TikTok is stuck:** median 114. Dig best (135, 6.5 s), but round 19 only 73 after 9 h. Nothing breaks out there.
