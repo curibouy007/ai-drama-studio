@@ -18,7 +18,10 @@ for i,c in enumerate(CUT): # the air of every place
     if c['thru']:
         for k in(0,.17,.34):add(fx,bell(),c['t']+.03+k,.5)
         add(fx,whoosh(.6,200,1800),c['t'],1.3)
+_a2=add
 for i,e in enumerate(EV):
+    k_=.42 if e.get('noh') else 1. # the opening punches stay under the announcer
+    add=lambda b,x,t,g=1,p=0,k_=k_:_a2(b,x,t,g*k_,p)
     t=e['t'];s=1 if e['who']=='A' else -1;K=e.get('slow',1);big=e.get('big',0)
     if K>1:add(fx,rise(.45*K**.5),t-.45*K**.5,1.1)
     add(fx,whoosh(.17*K**.6,350,2800+300*(i%4)),t-.15*K**.6,1.2,-.5*s)
@@ -28,6 +31,7 @@ for i,e in enumerate(EV):
         f=[74,66,82,70][i%4];add(fx,thump(1.1 if big else .5,42 if big else f),t,2.3 if big else 1.35,.2*s);add(fx,slam(),t,1.2 if big else .5);add(fx,bp(nz(.09),1800,7500)*np.exp(-T(.09)*52),t,1.0)
         add(fx,crowd(1.7 if big else .7,.85 if big else .35),t+.03,1)
         if big:q=T(.9);add(fx,np.sin(6.283*np.cumsum(95*np.exp(-q*3.2)+28)/sr)*np.exp(-q*3.4),t,1.5);add(fx,boing(),t+.3*K**.5,.55)
+add=_a2
 for k,a_,b_ in FXS:
     d=b_-a_
     if k=='flames':add(fx,fade(bp(nz(d),200,2600))*(.7+.3*np.sin(6.283*13*T(d))),a_,.8);add(fx,squeak(min(d,.8),500,1500),a_,.4)
