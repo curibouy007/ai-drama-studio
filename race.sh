@@ -5,5 +5,5 @@ python3 - <<P
 import json
 L=json.load(open('log.json'));r=[x for x in L['races'] if x['race']<$N];json.dump({'before':r[-1]['total'] if r else [0]*6},open('season.json','w'))
 P
-python3 prep.py $N $3 "$4" "$5" "NEXT: ROUND $((N+1))" "FOLLOW YOUR BOX!"
+python3 prep.py $N $3 "$4" "$5" "${NEXT:-NEXT: ROUND $((N+1))}" "FOLLOW YOUR BOX!"
 ./film.sh $N 2>&1 | grep -v 404; cp build/contact.jpg build/contact$N.jpg

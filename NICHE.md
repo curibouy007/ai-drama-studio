@@ -30,3 +30,11 @@ YouTube: @pickamarble3d ("pick a marble before it starts", daily), @Marbleleague
 - YouTube @satisfying2dsims (vidanalyze.com): 28.3K subscribers, 444 videos since July, average 82.8K views. Titles not shown.
 - Facebook: again no account with readable numbers found.
 - **Tested by round 21:** format smash, a known shape (2026, then 2027). **Idea for the next nights:** one box as the hero against a growing danger (like the egg), all others watch.
+
+## 31 Dec 2026, 23:10 (7 pages read, 3 searches, no vidIQ credits)
+- **YouTube @fyrock** (vidiq.com page, 22 Nov): 578K subscribers, -1,000 in 28 days, median 24,582. "Small to Giant Ball vs Domino Wall", 17 s: 374,176, about 15 times its median. "1 to 10,000 dominoes" 212K to 234K. Pattern: ONE thing that grows step by step against ONE wall. https://vidiq.com/youtube-stats/channel/@fyrock/videos/
+- **YouTube @satisfyingshortly** (27 Dec; page does not say if simulated or real): 26.8K subscribers, median 27,644. Best recent one: eight marbles with notes, 44 s, 753,073; many 5 to 8 s videos about the LAST gap closing, about 55K each. https://vidiq.com/youtube-stats/channel/@satisfyingshortly/videos/index.md
+- **YouTube @satisfyingphysicssimulation:** same page as before (9 Dec), nothing new: known shapes, 16 to 19 s. https://vidiq.com/youtube-stats/channel/@satisfyingphysicssimulation/videos/
+- **TikTok** (tokportal.com): ballracemaster 101 followers, no videos; theexperimentlog 1 follower, average 7 views; reality.simulated 97,881 followers, average 545,022, but explainer animations, not our content. Nothing to copy.
+- Facebook: not searched separately tonight; no account with readable numbers found.
+- **Tested by rounds 22 and 25:** known picture shapes for our breaking format, with the next picture as the ending. **Next idea:** small to giant.

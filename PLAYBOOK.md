@@ -4,12 +4,12 @@ The owner (Curio, Zimbabwe, phone only) handed Boxbux to Claude on 28 Dec 2026: 
 **Goal:** about 1,000 YouTube subscribers and 1,000 Facebook followers by 28 Feb 2027 (no guarantee). TikTok is a bonus.
 SEPARATE from BlockyCky and tech.cky: never use their accounts, characters, branches (`blockycky`, `blockycky-videos`, `media`) or scheduled tasks. Only branches `boxbux` (code, log) and `boxbux-videos` are ours.
 
-## Focus now (30 Dec 2026, 23:30, from real numbers; replace when newer numbers disagree)
-- **YouTube = lava.** All three older lava rounds are at 1,000 to 1,117 views, the newest had 228 after 1.5 h; split had only 138 after 6.5 h. At least 2 lava rounds a night.
-- **Facebook and TikTok = dig (breaking blocks).** Best median on both; round 9 has 642 Facebook plays, our best there. Make 2 a night with a twist each time.
-- **New format "smash"** (all boxes break one big known shape, round 21 = 2026) starts 31 Dec. Compare with dig, then more shapes.
-- Split rests (last in seconds watched on Facebook). Rain and ring rest too.
-- **Views come, followers do not:** about 9,700 views, 7 followers in total (FB 1, TikTok 5, YouTube 1).
+## Focus now (31 Dec 2026, 23:59, from real numbers; replace when newer numbers disagree)
+- **Facebook = dig, clearly.** Median 442 plays and 7.6 s, all other formats 254 to 290. Rounds 19 (713) and 9 (645) are our best two there. Gold block (17) was watched longest: 9.5 s.
+- **YouTube = lava, and smash is a serious rival.** Lava 1,005 to 1,339 after a day or more; smash (21) had 414 after 1.5 h, lava 14 had 228 after the same time (New Year's Eve may have helped). Split only 220.
+- **TikTok is stuck:** median 114. Dig best (135, 6.5 s), but round 19 only 73 after 9 h. Nothing breaks out there.
+- **New on 1 Jan:** diglava (23) = dig + falling lava; smash with picture shapes (22 heart, 25 smiley), no table, next shape shown at the end.
+- **Views come, followers do not:** about 14,500 views, 14 followers in total (FB 1, TikTok 8, YouTube 5).
 - Hooks say the RULE in 4 to 6 words. Something must happen in the first second.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
@@ -38,6 +38,10 @@ Why this: vidIQ on 28 Dec 2026 showed physics/colour races from channels with 10
 | rain | 15 s timer, most coins wins | `./race.sh N rain ...` | 19 s |
 | split | every touch of a bumper (LAYOUT=0) or the turning cross (LAYOUT=1) makes one more small box of that colour; most boxes after 14 s, or when 170 small ones are out, wins | `TRIES=80 LAYOUT=0 ./race.sh N split ...` | about 17 s |
 | smash | a wall of 46 blocks in the shape of 4 digits (code: `cell('2026')`, afterwards `C.reveal`), most blocks broken wins, ends when the last one is gone | `TRIES=300 ./race.sh N smash ...` | about 14 s |
+| smash with a shape | pixel picture instead of 2026; no season table; the next shape appears at the end, so the NEXT smash round must be that shape | `NEXTSHAPE=STAR TRIES=300 LAYOUT=SMILEY NEXT="NEXT SMASH: STAR" ./race.sh N smash ...` (shapes: `SHAPES` in games.mjs, 9 wide, up to 9 rows; HEART, SMILEY, STAR exist) | about 14.5 s |
+| diglava | dig, lava falls from above, last block gold with 6 hits; slow boxes burn | `LAYOUT=2 LAVA=.04 TRIES=300 ./race.sh N dig ...` (bigger LAVA = faster lava; .04 gives 2 out near the finish) | about 19 s |
+**Next smash shape promised: STAR** (end of round 25). Make it the first smash round of the next night and draw a new shape for its ending.
+Commit each round (`commit_race.py`) BEFORE starting the next `race.sh`, or the season table is wrong.
 Dig with `LAYOUT=1`: the last block is gold and takes 8 hits, with a counter (27 s).
 All share the cast and the season table. Code: `sim.mjs` (lava), `games.mjs` (others), `scene.mjs` (look), `sound.py`.
 
@@ -56,7 +60,7 @@ Facebook and TikTok each get the SAME round at each slot: 08:40, 12:40, 15:40, 2
 Zapier shares one daily upload quota between all its users. It answered 429 on 28 Dec at 17:27 and 17:28 (and the evening before for BlockyCky) but worked at 10:52, so upload right after the reset at 10:00 Harare, never later in the day.
 1. Zapier connection for Boxbux: `025b80da-73ca-8fef-a43c-2e29868bacb6` (checked: channel UCL8bK6DZTZ857qRysm2j56Q). ALWAYS pass it as connection_id: the default connection is BlockyCky. First run `youtube_get_my_channel` with it; if the id is not UCL8bK6DZTZ857qRysm2j56Q, stop.
 2. Up to 5 January 2027: upload the next 3 numbers of `queue.youtube` in log.json that have no `youtube` entry (this replaces "the 3 lowest rounds", also where the task text says that; changed 29 Dec because lava works there). Queue empty: lowest round without an entry. From 6 January the free plan is about 100 tasks a month at 2 per call: 1 upload a day, no channel check, and pick the round with the best Facebook/TikTok numbers.
-3. execute_zapier_write_action, selected_api YouTubeV4CLIAPI, action `upload_video`: title, description (caption), video (raw GitHub URL), tags, category_id "24", made_for_kids "false". First one privacy_status public. The others private, then Windsor `youtube_update_video_details` (account 280183) with privacy_status private and publish_at: 16:10 and 21:10 Harare the same day.
+3. execute_zapier_write_action, selected_api YouTubeV4CLIAPI, action `upload_video`: title, description (caption), video (raw GitHub URL), tags, category_id "24", made_for_kids "false". ALL private (changed 31 Dec: round 18, uploaded straight as public, had 1 view after 12 hours, while scheduled ones got 220 to 1,050; one case, so this is a test), then Windsor `youtube_update_video_details` (account 280183) with privacy_status private and publish_at: 11:10, 16:10 and 21:10 Harare the same day.
 4. On 429 wait 60 seconds, check that nothing arrived, retry ONCE, then leave it for tomorrow. Never upload a round twice: check the channel's videos with Windsor get_data (connector youtube, account 280183: video, video_title, privacy_status) first.
 5. Write the `youtube` entry (id, time) in log.json, commit, pull --rebase, push `boxbux`.
 
@@ -122,3 +126,20 @@ Zapier shares one daily upload quota between all its users. It answered 429 on 2
 - TikTok rounds 6 and 11 still show 1 and 0 views after two days / one day, the others 71 to 183: something is wrong with these two. Owner asked to look in the app. Never post them again.
 - 31 Dec: 2 dig (one with the gold block), 2 lava, 1 smash (new, for New Year's Eve). Lava needs the right sections: compare the score from `sim.mjs` first (above 3 is good, the first try for 18 had -21.7). Each check takes about 25 s, so check at most 6 orders per call. `race.sh` takes 2 to 3.5 minutes: always use the 10 minute timeout.
 - **Plan B changed 30 Dec** (decide at 25 posted rounds, about 1 Jan evening; 21 will be posted after 31 Dec): it is no longer "Fill" with multiplying boxes, because split is our weakest. If Facebook and TikTok medians are still under 300 or follows stay near 0: "Boxbux Smash" THERE: every video the boxes break one new big shape (numbers, letters, things viewers ask for), about 14 s, no season table, the next shape shown at the end as the reason to follow. YouTube keeps lava as long as its median stays above 500.
+
+- **31 Dec 22:40, per FORMAT and per platform** (medians; views / seconds watched / share of the length; round 20 on Facebook and 21 on both too young, left out; TikTok without 6 and 11):
+  | format | rounds | Facebook | TikTok | YouTube views |
+  |---|---|---|---|---|
+  | dig | 5, 9, 13, 17, 19 | 442 / 7.6 s / 33 % | 135 / 6.5 s / 29 % | - |
+  | lava | 1, 2, 10, 14, 18 | 288 / 4.5 s / 21 % | 114 / 5.1 s / 22 % | 1,339, 1,297, 1,005, 1,048, (18: 1), and 20: 563 after 6.5 h |
+  | tiles | 4, 8, 12 | 285 / 5.1 s / 36 % | 111 / 4.2 s / 29 % | - |
+  | split | 15, 16 | 290 / 3.9 s / 22 % | 118 / 4.2 s / 24 % | 220 |
+  | rain | 6, 7 | 280 / 5.6 s / 28 % | 114 / 3.4 s (only 7) | - |
+  | ring | 3, 11 | 254 / 4.9 s / 25 % | 134 / 4.0 s (only 3) | - |
+  | smash | 21 | 57 plays, 5.2 s of 13.9 s (37 %) after 2 h | just posted | 414 after 1.5 h |
+  All rounds: Facebook median 294, TikTok median 114.
+- **YouTube round 18 (video rtDksBt7PNo): 1 view after 12 hours.** Same kind of video as the others. Check it again; if it stays, never upload it twice, just go on.
+- 1 Jan: 2 smash, 1 diglava, 1 dig with gold, 1 lava. Only one classic lava round because smash and diglava are tested on YouTube too.
+- In dig and gold rounds boxes sometimes jump again in the air and fly out of the picture; diglava needs a real landing (3 still frames) and the race got tighter: all six on block 11 or 10 at the end. If 23 does well, use that rule in every dig round (`C.lavaV?` in games.mjs).
+- **Plan B is due in the night run of 1 Jan** (25 rounds are posted after 20:40). Facebook 294 and TikTok 114 are both under 300 and follows are near 0, so the rule will most likely fire. Decision prepared: "Boxbux SMASH" replaces the league on Facebook and TikTok: the same six boxes break one new big picture in every video, 14 s, no table, the next picture is the reason to follow, viewers' wishes become pictures. Dig and diglava stay as its second kind of breaking (best on Facebook). YouTube keeps lava while its median is above 500, plus smash. First compare 21, 22, 25 with dig: if smash is clearly weaker than dig, build the new show on DIG instead (new depth, block types and dangers every day, "how deep today"), not on smash.
+- Idea from the niche check of 31 Dec: SMALL TO GIANT (one box grows with every hit against one wall). Try it as the new format in the next night.
