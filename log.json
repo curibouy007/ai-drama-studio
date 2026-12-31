@@ -19,7 +19,18 @@
      "at": "2026-12-28T21:58+02:00"
     }
    },
-   "seconds": 30
+   "seconds": 30,
+   "result": {
+    "hours": 75,
+    "plays": 273,
+    "avg_seconds": 5.0,
+    "length": 30,
+    "share_watched": 0.17,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
+   }
   },
   {
    "fight": 2,
@@ -39,6 +50,17 @@
      "video_id": "1192580329933270",
      "at": "2026-12-29T10:45+02:00"
     }
+   },
+   "result": {
+    "hours": 62,
+    "plays": 258,
+    "avg_seconds": 4.1,
+    "length": 20.2,
+    "share_watched": 0.2,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -59,6 +81,17 @@
      "video_id": "1667654195378643",
      "at": "2026-12-29T14:45+02:00"
     }
+   },
+   "result": {
+    "hours": 58,
+    "plays": 209,
+    "avg_seconds": 3.9,
+    "length": 22.9,
+    "share_watched": 0.17,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -79,6 +112,17 @@
      "video_id": "1099911219785274",
      "at": "2026-12-29T18:44+02:00"
     }
+   },
+   "result": {
+    "hours": 54,
+    "plays": 218,
+    "avg_seconds": 5.2,
+    "length": 19.6,
+    "share_watched": 0.27,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -99,6 +143,17 @@
      "video_id": "998620213118714",
      "at": "2026-12-29T21:44+02:00"
     }
+   },
+   "result": {
+    "hours": 51,
+    "plays": 206,
+    "avg_seconds": 3.1,
+    "length": 18.8,
+    "share_watched": 0.16,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -120,6 +175,17 @@
      "video_id": "1543591870917896",
      "at": "2026-12-30T14:45+02:00"
     }
+   },
+   "result": {
+    "hours": 34,
+    "plays": 196,
+    "avg_seconds": 5.6,
+    "length": 26.8,
+    "share_watched": 0.21,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -141,6 +207,17 @@
      "video_id": "1225696916657995",
      "at": "2026-12-30T18:44+02:00"
     }
+   },
+   "result": {
+    "hours": 30,
+    "plays": 221,
+    "avg_seconds": 4.4,
+    "length": 27.3,
+    "share_watched": 0.16,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -162,6 +239,17 @@
      "video_id": "1162618829871739",
      "at": "2026-12-30T21:44+02:00"
     }
+   },
+   "result": {
+    "hours": 27,
+    "plays": 219,
+    "avg_seconds": 4.0,
+    "length": 27.2,
+    "share_watched": 0.15,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -183,6 +271,17 @@
      "video_id": "1138007365891960",
      "at": "2026-12-31T10:44+02:00"
     }
+   },
+   "result": {
+    "hours": 14,
+    "plays": 213,
+    "avg_seconds": 5.0,
+    "length": 21.4,
+    "share_watched": 0.23,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0
    }
   },
   {
@@ -207,6 +306,18 @@
      "video_id": "4846730102226663",
      "at": "2026-12-31T21:47+02:00"
     }
+   },
+   "result": {
+    "hours": 3,
+    "plays": 149,
+    "avg_seconds": 2.8,
+    "length": 26.9,
+    "share_watched": 0.1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 0,
+    "note": "early"
    }
   },
   {
@@ -214,24 +325,28 @@
    "a": "Sugar Wings",
    "b": "Mossy",
    "at": "2027-01-01T10:43+02:00",
-   "winner": null,
-   "trick": "",
+   "winner": "Mossy",
+   "trick": "her sugar dust makes him sneeze for two rounds; but sugar makes plants grow: in round three his vines catch her and she ends as his balloon",
    "file": "t1-11.mp4",
    "state": "planned",
    "caption_start": "Fight 11 of 15, QUARTER FINAL 🥊 Sugar Wings vs Mossy",
-   "note": "New fight format (PLAYBOOK, top section): three rings, referee, brawl.py"
+   "note": "New fight format (PLAYBOOK, top section): three rings, referee, brawl.py",
+   "opening": "one shot, one power, no cut for 2 seconds",
+   "test": "one ring and one clear situation in the first 2 seconds, about 23 s"
   },
   {
    "fight": 12,
    "a": "Cherry Bomb",
    "b": "Goggles",
    "at": "2027-01-01T18:43+02:00",
-   "winner": null,
-   "trick": "",
+   "winner": "Cherry Bomb",
+   "trick": "she explodes in 20 seconds and everybody waits for it; at zero nothing happens, then his own rocket chick lights the fuse; she is used to it, he is not",
    "file": "t1-12.mp4",
    "state": "planned",
    "caption_start": "Fight 12 of 15, QUARTER FINAL 🥊 Cherry Bomb vs Goggles",
-   "note": "New fight format (PLAYBOOK, top section): three rings, referee, brawl.py"
+   "note": "New fight format (PLAYBOOK, top section): three rings, referee, brawl.py",
+   "opening": "countdown",
+   "test": "a countdown with a fuse from the first second to zero"
   },
   {
    "fight": 13,

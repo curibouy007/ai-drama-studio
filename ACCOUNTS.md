@@ -3,10 +3,41 @@
 ## Pool (looked at so far; do not use again within 7 days of the date)
 Instagram: @tokyo_mokyo, @nonaandgogi, @thebeautyandthegoof (29 Dec). TikTok: @tajwalikhan575, @ai.animated.nail, @siyashow1 (29 Dec). YouTube: Togi Animated, Emot Animation (29 Dec).
 30 Dec: Instagram @never.seen.red, @bawlichirkut, @zyvex0x. TikTok @graphilestudio, @ol.scott.12012.
+1 Jan: YouTube Fight Night Ai (@FightNightAI), About text only, no numbers.
 Not looked at yet, seen in the search: IG @nexerastudioo, @unikornz101, @stickroids, @tiemaho, @krea_ai, @danta.sdiogo.
 Not our kind (do not use): @k1nal1.ai, @famouspeople.ai, @bapakpreneur, @factcinity (real fighters drawn), @fightermechanics (lessons), @gametokys (blood), Spenn (paper cut-outs), IceToon and @mibloanimation (flat 2D), @m_wrld_d / @by_m_wrld_d (real boxers drawn), Disco Rabbit (other people's characters).
 
 ## History
+### 1 Jan 2027 (17 of 25 web calls; vidIQ has 5 credits left and they stay for the other channels, next refill 27 Jan)
+**0 accounts with real numbers tonight: Facebook 0, YouTube 0, Instagram 0, TikTok 0.** Nothing filled up. Why: YouTube shorts pages come back empty, Instagram and Facebook refuse the page reader (robots.txt), TikTok search gives only discover pages.
+- One account that says of itself that it is our kind: YouTube **Fight Night Ai (@FightNightAI)**: "our original cartoon fighters", made with AI animation tools, new episodes and Shorts every week. Read from its About text only: no followers, views, lengths or videos readable, so no pattern is proved. Look again when vidIQ is filled up.
+- Seen by title only: "THE GIANT VS THE LITTLE MAN The Most Shocking Fight Ever!" (shorts/kxQOqLlHIow), "Epic Dwarf vs Fat Man Boxing Brawl!" (shorts/PZ7wWfypAV8), "Monkey vs Fox" (shorts/xe3PwA_EO6s). Titles with an unequal pair come back often in the search; that says nothing about their views.
+- Not our kind: MMA Comedy Animations (real fighters drawn), Animationworthwatching (other people's anime), Room 8 Studio (a game), "Tom vs Jerry" boxing (other people's characters).
+- Do not spend calls again until 27 Jan on instagram.com, facebook.com and youtube.com/shorts pages: all refused or empty.
+
+**Our own numbers (read 1 Jan 00:55, from Windsor's stored copy):**
+| Fight | Plays | Seconds watched | Share of the film | Replays | Reactions | Age |
+|---|---|---|---|---|---|---|
+| 1 | 273 | 5.0 | 17% of 30 s | 33 | 0 | 75 h |
+| 2 | 258 | 4.1 | 20% of 20.2 s | 24 | 1 | 62 h |
+| 3 | 209 | 3.9 | 17% of 22.9 s | 23 | 0 | 58 h |
+| 4 | 218 | 5.2 | **27%** of 19.6 s | 22 | 0 | 54 h |
+| 5 | 206 | 3.1 | 16% of 18.8 s | 22 | 2 | 51 h |
+| 6 stakes | 196 | **5.6** | 21% of 26.8 s | 18 | 1 | 34 h |
+| 7 strange rule | 221 | 4.4 | 16% of 27.3 s | 26 | 1 | 30 h |
+| 8 secret | 219 | 4.0 | 15% of 27.2 s | 33 | 1 | 27 h |
+| 9 stakes, best friends | 213 | 5.0 | 23% of 21.4 s | 23 | 1 | 14 h |
+| 10 NEW ENGINE, early | 149 | 2.8 | 10% of 26.9 s | 15 | 1 | 3 h |
+
+Total 2,162 plays, 8 reactions, 0 comments, 0 shares, **first follower of the page (31 Dec)**. Nobody has answered "which ring next" yet.
+**Weakest point:** the first two seconds. Fight 10 is only 3 hours old, so this is a hint and no verdict, but it cuts to another ring after one second with a blurred whip in between: nobody can see who is who. The three longest watched films (6, 4, 1, and 9 right behind) show ONE clear situation first.
+**Decided before making fights 11 and 12 (the engine, rings, referee and powers stay):**
+1. Fight 11 tests ONE SHOT, ONE POWER: the first 2 seconds stay in one ring without a cut: his punch, she flies away over it, his vine catches her foot. You see at once who can do what.
+2. Fight 12 tests a COUNTDOWN: "She explodes in 20 seconds", with a burning fuse and running numbers all the time. A reason to stay until zero.
+3. Both 20 to 25 s, no "ZAP" of two powers in the first second, the big number of the ring smaller than the action.
+4. Rings: fight 11 goes to the three we named (candy, haunted, ice). Fight 12 gets two new ones: under the sea and the toy box.
+5. New things: vines, sugar dust, a fuse with a clock, an explosion, soot, a rocket chick.
+
 ### 31 Dec 2026 (23 of 25 web calls; vidIQ has 0 credits until 27 Jan)
 **0 accounts with real numbers tonight: Facebook 0, YouTube 0, Instagram 0, TikTok 0.** Nothing filled up. Why: vidIQ (used the last two nights) is empty until 27 Jan 2027; TikTok refuses the page reader, YouTube pages come back empty, Instagram and Facebook results were real boxing only.
 - Seen by title only, no followers or views readable, so no pattern is proved: YouTube "The Giant Thought This Boxing Match Was Easy" (shorts/ry-ZWWZFOt8), "BOING vs CRUNCH! The Funniest Monster Fight Ever!" (shorts/0OsEh949oU4), channels Crazy Fight Club and @BoxinginCartoon.
