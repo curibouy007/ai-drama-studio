@@ -31,7 +31,7 @@ for i,e in enumerate(EV):
         f=[74,66,82,70][i%4];add(fx,thump(1.1 if big else .5,42 if big else f),t,2.3 if big else 1.35,.2*s);add(fx,slam(),t,1.2 if big else .5);add(fx,bp(nz(.09),1800,7500)*np.exp(-T(.09)*52),t,1.0)
         add(fx,crowd(1.7 if big else .7,.85 if big else .35),t+.03,1)
         if big:q=T(.9);add(fx,np.sin(6.283*np.cumsum(95*np.exp(-q*3.2)+28)/sr)*np.exp(-q*3.4),t,1.5);add(fx,boing(),t+.3*K**.5,.55)
-add=_a2
+add=lambda b,x,t,g=1,p=0:_a2(b,x,t,g*(.45 if t<ST[1]-.05 else 1.),p)
 for k,a_,b_ in FXS:
     d=b_-a_
     if k=='flames':add(fx,fade(bp(nz(d),200,2600))*(.7+.3*np.sin(6.283*13*T(d))),a_,.8);add(fx,squeak(min(d,.8),500,1500),a_,.4)
