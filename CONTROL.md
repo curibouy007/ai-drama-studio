@@ -61,7 +61,7 @@ First honest review: 5 January 2027 (one week), per account: grew, stayed or fel
 - tech.cky Instagram: the robot story "Your phone battery is YOU" got 1,573 views in under 5 hours, best before 162. Keep making this kind (one simple rule about phones/tech, one friend, a warm ending). One video is a hint, not proof.
 - BlockyCky Facebook: the last three were watched only 3.7 s, 2.5 s and 2.0 s; the best (every floor one year older) 13.3 s. Next one: show the strange rule happening in the first second, no slow set-up, a visible change every few seconds like the floors. Do not simply repeat "In this town".
 - BlockyCky TikTok: weakest growth (+112). Best so far: dad's beard 310, floors 293. Short, funny, visual change first.
-- Thump Town (31 Dec, owner: "your responsibility, fix it"): fights 1 to 9 were watched 3 to 5.7 s whatever the opening. New format from fight 10: warm 45 to 65 s stories from a town where everybody is born wearing boxing gloves, the fight is the climax. Rules on top of its PLAYBOOK. Goal: over 12 s watched; under 8 s after 3 stories = change big again.
+- Thump Town (31 Dec 17:05, owner: "it should be about FIGHTING, just improve that; change rings, put referees, think outside the box"): from fight 10 a new fight engine: another 3D ring in every round, a referee, real combinations, a camera that swings round. Never stories. Rules on top of its PLAYBOOK. Goal: 10 s watched (old best 5.7); weak numbers = a better fight, not another show.
 - Boxbux YouTube: race 1 got 1,087 views on day one; keep races there.
 
 ## Replying to comments (owner, 29 Dec 2026, 16:19: "Reply etc alone")
