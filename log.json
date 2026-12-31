@@ -3127,7 +3127,13 @@
       }
      }
     }
-   ]
+   ],
+   "blocked": {
+    "instagram": {
+     "at": "2026-12-31T13:14+02:00",
+     "reason": "Windsor lost access to Instagram @blockycky; not posted"
+    }
+   }
   },
   {
    "style": "smooth narrated, family cast",
