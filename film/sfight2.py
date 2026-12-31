@@ -6,7 +6,14 @@ a,r=sf.read('nar.wav');x=resample_poly(a,2,1);x=sosfilt(butter(2,80,'high',fs=sr
 _ad=add
 def add(b,x,t,g=1,p=0):
     if t<D-.05:_ad(b,x,t,g,p)
-add(fx,crowd(D,.13),0,1);T1=0;add(fx,crowd(1.6,.8),0,1)
+STORY='STORY=1' in open(f'stories/{EP}.py').read();T1=0
+RING=[(a[0],min(b[0],D)) for a,b in zip(SH,SH[1:]) if not a[3].get('bg')]
+if STORY:
+    for a0,b0 in RING:add(fx,crowd(max(.3,b0-a0),.10),a0,1)
+    for a,b in zip(SH,SH[1:]):
+        if a[3].get('bg')=='night':
+            for j in range(int((min(b[0],D)-a[0])/1.3)+1):add(fx,cricket(),a[0]+j*1.3,.10,.5)
+else:add(fx,crowd(D,.13),0,1);add(fx,crowd(1.6,.8),0,1)
 def peep(d=.16):t=T(d);f=2300+900*np.sin(np.pi*t/d);return np.sin(6.283*np.cumsum(f)/sr)*np.sin(np.pi*t/d)**.7*.45
 def scream(d):t=T(d);f=2100+500*np.minimum(1,t*6)+130*np.sin(6.283*17*t);ph=6.283*np.cumsum(f)/sr;return np.tanh((np.sin(ph)+.4*np.sin(ph*.5)+.25*np.sin(2*ph))*1.4)*np.minimum(1,t*30)*np.minimum(1,(d-t)*12)*.42
 for a_ in globals().get('_none',[]):pass
@@ -60,9 +67,18 @@ for i,(t0,n,k,O) in enumerate(SH):
     elif n=='win':winner(t0);add(fx,crowd(min(3.,D-t0),1.1),t0-.1,1)
     elif n=='dizzy':tweets(t0+.05)
     if n in('talk','lie','dizzy','bump') and L>.5 and not O.get('tense'):moods.append((t0,t0+L))
-A=(45,45,None,45,48,None,50,48);B=(45,None,None,45,48,None,43,None);C=(48,48,55,None,53,None,52,50);t=0
-W=next(s[0] for s in SH if s[1]=='win')
-for a0,b0 in moods+[(D,D)]:
-    if a0-t>.25:drum(t,min(a0,D)-.02,156,C if t<=W<a0 else A,1.0)
-    if b0>a0:drum(a0,b0-.02,104,B,.55)
-    t=b0
+if STORY: # warm music under the voice; drums only while they fight
+    for a,b,bpm,bass,mel,g in globals().get('MUSIC') or json.load(open(f'episodes/{EP}_talk.json'))['music']:
+        a,b=[ST[x] if isinstance(x,int) else D if x=='end' else x for x in(a,b)]
+        if bpm:seq(a,b-.05,bpm,bass,mel,g)
+        else:drum(a,b-.05,150,bass,g)
+    for a,b in zip(SH,SH[1:]):
+        if a[1]=='slip':[add(fx,squeak(.18,700,1200),a[0]+a[3].get('P',.95)*(j+.5),.5) for j in range(int((b[0]-a[0])/a[3].get('P',.95)))]
+        if a[1]=='bump' and a[3].get('bg'):pass
+else:
+    A=(45,45,None,45,48,None,50,48);B=(45,None,None,45,48,None,43,None);C=(48,48,55,None,53,None,52,50);t=0
+    W=next(s[0] for s in SH if s[1]=='win')
+    for a0,b0 in moods+[(D,D)]:
+        if a0-t>.25:drum(t,min(a0,D)-.02,156,C if t<=W<a0 else A,1.0)
+        if b0>a0:drum(a0,b0-.02,104,B,.55)
+        t=b0

@@ -1,11 +1,22 @@
 # Thump Town (animated boxing tournament)
 Project of the owner (Curio, Zimbabwe, phone only), 28 Dec 2026. Separate from BlockyCky, tech.cky, Boxbux and storytime007: no shared characters, accounts or schedules.
 **The owner wrote "post" on 28 Dec 2026, 21:34: daily fights are on, without asking him each time. 21:44: "From now on you do all this automatically": make, check, post, learn, no questions. 29 Dec 16:12: "Your job is to maximise views, you don't have to ask if it helps us achieve our goals."**
-## Focus now (31 Dec 2026, 01:00, from real numbers; replace when newer numbers disagree)
-- Seconds watched: fight 6 STAKES 5.7 (best), fight 4 5.2 (27%, best share), 1 5.0, 7 STRANGE RULE 4.5, 2 4.1, 3 3.9, 8 SECRET 3.1, 5 3.1. 6 to 8 were only 3 to 10 hours old: read them again on 1 Jan.
-- No opening beat 6 s, so the format changes from fight 9: ONE story through the tournament. Each winner carries something of the loser into the next fight; openings are stakes about a person; 22 to 25 s. Story so far: Big Ginger and Big Blink are best friends, Ginger promised to win it for both. Judge fights 9 and 10 against 5.7 s and 27%.
-- vidIQ has 0 credits until 27 Jan: the niche check has no numbers from it until then (see ACCOUNTS.md, 31 Dec).
-Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
+## NEW FORMAT FROM 31 DEC 2026: STORIES, NOT FIGHTS. This section wins over everything below it.
+The owner, 31 Dec 14:36: "Thump Town is your responsibility, so fix it."
+**Why:** fights 1 to 9 all got 178 to 273 plays and were watched 3 to 5.7 s. Three openings were tested and none helped, because every video was the same: one ring, two poses, "round one, two, three", two strangers. On the same platform the stories that took off were told by one person, warm, 60 to 70 s, and watched 13 to 26 s.
+**The show now: the town where everybody is born wearing boxing gloves, and they never come off.** One fighter tells what happened to him or her. The tournament goes on exactly as before (16 fighters, 3 rounds, results fixed, winner moves on), but the fight is the CLIMAX of a story about a person, about a third of the film.
+1. 45 to 65 s. One narrator in the first person (the fighter's own voice, a little lower: who "n" in the talk file), warm, simple words, one thought per sentence.
+2. Sentence 1 = something strange that is true in this town, said, written big and VISIBLE in frame 1. Gloves make ordinary things hard: holding a hand, writing a letter, petting a chick, waving, tying shoes, a baby's first glove.
+3. By second 12 we know what the narrator wants or fears. Then the opponent, who also has a reason and is never just an enemy.
+4. Rounds one and two short (2 s each). The turn: the narrator sees something in the other one's face. Round three decides it in an unexpected, gentle or funny way.
+5. End outside the ring with one warm picture and one last funny line. No question, no "next fight" card.
+6. A new picture every 1.5 to 3 s, at least three places. Never tell the same rule or the same turn twice; the gloves are the world, not the plot.
+7. Different from BlockyCky: never "In this town", no family of Cky, own voices, gloves in every story.
+Caption: number and names as before, then the story in one or two sentences, then "Send this to ..." and two tags: #animation #friendship (or #family).
+**Model: fight 10** (`episodes/n10_talk.json` with its own "music", `stories/n10.py`). `STORY=1`; per shot `bg='street'|'night'|'home'` (made by `python3 town.py`, more places can be painted there) and `cast='n04'` = other fighters for that shot (their cut must exist); `bars=1` only in fight shots. New shots: stand (who, x, z, y, show = lifts the own gloves), slip (try to hold hands), sad (tear). The two casts need prep2.py, bgfix.py; then mix2.py as below (fight 10: `HUE="B:gloves:145:12:40:90:0" EP=n10 python3 mix2.py n04:A n03:A:flip n04`). Look at `fight2.py sheet` before filming; 52 s take about 30 minutes in the background.
+Sound in stories: `film2.sh` keeps the voice above punches and music by itself; `check.sh` makes the smaller file (about 25 MB). Next time give `bump` an `arm='B'` when a glove is lifted far (small gap in fight 10).
+**Per day:** 2 stories. Post times 10:43 and 18:43 from 1 Jan (evening is when Facebook carried the other channel's hits); decide again from our own numbers.
+**Judge after 24 h:** seconds watched first (old best 5.7 s), then plays (old 178 to 273), likes, shares, follows. Goal of this format: over 12 s watched. If the first 3 stories stay under 8 s, change big again (voice, length, or the look itself) and write why here.
 
 ## Accounts
 - Facebook Page "Thump town" = facebook_organic 1525531440645825 (Windsor). YouTube: channel not created yet (Google is checking the owner). When it exists: not made for kids.
@@ -19,7 +30,7 @@ Before making a video also read "Focus from the numbers" in CONTROL.md on branch
 Tournament 1: 1 Viper - Big Ginger | 2 Mischief - Big Blink | 3 Triple Vision - Mane Event | 4 Lil Twig - Tusk | 5 Uno - Sugar Wings | 6 Stormy - Mossy | 7 Cherry Bomb - Tangerine Tank | 8 Scales - Goggles. Quarter finals 9-12: winners 1-2, 3-4, 5-6, 7-8. Semi finals 13-14, final 15.
 Tournament 2: Half Horn - Miss Stampede | Plum Crazy - Ram Jam | Third Eye - Blue Monday | Firecracker - Grins | Captain Worry - Stinger | Sour Apple - Daisy Doom | Hoofbeat - Lady Riot | Lunchbox - Queen Claw. Before use: Blue Monday, Grins and Captain Worry need other colours (too close to a film character, the owner was told); paint out the drink logo on Firecracker and Lady Riot.
 Plan: 4 fights a day in round one, then 2 a day down to the final (owner). Dates and times are in log.json.
-## Make run (tools renewed 29 Dec: from fight 2 on use the files that end in 2)
+## Make run (technique; the format is in the section on top) (tools renewed 29 Dec: from fight 2 on use the files that end in 2)
 1. `film/setup.sh` once. Pictures: film/art (1152x2048, left fighter A, right fighter B).
 2. **Cut** (2 minutes): `gloves/nXX.py` holds the four glove outlines, measured by hand on a crop from x 60-1140, y 600-1080 enlarged 1.8x with a grid (so x = 60 + X/1.8, y = 600 + Y/1.8). `EXTRA` adds parts the cut-out model misses (shoes, tail, wings), `PAINT` removes brand-like marks, `OVER=1` when A's glove lies over B. `EP=nXX python3 prep2.py`, look at build/prep_nXX.jpg.
    **Rig** rigs/nXX.py: crops of the faces (A from 230,440; B from 660,430; 280 px, 3.5x, line every 20 px): lip line, eye outlines, brows, `lidp` = skin above an eye, `hurtk` (how much the smile bends down), `smile` for a fighter with a sad mouth, `CLOTH_` = plain cloth without seam or pocket, `TEXK={'A':.3,'B':.3}` keeps sleeves smooth, `SHO` = where an arm starts if the usual place shows a gap.

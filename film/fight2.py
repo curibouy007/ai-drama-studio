@@ -31,6 +31,19 @@ def flashes(o,t,k): # the crowd: phone flashes, more of them after a big hit
         u=(t*1.3+rnd(i*13))%1;j=int(t*1.3+rnd(i*13))*17+i
         if u<.16*k:x,y=rnd(j)*1080,520+430*rnd(j*3);r=np.hypot(uu-x,vv-y);o=o+(np.exp(-(r/9)**2)*220+np.exp(-(r/46)**2)*60)[...,None]*(1-u/(.16*k))
     return o
+STORY=globals().get('STORY',0);TOWN={};CASTS={};_NOW=['']
+TINT={'street':(.90,.97,1.06),'night':(1.02,.80,.74),'home':(.84,.93,1.04)}
+def place(o):
+    if o not in TOWN:
+        b=cv2.imread(f'lay/town/{o}.png');b=cv2.copyMakeBorder(b,0,0,0,0,cv2.BORDER_REFLECT);TOWN[o]=[b,cv2.GaussianBlur(b,(0,0),7),cv2.GaussianBlur(b,(0,0),12)]
+    return TOWN[o]
+def cast(e): # another pair of fighters for one shot: all tables are changed in place
+    if e==_NOW[0]:return
+    if '' not in CASTS:CASTS['']=dict(LAY=dict(LAY),F=dict(F),SHUT=dict(SHUT),GC=dict(GC),FC=dict(FC),SHOU=dict(SHOU),LX=dict(LAY_X),TX=dict(TX),STR=dict(STR))
+    if e not in CASTS:
+        import subprocess as sp_,pickle
+        f_=f'build/cast_{e}.pkl';env_=dict(os.environ,EP=EP,CASTOF=e);os.path.exists(f_) or sp_.run([sys.executable,'castof.py',e,f_],check=True,env=env_);CASTS[e]=pickle.load(open(f_,'rb'))
+    q=CASTS[e];[a.clear() or a.update(q[n_]) for a,n_ in((LAY,'LAY'),(F,'F'),(SHUT,'SHUT'),(GC,'GC'),(FC,'FC'),(SHOU,'SHOU'),(LAY_X,'LX'),(TX,'TX'),(STR,'STR'))];_NOW[0]=e
 def shot(t):i=max(i for i,s in enumerate(SH) if t>=s[0]);return i
 BIRD_G='B1';BIRDY=globals().get('BIRDY',lambda t,n,q,K:None)
 LAY_X={k:(lambda c:(float(c.min()),float(c.max())))(np.where((LAY[k][...,3]>128).any(0))[0]) for k in('A1','A2','B1','B2')}
@@ -70,7 +83,7 @@ def phrase(o,t):
     for w in c_:on=t>=w[0]-.02;d.text((x,1480),w[2],font=f,fill=CAP[w[3]] if on else '#ffffff',anchor='lm',stroke_width=int(sz*.13),stroke_fill='#110c18');x+=f.getlength(w[2]+' ')
     return np.asarray(im)[...,::-1].astype(np.float32)
 def frame(fi):
-    t=fi/30;si=shot(t);t0,n,k,O=SH[si];q=t-t0;L=SH[si+1][0]-t0 if n!='lie' or SH[si+1][1]!='end' else D-t0;K=cl(q/L);sh=0;dof=1;pre=[];post=[];tw=0;order=[k] if k else ['A','B'];wide=0;lying=0;rp=0.;fl=.6;e=env(t)
+    t=fi/30;si=shot(t);t0,n,k,O=SH[si];cast(O.get('cast',''));bg_=O.get('bg','');BGs=place(bg_) if bg_ else engine.BGs;q=t-t0;L=SH[si+1][0]-t0 if n!='lie' or SH[si+1][1]!='end' else D-t0;K=cl(q/L);sh=0;dof=1;pre=[];post=[];tw=0;order=[k] if k else ['A','B'];wide=0;lying=0;rp=0.;fl=.6;e=env(t)
     P={x:dict(t=t,br=.0065*S(t*3.4+i),sh=.012*S(t*2.1+i*2),rot=.037*S(t*2.2+.6+i),hy=3*S(t*3.4+i),lag=S(t*2.2+i),mouth=talk(x,t),lid=lid(t,BL[x]),brow=.22*S(t*2.3+i),ang=.1) for i,x in enumerate('AB')}
     GL={x:{x+'1':dict(x=5*S(t*4.3+i),y=9*S(t*4.3+1+i),r=.05*S(t*4.3+i)),x+'2':dict(x=5*S(t*4.3+2+i),y=9*S(t*4.3+3+i),r=.05*S(t*4.3+2+i))} for i,x in enumerate('AB')}
     if EP=='n05':P['B']['wing']=.25*S(t*9)
@@ -98,6 +111,7 @@ def frame(fi):
         for i,x in enumerate('AB'):P[x].update(knee=26*abs(S(q*8.5+i)),hip=20*SG[x]*S(q*8.5+i),turn=.5*S(q*8.5+i),ang=.7)
         i=O['line'];s_='ROUND '+O['n'];tq=t-ST[i]
         if tq>=0:post.append(lambda o:text(o,s_,540,1190,132,'#ffd23e',max(.3,float(back(cl(tq/.16))))))
+        if STORY and q<.05:pass
         for x in O.get('dizzy',''):P[x].update(lid=.35+.1*S(t*4),sh=P[x]['sh']+.02*S(t*3))
     elif n=='jab':
         gn='A2' if k=='A' else 'B1';cx,cy,z=mix(fx_-20*s,fx_+30*s,K),mix(fy_+110,fy_+170,K),mix(1.5,1.62,K);p.update(ang=.9,mouth=(.75*ss(0,.4,K),-.5),rot=p['rot']+.08*K*s);w=ss(0,.3,K)*(1-ss(.3,.42,K));S_=1+12*cl((K-.36)/.64)**2.6
@@ -187,16 +201,30 @@ def frame(fi):
         if O.get('next'):
             tq=q-O.get('nt',0)
             if tq>0:post.append(lambda o:text(text(o,'NEXT FIGHT',540,250,58,'#ffd23e',max(.3,float(back(cl(tq/.18))))),NEXT[0]+' vs '+NEXT[1],540,325,58 if len(NEXT[0]+NEXT[1])<17 else 44,'#ffffff',max(.3,float(back(cl(tq/.18))))))
+    elif n=='stand': # one or two people standing somewhere, whole figure; z, zz = zoom at start and end, x = who is in the middle
+        wide=1;order=O.get('who',['A','B']);dof=O.get('dof',0);cx=mix(O.get('x',576),O.get('xx',O.get('x',576)),K);z=mix(O.get('z',1.),O.get('zz',O.get('z',1.)*1.08),K);cy=O.get('y',1010)
+        for x in order:P[x].update(hip=9*SG[x]*S(t*2.2+(x=='B')),knee=7*abs(S(t*2.2)),lid=P[x]['lid'],hurt=O.get('hurt',{}).get(x,-F[x].get('smile',0)),brow=O.get('brow',{}).get(x,.3),ang=O.get('ang',{}).get(x,.1))
+        if O.get('show') : # looks at the own gloves: they come up and shake, and stay on
+            u=ss(.15,.5,q);[GL[O['show']][m].update(y=-(70+16*S(t*8))*u,r=.22*S(t*17)*u*(1 if m[1]=='1' else -1)) for m in GL[O['show']] if not (m=='A2' and 'A' in STR)]
+    elif n=='slip': # they try to hold hands: the gloves meet, squeeze and slide off
+        wide=1;order=['A','B'];dof=0;Q=O.get('P',.95);u=(q%Q)/Q;w=ss(.05,.38,u)*(1-ss(.62,.95,u));sl=ss(.45,.62,u);cx,cy,z=576,mix(930,900,K),mix(1.2,1.34,K);yb=min(GC['A2'][1],GC['B1'][1])+20
+        for x,gn in(('A','A2'),('B','B1')):
+            sg=SG[x];r_=(GC[gn][0]-LAY_X[gn][0]) if x=='B' else (LAY_X[gn][1]-GC[gn][0]);GL[x][gn].update(x=(584-sg*(r_-14)-GC[gn][0])*w+sg*34*sl*w,y=(yb-GC[gn][1])*w+(62 if x=='A' else -58)*sl*w,r=sg*.3*sl*w);P[x].update(brow=1.,ang=-.9,hurt=.6)
+        pre.append(('arm','B',SHOU['B1'],(GC['B1'][0]+GL['B']['B1']['x'],GC['B1'][1]+GL['B']['B1']['y']+88),w));bk_=(q%Q)-.45*Q;post.append(lambda o:pow_(o,bk_,O.get('word','BONK!'),540,560,84,(150,120,90),'#ffffff'))
+    elif n=='sad': # close, eyes down, one tear
+        cx,cy,z=fx_-20*s,mix(fy_+50,fy_+30,K),mix(O.get('z',1.9),O.get('z',1.9)*1.12,K);dof=2;p.update(lid=.34+.05*S(t*1.7) if n else 0,ang=-1.25,brow=1.15,hurt=.8,rot=p['rot']*.4-.05*s)
+        if O.get('tear',1):
+            ex_=F[k]['eyes'][0 if k=='B' else -1];u=cl((q-.35)/1.5);xt,yt=scr(np.mean(ex_[0])+6*s,max(ex_[2])+4+135*u**1.4);pre.append(lambda o:drop(o,xt,yt,.95*z*min(1,u*5)) if 0<u<1 else o)
     elif n=='peek': # something lives in the glove
         gx,gy=GC['B1'];cx,cy,z=gx+6,gy-mix(52,70,K),mix(O.get('z',2.15),O.get('z',2.15)*1.14,K);dof=2;g=GL['B'];order=['B'];wg=O.get('wig',1);g['B1'].update(x=6*S(t*31)*wg*(S(t*5)>-.2),y=0,r=.07*S(t*27)*wg*(S(t*5)>-.2));P['B'].update(rot=0,hy=0)
     elif n=='scream': # the smallest one is the loudest
         wide=1;order=['A','B'];dof=1;gx,gy=GC['B1'];w=ss(0,.12,q);cx,cy,z=mix(576,600,w),mix(900,850,K),mix(1.25,1.4,K);P['A'].update(rr=0,sh=-.13*w,rot=-.20*w,hx=-26*w+5*S(t*70)*w,lag=-3.2*w+.7*S(t*60)*w,shut=1.,hurt=1.,brow=1.2,mouth=(.5,.5));P['B'].update(shut=1.,brow=1.,rot=.08*w,hurt=.5);sh=16*w;xs,ys=scr(gx-60,gy-150);pre.append(lambda o:rings(o,q,xs,ys));post.append(lambda o:text(o,O.get('word','PEEP!'),540,470+8*S(q*50),190,'#ffd23e',max(.3,float(back(cl(q/.12))))));fl=2
-    if n not in('fall','lie','launch','bump','peek','scream') and len(order)==1:cx=min(cx,1150-540/z) if k=='B' else max(cx,2+540/z)
+    if n not in('fall','lie','launch','bump','peek','scream','stand','slip') and len(order)==1:cx=min(cx,1150-540/z) if k=='B' else max(cx,2+540/z)
     ox,oy=sh*S(t*97),sh*S(t*121+1);X=(uu-540+ox)/z+cx;Y=(vv-960+oy)/z+cy
     zb=max(1.0+(z-.9375)*.62,.95);bx=576+(cx-576)*.62;by=1010+(cy-1010)*.62
     if lying:
         zb,bx,by=1.25,560,1760;o=cv2.remap(BGs[2],((uu-540)/zb+bx).astype(np.float32),((vv-960)/zb+by).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(np.float32)*.8;X,Y=rot(X,Y,cx,cy,1.18*s)
-    else:o=cv2.remap(BGs[dof],((uu-540+ox*.6)/zb+bx).astype(np.float32),((vv-960+oy*.6)/zb+by+rp*S(uu*.006)).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(np.float32);o=flashes(o,t,fl)
+    else:o=cv2.remap(BGs[dof],((uu-540+ox*.6)/zb+bx).astype(np.float32),((vv-960+oy*.6)/zb+by+rp*S(uu*.006)).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(np.float32);o=flashes(o,t,fl) if not bg_ else o
     o*=.93+.07*S(t*2.3)
     if wide and n!='fall':
         for x,ex,ey,ew in(('A',120,1868,130),('A',410,1772,150),('B',745,1745,160),('B',1060,1868,140)):fd=1-.5*min(1,-P[x].get('dy',0)/540);o*=(1-.55*fd*np.exp(-((X-ex)/ew)**2-((Y-ey)/20)**2))[...,None]
@@ -205,7 +233,7 @@ def frame(fi):
         p_,g_=P[x],GL[x];X_,Y_=X,Y
         if 'fly' in p_:
             dx_,dy_,sc_,ro_=p_['fly'];xc,yc=F[x]['foot'][0],1150.;X_,Y_=rot((X-xc-dx_)/sc_,(Y-yc-dy_)/sc_,0,0,ro_);X_,Y_=X_+xc,Y_+yc
-        q_,rx,ry=body(o,x,X_,Y_,p_);ar=next((a for a in pre if isinstance(a,tuple) and a[0]=='arm' and a[1]==x),None);up=next((a for a in pre if isinstance(a,tuple) and a[0]=='up'),None);G=[(m,glove(o,m,rx,ry,g_[m])) for m in g_]
+        q_,rx,ry=body(o,x,X_,Y_,p_);tn_=np.array(TINT.get(bg_,(1,1,1)),np.float32);q_[...,:3]*=tn_;ar=next((a for a in pre if isinstance(a,tuple) and a[0]=='arm' and a[1]==x),None);up=next((a for a in pre if isinstance(a,tuple) and a[0]=='up'),None);G=[(m,glove(o,m,rx,ry,g_[m])*np.append(tn_,1)) for m in g_]
         if not ar and not up:
             for m,gq in G:
                 if g_[m].get('s',1)<2:sd=cv2.GaussianBlur(cv2.resize(gq[...,3],(W//4,H//4)),(0,0),5*z/1.7);sd=cv2.resize(sd,(W,H));q_[...,:3]*=(1-.42*cv2.warpAffine(sd,np.float32([[1,0,6*z],[0,1,15*z]]),(W,H))/255)[...,None]
@@ -224,7 +252,7 @@ def frame(fi):
         elif pz[0]=='smoke' and pz[1]>0:
             b=pz[1]
             for i in range(12):x=(pz[2]+(i-5.5)*120+(i-6)*90*b-cx)*z+540;y=(1850-110*rnd(i)*b*3-cy)*z+960;rr=(70+260*b*(.6+rnd(i*3)))*z;o=mix(o,np.array([205,196,212.]),(np.exp(-((uu-x)**2+(vv-y)**2)/(rr*rr+1))*.55*cl(1-b/.8))[...,None])
-    if not lying:
+    if not lying and not bg_:
         b=np.exp(-((uu-(150+vv*.35)+40*S(t*.8))/(70+vv*.13))**2)*cl(1-vv/1500)**1.3;b2=np.exp(-((uu-(960-vv*.33)+40*S(t*.7+2))/(70+vv*.13))**2)*cl(1-vv/1500)**1.3;o=255-(255-o)*(1-b[...,None]*np.array([.05,.13,.24]))*(1-b2[...,None]*np.array([.24,.15,.07]))
     du=np.zeros((H//2,W//2),np.float32)
     for i in range(46):x=(rnd(i)*W+t*(14+30*rnd(i*3))+30*S(t*.9+i))%W;y=(rnd(i*5)*H-t*(16+36*rnd(i*7)))%H;cv2.circle(du,(int(x/2),int(y/2)),1+int(3*rnd(i*9)**3),float(.25+.6*rnd(i*11)),-1,cv2.LINE_AA)
@@ -239,9 +267,9 @@ def frame(fi):
     if t<TITLE and not HOOK: # both names, big, from the very first frame
         o*=(1-.62*np.exp(-((vv-1400)/200)**2))[...,None];s1=1+.10*(1-cl(t/.15));o=text(o,f'FIGHT {NO}',540,1225,56,'#ffd23e',s1);o=text(o,NA,540,1322,min(150,int(1180/len(NA))),CAP['A'],s1);o=text(o,'VS',540,1412,58,'#ffffff',s1);o=text(o,NB,540,1502,min(150,int(1180/len(NB))),CAP['B'],s1)
     for f_ in post:o=f_(o)
-    if t>=TITLE and n not in('lie','win','bump'):o=bars(o,t)
+    if (O.get('bars') if STORY else t>=TITLE) and n not in('lie','win','bump'):o=bars(o,t)
     w=next((w for w in WORDS if w[0]<=t<w[1]),None)
-    if HOOK:o=phrase(o,t)
+    if HOOK:o=phrase(o,t) if not (STORY and any(a_<=t<b_ for a_,b_,_ in HOOK)) else o
     elif w and w[3]!='ann':o=text(o,w[2],540,1480,104 if len(w[2])<9 else 84,CAP[w[3]],.82+.18*float(back(cl((t-w[0])/.09))))
     o=mix(o,255.,tw);ix,iy=int(rnd(fi)*63),int(rnd(fi*3)*63);o+=GR[iy:iy+H,ix:ix+W][...,None]*4.2
     return o.clip(0,255).astype(np.uint8)
