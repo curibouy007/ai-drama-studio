@@ -3126,7 +3126,12 @@
    "metrics": {},
    "youtube": "waiting",
    "cast": "family + street",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "id": "2347516472702435",
+     "at": "2026-12-31T09:14+02:00"
+    }
+   },
    "id": "ep17",
    "name": "In this town, it is illegal to wave goodbye only once",
    "seconds": 63.6,
