@@ -3073,13 +3073,18 @@
    ],
    "status": "ready",
    "metrics": {},
-   "youtube": "waiting",
+   "youtube": "posted",
    "cast": "family + street",
    "format": "in this town",
    "posts": {
     "tiktok": {
      "id": "posted, no id returned",
      "at": "2026-12-30T11:40+02:00"
+    },
+    "youtube": {
+     "id": "zqNP42b-hYI",
+     "at": "2026-12-31T19:41+02:00",
+     "via": "vidiq"
     }
    },
    "id": "ep16",
