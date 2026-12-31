@@ -25,23 +25,23 @@ combine what all four sides show into a separate list per platform; each new vid
 - **Facebook:** no confirmed page yet. Look for the names above on Facebook first (same makers often post there), then "in this town" reels.
 - The whole niche now uses "In this town / In this world, every..." as first line. **USE IT (owner, 27 Dec 2026: reach comes first).** The opening is a common format; the rule, story, characters and pictures stay our own.
 
-## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, 4 rows replaced and 1 updated on 28 Dec, 4 replaced on 29 Dec, 4 replaced and 1 updated on 30 Dec; real numbers; views against the account's own middle value)
+## Breakout videos in OUR niche, last 3 weeks (vidIQ, 27 Dec 2026, 4 rows replaced and 1 updated on 28 Dec, 4 replaced on 29 Dec, 4 replaced and 1 updated on 30 Dec, 3 replaced and 1 updated on 31 Dec; real numbers; views against the account's own middle value)
 | Where | Account (followers) | First line / title | Views | x normal |
 |---|---|---|---|---|
 | Instagram | storytelling101tv (16.8K) | "In this town, your mum feels the cold so you never do" (24 Dec; caption: send this to the person who always asks if...) | **3.1M in 6 days** (nearly stopped growing) | 86x |
 | TikTok | inmytownstoriesz (18.3K) | seven seals in order, each gives power, 483 s (26 Dec) | 1.3M | 323x |
-| Instagram | _omegastudio_ (1.6K) | "In this world, you can only say I love you three times in your life" (posted 22 Dec) | **850.1K** | **150x** |
+| TikTok | dim.brainrot (19.4K) | "In this town 1 million of us pretend to be [a monster]'s mom", 80 s (29 Dec) | **2.8M in 2 days** | **572x** |
 | Instagram | carusoinc_robloxian (5.6K) | "My dad let me live. Then I found out why" (part 2; 25 Dec; violent, not for us) | **2.4M** | **320x** |
 | Instagram | hypoverse.exe (**75**) | "In this town, if you beat someone at chess, you get to give them one command" (25 Dec) | 240.2K | 105x |
 | Instagram | almostgoodbyetv (**140**) | "I'm not nine. I'm eighty-one" (29 Dec) | 80.2K in 1 day | 3.6x |
-| Instagram | blox_tales_ (21.2K) | "In this town everyone has a red string on their wrist that goes straight up into the clouds" (24 Dec) | 1.1M | 19x |
+| Instagram | inthistown.ys (2K) | "In this town, once a year, it rains paint" (29 Dec) | 350.2K in 2 days | 9.2x |
 | TikTok | bmnoq.hocpc (16.7K) | "In my house, a marker that runs dry goes straight into the trash", told by the marker, 153 s (27 Dec) | **1.9M** | **2,098x** |
 | TikTok | in_this_town_hq (16K) | "I love pickles" (one story from "her side"), 98 s (27 Dec) | **1.5M** | **441x** |
 | TikTok | good_300866 (11.1K) | "In this town you get whatever rhymes with your name", 114 s (26 Dec) | 376.8K | 24x |
 | TikTok | hamzatiktokaccoun1 (11K) | "When a giant itches, we scratch", 119 s (25 Dec) | 757.3K | 107x |
-| TikTok | eaglemoneyy (11.7K) | "If your favorite colors make brown, you can never date", 178 s (24 Dec) | 687.2K | 75x |
+| TikTok | eaglemoneyy (12K) | "If your favorite colors make brown, you can never date", 178 s (24 Dec) | 717.2K | 78x |
 | YouTube | Flookus (168K) | "Mother May I", 2:33 | 8.2M | 15x |
-| YouTube | TeamDeam (1.1M) | name rule, 2:53 | 2.4M | 0.6x |
+| TikTok | dystoriaafx (64.9K) | "In this town, everybody plays Truth or Dare the night you turn 16", 170 s (27 Dec) | 2.2M | 2.7x |
 | YouTube | FakerUp's Basement (291K) | "I Broke Down The Wall", 2:02 | 632.1K | 15x |
 | YouTube | yukcen (230) | "Everyone Has a Timer Above Their Head", 0:57 | 26.8K | 59x |
 
@@ -68,9 +68,14 @@ combine what all four sides show into a separate list per platform; each new vid
 14. **The first sentence can turn the picture around** (what we see is not what is true): 80.2K in a day from 140 followers. One clip, a promising idea, not proof. Our way: a warm family surprise, no illness.
 15. **TikTok length holds a third time:** all 12 TikTok results run 94-483 s, 10 of them 94-163 s. The 90 s+ test in the 11:37 slot is still open.
 
-Do not make (since 30 Dec: marker that runs dry, pickles and the stranger on the train, seven seals, man who thinks he is nine, floating when somebody misses you, never say mom to the giant baby, boat made of people, one wing each, stone hand against the avalanche, town where it always rains, grandma who trains you in secret, monster that adds a word, town that never lands, city inside one shadow; since 29 Dec: red strings between people, forest from a promise, footprints in flour, giant holding the dam, half fire half ice town, happiest memory at the funeral, truth or dare at 16, people being the sun, colours that decide love, biting nutcracker for liars, people losing faces, gold and black hands, blindfold town, fountain pennies, never saying goodbye; and since 29 Dec also the list in the history of 29 Dec): timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+**New on 31 Dec (search of posts since 24 Dec, 24 results; pattern only):**
+16. **A whole town works together to pretend to be ONE thing**: today's biggest breakout, 2.8M in 2 days (572x), and a second account with the same shape got 522.9K (7.1x). The disguise is complete in frame one, and the viewer waits for it to break. Our way: one family or street keeps up a kind trick for one person. Our own trick, no monster, no sun, no chameleon.
+17. **One simple colour event over the whole town, understood without sound**: 350.2K in 2 days from 2K followers (9.2x) on Instagram, 354.5K (4.5x) on TikTok. Our way: one strong colour change in the first frame, with a family reason behind it.
+18. **TikTok length holds a fourth time:** all 12 TikTok results run 80-178 s, and the biggest is the shortest (80 s). So aim the long video at about 80 s, not longer for its own sake.
 
-**vidIQ is connected (free plan: 150 credits a month, 18 left on 30 Dec after the search, renews 27 Jan).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
+Do not make (since 31 Dec: pretending to be a monster's mother, raining paint, dots painted on the city, everyone is an actor except one kid, holding up the sky, losing a letter of your name, the mayor's daughter nobody may see, returning your parents or children; since 30 Dec: marker that runs dry, pickles and the stranger on the train, seven seals, man who thinks he is nine, floating when somebody misses you, never say mom to the giant baby, boat made of people, one wing each, stone hand against the avalanche, town where it always rains, grandma who trains you in secret, monster that adds a word, town that never lands, city inside one shadow; since 29 Dec: red strings between people, forest from a promise, footprints in flour, giant holding the dam, half fire half ice town, happiest memory at the funeral, truth or dare at 16, people being the sun, colours that decide love, biting nutcracker for liars, people losing faces, gold and black hands, blindfold town, fountain pennies, never saying goodbye; and since 29 Dec also the list in the history of 29 Dec): timer above the head, one year older per phone check, shadow a day ahead, name rules, mum feels the cold; since 28 Dec also: three "I love you"s, chess commands, no mirrors, shadow soldier, town pulled together by a zipper, puzzle-cube town, falling into the sky, red hands for thieves: already used by others.
+
+**vidIQ is connected (free plan: 150 credits a month, 15 left on 31 Dec after the search, renews 27 Jan; the monthly ones are used up, vidIQ gives 20 free credits a day when claimed with vidiq_daily_credits_claim, which costs nothing).** The task "BlockyCky vidIQ daily" makes ONE search a day (5 credits) and writes the result here; the make run has no vidIQ tools and reads this table first, then uses at most 10 web calls for Facebook and YouTube. Never buy credits.
 
 ## Formula now (27 Dec 2026)
 
