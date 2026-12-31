@@ -7,6 +7,14 @@ and never touch its scheduled tasks. Only branches `blockycky` and `blockycky-vi
 The owner (Curio, Zimbabwe) asked for: 2 posts a day, no approval needed, posting times that move with the numbers,
 and reels that keep improving by studying successful accounts in the niche.
 
+## End-of-year review (31 Dec 2026, 17:45, all four accounts)
+75,145 views in total, 860 likes. Facebook 36,859 (17 videos), YouTube 22,266, Instagram 13,614, TikTok 2,406. Followers: YouTube 14, TikTok 11, Facebook about 11 (30 Dec), Instagram 2.
+- Facebook: the last four long warm stories all passed 5,500 (ep12, ep13, ep15, ep17: 5,583 / 8,120 / 6,867 / 6,717; 19-26 s watched), at 09:13 and 19:37. Everything at 13:13 stayed at 209-321: drop that slot.
+- Instagram: 21:13 gave four of five above 1,250; long warm 1,254-1,766 there. Short ones since 27 Dec 141-230.
+- YouTube: steady 1,211-2,471; the two best are long warm stories at 15:37, but other videos at 15:37 were ordinary, so the kind matters more than the hour. ep08 got 3 views at 23:43.
+- TikTok: the five best are all short and at 11:37 (228-311). Long ones 12-179.
+- Weak point: views do not become followers. January goal: more returning viewers (two-part stories, same characters), judged by new followers per 1,000 views.
+
 ## Focus now (31 Dec 2026, 02:15, from real numbers; replace when newer numbers disagree)
 - Facebook: long, warm "In this town" stories explode here: ep13 8,059 plays (26.1 s watched, 85 reactions, posted 09:13), ep12 5,557 (24.1 s, 74 reactions, 19:37). All short ones since ep04 stay at 261-320. **Never judge Facebook before 24 hours: ep12 had 268 plays after 6.6 hours.** ep15 had 305 after 6.6 h with 13.5 s watched: still open.
 - Instagram: long and warm at 21:13: 1,766, 1,581 (in 5 h), 1,254. Short ones 141-230 in every slot, now also ep14 at 17:13 (144).
