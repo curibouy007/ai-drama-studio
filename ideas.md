@@ -3,6 +3,7 @@
 ## Anime and movie stock (one every night from 30-31 Dec; our own worlds, see PLAYBOOK "ANIME AND MOVIE ACTION STORIES")
 
 **FIRST: life stories in first person (owner's own format, 30 Dec; order V1 to V5)**
+**V1 part 1 = ep18 (31 Dec). NEXT: V1 part 2 = ep19, first thing on 1 January; see "PART 2 IS OWED" in PLAYBOOK.md.**
 V1. **"I was born in a village where everyone had magic. Everyone except me."** (FIRST, two parts; replaces the lantern version)
    At fifteen every child gets a magic book, and it chooses its owner. Fire books, wind books, a book of thunder for Nib. Mine came last. I opened it: every page was empty. The whole hall laughed; only my little sister clapped. I went to the test for the Night Knights anyway, and trained every day with my hands. I failed it. That night something came that reads books, and every spell it read was gone. The knights fell one by one, their pages white. It took my sister's book, then it reached for mine. There was nothing to read. So I took a pencil and wrote my own first spell. One word: "ENOUGH."
    Payoff part 1: the empty book shuts on the monster and holds it. The knights kneel. Last second: a second word appears on his page, and it is not his handwriting. Part 2: who is writing back.
@@ -51,7 +52,7 @@ F. **"My dad was known as the scariest man in our street."** Picture: he is asle
 G. **"Nobody in school had ever seen the new kid smile."** Nib finds out why, and stays anyway. Friendship story, no romance. (LONG)
 H. (The two-part test is now V1; keep this for later.) **TWO-PART:** "My little sister found a door our house never had." Part 1: she opens it and finds OUR kitchen, one day later (payoff: she steals tomorrow's cake); last second: tomorrow's Dad is waving at them to close it. Part 2: why. (see PLAYBOOK, video C)
 M. **Every time my sister says "just five more minutes", she gets smaller.** At school time she fits in dad's shirt pocket; dad likes it there. (SHORT for TikTok: something grows or shrinks step by step, numbers on screen)
-O. **In our street it is illegal to say goodbye without waving twice.** Small everyday law with a loving reason found out at the end. (LONG; an everyday thing made illegal was the best recent pattern of the niche; our own law and reason)
+**Used on 31 Dec:** O (wave twice = ep17, 63.6 s; the law was written by grandma Rosa when she was nine).
 **Used on 28 Dec:** birthdays make you younger (ep11, short) and hugs you have left (ep12, 71 s).
 
 **"In this town" stock (our own rules; draw it in one frame first):**

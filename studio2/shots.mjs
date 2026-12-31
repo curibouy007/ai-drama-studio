@@ -1,0 +1,8 @@
+// node shots.mjs .6 : a still of every shot at 60% of its length -> build/s_NN.jpg (used by shots.sh)
+import {chromium} from 'playwright-core';import http from 'http';import fs from 'fs';import path from 'path';
+const k=+process.argv[2]||.6,only=process.argv[3]?process.argv[3].split(',').map(Number):null,mt={'.html':'text/html','.js':'text/javascript','.woff2':'font/woff2'};
+const srv=http.createServer((q,r)=>{const p=path.join(process.cwd(),q.url=='/'?'index.html':q.url);if(!fs.existsSync(p)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':mt[path.extname(p)]||'application/octet-stream'});fs.createReadStream(p).pipe(r)}).listen(0);
+const br=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const pg=await br.newPage({viewport:{width:1080,height:1920}});pg.on('pageerror',e=>console.log('ERR',e.message));
+let errs=0;await pg.goto('http://localhost:'+srv.address().port+'/');await pg.waitForFunction('window.ready',null,{timeout:40000});const C=await pg.evaluate('window.CUT');const L=[];
+if(errs)process.exit(1);for(let i=0;i<C.length-1;i++){if(only&&!only.includes(i))continue;if(C[i+1]<=C[i])console.log('BAD CUT',i,C[i],C[i+1]);const t=C[i]+(C[i+1]-C[i])*k,f=`build/s_${String(i).padStart(2,'0')}.jpg`;try{const u=await pg.evaluate(f=>{draw(f);return document.getElementById('out').toDataURL('image/jpeg',.9)},Math.round(t*30));fs.writeFileSync(f,Buffer.from(u.split(',')[1],'base64'));L.push(f)}catch(e){console.log('SHOT',i,e.message.split('\n')[0])}}
+fs.writeFileSync('build/list.txt',L.join(' '));console.log(L.length,'shots',C.map((c,i)=>i+':'+c.toFixed(1)).join(' '));await br.close();srv.close();

@@ -287,6 +287,17 @@
       "avg_view_s": 19,
       "avg_view_pct": 70.8
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1286,
+      "avg_watch_s": 12.0,
+      "skip_rate": 0.242,
+      "likes": 8,
+      "shares": 0,
+      "saves": 1
+     }
     }
    ],
    "note": "file removed from the videos branch on 26 Dec (posted everywhere, only the newest 10 stay)"
@@ -579,6 +590,17 @@
       "avg_view_s": 23,
       "avg_view_pct": 109.8
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1278,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.404,
+      "likes": 13,
+      "shares": 0,
+      "saves": 0
+     }
     }
    ]
   },
@@ -817,6 +839,21 @@
       "views": 1128,
       "likes": 12,
       "comments": 0
+     }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 293,
+      "avg_watch_s": 8.9,
+      "skip_rate": 0.381,
+      "likes": 3,
+      "shares": 0,
+      "saves": 0
+     },
+     "youtube": {
+      "views": 1120,
+      "likes": 12
      }
     }
    ],
@@ -1289,6 +1326,38 @@
       "avg_view_s": 23,
       "avg_view_pct": 95.0
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1977,
+      "avg_watch_s": 16.2,
+      "skip_rate": 0.242,
+      "likes": 12,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 5801,
+      "replays": 1825,
+      "avg_watch_s": 13.3,
+      "reactions": 56,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 295,
+      "avg_watch_s": 14.4,
+      "full_watch_rate": 0.33,
+      "likes": 6,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1216,
+      "likes": 4,
+      "avg_viewed_pct": 94.8,
+      "subscribers": 0,
+      "subs_per_1000_views": 0.0
+     }
     }
    ]
   },
@@ -1476,6 +1545,38 @@
       "views": 1296,
       "likes": 12,
       "comments": 0
+     }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 164,
+      "avg_watch_s": 15.7,
+      "skip_rate": 0.391,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 252,
+      "replays": 50,
+      "avg_watch_s": 16.0,
+      "reactions": 1,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 179,
+      "avg_watch_s": 23.6,
+      "full_watch_rate": 0.2,
+      "likes": 9,
+      "new_followers": 4
+     },
+     "youtube": {
+      "views": 1302,
+      "likes": 12,
+      "avg_viewed_pct": 75.3,
+      "subscribers": 1,
+      "subs_per_1000_views": 0.8
      }
     }
    ]
@@ -1680,6 +1781,35 @@
       "likes": 8,
       "comments": 0
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1673,
+      "avg_watch_s": 11.3,
+      "skip_rate": 0.317,
+      "likes": 13,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 303,
+      "replays": 75,
+      "avg_watch_s": 8.2,
+      "reactions": 1,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 233,
+      "avg_watch_s": 12.7,
+      "full_watch_rate": 0.456,
+      "likes": 7,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1461,
+      "likes": 8
+     }
     }
    ]
   },
@@ -1858,6 +1988,38 @@
       "avg_view_s": 37,
       "avg_view_pct": 62.2
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1493,
+      "avg_watch_s": 31.7,
+      "skip_rate": 0.268,
+      "likes": 62,
+      "shares": 2,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 267,
+      "replays": 35,
+      "avg_watch_s": 6.4,
+      "reactions": 1,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 53,
+      "avg_watch_s": 19.8,
+      "full_watch_rate": 0.148,
+      "likes": 3,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1416,
+      "likes": 19,
+      "avg_viewed_pct": 61.9,
+      "subscribers": 2,
+      "subs_per_1000_views": 1.4
+     }
     }
    ]
   },
@@ -2032,6 +2194,35 @@
       "likes": 0,
       "comments": 0
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 141,
+      "avg_watch_s": 11.1,
+      "skip_rate": 0.333,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 320,
+      "replays": 68,
+      "avg_watch_s": 7.9,
+      "reactions": 1,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 311,
+      "avg_watch_s": 15.3,
+      "full_watch_rate": 0.372,
+      "likes": 16,
+      "new_followers": 4
+     },
+     "youtube": {
+      "views": 3,
+      "likes": 0
+     }
     }
    ]
   },
@@ -2181,6 +2372,38 @@
       "likes": 19,
       "comments": 0
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1254,
+      "avg_watch_s": 20.6,
+      "skip_rate": 0.344,
+      "likes": 47,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 208,
+      "replays": 10,
+      "avg_watch_s": 2.5,
+      "reactions": 2,
+      "followers": 1
+     },
+     "tiktok": {
+      "views": 43,
+      "avg_watch_s": 15.0,
+      "full_watch_rate": 0.073,
+      "likes": 1,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1209,
+      "likes": 19,
+      "avg_viewed_pct": 61.9,
+      "subscribers": 4,
+      "subs_per_1000_views": 3.3
+     }
     }
    ]
   },
@@ -2303,6 +2526,38 @@
       "likes": 9,
       "comments": 0
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 168,
+      "avg_watch_s": 9.5,
+      "skip_rate": 0.295,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 278,
+      "replays": 55,
+      "avg_watch_s": 5.7,
+      "reactions": 1,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 79,
+      "avg_watch_s": 11.8,
+      "full_watch_rate": 0.323,
+      "likes": 3,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1637,
+      "likes": 9,
+      "avg_viewed_pct": 84.3,
+      "subscribers": 0,
+      "subs_per_1000_views": 0.0
+     }
     }
    ]
   },
@@ -2420,6 +2675,38 @@
       "likes": 3,
       "comments": 0
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 230,
+      "avg_watch_s": 14.1,
+      "skip_rate": 0.368,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 261,
+      "replays": 38,
+      "avg_watch_s": 3.7,
+      "reactions": 1,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 228,
+      "avg_watch_s": 14.5,
+      "full_watch_rate": 0.33,
+      "likes": 4,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1580,
+      "likes": 3,
+      "avg_viewed_pct": 84.3,
+      "subscribers": 1,
+      "subs_per_1000_views": 0.7
+     }
     }
    ]
   },
@@ -2509,6 +2796,35 @@
       "likes": 20,
       "comments": 1
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1766,
+      "avg_watch_s": 38.6,
+      "skip_rate": 0.301,
+      "likes": 37,
+      "shares": 0,
+      "saves": 3
+     },
+     "facebook": {
+      "plays": 5557,
+      "replays": 693,
+      "avg_watch_s": 24.1,
+      "reactions": 74,
+      "followers": 3
+     },
+     "tiktok": {
+      "views": 9,
+      "avg_watch_s": 25.0,
+      "full_watch_rate": 0.158,
+      "likes": 1,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 2415,
+      "likes": 24
+     }
     }
    ]
   },
@@ -2558,7 +2874,31 @@
      "id": "18133013327298783",
      "at": "2026-12-30T21:15+02:00"
     }
-   }
+   },
+   "metrics_history": [
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 1581,
+      "avg_watch_s": 36.5,
+      "skip_rate": 0.33,
+      "likes": 43,
+      "shares": 0,
+      "saves": 1
+     },
+     "facebook": {
+      "plays": 8059,
+      "replays": 1212,
+      "avg_watch_s": 26.1,
+      "reactions": 85,
+      "followers": 0
+     },
+     "youtube": {
+      "views": 1596,
+      "likes": 27
+     }
+    }
+   ]
   },
   {
    "id": "ep14",
@@ -2636,6 +2976,35 @@
        "20s": 0.3
       }
      }
+    },
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "instagram": {
+      "views": 144,
+      "avg_watch_s": 9.9,
+      "skip_rate": 0.418,
+      "likes": 1,
+      "shares": 0,
+      "saves": 0
+     },
+     "facebook": {
+      "plays": 270,
+      "replays": 35,
+      "avg_watch_s": 3.6,
+      "reactions": 0,
+      "followers": 0
+     },
+     "tiktok": {
+      "views": 144,
+      "avg_watch_s": 12.1,
+      "full_watch_rate": 0.321,
+      "likes": 6,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1297,
+      "likes": 13
+     }
     }
    ]
   },
@@ -2678,7 +3047,19 @@
    "testing": "RETENTION: ep07 on YouTube falls from 131% to 77% in its first 12 s, ep12 and ep09 on TikTok 35-50% before second 5. Here the whole picture changes at 0.4 s (lights out) and again at 2.7 s (she lights up); the trouble (the power is fixed) comes at 12 s; an open question (what did he ask for?) runs from 31 to 40 s. LENGTH: 55 s against ep12 71 s and ep13 65 s. No follow line this time: ep12 with the line brought no new followers",
    "pattern": "'In this town' + rule already happening in frame one (YouTube, Instagram, TikTok) + a hidden kindness of the whole street + the last line explains the first (loop) + send-this line",
    "ending": "twist: grandma holds the switch",
-   "loop": true
+   "loop": true,
+   "metrics_history": [
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "facebook": {
+      "plays": 305,
+      "replays": 42,
+      "avg_watch_s": 13.5,
+      "reactions": 1,
+      "followers": 0
+     }
+    }
+   ]
   },
   {
    "style": "smooth narrated, family cast",
@@ -2718,7 +3099,99 @@
    "testing": "RETENTION: ep14 fell to 55% at 5 s, weaker than ep08 and ep06 (63%). Here the ears grow at 0.3 s and 1.7 s, a new place at 2.8 s, a second voice at 4.2 s and bigger ears at 5.1 s. LENGTH: 18.5 s, near ep06 (17.6 s), which 46% watched to the end. A number that grows on screen (1, 3, 9 metres), words also in bubbles",
    "pattern": "'In this town' + one body part grows step by step (our ep08) + the same thing again in a new place (ep10) + one quiet turn with feeling + dry last line",
    "ending": "payoff, then comeback (she knows about the vase)",
+   "loop": true,
+   "metrics_history": [
+    {
+     "read_at": "2026-12-31T02:15+02:00",
+     "tiktok": {
+      "views": 272,
+      "avg_watch_s": 11.0,
+      "full_watch_rate": 0.337,
+      "likes": 7,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.86,
+       "3s": 0.64,
+       "5s": 0.55,
+       "10s": 0.42,
+       "18s": 0.32
+      }
+     }
+    }
+   ]
+  },
+  {
+   "style": "smooth narrated, family cast",
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "cast": "family + street",
+   "posts": {},
+   "id": "ep17",
+   "name": "In this town, it is illegal to wave goodbye only once",
+   "seconds": 63.6,
+   "format": "in this town",
+   "made_for": "Facebook and Instagram first (long warm stories: 8,059 and 5,557 Facebook plays with 24-26 s watched; Instagram 1,581-1,766 at 21:13)",
+   "hook": "In this town, it is illegal to wave goodbye only once.",
+   "caption": "In this town, it is illegal to wave goodbye only once 👋👋 Send this to the person who always waits at the window.",
+   "youtube_title": "Never Say Goodbye With Only ONE Wave 👋🥹 #shorts",
+   "hashtags": [
+    "#inthistown",
+    "#animation",
+    "#3danimation",
+    "#storytime",
+    "#family"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "grandma",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "RETENTION: our long stories lose most viewers before second 12 (ep09 on YouTube: 127% at the start, 100% at 6 s, 78% at 13 s). Here a law is broken and fined at 1.3 s, a joke with a rising number comes at 5 s, a new place at 8, 9 and 10 s, and the open question (why twice?) runs from 11 s to 39 s. A second question (did he wave back?) opens at 34 s and closes only at 58 s; sharp viewers can see the answer in the train window at 32 s (replays, comments). Follow line: none",
+   "pattern": "an everyday thing made ILLEGAL (best recent Short of 'In This Town' on YouTube, 32x its normal) + a loving reason found late (our ep12 and ep13) + send-this line",
+   "different": "a law and a court, a trip into the past, a second main character (grandma at nine, called Rosa), and the answer comes from grandpa",
+   "ending": "payoff, then grandpa waves three times",
    "loop": true
+  },
+  {
+   "style": "smooth narrated, family cast, ACTION",
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "cast": "family + Lantern Guard + the thing that eats words",
+   "posts": {},
+   "id": "ep18",
+   "name": "The empty magic book, part 1",
+   "seconds": 59.5,
+   "format": "first-person life story, two parts",
+   "kind": "action (video 1 of 6 in the test)",
+   "made_for": "TikTok first (first action story, magic you can see at once), then YouTube (two-part test for subscribers)",
+   "hook": "I was born in a village where everyone had magic. Everyone except me.",
+   "caption": "Everyone in my village had magic. My book was empty 📖 Part 1. Part 2 comes tomorrow.",
+   "youtube_title": "My Magic Book Was EMPTY... Then The Monster Tried To Read It 📖😱 (Part 1) #shorts",
+   "hashtags": [
+    "#anime",
+    "#animation",
+    "#3danimation",
+    "#magic"
+   ],
+   "tags": [
+    "3d animation",
+    "anime style",
+    "animated story",
+    "magic story",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "KIND: action against warm stories. RETENTION on TikTok: ep16 lost 14, 8, 6 and 3 points in seconds 2, 3, 4 and 5; here 41 shots in 59 s (1.4 s each) and a new magic trick at 0, 4.2, 6.3 and 7.9 s. SERIES: own payoff at 48 s, new surprise in the last 3 s, PART 2 TOMORROW on screen; compare subscribers per 1,000 views with single stories",
+   "pattern": "supernatural ability + recurring mini-series + cliffhanger (Virlo, December: steady themes of the niche) + weakest one wins with what he lacks (owner)",
+   "different": "first person, a whole life story, a monster, a fight, a cliffhanger",
+   "ending": "payoff, then cliffhanger (HELP in red, not his handwriting)",
+   "loop": false,
+   "part2": "due the next day on every account where part 1 went out: make it FIRST in the run of 1 January"
   }
  ],
  "account_totals": [
@@ -2796,6 +3269,24 @@
    "youtube_subscribers": 10,
    "youtube_views": 12157,
    "note": "YouTube read through the My_YouTube connector (Windsor's daily quota was used up again). Facebook followers not read"
+  },
+  {
+   "read_at": "2026-12-31T02:15+02:00",
+   "youtube_subscribers": 13,
+   "youtube_views": 17315,
+   "instagram_followers": 2,
+   "tiktok_followers": 11,
+   "tiktok_likes": 76,
+   "facebook_followers": 11,
+   "youtube_countries_to_29_dec": {
+    "United States": 4375,
+    "Germany": 2279,
+    "Philippines": 801,
+    "India": 577,
+    "United Kingdom": 430,
+    "South Africa": 190
+   },
+   "note": "Facebook followers: 11 on 30 Dec (31 Dec shows 7, day not complete). YouTube through My_YouTube, subscribers per video only to 29 Dec"
   }
  ],
  "long_test": {
@@ -2824,5 +3315,15 @@
   "testing": "do our viewers watch a long story? 5:51, 16:9, narrator plus six voices, calmer pace",
   "pattern": "goal with a clock, three swallowed things that come back, lie and truth, last line turns the title round",
   "story": "The night before a family has to move away, their house stands up and walks off; it was moving with them, and the whole street follows."
+ },
+ "two_part_test": {
+  "part1": "ep18",
+  "part2": "ep19, to be made in the run of 1 January 02:11, before anything else",
+  "order": {
+   "tiktok": "part 1 on 1 Jan 11:37, part 2 on 2 Jan 11:37",
+   "instagram": "1 Jan 15:37, then 2 Jan",
+   "facebook": "1 Jan 19:37, then 2 Jan",
+   "youtube": "1 Jan 23:43 (vidIQ), then 2 Jan"
+  }
  }
 }

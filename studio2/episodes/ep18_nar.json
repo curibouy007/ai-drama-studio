@@ -1,0 +1,19 @@
+{"voice":"am_fenrir","speed":1.1,"start":0.05,"gap":0.12,"lines":[
+["I was born in a village where everyone had magic. Everyone except me.",0.15],
+["My mom lit the stove with one finger. My little sister could fly. I carried the shopping.",0.2],
+["When you turn twelve, a magic book chooses you.",0.1],
+["Fire. Wind. And thunder, for my best friend.",0.2],
+["Mine came last. I opened it. Every page was empty.",0.3],
+["The whole hall laughed. Only my little sister clapped.",0.3],
+["So I trained with my hands, every single day. And I still failed the test for the Lantern Guard.",0.3],
+["That same night, something came that eats words.",0.2],
+["Every spell it read was gone. The Guard fell, one by one, their pages white.",0.2],
+["Then it read my sister's book. While she was still in the sky.",0.55],
+["I caught her.",0.35],
+["You're not empty. You're just not written yet.",0.35,{"voice":"af_heart","speed":0.98,"pitch":1.3}],
+["Then it reached for my book. And it stopped. There was nothing to read.",0.3],
+["So I took a pencil, and I wrote my very first spell. One word.",0.3],
+["Enough!",0.7,{"voice":"am_puck","speed":0.9,"pitch":1.12}],
+["The book closed, with the monster inside. And for the first time, nobody laughed.",0.45],
+["Then a second word appeared on my page. And it was not my handwriting.",0.9]
+]}

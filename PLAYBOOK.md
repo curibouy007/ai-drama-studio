@@ -7,11 +7,11 @@ and never touch its scheduled tasks. Only branches `blockycky` and `blockycky-vi
 The owner (Curio, Zimbabwe) asked for: 2 posts a day, no approval needed, posting times that move with the numbers,
 and reels that keep improving by studying successful accounts in the niche.
 
-## Focus now (30 Dec 2026, 02:15, from real numbers; replace when newer numbers disagree)
-- Instagram: long warm stories (50-70 s) get 1,254-1,766 views and 37-62 likes; the last five other ones got 141-203, in every slot, 21:13 included (ep11: 203). Give the evening to the long story.
-- Facebook: long stories with feeling are watched 15.6-16.0 s (ep12, ep05), the last short ones 3.5-3.7 s (ep14, ep11). ep16 tests once more whether a strange change in the first second can do what ep04 did (13.3 s).
-- TikTok: best ep08 310, ep04 293. ep14 (dog) weaker: 142 in 14.6 h. ep16 copies the kind of ep08 (one body part grows, step by step).
-- YouTube: ep12 (71 s, "In this town") 1,715 views in 10.5 h, best start so far. Long works here.
+## Focus now (31 Dec 2026, 02:15, from real numbers; replace when newer numbers disagree)
+- Facebook: long, warm "In this town" stories explode here: ep13 8,059 plays (26.1 s watched, 85 reactions, posted 09:13), ep12 5,557 (24.1 s, 74 reactions, 19:37). All short ones since ep04 stay at 261-320. **Never judge Facebook before 24 hours: ep12 had 268 plays after 6.6 hours.** ep15 had 305 after 6.6 h with 13.5 s watched: still open.
+- Instagram: long and warm at 21:13: 1,766, 1,581 (in 5 h), 1,254. Short ones 141-230 in every slot, now also ep14 at 17:13 (144).
+- YouTube: ep12 2,415 (our best ever), ep13 1,596 in 10.5 h, ep14 1,297 in 4.5 h. The USA is now the biggest country (4,375 views), before Germany (2,279).
+- TikTok: ep16 272 (third best) after ep08 311 and ep04 295: a body part that grows works again. Long at 23:37 fails (ep12: 9 in 2.6 h).
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## ANIME AND MOVIE ACTION STORIES (owner's request, 30 Dec 2026, 21:48; start with the next make run)
@@ -54,6 +54,10 @@ The owner sent "The Fastest Man Alive, Part 2" (TikTok, 109 s) and wants this en
 - **The first one (V1) is also the two-part test** (due by 3 January, replaces idea H): part 1 has its own payoff and a new surprise in the last second, part 2 the next night.
 - All ages: hits are light, wind and flying blocks. No blood, no eating people, nobody shown dying.
 - If the effects are not good enough by the end of the run, ship the family story alone and keep the action story for the next night. Never a weak one.
+
+**First action video: ep18, "The empty magic book, part 1" (59.5 s, 31 Dec).** Changed from the text in ideas.md to stay our own: no age fifteen, "Lantern Guard" instead of knights, the word eater has a blank page for a face with a red reading line, a cloak full of eaten letters and quill fingers. Part 1 ends with HELP in red on his page.
+**PART 2 IS OWED (screen says PART 2 TOMORROW): the run of 1 January makes it FIRST as ep19** and plans it on 2 January on every account, at about the same hour as part 1. Idea: the thing inside was a child with an empty book too, laughed at, so hungry for words that he ate everybody's. Cky does not fight him: he writes him a name. All words fly home; the last page gets a second handwriting that stays. Own payoff, warm end. If part 2 is not ready, move part 1 in schedule.json one day later too, while it is still "planned".
+Action videos so far: 1 of 6 (ep18).
 
 ## Money plan (owner said "Follow the plan", 30 Dec 2026)
 Shorts bring views but almost no followers: about 47,000 views and 29 followers on the four accounts on 30 Dec. From the night of 30-31 Dec:
@@ -261,6 +265,18 @@ Plan only at these 8 times. Never change the tasks themselves (`update_trigger` 
 
 **Platform profiles** (update every "make" run)
 
+**Newest numbers and slots, 31 Dec 2026, 02:15 (win over the table below)**
+
+| Platform | Slots now | Retention: where people leave |
+|---|---|---|
+| Instagram | 21:13 long and warm; 13:13 and 15:37 are tests for the other one | watched 38.6 s ep12, 36.5 ep13, 31.7 ep07 against 9.5-14.1 for short ones; early skips 30-33% long, 37-42% short "In this town" ones |
+| Facebook | 09:13 for the long story (8,059), 19:37 second | 26.1 s ep13, 24.1 ep12, 13.5 ep15; short ones 3.6-3.7 |
+| TikTok | 11:37 (311, 295, 272, 233, 228); 17:13 tested on 31 Dec and 1 Jan; 23:37 dropped for now | ep16: 86% left at 1 s, 72 at 2 s, 64 at 3 s, 55 at 5 s, 42 at 10 s, 32 at 18 s, almost the same line as ep14 |
+| YouTube | 15:37 long; second through vidIQ in the evening, 23:43 test because of the USA | ep09: 127% at the start, 100% at 6 s, 78% at 13 s, 58% in the middle, 28% at the end. New subscribers per 1,000 views to 29 Dec: ep09 3.3, ep01r-ep01 1.5, ep07 1.4, ep05 0.8, ep11 0.7, ep04 and ep10 0 |
+
+**Learned on 31 Dec:** seconds 2 to 5 cost every video about 30 points, whatever happens in them; what differs is after second 10: long warm stories keep people, short ones simply end. Family stories also bring the few subscribers (ep09, ep07); short jokes bring none.
+**Review of "In this town" (planned for 31 Dec), our six (ep11-ep16) against the older ones:** Facebook: clear win, but only when long and warm. YouTube: win (2,415, 1,596, 1,580, 1,297 against about 1,300). Instagram: the length decides, not the opening. TikTok: no gain. So: keep it for the warm story, at most one a night, no YouTube title with it more than twice in a row.
+
 | Platform | Slots now (Harare) | Why these | Numbers on 30 Dec 2026, 02:15 |
 |---|---|---|---|
 | Instagram | 21:13 for the long story; 13:13 first test on 31 Dec; 17:13 for short ones | 21:13: ep12 1,766, ep06 1,673, ep01 1,283, ep09 1,254, **but ep11 (short) 203 in 5 h**; 17:13: 1,977, 1,493, 141, 164; 09:13: ep10 168 | views are either about 1,250-1,980 or about 140-290, nothing between. Average watch 38.6 s ep12, 31.7 ep07, 20.6 ep09, 13.1 ep11, 9.5 ep10; early skips 30% ep12, 39% ep11 |
@@ -303,6 +319,16 @@ Facebook `total_video_play_count` came back 0 on 26 Dec: read `total_video_views
    are all done set the episode's status to "posted". Commit, `git pull --rebase`, push `blockycky`.
 
 ## Studio (`studio2/`, smooth style)
+
+**New on 31 Dec: `fx.js`** (loaded after crowd.js) and `shots.sh`:
+- `./shots.sh ep18 .6` draws one still of EVERY shot (at 60% of its length) in its own folder in under a minute, also while a film is running: `/tmp/claude-0/sh_ep18/build/sheet1.jpg`, `sheet2.jpg`... Only some: `./shots.sh ep18 .85 3,7,12`. Use it instead of typing times. Error in the setup: it says ERR and stops.
+- `const {SX,wins}=mkStreet(Q)` the street of ep15, day or night; put `SX.position.z=-4.5` when three people stand side by side, or the front houses hide them.
+- `const F_=mkFx()`, `F_.reset()` in setup: `aura(t,x,y,z,colour,{h,w,n,k,s})`, `bolt(t,from,to,colour)`, `ring(t,t0,x,y,z,radius,colour,seconds,standing)`, `letters(t,from,to,{n,c,s,v})`, `dot(x,y,z,size,colour,opacity)`. Overlays: `speedL(t,strength)`, `flash(t,t0,seconds)`; own ones through `G.POST`.
+- `mkBook(colour,{gem,band,em})`: `open(0..1)`, `pages(key,left,right)`, `glow(k)`; the closed book lies on the right half, so place it at x -0.5. `runes(colour,n)` magic writing; `hw(g,'WORD',...)` in ep18.js writes a word stroke by stroke (letters E N O U G H L P M so far).
+- ep18.js: the word eater `mon(t,{x,y,z,s,h,a,b,hx,hz})` with `mface(t,scan,'?')`, Lantern Guard `GDS`, book hall `HALL`, training yard `YARD`, floating lanterns `lant(t)`, pencil `PEN`.
+- ep17.js: train with open windows `TR` (stand people at the x of the train, y .95), station `STN`, court `CT` with judge, house front with a real window `HW`, bus, cat `CAT`, tickets, police cap for the little sister `CAPO`, young grandma `YG` with `yg(0|1)` (Rosa at nine or at twenty), grandpa as a boy with `age(10)`.
+- Coloured lamps above about 16 near a face turn the skin orange or green.
+- A word with a question mark keeps it: `at(17,'WAVE?')`. Read word times BEFORE words are blanked.
 
 **New on 30 Dec:**
 - ep15.js: `glow(t,k,{hair,hand,body,nose,rays,hs,st})` makes the little sister shine (call right after `act(L,...)`; `st` puts a stool under her; `deskL` does both); `NL()` night light with stars and dark windows, `DAY()`; the night street `SX` with 8 houses and ours at the end, `wins(i=>0..1, own)` switches windows one by one; house front with a door that opens `FA`; twelve stools `STO`, wall switch `SWI`, power worker `WK` with pole `PO`, moon and Earth `MO`, lampshade `SHD`.
@@ -391,7 +417,13 @@ Everything is a function of `t`: no Math.random, no clocks. Characters are about
 - 27 Dec 2026: the most followed Zimbabwean skit makers exaggerate everyday life at home and on the street, with faces, timing and silence more than words (https://zimbabwenow.co.zw/articles/21362/spina-and-the-rise-of-township-comedy). Fits TikTok, where our viewers are at home.
 - 27 Dec 2026: small animation accounts (1,000-10,000 followers) get a median engagement of 9.2% on TikTok against 3.0% on Instagram and 3.1% on YouTube (https://influencers.club/index/category/entertainment-and-media/animation-and-cartoons/).
 
+- 31 Dec 2026: "In This Town" (YouTube): 23.7K subscribers, 11.4M views, 73 videos, middle Short 1:09, middle views 36.5K; best since 20 Dec 330K (a whole town living on one absurd object) (https://vidiq.com/youtube-stats/channel/@inthistownq5v0/videos/).
+- 31 Dec 2026: in a sample of 2,600 niche videos "supernatural ability" and "emotional drama" are steady themes, and recurring mini-series with cliffhangers are named as working (https://virlo.ai/agents/roblox-storytelling-cg2spb, vendor, December). Used in ep18.
+- 31 Dec 2026: views read on 18 Dec: larpniverse 112.9M (TikTok, 75 s), Gneef 36.9M (YouTube), synelite1 27.0M, bellhollow.stories 10.7M; pattern: the rule in second 1, the rule turns on the narrator in the middle, a doubt or a part 2 at the end (https://www.atlascloud.ai/blog/tips/huss-huss-huss, vendor). ep17 follows it.
+
 ## Lessons from our own numbers
+
+- 31 Dec 2026 (16 episodes). Long, warm and about family is now our best kind on Facebook, Instagram AND YouTube. Facebook needs a day before a video takes off. Short ones belong to TikTok.
 
 - 30 Dec 2026 (14 episodes). The kind decides more than the hour: a short video in Instagram's best slot stayed at 203, the long one before it reached 1,740. Long warm stories go to Instagram, YouTube and Facebook first; short growing things to TikTok first.
 

@@ -124,6 +124,21 @@ Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the se
 
 ## History
 
+### 31 Dec 2026 (same niche only)
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| YouTube | In This Town (@inthistownq5v0; seen before, again the only channel page that could be read) | 23.7K subscribers, 11.4M views, 73 videos; best since 20 Dec 330K (23 Dec, 1:09) and 230K (20 Dec, 1:06); middle 36.5K at 1:09 | about a minute; one strange everyday law |
+| YouTube | Gneef | one Short 36.9M (15 Oct, read 18 Dec) | the rule turns on the narrator in the middle |
+| YouTube | BloxyRiddles | one Short 8.0M (30 Sept) | ? |
+| TikTok | larpniverse | 112.9M and 12.5M (Nov), 75 s | rule in second 1, a narrator who never stops |
+| TikTok | synelite1 | 27.0M (20 Nov) | ? |
+| TikTok | neyroblox23 | 80.6K followers, 3.2M views on average (Virlo) | recurring small series |
+| Instagram | kipstoriess (seen 30 Dec) | 23.9K followers, 2.1M on average (Virlo) | ? |
+| Facebook | none found with numbers | ? | search names no page of our niche; not filled up with others |
+**Pattern used tonight:** everyday thing made illegal + loving reason found late + rule in second 1 = ep17 (Facebook, Instagram); supernatural ability + two-part story with cliffhanger = ep18 (TikTok, YouTube).
+A two- or three-part story "The Boy Born Without Aura" exists on YouTube (page could not be read): never use aura, its title or its plot. None of the pages read tells of a law about waving or of a creature that eats words.
+Sources: vidiq.com/youtube-stats (inthistownq5v0), virlo.ai/agents/roblox-storytelling-cg2spb, atlascloud.ai/blog/tips/huss-huss-huss (vendor pages: their own claims). 3 searches and 5 pages, 2 pages could not be read.
+
 ### 30 Dec 2026 (same niche only)
 | Platform | Account | Numbers | What we take |
 |---|---|---|---|

@@ -1,0 +1,22 @@
+{"voice":"am_fenrir","speed":1.06,"start":0.05,"gap":0.13,"lines":[
+["In this town, it is illegal to wave goodbye only once.",0.1],
+["One wave costs two dollars. My dad owes eleven thousand.",0.2],
+["So we all wave twice. To the bus. To the baker. Even to the cat.",0.15],
+["I asked everybody why. Nobody knew.",0.25],
+["Then one morning I was late, and I was angry. And I didn't wave to my grandma at all.",0.3],
+["Stop right there!",0.2,{"voice":"af_heart","speed":1.05,"pitch":1.3}],
+["They took me to the judge. She opened the law book. Page one. The very first law.",0.15],
+["And the name under it was my grandma's.",0.4],
+["She was nine. Her best friend was leaving on the morning train.",0.15],
+["She waved once. Then she looked down, so he wouldn't see her cry.",0.35],
+["When she looked up, the train was gone.",0.45],
+["So she went to the town hall, climbed on a box, and said:",0.15],
+["The first wave is for goodbye. The second one is for the person who looks back.",0.5,{"voice":"af_heart","speed":0.95,"pitch":1.22}],
+["I ran all the way home.",0.15],
+["It was almost dark. She was still at the window.",0.45],
+["So I waved. Twice.",0.6],
+["And the boy on the train? He came back. It took him eleven years. And he only asked one thing.",0.25],
+["Did you see my second wave?",0.6,{"voice":"bm_george","speed":0.95}],
+["Now he is my grandpa. And he always waves three times.",0.15],
+["Just to be safe.",0.3]
+]}

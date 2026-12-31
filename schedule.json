@@ -695,11 +695,11 @@
   {
    "at": "2026-12-31T09:13+02:00",
    "platform": "facebook",
-   "episode": "ep16",
-   "file": "ep16.mp4",
-   "text": "In this town, every whisper makes mom's ears grow. They reached the roof... and that night they tucked me in 👂🥹\nSend this to a mom who hears everything.\n\n#animation #family",
+   "episode": "ep17",
+   "file": "ep17.mp4",
+   "text": "In this town, it is illegal to wave goodbye only once. I never knew why... until I saw my grandma's name on the very first law 👋🥹\nSend this to the person who always waits at the window.\n\n#family #animation",
    "state": "planned",
-   "why": "test of the focus of 29 Dec: the strange thing happens in the first second and grows every few seconds, like the floors (13.3 s watched)"
+   "why": "number: the long warm ep13 went out here at 09:13 and reached 8,059 plays, 26.1 s watched, our best ever. Long and warm takes this slot from the short ep16"
   },
   {
    "at": "2026-12-31T11:37+02:00",
@@ -708,7 +708,7 @@
    "file": "ep13.mp4",
    "text": "In this town the clock STOPS at 11:59 🎆 and only I can move\nSend this to someone who shouldn't be alone tonight\n\n#inthistown #newyear #animation #3danimation #storytime",
    "state": "planned",
-   "why": "season: New Year's Eve itself, in the best slot. Long stories are finished by few on TikTok (7-20%), so this one is for the day, not for the length"
+   "why": "season: New Year's Eve itself, in the best TikTok slot (311, 295, 272, 233 views). It reached 8,059 plays on Facebook, so it is our strongest story"
   },
   {
    "at": "2026-12-31T13:13+02:00",
@@ -717,7 +717,7 @@
    "file": "ep16.mp4",
    "text": "In this town, every whisper makes mom's ears GROW 👂 We tried the roof. It did not help.\nSend this to a mom who hears everything.\n\n#inthistown #animation #3danimation #funny #mom",
    "state": "planned",
-   "why": "test: 13:13 was never tried on Instagram; short videos are weak there anyway, so the evening stays free for ep15"
+   "why": "test: 13:13 was never tried on Instagram; short videos stay at 141-230 there in every slot, so the evening stays free for the long ep15"
   },
   {
    "at": "2026-12-31T15:37+02:00",
@@ -726,7 +726,7 @@
    "file": "ep15.mp4",
    "text": "When the power goes out, my little sister lights up. Then they fixed the power, and nobody came anymore... 💡🥹\n\n#inthistown #animation #3danimation #storytime #shorts",
    "state": "planned",
-   "why": "number: 15:37 with a long 'In this town' story gave our best start (ep12: 1,715 in 10.5 h)",
+   "why": "number: 15:37 with a long warm story: ep12 now 2,415, ep13 1,596 in 10.5 h",
    "title": "In This Town, When The Lights Go Out My Sister TURNS ON 💡🥹 #shorts",
    "tags": [
     "3d animation",
@@ -737,6 +737,24 @@
     "storytime",
     "shorts"
    ]
+  },
+  {
+   "at": "2026-12-31T17:13+02:00",
+   "platform": "tiktok",
+   "episode": "ep17",
+   "file": "ep17.mp4",
+   "text": "In this town one wave is a crime 👋👋 Wave twice to 2026\nSend this to someone who always waves back\n\n#inthistown #newyear #animation #3danimation #storytime",
+   "state": "planned",
+   "why": "test of the slot: 17:13 was never tried on TikTok. The late 23:37 failed again (ep12: 9 views in 2.6 h, ep07 53), 19:37 gave 79, 15:37 43. Last goodbye of the year fits the day"
+  },
+  {
+   "at": "2026-12-31T19:37+02:00",
+   "platform": "facebook",
+   "episode": "ep16",
+   "file": "ep16.mp4",
+   "text": "In this town, every whisper makes mom's ears grow. They reached the roof... and that night they tucked me in 👂🥹\nSend this to a mom who hears everything.\n\n#animation #family",
+   "state": "planned",
+   "why": "moved from 09:13 to give the best slot to the long story. Test kept: does a strange change in the first second hold a SHORT one on Facebook (others 3.5-3.7 s)"
   },
   {
    "at": "2026-12-31T19:41+02:00",
@@ -764,7 +782,89 @@
    "file": "ep15.mp4",
    "text": "In this town, when the lights go out, my little sister turns ON 💡 Then they fixed the power, and nobody needed her anymore 🥹\nSend this to the person who lights up your house.\n\n#inthistown #animation #3danimation #storytime #family",
    "state": "planned",
-   "why": "number: long warm story in the best Instagram slot (ep12 1,766, ep09 1,254)"
+   "why": "number: long warm stories at 21:13 got 1,766, 1,581 (in 5 h) and 1,254"
+  },
+  {
+   "at": "2027-01-01T11:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep18",
+   "file": "ep18.mp4",
+   "text": "Everyone had magic. My book was EMPTY 📖 Part 1\nPart 2 tomorrow\n\n#anime #blackclover #animation #magic",
+   "state": "planned",
+   "why": "made for TikTok: first action story, in the best slot; part 2 follows here on 2 January at the same hour"
+  },
+  {
+   "at": "2027-01-01T15:37+02:00",
+   "platform": "youtube",
+   "episode": "ep17",
+   "file": "ep17.mp4",
+   "text": "One wave costs two dollars. I never knew why, until I saw who wrote the law 👋🥹\n\n#animation #3danimation #family #storytime #shorts",
+   "state": "planned",
+   "why": "number: 15:37 with long warm stories is our best start (ep12, ep13). After 14:41, so the long story at 11:41 keeps its three free hours. Title does not begin with 'In this town': the last four did",
+   "title": "Never Say Goodbye With Only ONE Wave 👋🥹 #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "grandma",
+    "storytime",
+    "shorts"
+   ]
+  },
+  {
+   "at": "2027-01-01T15:37+02:00",
+   "platform": "instagram",
+   "episode": "ep18",
+   "file": "ep18.mp4",
+   "text": "I was born in a village where everyone had magic. Everyone except me 📖\nPart 1. Part 2 tomorrow. Send this to someone who was told they can't.\n\n#anime #blackclover #animation #3danimation #storytime",
+   "state": "planned",
+   "why": "test of a new kind; it must not take 21:13 from the warm story. Shares the hour with YouTube on purpose, other episode"
+  },
+  {
+   "at": "2027-01-01T17:13+02:00",
+   "platform": "tiktok",
+   "episode": "ep15",
+   "file": "ep15.mp4",
+   "text": "When the lights go out my sister turns ON 💡\nSend this to the person who lights up your house\n\n#inthistown #animation #3danimation #storytime #family",
+   "state": "planned",
+   "why": "second look at 17:13, again with a long warm story, so both days can be compared"
+  },
+  {
+   "at": "2027-01-01T19:37+02:00",
+   "platform": "facebook",
+   "episode": "ep18",
+   "file": "ep18.mp4",
+   "text": "Everyone in my village had magic. My book was empty. So when the monster came to read it, there was nothing to eat 📖\nPart 1. Part 2 tomorrow.\n\n#anime #animation",
+   "state": "planned",
+   "why": "test: action story on Facebook in the evening; 09:13 stays free for the next warm story of the run of 1 January"
+  },
+  {
+   "at": "2027-01-01T21:13+02:00",
+   "platform": "instagram",
+   "episode": "ep17",
+   "file": "ep17.mp4",
+   "text": "In this town, it is illegal to wave goodbye only once 👋 The first wave is for goodbye. The second one is for the person who looks back 🥹\nSend this to the person who always waits at the window.\n\n#inthistown #animation #3danimation #storytime #grandma",
+   "state": "planned",
+   "why": "number: warm story first, in the best Instagram slot (1,766, 1,581, 1,254)"
+  },
+  {
+   "at": "2027-01-01T23:43+02:00",
+   "platform": "youtube",
+   "episode": "ep18",
+   "file": "ep18.mp4",
+   "text": "I was born in a village where everyone had magic. Everyone except me. Part 2 tomorrow.\n\n#anime #animation #3danimation #storytime #shorts",
+   "state": "vidiq",
+   "why": "test: the USA is now our biggest YouTube country (4,375 views, Germany 2,279); 23:43 here is afternoon in New York. Eight hours after ep17",
+   "via": "vidiq",
+   "title": "My Magic Book Was EMPTY... Then The Monster Tried To Read It 📖😱 (Part 1) #shorts",
+   "tags": [
+    "3d animation",
+    "anime style",
+    "animated story",
+    "magic story",
+    "storytime",
+    "shorts"
+   ]
   }
  ]
 }
