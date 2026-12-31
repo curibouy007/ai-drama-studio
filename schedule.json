@@ -722,7 +722,7 @@
    "text": "In this town, every whisper makes mom's ears GROW 👂 We tried the roof. It did not help.\nSend this to a mom who hears everything.\n\n#inthistown #animation #3danimation #funny #mom",
    "state": "blocked",
    "why": "test: 13:13 was never tried on Instagram; short videos stay at 141-230 there in every slot, so the evening stays free for the long ep15",
-   "note": "31 Dec 13:14: not posted. Windsor lost access to Instagram @blockycky (first 'please authorize via Instagram', then 'account not available'); two tries, nothing went out. Owner must reconnect Instagram in Windsor; then this can be planned again"
+   "note": "31 Dec 13:14: not posted. Windsor lost access to Instagram @blockycky (first 'please authorize via Instagram', then 'account not available'); two tries, nothing went out. Owner must reconnect Instagram in Windsor; then this can be planned again. 31 Dec 21:15: Instagram works again (ep15 went out); the next make run can plan ep16 again"
   },
   {
    "at": "2026-12-31T15:37+02:00",
@@ -796,8 +796,10 @@
    "episode": "ep15",
    "file": "ep15.mp4",
    "text": "In this town, when the lights go out, my little sister turns ON 💡 Then they fixed the power, and nobody needed her anymore 🥹\nSend this to the person who lights up your house.\n\n#inthistown #animation #3danimation #storytime #family",
-   "state": "planned",
-   "why": "number: long warm stories at 21:13 got 1,766, 1,581 (in 5 h) and 1,254"
+   "state": "posted",
+   "why": "number: long warm stories at 21:13 got 1,766, 1,581 (in 5 h) and 1,254",
+   "posted_at": "2026-12-31T21:15+02:00",
+   "id": "18117935456577668"
   },
   {
    "at": "2027-01-01T11:37+02:00",
