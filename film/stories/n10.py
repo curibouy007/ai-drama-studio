@@ -1,22 +1,55 @@
-# STORY 1 (31 Dec 2026): a town where everybody is born with boxing gloves on, so nobody has ever held a hand. Lil Twig tells it; the fight is the climax.
-STORY=1;TITLE=999;NEXT=('SUGAR WINGS','MOSSY');CAP['n']='#ffd23e';BL={'A':[2.1,8.3,12.2,33.0],'B':[3.4,14.0,36.5]}
-HOOK=[(0,EN[0]+.05,[('EVERYBODY HERE IS BORN',1290,60,'#ffffff'),('WEARING',1375,96,'#ffd23e'),('BOXING GLOVES',1480,96,'#ffd23e')])]
-S1,N1,H1=dict(bg='street'),dict(bg='night'),dict(bg='home');W1=wt(0,'BORN')
-SH=[(0,'stand','',dict(S1,cast='n04',z=1.02,zz=1.1,show='B')),(W1,'talk','B',dict(S1,cast='n04',mood='bored')),
-(c(1,.1),'stand','',dict(S1,who=['A'],x=390,z=1.55,zz=1.7,y=880,show='A',hurt={'A':.5},brow={'A':1.},ang={'A':-.9})),
-(c(2),'slip','',dict(S1,P=.95)),
-(c(3),'round','',dict(line=3,n='ONE!',cast='n04')) if 0 else (c(3),'swing','A',dict(cast='n04',P=.42,md='hit',words=['POW','BIFF','BAM'])),(wt(3,"THATS") if any(w[2]=='THATS' for w in WORDS) else ST[3]+2.4,'swing','B',dict(cast='n04',P=.42,md='miss',words=['WHOOSH!'])),
-(c(4),'stand','',dict(S1,cast='n04',z=1.12,zz=1.24,y=930,hurt={'A':.5},brow={'A':1.},ang={'A':-.8,'B':.6})),
-(c(5),'stand','',dict(who=['B'],x=800,z=1.0,zz=1.18,y=960,ang={'B':.8},brow={'B':-.2},hurt={'B':.3})),(wt(5,'SEES')-.1,'stare','B',dict(v='narrow',z=2.5)),
-(c(6),'talk','B',dict(mood='mad',bars=1)),
-(c(7),'swing','A',dict(P=.48,md='miss',words=['MISS!','MISS!'],wy=380,bars=1)),
-(c(8),'swing','A',dict(P=.4,md='miss',words=['MISS!','MISS!'],wy=380,bars=1)),(EN[8]-.35,'hit','A',dict(big=1,word='WHACK!',hp=.25,bars=1)),
-(c(9),'sad','B',dict(tear=0)),(c(10),'talk','A',dict(mood='afraid') if 0 else {}),
-(c(11),'sad','B',dict(z=1.8)),(c(12),'sad','B',dict(z=2.15,tear=0)),
-(c(13),'stand','',dict(z=1.05,zz=1.18,y=940,hurt={'B':.6},ang={'B':-.9},brow={'B':1.,'A':.8})),
-(c(14),'talk','A',{}),(c(15),'stare','B',dict(v='wide',z=2.3)),(c(16),'talk','A',dict(mood='smug')),(c(17),'talk','B',dict(mood='happy',conf=0)),
-(c(18),'stand','',dict(z=1.2,zz=1.34,y=900,brow={'B':1.,'A':.8})),
-(ST[19]-.05,'hit','B',dict(word='BOOP!',hp=0,slow=1,react=1,flash=0)),(EN[19]+.55,'fall','B'),
-(c(20,.08),'lie','B',dict(line=20)),(wt(20,'LIL')-.08,'win','A'),
-(c(21),'stand','',dict(N1,z=1.0,zz=1.1,show='A',brow={'A':.8,'B':.8})),
-(c(22),'bump','',dict(N1)),(c(23),'talk','B',dict(N1,mood='happy',conf=0)),(c(24),'talk','A',dict(N1,mood='smug')),(EN[24]+.12,'bump','',dict(N1))]
+# FIGHT 10, quarter final: Lil Twig beats Triple Vision. Rooftop in the rain > lava cave > the moon. Referee: Tusk
+BL={'A':[4.9,9.2,17.2],'B':[3.0,9.4],'R':[2.4,9.0,18.0]};TITLE=EN[0]+.1;NEXT=('SUGAR WINGS','MOSSY')
+G9='#ffd23e'
+# 0. three rings in two seconds
+cut(0,'rooftop',((600,900,1.12),(590,880,1.2)),(-14,-2),(-4,2),nobars=1);P_(.20,'A','hook','hit',big=1,noh=1,word='POW!')
+cut(.66,'lava',((560,900,1.15),(560,890,1.22)),(16,4),(5,-1),nobars=1,whip=1);P_(.92,'B','cross','hit',big=1,noh=1,word='BAM!')
+cut(1.30,'moon',((576,940,1.0),(576,900,1.1)),(-20,2),(-5,3),nobars=1,whip=-1);P_(1.62,'A','upper','hit',big=1,noh=1)
+txt(0,.66,'FIGHT 10',1330,120,G9);txt(.66,1.3,'3 ROUNDS',1330,120,G9);txt(1.3,s_(1)-.02,'3 CRAZY RINGS',1330,92,G9)
+# 1. rooftop: she sees every punch
+a=s_(1)-.02;cut(a,'rooftop',((576,1024,.95),(576,985,1.04)),(-24,-6),(0,0),thru=.5,ease='out');ref(0,.0,-1.25);txt(a,e_(1)+.05,'ROUND 1',1290,150,G9);txt(a+.1,e_(1)+.05,'ROOFTOP',1390,70,'#ffffff')
+mv('R','arm',(a,0),(a+.25,1),(wt(1,'FIGHT')-.02,1),(wt(1,'FIGHT')+.16,-.25),(wt(1,'FIGHT')+.5,0))
+b=e_(1)+.04;cut(b,'rooftop',((570,900,1.13),(600,880,1.2)),(-6,15),(-2,3));face('A',b,s_(2),'mad')
+mv('A','x',(a,-.05),(a+.02,-.05),(b,-.04),(b+.3,.0));mv('B','x',(a,.05),(a+.02,.05),(b,.04),(b+.3,.03))
+for i,(d,k) in enumerate(((.22,'jab'),(.5,'cross'),(.78,'hook'),(1.04,'jab'),(1.30,'hook'))):P_(b+d,'A',k,'slip',v=i%3)
+txt(b+.2,b+.62,'MISS!',420,110,'#ffffff');txt(b+.78,b+1.2,'MISS!',520,130,'#ffffff')
+cut(s_(2)-.03,'rooftop',((770,700,1.62),(770,680,1.85)),(12,17),(3,1),who=['A','B']);face('B',s_(2)-.1,e_(2),'smug');P_(s_(2)+.55,'A','jab','slip',v=1);P_(s_(2)+1.1,'A','hook','slip',v=0)
+cut(s_(3)-.05,'rooftop',((400,700,1.75),(405,680,1.95)),(-10,-14),(-4,-1),who=['B','A']);face('A',s_(3)-.05,e_(3)+.02,'mad')
+b=e_(3)+.02;cut(b,'rooftop',((560,890,1.16),(540,870,1.26)),(18,-8),(3,-3),whip=1);mv('A','x',(b,.0),(b+1.,-.05));mv('B','x',(b,.02),(b+.3,.0))
+P_(b+.24,'B','jab','hit',dmg=.12);P_(b+.44,'B','cross','hit',dmg=.12,word='BIFF!',wy=420);P_(b+.86,'B','upper','hit',big=1,dmg=.2,word='POW!');mv('A','y',(b+.86,0),(b+1.02,.14),(b+1.25,.1))
+# 2. lava
+a=s_(4)-.03;cut(a,'lava',((576,1024,.95),(576,990,1.03)),(25,8),(0,0),thru=.5,ease='out');ref(a-.01,0,-1.25);ref(a,-.02,-1.25);txt(a,a+1.15,'ROUND 2',1290,150,G9);txt(a+.1,a+1.15,'LAVA CAVE',1390,70,'#ffffff');mv('A','y',(a-.01,.1),(a,0));mv('A','x',(a-.01,-.05),(a,-.04));mv('B','x',(a-.01,.0),(a,.04))
+mv('R','arm',(a,0),(a+.6,0),(a+.85,.9),(e_(4)-.1,.9),(e_(4)+.1,0));face('R',a,e_(4),'mad');face('A',a+.8,e_(5),'wide')
+cut(s_(5)-.05,'lava',((400,690,1.75),(400,675,1.95)),(5,9),(3,-1),who=['A'])
+b=e_(5)+.03;cut(b,'lava',((576,900,1.12),(576,880,1.24)),(-20,16),(-3,3),whip=-1);mv('A','x',(b,-.02),(b+.2,.0));mv('B','x',(b,.02),(b+.2,.0))
+P_(b+.26,'B','jab','block');P_(b+.48,'A','hook','hit',dmg=.12,word='THUMP!');P_(b+.72,'B','cross','hit',dmg=.1);P_(b+.94,'A','body','hit',dmg=.12);P_(b+1.14,'B','hook','hit',dmg=.1,word='BONK!');P_(b+1.34,'A','jab','block')
+c_=b+1.86;cut(c_-.36,'lava',((560,860,1.26),(520,900,1.14)),(8,-6),(2,-5));P_(c_,'B','upper','hit',big=1,slow=1.6,dmg=.2,word='BOOM!')
+d=s_(6)-.16;mv('A','rr',(c_+.12,0),(d,-1.1),(d+.001,-1.46));mv('A','x',(c_,.0),(d,-.10),(d+.001,1.27));mv('A','z',(d,0),(d+.001,-1.7));mv('A','y',(c_,0),(c_+.25,.22),(d,.1),(d+.001,.0))
+cut(d,'lava',((576,1290,1.12),(576,1270,1.22)),(-5,5),(-2,1),who=['R','A']);ref(d-.01,-.02,-1.25);ref(d,-.05,-1.95);face('A',d-.4,s_(7)-.1,'out');face('A',s_(7)-.1,e_(7),'wide');fx('dust',d,d+.7,x=500)
+for w in('ONE','TWO'):q=wt(6,w);mv('R','arm',(q-.14,.9),(q+.02,.35))
+mv('R','arm',(q+.4,.35),(q+.6,0));fx('stars',d,s_(7)-.1,k='A');fx('flames',s_(7)-.12,e_(7)+.05,k='A',x=600,y=1600,sz=130,dr=-1);mv('A','y',(s_(7),0),(s_(7)+.12,.06),(s_(7)+.24,0),(s_(7)+.36,.09),(s_(7)+.48,0),(s_(7)+.6,.14),(s_(7)+.74,0))
+b=e_(7)+.05;cut(b,'lava',((576,930,1.05),(610,760,1.2)),(-16,12),(0,-5),who=['R','B','A']);ref(b-.01,-.05,-1.95);ref(b,-.05,-1.25)
+mv('A','rr',(b-.001,-1.46),(b,-.18),(b+.4,.10),(b+1.,0));mv('A','x',(b-.001,1.27),(b,-.12),(b+.4,.03),(b+1.3,.02));mv('A','z',(b-.001,-1.7),(b,0));mv('A','y',(b-.001,0),(b,.02),(b+.45,.24),(b+.85,.26),(b+1.3,.12));mv('B','x',(b-.001,.0),(b,.04));fx('flames',b,b+1.3,k='A',sz=95);face('B',b-.1,b+.35,'wide');HEAL=[(b,'A',.12)]
+P_(b+.45,'A','upper','hit',big=1,slow=2.2,dmg=.3,word='KA-BOOM!',wx=60);mv('B','y',(b+.45,0),(b+.8,.13),(b+1.3,.05))
+cut(s_(8)-.04,'lava',((770,680,1.62),(770,665,1.8)),(8,13),(-3,3),who=['B'],fresh=1);face('B',s_(8)-.1,e_(8)+.2,'dizzy');fx('stars',s_(8)-.04,e_(8)+.25,k='B')
+# 3. the moon: no gravity
+a=s_(9)-.06;mv('A','y',(a-.001,.12),(a,0));mv('B','y',(a-.001,.05),(a,0));mv('A','x',(a-.001,.02),(a,-.05));mv('B','x',(a-.001,.04),(a,.05))
+cut(a,'moon',((576,1024,.95),(576,985,1.02)),(-26,-8),(0,0),thru=.5,ease='out');ref(a-.01,-.05,-1.25);ref(a,.0,-1.25);txt(a,e_(9)-.1,'ROUND 3',1290,150,G9);txt(a+.1,e_(9)-.1,'THE MOON',1390,70,'#ffffff');mv('R','arm',(a,0),(a+.2,.9),(a+.7,.9),(a+1.,0));mv('R','y',(a,0),(a+.5,0),(a+1.8,.22),(a+3.4,.05),(a+5,.2));mv('R','rr',(a+.5,0),(a+1.8,.12),(a+3.4,-.08))
+b=e_(9)+.02;cut(b,'moon',((576,850,1.02),(576,760,1.02)),(-14,24),(-4,5),ease='lin');n=s_(10)
+mv('A','y',(a+.4,0),(b+.4,.22),(b+1.1,.30),(n,.18));mv('B','y',(a+.5,0),(b+.4,.18),(b+1.2,.26),(n,.10),(n+3,.14));mv('A','x',(b,-.02),(b+.4,.0),(b+.95,-.02),(b+1.9,-.12));mv('B','x',(b,.02),(b+.4,.0),(b+1.2,-.01),(n,.02))
+P_(b+.45,'B','jab','hit',slow=1.8,dmg=.08);P_(b+1.0,'B','cross','hit',big=1,slow=2.4,dmg=.14,word='BONG!');mv('A','piv',(0,0),(b+.99,0),(b+1.,1));mv('A','rr',(b+1.02,0),(b+2.6,-6.283));fx('leaf',b+1.25,e_(10)+.1,land=1.35,k='B')
+cut(n-.06,'moon',((772,660,1.72),(772,645,1.95)),(4,10),(-4,2),fresh=1,who=['B']);face('B',n-.3,e_(11)+.6,'afraid')
+g=s_(11)-.05;mv('A','rr',(g-.001,-6.283),(g,0));mv('A','x',(g-.001,-.12),(g,-.04));mv('A','y',(g-.001,.18),(g,.06));cut(g,'moon',((420,730,1.62),(430,700,1.9)),(-8,-14),(4,-2),fresh=1,who=['A']);face('A',g,e_(11)+.8,'mad');fx('leaf',e_(10)+.1,e_(11)+.95,land=.01,k='B')
+b=e_(11)+.02;h=b+.62;cut(b,'moon',((540,960,1.05),(600,880,1.22)),(-20,-2),(-5,2),ease='in');cut(h+.62,'moon',((640,880,1.1),(600,900,.95)),(-2,3),(2,0),ease='out')
+mv('A','x',(b,-.10),(h-.05,.0),(h+.6,.0));mv('A','knee',(b,0),(h-.2,60),(h,0));mv('B','x',(b,.04),(h,-.02),(h+.62,.10),(h+1.5,.42));mv('B','y',(h,.10),(h+.62,.30),(h+1.5,.93));mv('B','s',(h+.62,1.),(h+1.5,.03));mv('B','piv',(h,0),(h+.01,1));mv('B','rr',(h+.1,0),(h+.62,.7),(h+1.5,9.4))
+P_(h,'A','upper','hit',big=1,slow=2.6,dmg=.9,word='GOOD NIGHT!',wx=0);fx('twinkle',h+1.42,h+1.72,x=900,y=300);face('A',h+.6,e_(12)+.1,'wide')
+# the count
+c=s_(12)-.04;ref(c-.01,0,-1.25);ref(c,.20,-.45);mv('R','y',(c-.001,.1),(c,0));mv('R','rr',(c-.001,-.08),(c,0));mv('B','x',(c-.001,.42),(c,-.95),(e_(12)+.1,.35));mv('B','y',(c-.001,.93),(c,.75),(e_(12)+.1,1.0));mv('B','s',(c-.001,.03),(c,.13));mv('B','rr',(c-.001,9.4),(c,0),(e_(12)+.1,-7));mv('B','piv',(c,1))
+cut(c,'moon',((640,860,1.12),(640,840,1.2)),(3,-6),(2,-2),who=['B','A','R']);mv('A','x',(c-.001,.0),(c,-.16));mv('A','y',(h+1,.06),(c,0));face('R',wt(12,'SHE'),e_(12)+.1,'wide')
+for w in('ONE','TWO','THREE'):q=wt(12,w);mv('R','arm',(q-.12,.95),(q+.03,.45))
+mv('R','arm',(q+.3,.45),(q+.5,0))
+w=s_(13)-.06;cut(w,'moon',((420,800,1.22),(430,770,1.34)),(-12,8),(-3,3),who=['A'],nobars=1);mv('A','x',(w-.001,-.16),(w,.0));mv('A','arm',(w,0),(w+.2,1));mv('A','y',(w,0),(w+.3,.12),(w+.7,0),(w+1.1,.12),(w+1.5,0));face('A',w,D+1,'glee');fx('confetti',w,D);txt(w+.05,s_(14)-.09,'WINNER!',1330,165,G9)
+z_=s_(14)-.08;cut(z_,'moon',((576,980,1.0),(576,960,1.06)),(8,-4),(-2,2),who=['A','B'],nobars=1,ease='lin',fresh=1);mv('A','z',(z_-.001,0),(z_,-1.3));mv('A','x',(z_-.001,0),(z_,.1))
+mv('B','s',(z_-.001,.13),(z_,.62));mv('B','x',(z_-.001,.35),(z_,-.52),(D,-.12));mv('B','y',(z_-.001,1.),(z_,.36),(D,.46));mv('B','rr',(z_-.001,-7),(z_,-1.0),(D,-1.75));face('B',z_,D,'dizzy');fx('stars',z_,D,k='B')
+txt(z_+.25,D,'WHICH RING NEXT?',1230,92,G9);txt(z_+.5,D,'ICE  CANDY  HAUNTED',1325,64,'#ffffff')
+SFX=[(h+.62,'fly')]

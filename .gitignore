@@ -13,3 +13,7 @@ film/mix.wav
 film/nar.wav
 film/sound.py
 __pycache__
+
+film/arena/node_modules
+film/arena/package-lock.json
+film/arena/build.log

@@ -4,5 +4,5 @@ T=os.environ.get('TRAILER','');T=f' -m "{T}"' if T else '';n,win,trick,line=int(
 sh(f'git fetch -q origin thumptown-videos && (test -d {V} || git worktree add -q -B thumptown-videos {V} origin/thumptown-videos)');J=json.load(open(R+'/log.json'));f=next(x for x in J['fights'] if x['fight']==n);assert f['state']!='posted'
 sh('git pull -q --rebase origin thumptown-videos',V);sh(f"cp {R}/film/build/n{n:02d}.mp4 {V}/{f['file']} && git add {f['file']} && git commit -qm 'Fight {n}'{T} && git push -q origin HEAD:thumptown-videos",V)
 sec=float(sp.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'{V}/{f["file"]}'],capture_output=True,text=True).stdout)
-f.update(winner=win,trick=trick,state='ready',seconds=round(sec,1),caption=f['caption_start']+'\n'+line+'\n\n'+os.environ.get('TAGS','#animation #friendship'));json.dump(J,open(R+'/log.json','w'),ensure_ascii=False,indent=1)
+f.update(winner=win,trick=trick,state='ready',seconds=round(sec,1),caption=f['caption_start']+'\n'+line+'\n\n'+os.environ.get('TAGS','#animation #3danimation #boxing #funny #thumptown'));json.dump(J,open(R+'/log.json','w'),ensure_ascii=False,indent=1)
 sh(f"git add -A && git commit -qm 'Fight {n} ready'{T} && git pull -q --rebase origin thumptown && git push -q origin HEAD:thumptown");print('ready',f['at'],f['caption'])

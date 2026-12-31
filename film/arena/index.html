@@ -1,0 +1,9 @@
+<!doctype html><style>@font-face{font-family:Bungee;src:url(/bungee.ttf)}body{margin:0}</style><canvas id=out width=1152 height=2048></canvas><span style="font-family:Bungee">x</span>
+<script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type=module>
+import * as T from 'three';import{R,JUMP}from'./arenas.js';
+await document.fonts.load('40px Bungee');const r=new T.WebGLRenderer({canvas:document.getElementById('out'),antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(1152,2048,false);r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.15;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+let s,cam;window.load=n=>{s=new T.Scene();JUMP.length=0;R[n](s);cam=new T.PerspectiveCamera(40.2,1152/2048,.05,200)};
+// yaw in degrees around the middle of the ring; the feet of the fighters are at the middle, 1860 px from the top
+window.draw=(yaw,ph,front=0,up=0,d=3.5)=>{cam.near=front?.05:2;cam.far=front?2:200;cam.updateProjectionMatrix();s.children[0].visible=!front;const a=yaw*Math.PI/180;cam.position.set(Math.sin(a)*d,1.045+up,Math.cos(a)*d);cam.lookAt(0,1.045,0);for(const[g,y,p,h]of JUMP)g.position.y=y+h*Math.abs(Math.sin(ph+p));r.render(s,cam)};window.ready=1
+</script>
