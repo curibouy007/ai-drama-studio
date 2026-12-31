@@ -1,7 +1,8 @@
 # tech.cky autopilot runbook
 
-## Focus now (30 Dec 2026, 03:50, from real numbers; replace when newer numbers disagree)
-- The t19 skeleton wins on BOTH platforms: a phone meter that is your body or world, it falls step by step (100, 50, 10, 1), nobody helps, Byte gives his own until he goes dark, warm end back on the frame-1 street. t19: Instagram 1,601 views (16x the old median of 98), TikTok 443 (best ever, 44 % full watch). Order is the same on both: t19 > t20 (deleted messages) > t21 (shrinking room). Make most stories in this skeleton until it stops winning; keep one other kind per night as a test. Still never YouTube.
+## Focus now (31 Dec 2026, 04:20, from real numbers; replace when newer numbers disagree)
+- Instagram: the t19 skeleton (a phone meter over every head, falls or climbs step by step, nobody helps, Byte gives his own until he goes dark, warm end on the frame-1 street) is now 3 of 3: t19 1,614, t23 1,566, t24 1,493 views (each ~15x the old median of 98), and t24 proved the 19:52 slot works on Instagram too. Other kinds stay ~160-370 (t20 369, t22 305, t21 161). Keep most Instagram stories in this skeleton; give each a NEW body change and a flip of what the number means in the last 4 s.
+- TikTok: only t19 broke out (709, 42 % full watch). Repeats of the same battery-style skeleton faded there (t24 219, t23 144, t22 40), so TikTok needs a different pull: t27 (screen time, feeling flip "it was him") tests that in TikTok's 17:52 slot on 31 Dec. If it also stays under ~300, try the long 60-90 s "Part 1" (stories.md idea 3) on TikTok next.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## NEW SHOW FROM 29 DEC 2026: "TECH STORIES", 3 A DAY. This section wins over everything below it.
@@ -697,6 +698,8 @@ countries not stated).
   place before the choice) against the 24-27 s ones, and keep the TikTok 60-90 s Part 1 test due. (lightreel.ai/blogs/whats-trending-on-instagram,
   updated 26 Dec 2026)
 
+- Make-run niche check 31 Dec 2026 (03:50 Harare). LIMITS: vidIQ balance 0 credits (renews 27 Jan), so no outlier search: 3 web searches + 1 page read, and none named a NEW animated what-if/robot/phone story with its account, followers and views, so there are NO new accounts tonight (the "3 + 3 accounts" step could not be done honestly). What the pages did give: ScrollSonar's TikTok sweep of the week of 21 Dec (865 videos): #storytime 171.1M views / 42 viral posts, #animation 60.4M / 21, #aistory 39.9M in 10 posts, and AI-animated stories with OBJECTS as characters (#aifruit 74.9M / 22 posts, #dramadefrutas 50M) as "the clearest new-format signal" (dev.to/scrollsonar, posted 26 Dec, updated 28 Dec 2026). revid's 27 Dec snapshot of the most-viewed AI TikToks has no tech story in it. Change: tonight leans on our OWN numbers (stronger than anything found): skeleton stories for Instagram, a feeling flip for TikTok; the objects-as-characters signal fits Byte (a robot) and phone objects with faces, an idea for later, never fruit and never their characters. Owner: vidIQ credits are needed for real niche checks.
+- Make run 31 Dec, decision (one line): Instagram keeps the winning t19 skeleton (3 of 3 at ~1,500) with new body changes and a number-meaning flip (t26 overheating: the heat was a new fan downloading for Byte; t28 cloud: the rain was their photos), while TikTok, where skeleton repeats faded (709 -> 219 -> 144), gets a feeling flip first (t27 screen time: "it was him") in its 17:52 slot; each platform gets a different story in every shared slot.
 ## Lessons (one line per learning, newest last)
 
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
@@ -751,6 +754,7 @@ countries not stated).
 - Day 17 at ~10.8 h (04:36 Harare): 23 views, 21 reach, skip 42.9%, avg watch 5.5 s of 21.9 s (25%), 0 interactions. Hold recovered after 3 h but the first push stayed small (Day 16 98, Day 15 35 at ~11 h). Working read: Byte's face at frame 1 and a hook that stands alone; a sequel that needs yesterday's reel loses strangers (also Day 10). Next ideas all open on Byte with a self-contained in-scene line.
 - Day 17 at 24 h: 134 views, 104 reach (21 at 10.8 h), skip 36.5% (best of all 18 reels), avg watch 8.5 s of 21.9 s, 0 likes/shares/saves. The 11 h 'Tino-face sequel lost' read was wrong: third reel (Days 7, 13, 17) to grow ~5x after 11 h. Rule: never change direction on numbers under 24 h; Days 16 and 17 both land ~100 reach, so story-first is the steady default and the missing piece is still a send. Day 18 tests skit-to-tutorial ('DON'T SEND THAT.', Byte at frame 1, real rewrite prompt in the middle).
 - Day 18 early check (2.7 h, 20:36 Harare): 47 views, 38 reach, 0 interactions, skip 44.7%, avg watch 7.0 s of 21.7 s (32%). Normal start for the skit-to-tutorial test with Byte at frame 1 ('DON'T SEND THAT.'): 5th best 3 h reach of 18 (Day 16 97, Day 17 14). No save or comment for the copyable prompt yet. Per the 24 h rule, no direction change; judge at 24 h. Day 17 unchanged at 104 reach; followers 1, media count 18.
+- 31 Dec make run: t19-skeleton stories land ~1,500 Instagram views every time (t19, t23, t24) in any slot tried (11:52, 19:52), feeling/other rules ~160-370; on TikTok only the first skeleton story broke out (709) and repeats faded (219, 144), so Instagram and TikTok now get different kinds of story.
 
 ## Money plan (once there is an audience)
 

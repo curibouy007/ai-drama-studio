@@ -3804,6 +3804,18 @@
    "made_for": "tiktok (TikTok repeats of the battery skeleton faded: t23 144, t24 219 vs t19 709; this tests a feeling flip there) and Instagram's 19:52 slot (t24 got 1,493 there)",
    "status": "ready",
    "posts": {}
+  },
+  {
+   "story": 28,
+   "file": "t28.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep28.json",
+   "rule": "your phone's cloud is a real cloud over your head",
+   "testing": "t19 skeleton #5 with a new picture (3D storm cloud with % over every head, 99 -> 100 = it rains old photos, deleting 98-95 refills); Byte deletes his own files (his cloud vanishes) and the rain stops; flip: they were every photo of the two of them; Tino puts them back and lets it rain on both; for 1 Jan",
+   "length_s": 30.13,
+   "made_for": "instagram (skeleton) first, TikTok 19:52",
+   "status": "ready",
+   "posts": {}
   }
  ],
  "numbers_snapshots": [
@@ -3999,6 +4011,19 @@
     "oscfilmsx"
    ],
    "web_calls": 1
+  },
+  {
+   "date": "2026-12-31",
+   "decision": "Instagram keeps the t19 skeleton (3 of 3 at ~1,500 views) with new body changes and a number-meaning flip (t26 overheating, t28 cloud); TikTok, where skeleton repeats faded (709 -> 219 -> 144), gets a feeling flip first (t27 screen time) in its 17:52 slot; different story per platform in every shared slot.",
+   "numbers": "IG t19 1,614, t23 1,566, t24 1,493 (8 h, 19:52 slot), t20 369, t22 305, t21 161; TikTok t19 709, t20 306, t24 219, t21 189, t23 144, t22 40 (Windsor cache read 03:53)",
+   "made": [
+    "t26",
+    "t27",
+    "t28"
+   ],
+   "niche_accounts": [],
+   "niche_note": "vidIQ 0 credits; 3 web searches + 1 page read named no new same-niche accounts with numbers, so none were recorded",
+   "web_calls": 4
   }
  ]
 }

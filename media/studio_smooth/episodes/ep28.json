@@ -1,0 +1,13 @@
+{"title":"Your cloud is a real cloud","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, your phone's cloud is a real cloud over your head.","pause":0.2},
+{"who":"nar","say":"Everyone's is small. Mine is ninety nine percent.","pause":0.25},
+{"who":"nar","say":"At a hundred, it started to rain. My old photos.","pause":0.25},
+{"who":"nar","say":"I deleted. Ninety eight. Ninety five. It filled up again.","pause":0.3},
+{"who":"nar","say":"Then my robot deleted his own files. All of them.","pause":0.2},
+{"who":"byte","say":"You need the space.","pause":0.25},
+{"who":"nar","say":"His cloud was gone. Mine stopped raining.","pause":0.3},
+{"who":"nar","say":"Then I saw what he deleted. Every photo of us.","pause":0.4},
+{"who":"nar","say":"So I put them all back.","pause":0.25},
+{"who":"nar","say":"Now it rains on both of us. I don't mind.","pause":0.1}],
+"cta_seconds":1.4}

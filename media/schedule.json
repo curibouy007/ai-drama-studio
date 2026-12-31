@@ -117,6 +117,16 @@
   },
   {
    "at": "2026-12-30T19:52+02:00",
+   "platform": "instagram",
+   "file": "t24.mp4",
+   "caption": "Your phone signal is how fast you move 📶 No service = frozen. My robot had a hotspot.\n\nSend this to the friend who always shares their hotspot. Mine has 2 bars right now. Yours?\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "posted",
+   "why": "new Instagram evening slot test (19:52 untried on Instagram); t19-skeleton story so the slot is judged on a strong story",
+   "posted_at": "2026-12-30T19:55+02:00",
+   "id": "18440066362150133"
+  },
+  {
+   "at": "2026-12-30T19:52+02:00",
    "platform": "tiktok",
    "file": "t23.mp4",
    "caption": "At 0 % brightness it was night for me… then my robot turned his screen all the way up ☀️🤖 Mine's at 40 %. Yours? #animation #3danimation #storytime #robot",
@@ -127,22 +137,44 @@
    "note": "TikTok returned no post id"
   },
   {
-   "at": "2026-12-30T19:52+02:00",
+   "at": "2026-12-31T11:52+02:00",
    "platform": "instagram",
-   "file": "t24.mp4",
-   "caption": "Your phone signal is how fast you move 📶 No service = frozen. My robot had a hotspot.\n\nSend this to the friend who always shares their hotspot. Mine has 2 bars right now. Yours?\n\n#animation #3danimation #storytime #robot #tech",
-   "state": "posted",
-   "why": "new Instagram evening slot test (19:52 untried on Instagram); t19-skeleton story so the slot is judged on a strong story",
-   "posted_at": "2026-12-30T19:55+02:00",
-   "id": "18440066362150133"
+   "file": "t26.mp4",
+   "caption": "When your phone gets hot, so do you 🔥 At 70°, my robot opened his chest and turned his fan on me.\n\nSend this to the friend whose phone is always hot. How hot is yours right now? 🌡️\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "t19 skeleton #4 in the 11:52 Instagram slot (t19 1,614 and t23 1,566 went out at 11:52)"
   },
   {
-   "at": "2026-12-31T11:52+02:00",
+   "at": "2026-12-31T14:52+02:00",
    "platform": "instagram",
    "file": "t25.mp4",
    "caption": "Every notification you ignore ties a balloon to you 🎈 At 500, I was over the whole street.\n\nSend this to the friend with 999+ unread. How many do you have right now?\n\n#animation #3danimation #storytime #robot #tech",
    "state": "planned",
-   "why": "31 Dec: escalation test in the best Instagram slot; the make run of 31 Dec adds two more per platform and may move it by the 24 h numbers"
+   "why": "escalation test (other kind) moved from 11:52 to 14:52 so the skeleton story gets the best slot; compares with t21/t22 (14:52, 161/305)"
+  },
+  {
+   "at": "2026-12-31T14:52+02:00",
+   "platform": "tiktok",
+   "file": "t26.mp4",
+   "caption": "My phone hit 70° and so did I 🥵 Then my robot opened his chest… #animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "TikTok afternoon slot (t20 306, t24 219 there); different story from Instagram's 14:52"
+  },
+  {
+   "at": "2026-12-31T17:52+02:00",
+   "platform": "tiktok",
+   "file": "t27.mp4",
+   "caption": "My screen time was 17 hours. It was never my phone 🥹🤖 #animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "made for TikTok: feeling flip instead of another battery-style repeat (those faded 709 -> 219 -> 144)"
+  },
+  {
+   "at": "2026-12-31T19:52+02:00",
+   "platform": "instagram",
+   "file": "t27.mp4",
+   "caption": "Your screen time floats over your head 📱 Mine said 17 hours… then I found out why 🥹\n\nSend this to the one who is your screen time. What's yours today?\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "19:52 Instagram gave t24 1,493; a feeling-flip story there tests whether the slot or the skeleton carried it"
   },
   {
    "at": "2026-12-31T19:52+02:00",
@@ -150,7 +182,23 @@
    "file": "t25.mp4",
    "caption": "I ignored 500 notifications and floated over the whole street 🎈 Then my robot texted me #animation #3danimation #storytime #robot",
    "state": "planned",
-   "why": "31 Dec: best TikTok slot so far (t19 443 views); make run of 31 Dec adds two more per platform"
+   "why": "TikTok's best slot (t19 709 at 19:52)"
+  },
+  {
+   "at": "2027-01-01T11:52+02:00",
+   "platform": "instagram",
+   "file": "t28.mp4",
+   "caption": "Your phone's cloud is a real cloud ☁️ At 100 %, it rained my old photos.\n\nSend this to the friend with a full phone. How full is yours?\n\n#animation #3danimation #storytime #robot #tech",
+   "state": "planned",
+   "why": "t19 skeleton #5 in the best Instagram slot; the 1 Jan make run adds two more per platform and may move it by the 24 h numbers"
+  },
+  {
+   "at": "2027-01-01T19:52+02:00",
+   "platform": "tiktok",
+   "file": "t28.mp4",
+   "caption": "My cloud hit 100 % and it rained photos ☁️ My robot deleted his… then I saw what they were 🥹 #animation #3danimation #storytime #robot",
+   "state": "planned",
+   "why": "TikTok's best slot; the 1 Jan make run adds two more and may move it"
   }
  ]
 }

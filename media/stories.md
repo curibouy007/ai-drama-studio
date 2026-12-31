@@ -19,16 +19,17 @@ angle, no freeze when photographed, no red string, no "tries until you get it", 
 - [x] t25 "In this world, every notification you ignore ties a balloon to you." Escalation test room -> street -> sky; twist: most were from Byte. (made 30 Dec)
 - [x] t26 "In this world, when your phone gets hot, so do you." (was open idea 1) t19 skeleton + flip: the heat was a new fan downloading for Byte. (made 31 Dec)
 - [x] t27 "In this world, your screen time floats over your head." (was open idea 4) flip: it was never the phone, it was Byte. (made 31 Dec)
+- [x] t28 "In this world, your phone's cloud is a real cloud over your head." (was open idea 2) full = it rains old photos; Byte deletes his own files, they were all photos of the two of them; Tino puts them back and lets it rain. (made 31 Dec, for 1 Jan)
 
-## Open (12)
-1. [ ] **Overheating.** RULE: "In this world, when your phone overheats, so do you." FRAME 1: a sunny street, a red-orange thermometer
+## Open (9 left; 1, 2, 4 used 31 Dec)
+1. [x] (used: t26, 31 Dec) **Overheating.** RULE: "In this world, when your phone overheats, so do you." FRAME 1: a sunny street, a red-orange thermometer
    number over every head (31°, 33°, 30°); Tino's "48°", steam from his hair, the hot phone in his hand. Line 2: "Everyone's is 31. Mine is 48."
    COUNTER: 48 -> 55 (ice cream melts in his hand) -> 62 (pavement sizzles under his shoes, people step back from the heat, nobody helps)
    -> 70 (he glows, sits on the kerb). CHOICE: Byte opens his chest and turns his old, rattling fan on Tino; Byte's number climbs 30 -> 70
    and he goes dark. ENDING + FLIP (last 4 s): the screen shows what made the phone hot all day: "DOWNLOADING: NEW FAN FOR BYTE 99 %";
    line: "It was hot because it was fixing him." 100 %, Byte wakes cool; both 31° on the same street. | Why: the t19 skeleton exactly (phone meter =
    body, nobody helps, Byte gives his own), a new body change every step (melting, sizzling, glowing), number-meaning flip (scan 30 Dec 2/3).
-2. [ ] **The cloud is a real cloud.** RULE: "In this world, your phone's cloud is a real cloud over your head, and when it's full, it rains."
+2. [x] (used: t28, 31 Dec) **The cloud is a real cloud.** RULE: "In this world, your phone's cloud is a real cloud over your head, and when it's full, it rains."
    FRAME 1: a street, a small white cloud with a % over every head (12 %, 30 %, 8 %); Tino's is huge, grey, "99 %", already dripping.
    Line 2: "Everyone's cloud is small. Mine is 99 %." COUNTER: storage 99 % -> 100 % (rain starts, old photos fall like drops) -> he deletes,
    98 %, 95 %, but it fills again. CHOICE: delete the one folder he never opens, "BYTE", or keep getting wet. Byte quietly deletes his own
@@ -41,7 +42,7 @@ angle, no freeze when photographed, no red string, no "tries until you get it", 
    CHOICE: Tino offers his phone's storage, which means deleting his own photos. ENDING Part 1 (cliff): one card left, it is the day they met,
    and Byte's hand is on it. Part 2 next day: Tino deletes his photos, Byte keeps the card. Instagram: one 25 s version with both parts.
    | Why: night scan 30 Dec 3/3 says move it up (robot-memory outlier 1.2M on 687 followers) and the long TikTok test is still due; scan 3/3 asked for ONE 60-90 s Part 1 on TikTok (winners 78-164 s); "Part 1" only in the title, no "follow".
-4. [ ] **Screen time over your head.** RULE: "In this world, your screen time floats over your head." FRAME 1: a café street, "2 h", "1 h",
+4. [x] (used: t27, 31 Dec) **Screen time over your head.** RULE: "In this world, your screen time floats over your head." FRAME 1: a café street, "2 h", "1 h",
    "3 h" over heads; Tino's "14 h", people stare and whisper. Line 2: "Everyone's is 2 hours. Mine is 14." COUNTER: he hides the phone in
    his pocket, but 14 -> 15 -> 16 keeps rising (street, bus, his room). CHOICE: Byte, whose face is a screen, quietly switches himself
    off; the number falls 16 -> 9 -> 2, Tino looks "normal", the room is silent. ENDING + FLIP: Tino switches Byte back on, the number jumps
