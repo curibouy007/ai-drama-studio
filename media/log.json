@@ -3792,6 +3792,18 @@
    "made_for": "instagram (t19 skeleton is 3/3 on Instagram, ~1,500 views each); TikTok gets it in its afternoon slot",
    "status": "ready",
    "posts": {}
+  },
+  {
+   "story": 27,
+   "file": "t27.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep27.json",
+   "rule": "your screen time floats over your head",
+   "testing": "feeling rule (t20 kind) inside the t19 skeleton: odd-one-out hours over every head (2h vs 14h), he hides the phone but it climbs 15-16-17 through street, shop and room; Byte switches himself off and the number falls 9-5-2 ('normal') but the room goes quiet; flip: the icon turns into Byte's face, 'It was him'; loop to the frame-1 street",
+   "length_s": 26.5,
+   "made_for": "tiktok (TikTok repeats of the battery skeleton faded: t23 144, t24 219 vs t19 709; this tests a feeling flip there) and Instagram's 19:52 slot (t24 got 1,493 there)",
+   "status": "ready",
+   "posts": {}
   }
  ],
  "numbers_snapshots": [

@@ -18,6 +18,7 @@ angle, no freeze when photographed, no red string, no "tries until you get it", 
 - [x] t24 "In this world, your phone signal is how fast you move." t19 skeleton; 5G blur -> 3G walk -> 1 bar slow -> frozen; Byte's hotspot. (made 30 Dec)
 - [x] t25 "In this world, every notification you ignore ties a balloon to you." Escalation test room -> street -> sky; twist: most were from Byte. (made 30 Dec)
 - [x] t26 "In this world, when your phone gets hot, so do you." (was open idea 1) t19 skeleton + flip: the heat was a new fan downloading for Byte. (made 31 Dec)
+- [x] t27 "In this world, your screen time floats over your head." (was open idea 4) flip: it was never the phone, it was Byte. (made 31 Dec)
 
 ## Open (12)
 1. [ ] **Overheating.** RULE: "In this world, when your phone overheats, so do you." FRAME 1: a sunny street, a red-orange thermometer
