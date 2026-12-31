@@ -3802,7 +3802,12 @@
    "testing": "t19 skeleton #4 (thermometer over every head 31 vs 48 -> 55 ice cream melts -> 62 road sizzles, people step back -> 70 he glows; Byte turns his chest fan on him, numbers swap, Byte goes dark) + number-meaning flip: the phone was hot all day downloading a new fan for Byte; loop to the frame-1 street, both 31",
    "made_for": "instagram (t19 skeleton is 3/3 on Instagram, ~1,500 views each); TikTok gets it in its afternoon slot",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "posted_at": "2026-12-31T11:54+02:00",
+     "id": "18674367070027773"
+    }
+   }
   },
   {
    "story": 27,
