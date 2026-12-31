@@ -172,8 +172,11 @@
    "platform": "tiktok",
    "file": "t27.mp4",
    "caption": "My screen time was 17 hours. It was never my phone 🥹🤖 #animation #3danimation #storytime #robot",
-   "state": "planned",
-   "why": "made for TikTok: feeling flip instead of another battery-style repeat (those faded 709 -> 219 -> 144)"
+   "state": "posted",
+   "why": "made for TikTok: feeling flip instead of another battery-style repeat (those faded 709 -> 219 -> 144)",
+   "posted_at": "2026-12-31T17:53+02:00",
+   "id": null,
+   "note": "TikTok returned no post id"
   },
   {
    "at": "2026-12-31T19:52+02:00",

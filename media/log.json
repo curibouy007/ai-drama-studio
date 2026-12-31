@@ -3829,7 +3829,13 @@
    "length_s": 26.5,
    "made_for": "tiktok (TikTok repeats of the battery skeleton faded: t23 144, t24 219 vs t19 709; this tests a feeling flip there) and Instagram's 19:52 slot (t24 got 1,493 there)",
    "status": "ready",
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "posted_at": "2026-12-31T17:53+02:00",
+     "id": null,
+     "note": "TikTok returned no post id"
+    }
+   }
   },
   {
    "story": 28,
