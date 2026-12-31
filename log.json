@@ -1489,10 +1489,15 @@
    ],
    "secs": 27.1,
    "lead_changes": 7,
-   "status": "ready",
+   "status": "posted",
    "title": "The gold block takes 8 hits \u26cf\ufe0f Boxbux League #shorts",
    "caption": "The gold block takes 8 hits. At the end four boxes are ONE hit away \ud83d\ude31\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "at": "2026-12-31T08:41+02:00",
+     "id": "no id returned"
+    }
+   },
    "metrics": {},
    "testing": "dig, 4th: gold last block with 8 hits and a number that counts down, so everybody meets again at the end"
   },
@@ -1536,10 +1541,15 @@
    ],
    "secs": 22.4,
    "lead_changes": 9,
-   "status": "ready",
+   "status": "posted",
    "title": "The lava is right behind them \ud83c\udf0b Boxbux League #shorts",
    "caption": "The lava is right behind them. The winner is in front for the last moment only \ud83c\udf0b\n\n#simulation #satisfying #physics #animation",
-   "posts": {},
+   "posts": {
+    "facebook": {
+     "at": "2026-12-31T08:41+02:00",
+     "id": "1692033399288232"
+    }
+   },
    "metrics": {},
    "testing": "lava, 5th: mainly for YouTube; the lava catches up on screen near the end"
   },
