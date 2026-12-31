@@ -218,6 +218,9 @@ turkishsupply, zerosecond.tv, hisytstory (Instagram), fruitcriestoo, stickdaddy.
 alibistoriess, klotzo.tv, d.crimsonclips, bandito.sw, nurbolatgorikii, ga_0164, plotsideup, corda.app (Instagram), gamingstories83, gurujaeo4iy,
 townwithatwist, oddfordstories, toontales.media (TikTok) (animated rule/phone/robot stories, outliers 23-28 Dec, night scan 30 Dec 2026;
 countries not stated).
+allstoriesig, unhingedtheories, ada.msstories, survival_009, siri.cde, creativestorydiy_ (Instagram), rvg604582am, k_harvey_8b_2804,
+profexplainsit, bonitacleve, 9y.joel.2008, katrinanei, subdefine.studios (TikTok) (animated what-if / in-this-town / device-world stories,
+outliers 24-31 Dec, night scan 1 Jan 2027; countries not stated).
 
 ## What works (research, keep updating)
 
@@ -700,6 +703,39 @@ countries not stated).
 
 - Make-run niche check 31 Dec 2026 (03:50 Harare). LIMITS: vidIQ balance 0 credits (renews 27 Jan), so no outlier search: 3 web searches + 1 page read, and none named a NEW animated what-if/robot/phone story with its account, followers and views, so there are NO new accounts tonight (the "3 + 3 accounts" step could not be done honestly). What the pages did give: ScrollSonar's TikTok sweep of the week of 21 Dec (865 videos): #storytime 171.1M views / 42 viral posts, #animation 60.4M / 21, #aistory 39.9M in 10 posts, and AI-animated stories with OBJECTS as characters (#aifruit 74.9M / 22 posts, #dramadefrutas 50M) as "the clearest new-format signal" (dev.to/scrollsonar, posted 26 Dec, updated 28 Dec 2026). revid's 27 Dec snapshot of the most-viewed AI TikToks has no tech story in it. Change: tonight leans on our OWN numbers (stronger than anything found): skeleton stories for Instagram, a feeling flip for TikTok; the objects-as-characters signal fits Byte (a robot) and phone objects with faces, an idea for later, never fruit and never their characters. Owner: vidIQ credits are needed for real niche checks.
 - Make run 31 Dec, decision (one line): Instagram keeps the winning t19 skeleton (3 of 3 at ~1,500) with new body changes and a number-meaning flip (t26 overheating: the heat was a new fan downloading for Byte; t28 cloud: the rain was their photos), while TikTok, where skeleton repeats faded (709 -> 219 -> 144), gets a feeling flip first (t27 screen time: "it was him") in its 17:52 slot; each platform gets a different story in every shared slot.
+- Night scan 1 Jan 2027 (00:36 Harare). Source: 2 vidIQ outlier searches (10 of the 15 add-on credits; 5 left for the 03:34 make run, renewal
+  27 Jan), posts from 24-31 Dec, accounts not used before or new posts of them. vidIQ gives no length for Instagram reels.
+- Night scan 1 Jan, 1/3: THE NUMBER OVER THE HEAD NOW HIDES SOMETHING, AND THE CAPTION ASKS THE VIEWER TO GUESS IT. @allstoriesig (Instagram,
+  33.5K followers) 2.1M views (249.8x its median), 31 Dec, low-poly 3D: first line "In this town everyone is born with one word on their
+  forehead", frame 1 = a wide street of people walking at the camera, each with a word on the forehead; the hero's word is only partly shown,
+  ends on a cliffhanger, caption "What's the last letter? Comment it". @9y.joel.2008 (TikTok, 10.1K) 150K (198.1x), 147 s, 28 Dec: "What if you
+  were LEVEL 900 in a world capped at 100", frame 1 = he can't get on the bus while a higher number boards. Change: (a) in the next Instagram
+  skeleton story keep part of Tino's number covered (a crack in the screen, Byte's hand, a sticker) until the last 4 s, so the flip IS the
+  hidden digit; the caption (never the video) asks "What was his number?"; (b) one story where Tino's meter is OFF the scale (e.g. 140 % on a
+  100 % world) and that is the problem, not the gift. Never words on foreheads, never their levels. (vidIQ, run 1 Jan 2027: reel DhmJTswuwbw;
+  TikTok 7724392302793231638; countries not stated)
+- Night scan 1 Jan, 2/3: A TINY TOWN LIVING INSIDE AN EVERYDAY DEVICE, WITH THE HUMAN AS THE GIANT DANGER, IS THE BIGGEST NEW "IN THIS WORLD"
+  PICTURE. @plotsideup (Instagram, 4.1K) 3.4M (1,131.9x), 28 Dec: "Our entire town lives on a ceiling fan. The last time someone pressed
+  speed 3...", frame 1 = a wide shot of a bedroom with a detailed little city on the spinning blades, escalating stakes, ends full circle
+  (looped). @katrinanei (TikTok, 23.2K) 638.3K (163.3x), 77 s, 25 Dec: "In this town, we all live in a keyboard", frame 1 = a giant finger
+  coming down on a key with tiny houses on it; they duck every time you type. @unhingedtheories (Instagram, 1.1K) 5.2M (2,453.4x), 25 Dec, the
+  same scale trick (a slide that takes three days, twist: the hamster took the lift). Change: test ONE story where the "world" is a small
+  town of tiny people INSIDE Tino's phone (or charger, router, earbuds), seen from their side: Tino is the giant, every swipe, notification
+  or 1 % warning is a disaster for them, the counter is the device's own number (battery, storage, volume), Byte is the only one who can talk
+  to both sizes; frame 1 = the phone on the bed with the little town lit on the screen and a giant thumb coming down. Never a fan, keyboard or
+  slide, never their towns. Fits the 31 Dec "objects as characters" signal without fruit. (vidIQ, run 1 Jan 2027: reels Dheosg_tDfM,
+  DhY9N-fhltj; TikTok 7723216748836637985; countries not stated)
+- Night scan 1 Jan, 3/3: TIKTOK'S WHAT-IF WINNERS ARE "WHAT IF YOU..." (SECOND PERSON), 2-5 MINUTES, IN NUMBERED PARTS, NOT LOOPED. Of 8 TikTok
+  outliers this week, 7 ran 124-387 s: @rvg604582am (11.9K) 250.7K (446.5x), 209 s, 28 Dec, "What if you earned $1 for every STEP you took 3",
+  frame 1 = a character on an airport moving walkway; @k_harvey_8b_2804 (11.6K) 91.6K (343.5x), 165 s, same premise "Part2"; @profexplainsit
+  (708 followers) 458.7K (391.9x), 302 s, "part 4"; @bonitacleve (12.5K) 234.6K (222.5x), 179 s, shoes 1 kg heavier every day, split screen with
+  a satisfying loop under it. Later parts break out too, so parts are not a penalty. The shortest emotional one: @subdefine.studios (2K) 138.4K
+  (621.3x), 82 s, "NO LOVE NO LIGHTS", an apartment whose lights run on love. Our TikTok numbers agree that 24-30 s stories stall there (31 Dec
+  early: t26 117 views at 5.7 h, t27 22 at 2.8 h, vs Instagram t26 1,558). Change: the TikTok cut of the next story is 90-150 s, opens "What if
+  your phone's X was your Y?" (second person, the viewer is the hero) instead of "In this world, mine...", has 6-8 counter steps with a new place
+  each, and ends on a cliff labelled "Part 1" in the title only (Part 2 next day); Instagram keeps 24-30 s looped. stories.md idea 1 (robot
+  memory) is the natural first one. (vidIQ, run 1 Jan 2027: TikTok 7724346907857931550, 7724384190359178518, 7724211407302020374,
+  7724750630295801102, 7722925117654846733; countries not stated)
 ## Lessons (one line per learning, newest last)
 
 - Day 1: first episode, 21 s, "I told my AI to pay for itself". No data yet.
