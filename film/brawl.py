@@ -62,6 +62,11 @@ _T=[0.]
 def X_(k):return kf(MV[k].get('x'),_T[0])
 FRESH=[-9.]
 exec(open('fxmore.py').read())
+def gsize(k,t): # how big the gloves are now (they pop a little over and back)
+    v=1.
+    for a,n in GROW[k]:
+        if t>=a:q=cl((t-a)/.20);v=v+(n-v)*float(back(q))
+    return v
 def pose(k,t,arms):
     _T[0]=t;i='ABR'.index(k);s=SG[k];b=t*7.4+i*1.9
     p=dict(t=t,br=.0065*S(t*3.4+i),sh=.014*S(t*2.1+i*2),rot=.03*S(t*2.6+.6+i),hy=3*S(t*3.4+i),lag=S(t*2.2+i),mouth=talk(k,t),lid=lid(t,BL.get(k,[])),brow=.15*S(t*2.3+i),ang=.5 if k!='R' else .1,knee=(16 if k!='R' else 5)*abs(S(b)),hip=(13 if k!='R' else 5)*s*S(b),turn=.35*S(b*.5) if k!='R' else 0)
@@ -124,6 +129,12 @@ def pose(k,t,arms):
             if gn=='A2' and 'A' in STR:hy_=-350
             if k in globals().get('ARMUP',{}):hx_,hy_=ARMUP[k][gn[1]]
             g[gn].update(x=g[gn]['x']+hx_*up,y=g[gn]['y']+hy_*up,r=g[gn]['r']+(.5 if k=='R' else .3*s)*up);arms.append((gn,abs(up)))
+    gw=kf(MV[k].get('grow'),t,1.)
+    if k in globals().get('GROW',{}):
+        gs=gsize(k,t)
+        for m in g:
+            u_=next((u for a,u in arms if a==m),0.);h_=(gs-1)*(1-u_);one=m[1]=='1';h_=min(h_,2.9);sm=1+(gs-1)*(.62 if one and gs<4 else 1) # one glove high in front, the other low: never side by side
+            g[m]['s']=g[m].get('s',1)*sm;g[m]['x']+=s*(118 if one else -46)*h_;g[m]['y']+=(-74 if one else 168)*h_+(7*S(t*9+2*one)*h_ if gs>2 else 0);g[m]['r']=g[m].get('r',0)+s*(.16 if one else -.05)*h_*(-1)
     gw=kf(MV[k].get('grow'),t,1.)
     return p,g,dx*gw+X_(k),dy+kf(MV[k].get('y'),t)+1.0475*(gw-1),rr,kf(MV[k].get('s'),t,1.)*gw,kf(MV[k].get('z'),t),fl
 def cam(t):
@@ -341,6 +352,10 @@ def frame(fi):
         g=o.mean(-1,keepdims=True);o=np.where(g>105,np.array([20,10,24.]),np.array([70,225,255.]))
     if t>=globals().get('TITLE',0) and not c.get('nobars'):o=bars(o,t)
     o=timer(o,t)
+    for a,b,l_ in globals().get('COUNT',[]):
+        if a<=t<b:
+            n_,t_=[(n,q) for q,n in l_ if t>=q][-1] if t>=l_[0][0] else (None,0)
+            if n_:o=text(o,n_,540,318,int(104+min(40,2*len(l_))),'#8dff7a',1+.55*max(0.,1-(t-t_)/.16))
     for a,b,s,y,sz,col in TXT:
         if a<=t<b:o=text(o,s,540,y,sz,col,max(.3,float(back(cl((t-a)/.14+(.3 if a==0 else 0))))))
     o=phrase(o,t);o=mix(o,255.,tw);ix,iy=int(rnd(fi)*63),int(rnd(fi*3)*63);o=o+GR[iy:iy+H,ix:ix+W][...,None]*3.4;return o.clip(0,255).astype(np.uint8)

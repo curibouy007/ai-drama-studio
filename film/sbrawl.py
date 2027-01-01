@@ -56,6 +56,7 @@ for w in WD:
     if w[3]=='R' and w[2].strip('!') in('ONE','TWO','THREE') and w[0]>5 and not any(0<=w[0]-q[1]<.4 and q[2]=='ROUND' for q in WD):add(fx,thump(.35,105),w[0],1.1);add(fx,bell(.5),w[0],.22)
 for a_,k in J_['SFX']:
     if k=='grow':q=T(1.0);add(fx,(np.sin(6.283*np.cumsum(55+190*q**1.6)/sr)+.5*bp(nz(1.0),90,500))*np.minimum(1,q*6)*(1-q)**.3,a_,1.7);add(fx,squeak(.9,260,900),a_,.4)
+    if k=='pump':q=T(.24);f_=260+900*(q/.24)**1.4;add(fx,(np.sin(6.283*np.cumsum(f_)/sr)+.3*bp(nz(.24),600,3000))*np.minimum(1,q*40)*(1-q/.24)**.4,a_,.42)
     if k=='stomp':add(fx,thump(1.2,34),a_,2.6);add(fx,slam(),a_,1.)
     if k=='fly':q=T(1.1);add(fx,np.sin(6.283*np.cumsum(520+1500*(q/1.1)**1.5+60*np.sin(6.283*9*q))/sr)*np.minimum(1,q*14)*(1-q/1.1)**.8,a_,.32)
 if J_.get('TIMER'):

@@ -1,55 +1,53 @@
-# FIGHT 11, quarter final: Mossy beats Sugar Wings. "How do you hit somebody who flies?" Her sugar makes him sneeze, but sugar makes plants grow. Candy land > ice > haunted castle. Referee: Tusk
-BL={'A':[4.3,12.2],'B':[3.0,14.6],'R':[2.6,8.6,14.1]};TITLE=s_(1)-.02;NEXT=('CHERRY BOMB','GOGGLES')
-G9='#ffd23e';PK='#ff7ad8';GR_='#8dff7a';HY=dict(x=812,y=356)
-# 0. one shot, one power: he punches, she flies over it
-ZO=-.9;cut(0,'candy',((560,1040,1.12),(500,820,.92)),(-10,6),(-2,2),nobars=1,auto=0,ease='out')
-for k in'AB':mv(k,'z',(0,ZO))
-mv('A','x',(0,.02),(.3,.02),(.8,-.04),(2.3,.0));mv('B','x',(0,.02),(2.3,.0));mv('A','y',(0,.02),(.16,.02),(.46,.62),(1.0,.74),(1.5,.64),(1.92,.50),(2.4,.66));mv('A','knee',(.2,0),(.5,70),(2.4,60));mv('A','rr',(.2,0),(.5,-.14),(1.0,.05),(1.5,-.12),(2.0,.06),(2.4,0))
-P_(.34,'B','cross','slip',v=2);P_(.86,'B','jab','slip',v=0);P_(1.30,'B','hook','slip',v=2);P_(1.92,'A','cross','hit',noh=1,word='BONK!');face('A',.45,1.7,'glee');face('B',.42,1.9,'wide')
-txt(0,2.36,'HOW DO YOU HIT',1300,92,G9);txt(.5,2.36,'SOMEBODY WHO FLIES?',1400,72,PK)
-# 1. candy land
-a=s_(1)-.02;cut(a,'candy',((576,1000,.95),(576,960,1.02)),(-24,-8),(0,0),thru=.4,ease='out',fresh=1,auto=0);ref(0,.0,-1.25);txt(a,e_(1)+.02,'ROUND 1',1290,140,G9);txt(a+.1,e_(1)+.02,'CANDY LAND',1390,70,'#ffffff')
-mv('A','y',(a-.001,.66),(a,.03),(a+.6,.08),(a+1.2,.03));mv('A','rr',(a-.001,0),(a,0));mv('A','knee',(a-.001,60),(a,0));mv('A','x',(a-.001,0),(a,-.05));mv('B','x',(a-.001,0),(a,.05));[mv(k,'z',(a-.001,ZO),(a,0)) for k in'AB'];mv('R','arm',(a,0),(a+.2,1),(a+.55,1),(a+.75,-.25),(a+1.1,0))
-b=e_(1)+.02;[mv(k,'z',(b-.001,0),(b,ZO),(s_(3)-.051,ZO),(s_(3)-.05,0)) for k in'AB'];cut(b,'candy',((500,830,.94),(510,790,.98)),(-6,15),(-2,3),auto=0,ease='lin');face('B',b,b+.9,'mad');face('A',b+.1,b+1.8,'smug')
-mv('A','y',(b,.03),(b+.22,.56),(b+.6,.72),(b+.95,.50),(b+1.6,.52));mv('A','knee',(b,0),(b+.25,70),(b+1.6,60));mv('A','rr',(b,0),(b+.2,-.14),(b+.42,.12),(b+.66,-.12),(b+.9,0));mv('B','x',(b,.05),(b+.3,.0))
-for i,(d,n_) in enumerate(((.17,'jab'),(.40,'cross'),(.64,'hook'))):P_(b+d,'B',n_,'slip',v=(2,0,2)[i])
-P_(b+1.0,'A','jab','hit',dmg=.10);P_(b+1.20,'A','cross','hit',dmg=.12,word='BIFF!');P_(b+1.40,'A','jab','hit',dmg=.08)
-c_=s_(3)-.05;cut(c_,'candy',((395,560,1.5),(395,540,1.72)),(8,13),(3,0),who=['B','A'],fresh=1);face('A',c_,e_(3),'smug')
-d=e_(3)-.12;cut(d,'candy',((610,740,1.0),(640,790,1.12)),(-10,4),(-2,2),auto=0,fresh=1);fx('sugar',d-.25,s_(4)+.35,k='B');mv('A','y',(s_(3)-.051,.52),(s_(3)-.05,.40),(d-.001,.42),(d,.52),(s_(4)+.3,.56));mv('A','x',(c_,.0),(d,.16));mv('A','rr',(d-.1,0),(d+.1,.22),(s_(4)+.3,.16));face('B',d,s_(4),'wide')
-h=wt(4,'ACHOO');cut(s_(4)-.02,'candy',((768,640,1.6),(768,660,1.95)),(12,18),(-2,5),who=['B'],fresh=1);mv('B','lean',(s_(4),0),(h-.12,-.10),(h+.06,.16),(h+.5,0));face('B',s_(4),h,'afraid');face('B',h,h+.32,'pain')
-cut(h+.02,'candy',((560,860,1.0),(600,860,1.04)),(4,-8),(4,-2),auto=0,shake=10,fresh=1);fx('sneeze',h+.02,h+.75,k='B');mv('B','x',(h,.0),(h+.4,.26),(h+.8,.10));mv('A','rr',(h,.16),(h+.05,.0),(h+.55,-6.283),(h+.551,0));mv('A','piv',(0,0),(h,0),(h+.001,1),(h+.55,1),(h+.551,0));mv('A','x',(h,.16),(h+.4,-.14),(h+.8,.0));mv('A','y',(h,.56),(h+.4,.40),(h+.85,.36));mv('A','knee',(h,60),(h+.8,60));face('A',h,h+.5,'wide')
-P_(h+.98,'A','hook','hit',big=1,slow=1.4,dmg=.24,word='SPLAT!')
-# 2. ice: he slides
-a=s_(5)-.03;cut(a,'ice',((576,1000,.95),(576,970,1.02)),(25,8),(0,0),thru=.4,ease='out',fresh=1,auto=0);ref(a-.01,0,-1.25);ref(a,-.02,-1.25);txt(a,a+1.05,'ROUND 2',1290,140,G9);txt(a+.1,a+1.05,'FROZEN LAKE',1390,70,'#ffffff')
-mv('A','y',(a-.001,.36),(a,.03),(a+1.2,.06));mv('A','knee',(a-.001,60),(a,0));mv('A','x',(a-.001,0),(a,-.06));mv('B','x',(a-.001,.12),(a,.06));q=s_(5)+.55;ref(q,-.02,-1.25);ref(q+.95,1.9,-1.25);mv('R','rr',(q,0),(q+.3,-.28),(q+.9,.2));face('R',q,q+1.2,'wide');mv('R','arm',(q,0),(q+.2,.8),(q+1.,.8))
-b=e_(5)+.02;cut(b,'ice',((530,860,.96),(500,830,.96)),(-16,4),(-3,3),whip=-1,auto=0);mv('A','y',(b,.06),(b+.28,.44),(b+.9,.46));mv('A','knee',(b,0),(b+.3,70));face('B',b,b+.3,'mad')
-P_(b+.30,'B','cross','slip',v=2);mv('B','x',(b,.06),(b+.18,.04),(b+.76,-1.95),(b+.761,1.45));mv('B','rr',(b+.2,0),(b+.4,-.24),(b+.74,-.1),(b+.761,.1));face('B',b+.32,b+.95,'wide');ref(b+.94,1.9,-1.25);ref(b+.95,-.35,-1.25);mv('R','rr',(b+.94,.2),(b+.95,0));mv('R','arm',(b+.94,.8),(b+.95,0))
-w=s_(6)-.04;cut(w,'ice',((610,880,.92),(540,870,1.02)),(10,-4),(4,-3),auto=0,ease='lin');mv('B','x',(w-.001,1.35),(w,.92),(w+.72,.06));mv('B','rr',(w,.22),(w+.2,-.16),(w+.42,.18),(w+.62,-.1),(w+.72,0));face('B',w,w+.7,'wide');mv('A','y',(w,.46),(w+.7,.36))
-P_(w+.78,'A','cross','hit',big=1,slow=1.6,dmg=.22,word='CRACK!');u=w+1.10;mv('B','rr',(w+.86,0),(u,1.1),(u+.001,1.46));mv('B','x',(w+.80,.06),(u,.12),(u+.001,-1.15));mv('B','z',(0,0),(u,0),(u+.001,-1.5));face('B',w+1.05,s_(8),'out')
-cut(u,'ice',((660,1130,.95),(660,1080,.94)),(-6,5),(-2,1),who=['R','B','A'],auto=0,shake=7,fresh=1);fx('dust',u,u+.7,x=560);mv('A','x',(u-.001,-.0),(u,.30));mv('A','y',(u-.001,.36),(u,.62),(s_(8)-.05,.60));mv('A','z',(0,0),(u-.001,0),(u,-1.2));mv('A','rr',(u-.001,0),(u,.10),(s_(7),.26));ref(u-.01,-.35,-1.25);ref(u,-.75,-2.2);face('A',u,s_(8),'smug');face('R',u,s_(8),'afraid')
-fx('sugar',s_(7)-.05,s_(8)+.2,k='B',n=260);fx('sprout',s_(7)+.42,s_(8),k='B',s0=0,s1=.8,d=.3,**HY)
-# 3. the haunted castle: sugar makes plants grow
-a=s_(8)-.05;cut(a,'haunted',((576,1000,.95),(576,960,1.02)),(-26,-8),(0,0),thru=.4,ease='out',fresh=1,auto=0);ref(a-.01,-.75,-2.2);ref(a,0,-1.25);txt(a,a+1.2,'ROUND 3',1290,140,G9);txt(a+.1,a+1.2,'GHOST CASTLE',1390,70,'#ffffff')
-mv('B','rr',(a-.001,1.46),(a,0));mv('B','x',(a-.001,-1.15),(a,.06));mv('B','z',(a-.001,-1.5),(a,0));mv('A','x',(a-.001,.30),(a,-.05));mv('A','y',(a-.001,.6),(a,.10),(a+1.4,.16));mv('A','z',(a-.001,-1.2),(a,0));mv('A','rr',(a-.001,.26),(a,0));face('R',a,a+1.8,'afraid');face('B',a,s_(9),'bored');fx('sprout',a,s_(9)-.05,k='B',s0=.8,s1=.8,**HY)
-b=s_(9)-.06;cut(b,'haunted',((775,470,1.42),(775,490,1.56)),(4,12),(-3,2),fresh=1,who=['B']);face('B',b,b+.42,'wide');face('B',b+.42,e_(9)+.3,'glee');fx('sprout',b,e_(9)+.1,k='B',s0=.8,s1=1.45,d=.9,**HY)
-g=wt(9,'PLANT')+.10;Z=-2.0;cut(g,'haunted',((576,1080,.98),(576,800,.86)),(-12,4),(-3,2),auto=0,ease='out',shake=9,fresh=1,who=['R','B','A']);SFX=[(g,'grow'),(g+.1,'stomp')]
-fx('grove',g,s_(10)+.0,at=[(-.95,Z-.5,1.9),(-.5,Z-.7,2.4),(.95,Z-.6,2.1),(1.25,Z-.3,1.6),(.25,Z-.8,2.7)]);ref(g-.01,0,-1.25);ref(g,-1.1,Z-1.);fx('sprout',e_(9)+.1,D,k='B',s0=1.45,s1=1.2,**HY)
-for k in'AB':mv(k,'z',(g-.001,0),(g,Z))
-mv('B','x',(g-.001,.06),(g,.0));mv('A','x',(g-.001,-.05),(g,-.15),(g+.6,-.35));mv('A','y',(g-.001,.16),(g,.2),(g+.55,.72),(g+.75,.62),(g+1.3,.66));mv('A','rr',(g+.1,0),(g+.5,-.25),(g+.62,.15),(g+.8,0));face('B',g,s_(12),'mad');face('A',g,g+.6,'wide')
-v=g+.42;fx('vine',v,s_(10)-.03,k='A',land=.18)
-z_=s_(10)-.03;cut(z_,'haunted',((430,470,1.75),(430,480,1.95)),(4,8),(4,-3),who=['A'],fresh=1);face('A',z_,e_(10)+.05,'afraid');mv('A','z',(z_-.001,Z),(z_,0));mv('A','y',(z_-.001,.66),(z_,.10));mv('A','x',(z_-.001,-.35),(z_,0))
-k_=e_(10)+.03;cut(k_,'haunted',((576,840,.86),(576,900,.86)),(-9,9),(-3,3),auto=0,ease='lin',who=['R','B','A'],fresh=1);fx('vine',k_,s_(11)-.05,k='A',land=.01);fx('grove',k_,s_(11)-.05,at=[(-.95,Z-.5,1.9),(-.5,Z-.7,2.4),(.95,Z-.6,2.1),(1.25,Z-.3,1.6),(.25,Z-.8,2.7)])
-mv('A','z',(k_-.001,0),(k_,Z));s1,s2,s3=k_+.36,k_+.80,k_+1.22;L_,R_x=.62,-.02
-mv('A','x',(k_-.001,0),(k_,-.2),(s1,R_x),(s1+.08,R_x),(s2,L_),(s2+.08,L_),(s3,R_x),(s3+.1,R_x),(s3+.42,-.05));mv('A','y',(k_-.001,.10),(k_,.75),(k_+.12,.85),(s1,.0),(s1+.07,.0),((s1+s2)/2+.03,.8),(s2,.0),(s2+.07,0),((s2+s3)/2+.03,.8),(s3,0),(s3+.1,0),(s3+.40,.10))
-mv('A','rr',(k_-.001,0),(k_,0),(s1,1.46),(s1+.07,1.46),(s2,-1.46),(s2+.07,-1.46),(s3,1.46),(s3+.1,1.46),(s3+.38,0));face('A',k_,s3+.4,'pain')
-for q,x_,w_ in((s1,700,'THUD!'),(s2,450,'BAM!'),(s3,700,'THUD!')):fx('dust',q,q+.6,x=x_);txt(q,q+.33,w_,1250,150,'#ffffff');SFX.append((q,'stomp'))
-HEAL=[(s1,'A',-.2),(s2,'A',-.2),(s3,'A',-.2)];face('R',g,s_(11)-.05,'afraid')
-f_=s3+.62;P_(f_,'B','upper','hit',big=1,slow=2.0,dmg=.5,word='GOOD NIGHT!',wx=0,wy=-560);mv('A','y',(f_,.10),(f_+.6,2.6));mv('A','rr',(f_+.05,0),(f_+.7,-7));mv('A','piv',(f_-.001,0),(f_,1))
-# the count
-c=s_(11)-.04;cut(c,'haunted',((560,830,.92),(560,820,.95)),(3,-6),(2,-2),who=['A','B','R'],auto=0,fresh=1);ref(c-.01,-1.1,Z-1.);ref(c,-.10,-.45);face('R',wt(11,'STAY'),e_(11)+.1,'wide');mv('B','z',(c-.001,Z),(c,0));mv('B','x',(c-.001,0),(c,.22))
-mv('A','z',(c-.001,Z),(c,0));mv('A','s',(0,1),(c-.001,1),(c,.42));mv('A','x',(c-.001,-.05),(c,-.20),(e_(11)+.1,-.10));mv('A','rr',(c-.001,-7),(c,-.35),(c+.9,.35),(e_(11)+.1,-.2));mv('A','y',(c-.001,2.6),(c,.70),(c+.9,.84),(e_(11)+.1,.74));face('A',c,s_(13)-.05,'dizzy')
-for w_ in('ONE','TWO','THREE'):q=wt(11,w_);mv('R','arm',(q-.12,.95),(q+.03,.45))
+# FIGHT 11, quarter final: Mossy beats Sugar Wings. ONE RULE: every punch makes his gloves bigger. It never stops: a punch sends them into the next ring. Candy land > frozen lake > haunted castle
+BL={'A':[4.3],'B':[3.0],'R':[2.6]};TITLE=0;NEXT=('CHERRY BOMB','GOGGLES')
+G9='#ffd23e';Z=-1.15;SFX=[];GROW={'B':[]};CO=[];SIZ=[round(1.16+.125*i,3) for i in range(20)];NUM=[2,3,4,5,6,8,10,12,15,18,22,26,30,35,40,50,60,75,90,99]
+def HIT(t,kind,**o): # she hits, his gloves grow
+    i=len(CO);P_(t,'A',kind,'hit',dmg=.012,**o);GROW['B'].append((t,SIZ[i]));CO.append((t,'x%d'%NUM[i]));SFX.append((t+.02,'pump'))
+for k in'AB':mv(k,'z',(0,Z))
+mv('A','x',(0,.10),(1.4,.05));mv('B','x',(0,-.02),(1.4,.02));mv('A','y',(0,.04))
+RT=lambda a,n,r:(txt(a,a+.95,n,1290,120,G9),txt(a+.06,a+.95,r,1380,64,'#ffffff'))
+# 1. candy land: four punches while the rule is said
+a=e_(0)+.12;cut(0,'candy',((600,1000,1.14),(620,960,1.04)),(-12,4),(-3,2),auto=0,ease='lin')
+for t_,k_ in((.16,'jab'),(.56,'cross'),(.96,'jab'),(1.36,'hook')):HIT(t_,k_)
+txt(0,a,'EVERY PUNCH MAKES',1290,86,G9);txt(.3,a,'HIS GLOVES BIGGER',1390,92,'#8dff7a');face('A',0,a,'mad');face('R',.5,3.,'wide');ref(0,.05,-2.15)
+c_=s_(1)-.05;cut(a,'candy',((610,960,1.05),(640,920,1.10)),(4,12),(2,-3),auto=0);HIT(a+.16,'cross');HIT(a+.38,'jab')
+cut(c_,'candy',((760,720,1.42),(770,740,1.58)),(10,15),(-2,2),who=['B'],fresh=1);mv('B','z',(c_-.001,Z),(c_,-.25));mv('B','x',(c_-.001,.02),(c_,0));face('B',c_,e_(1)+.1,'glee')
+b=e_(1)+.04;mv('B','z',(b-.001,-.25),(b,Z));mv('B','x',(b-.001,0),(b,.05));mv('A','x',(b-.001,.05),(b,-.02),(b+.8,-.06));cut(b,'candy',((620,930,1.05),(620,950,1.0)),(-10,8),(-3,3),whip=1,auto=0);face('A',b,b+1.,'mad')
+HIT(b+.24,'hook');HIT(b+.46,'body');HIT(b+.66,'cross')
+u=b+1.14;face('B',b+.8,u+.3,'mad') # he swings, she flies up, the referee gets it
+P_(u,'B','hook','slip',v=2);mv('A','y',(b,.04),(u-.3,.04),(u-.06,.62),(u+.34,.56),(u+.6,.20));mv('A','knee',(u-.3,0),(u-.05,70),(u+.3,60),(u+.5,0))
+txt(u,u+.42,'OOPS!',1120,120,'#ffffff');SFX.append((u,'stomp'));ref(u-.01,.05,-2.15);ref(u+.34,-1.5,-2.15);mv('R','rr',(u-.01,0),(u+.34,-2.4));mv('R','y',(u-.01,0),(u+.16,.35),(u+.34,.2));mv('R','piv',(0,1));face('R',u,u+.6,'pain')
+# 2. the punch that sends them to the ice
+w=u+.60;P_(w,'A','cross','hit',big=1,dmg=.02,word='BRRR!',wy=-420);GROW['B'].append((w,SIZ[len(CO)]));CO.append((w,'x%d'%NUM[len(CO)]));SFX.append((w+.02,'pump'));v=w+.07
+cut(v,'ice',((620,980,1.03),(640,940,1.0)),(-20,6),(4,-3),auto=0,ease='out');RT(v,'ROUND 2','FROZEN LAKE');ref(v-.01,-1.5,-2.15);ref(v,.0,-2.15);mv('R','rr',(v-.01,-2.4),(v,0));mv('R','y',(v-.01,.2),(v,0))
+mv('B','x',(w,.05),(w+.55,.38),(w+1.0,.08));mv('B','rr',(w,0),(w+.3,.20),(w+.6,-.12),(w+1.,0));mv('A','y',(w,.20),(w+.5,.08));face('B',v,v+.7,'wide');face('R',v,s_(4)+3,'afraid')
+q=s_(2)-.03;cut(q,'ice',((410,700,1.5),(410,690,1.66)),(-6,-10),(3,-1),who=['A'],fresh=1);mv('A','z',(q-.001,Z),(q,-.25));mv('A','x',(q-.001,-.06),(q,0));mv('A','y',(q-.001,.08),(q,.02));face('A',q,e_(2)+.9,'mad')
+b=e_(2)+.03;mv('A','z',(b-.001,-.25),(b,Z));mv('A','x',(b-.001,0),(b,-.10));mv('A','y',(b-.001,.02),(b,.06));cut(b,'ice',((630,930,1.03),(630,950,.98)),(14,-8),(-3,4),whip=-1,auto=0)
+HIT(b+.20,'jab');HIT(b+.36,'cross');HIT(b+.52,'jab');HIT(b+.68,'hook')
+u=b+1.22;face('B',b+.85,u+.2,'glee');P_(u,'B','hook','hit',big=1,slow=1.3,dmg=.3,word='THWACK!',wy=-420,wx=0) # this time he gets her
+mv('A','piv',(0,0),(u,0),(u+.001,1));mv('A','rr',(u+.02,0),(u+.62,-6.283));mv('A','x',(u,-.10),(u+.3,-.34),(u+.66,-.14));mv('A','y',(u,.06),(u+.3,.5),(u+.66,.12))
+q=s_(3)-.02;cut(q,'ice',((770,760,1.3),(780,770,1.42)),(8,13),(-3,1),who=['B'],fresh=1);mv('B','z',(q-.001,Z),(q,-.25));mv('B','x',(q-.001,.08),(q,0));face('B',q,e_(3)+.1,'glee')
+mv('A','rr',(q-.001,-6.283),(q,0));mv('A','piv',(q-.001,1),(q,0))
+# 3. the haunted castle
+b=e_(3)+.02;mv('B','z',(b-.001,-.25),(b,Z));mv('A','x',(b-.001,-.14),(b,-.14));cut(b,'ice',((630,940,1.0),(630,950,.97)),(-8,4),(3,-3),whip=1,auto=0);HIT(b+.20,'cross');w=b+.48;P_(w,'A','upper','hit',big=1,dmg=.02,word='BOO!',wy=-420);GROW['B'].append((w,SIZ[len(CO)]));CO.append((w,'x%d'%NUM[len(CO)]));SFX.append((w+.02,'pump'));v=w+.07
+cut(v,'haunted',((620,980,1.0),(620,930,.96)),(-22,2),(4,-2),auto=0,ease='out');RT(v,'ROUND 3','HAUNTED CASTLE');mv('B','y',(w,0),(w+.22,.24),(w+.5,0));mv('B','x',(b,.10),(w,.10),(w+.5,.12));SFX.append((w+.5,'stomp'))
+b=s_(4)+.30;HIT(b,'jab');HIT(b+.22,'cross');HIT(b+.44,'hook');mv('A','x',(b,-.14),(b+.5,-.16));mv('R','arm',(b-.3,0),(b-.1,.9),(b+.6,.9),(b+.8,0))
+q=s_(5)-.04;cut(q,'haunted',((740,900,1.12),(740,920,1.2)),(6,12),(-3,3),who=['R','B'],fresh=1,auto=0);mv('B','z',(q-.001,Z),(q,-.55));mv('B','x',(q-.001,.12),(q,.02));face('B',q,e_(5)+.1,'pain');mv('B','lean',(q,0),(q+.2,.10),(q+.4,-.04),(q+.6,.12),(e_(5)+.05,0))
+q=s_(6)-.03;cut(q,'haunted',((410,700,1.5),(410,680,1.72)),(-6,-10),(2,-3),who=['A'],fresh=1);mv('A','z',(q-.001,Z),(q,-.25));mv('A','x',(q-.001,-.16),(q,0));face('A',q,e_(6),'smug')
+# the last one: too much
+b=e_(6)+.03;FIN=b+1.55;ZF=-1.5;cut(b,'haunted',((580,960,.94),(620,940,1.02)),(-12,4),(-4,2),auto=0,ease='in',who=['R','A','B'],fresh=1)
+for k in'AB':mv(k,'z',(b-.001,-.25 if k=='A' else -.55),(b,ZF))
+mv('A','x',(b-.001,0),(b,-.20),(b+.9,-.24),(FIN-.06,-.10));mv('A','y',(b-.001,.06),(b,.20),(b+.8,.42),(FIN,.10));mv('B','x',(b-.001,.02),(b,.12));mv('A','lean',(b,0),(b+.9,-.10),(FIN-.1,.08),(FIN+.2,0));face('A',b,FIN,'mad');face('B',b,FIN,'wide');ref(b-.01,0,-2.15);ref(b,.28,-2.15);mv('R','arm',(b,0),(b+.2,.9),(FIN,.9),(FIN+.3,0))
+P_(FIN,'A','cross','hit',big=1,slow=2.2,dmg=.03)
+v=s_(7)-.03 # everything stops for a moment: the gloves tremble
+GROW['B']+=[(FIN+.03,3.75),(FIN+.50,3.95),(FIN+.95,9.5)];CO+=[(FIN,'x100'),(FIN+.5,'x500'),(FIN+.95,'x1000000')];SFX+=[(FIN+.03,'pump'),(FIN+.5,'pump'),(FIN+.95,'grow'),(FIN+1.12,'stomp')]
+m=FIN+.34;cut(m,'haunted',((610,930,.97),(610,910,.94)),(4,-3),(2,-4),auto=0,shake=12,who=['R','A','B'],fresh=1);face('A',m,m+2.,'afraid');mv('A','x',(FIN,-.10),(m,-.12),(FIN+.95,-.14),(FIN+1.35,-1.7));mv('A','y',(FIN+.95,.10),(FIN+1.35,1.1));mv('A','piv',(m-.001,0),(m,1));mv('A','rr',(FIN+.95,0),(FIN+1.35,-3.))
+# the count, the winner, the itch
+c=s_(8)-.04;cut(c,'haunted',((640,860,1.05),(640,840,1.12)),(3,-6),(2,-2),who=['A','R'],auto=0,fresh=1,nobars=0);ref(c-.01,.28,-2.15);ref(c,.12,-.5);face('R',c+.0,s_(9),'afraid');face('R',wt(8,'WHERE'),s_(9),'wide')
+mv('A','z',(c-.001,ZF),(c,0));mv('A','s',(0,1),(c-.001,1),(c,.10));mv('A','x',(c-.001,-1.7),(c,-.35),(e_(8)+.1,.75));mv('A','y',(c-.001,1.1),(c,.62),(e_(8)+.1,1.0));mv('A','rr',(c-.001,-3.),(c,0),(e_(8)+.1,-9))
+for w_ in('ONE','TWO'):q=wt(8,w_);mv('R','arm',(q-.12,.95),(q+.03,.45))
 mv('R','arm',(q+.3,.45),(q+.5,0))
-w=s_(12)-.06;cut(w,'haunted',((760,800,1.2),(760,780,1.3)),(-12,8),(-3,3),who=['B'],nobars=1);mv('B','x',(w-.001,.22),(w,.0));mv('B','arm',(w,0),(w+.2,1),(s_(13)-.06,1),(s_(13)-.05,0));mv('B','y',(w,0),(w+.3,.1),(w+.7,0));face('B',w,D+1,'glee');fx('confetti',w,D);txt(w+.05,s_(13)-.1,'WINNER!',1330,165,G9)
-z_=s_(13)-.05;cut(z_,'haunted',((620,800,.92),(620,770,.90)),(8,-4),(-2,2),who=['B','A'],nobars=1,ease='lin',fresh=1,auto=0);mv('B','z',(z_-.001,0),(z_,-1.));mv('B','x',(z_-.001,0),(z_,.05));mv('A','s',(z_-.001,.42),(z_,.72));mv('A','z',(z_-.001,0),(z_,-1.));mv('A','x',(z_-.001,.02),(z_,.02),(D,.14));mv('A','y',(z_-.001,.74),(z_,1.0),(D,1.22));mv('A','rr',(z_-.001,-.2),(z_,-.25),(z_+.7,.22),(D,-.1));face('A',z_,D,'mad');fx('vine',z_,D,k='A',land=.01)
-txt(z_+.2,D,'WHICH RING NEXT?',1285,88,G9);txt(z_+.4,D,'JUNGLE  TRAIN  CLOUDS',1375,60,'#ffffff')
+w=s_(9)-.06;GROW['B']+=[(w-.01,3.3)];cut(w,'haunted',((620,960,.95),(620,940,.99)),(-12,8),(-3,3),who=['R','B'],nobars=1,auto=0,fresh=1);ref(w-.01,.12,-.5);ref(w,-.75,-2.1);mv('B','z',(w-.001,ZF),(w,-.9));mv('B','x',(w-.001,.12),(w,.06));mv('B','y',(w,0),(w+.3,.1),(w+.6,0));face('B',w,s_(10)-.05,'glee');fx('confetti',w,D);txt(w+.05,s_(10)-.1,'WINNER!',330,160,G9)
+z_=s_(10)-.05;cut(z_,'haunted',((740,760,1.3),(750,740,1.45)),(6,10),(2,-2),who=['B'],nobars=1,fresh=1);mv('B','z',(z_-.001,-.9),(z_,-.3));mv('B','x',(z_-.001,.06),(z_,0));face('B',z_,D,'bored');mv('B','lean',(z_,0),(z_+.3,.05),(z_+.6,-.05),(z_+.9,.05),(D,0))
+txt(z_+.45,D,'WHAT GROWS NEXT?',1290,92,G9);txt(z_+.65,D,'HAIR  EARS  FEET',1385,68,'#ffffff')
+COUNT=[(0,FIN+1.5,sorted(CO))];GROW['B'].sort()

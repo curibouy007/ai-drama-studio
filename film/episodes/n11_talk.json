@@ -1,15 +1,12 @@
-{"start":0.12,"cast":{"ann":["am_michael",1.2,1.0],"R":["am_onyx",1.18,1.0],"A":["af_bella",1.18,1.08],"B":["am_eric",1.15,1.06]},"lines":[
-["ann","How do you hit somebody who flies?",0.62],
-["R","Round one! Candy land!",0.05],
-["B","Hold still!",0.95],
-["A","Have some sugar!",0.4],
-["B","Ah! Ah! Achoo!",0.9],
-["R","Round two! No sliding!",1.0],
-["B","Whoa!",1.3],
-["A","More sugar?",0.75],
-["R","Round three! Oh no, ghosts!",0.35],
-["B","Sugar? I am a plant!",0.85],
-["A","Uh oh!",2.5],
-["R","One! Two! Three! Stay down! I mean up!",0.1],
-["ann","Mossy wins!",0.45],
-["A","I am not a balloon!",0.7]]}
+{"start":0.05,"cast":{"ann":["am_michael",1.25,1.0],"R":["am_onyx",1.2,1.0],"A":["af_bella",1.2,1.08],"B":["am_eric",1.15,1.06]},"lines":[
+["ann","Every punch makes his gloves bigger!",0.15],
+["B","Again, please!",2.6],
+["A","Stop growing!",1.95],
+["B","Keep going!",1.1],
+["R","Stop hitting him!",0.1],
+["B","Too heavy!",0.25],
+["A","Ha! One more!",0.08],
+["R","No! Don't!",2.25],
+["R","One! Two! Where is she?",0.45],
+["ann","Mossy wins!",0.35],
+["B","My nose itches.",0.9]]}
