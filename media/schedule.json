@@ -205,7 +205,7 @@
    "file": "t28.mp4",
    "caption": "Your phone's cloud is a real cloud ☁️ At 100 %, it rained my old photos.\n\nSend this to the friend with a full phone. How full is yours?\n\n#animation #3danimation #storytime #robot #tech",
    "state": "planned",
-   "why": "t19 skeleton #5 in the best Instagram slot; the 1 Jan make run adds two more per platform and may move it by the 24 h numbers"
+   "why": "t19 skeleton #5 in the best Instagram slot; the 1 Jan make run adds two more per platform and may move it by the 24 h numbers; 1 Jan make run kept it (skeleton in the best Instagram slot / TikTok best slot)"
   },
   {
    "at": "2027-01-01T14:52+02:00",
@@ -213,6 +213,14 @@
    "file": "t31.mp4",
    "caption": "Phone updates happen to you 📲 At v18, my robot didn't know me anymore.\n\nSend this to the friend who never updates. Which version are you on?\n\n#animation #3danimation #storytime #robot #tech",
    "why": "skeleton-family story in the 14:52 Instagram slot: tests whether 14:52 was weak (t21 161, t22 346, t25 145) because of the slot or because those were other kinds",
+   "state": "planned"
+  },
+  {
+   "at": "2027-01-01T14:52+02:00",
+   "platform": "tiktok",
+   "file": "t30.mp4",
+   "caption": "My robot's memory is full. To save a new day, he deletes an old one. He started with the good ones 🥹🤖 #animation #3danimation #storytime #robot",
+   "why": "first long TikTok story in the TikTok slot with the best average (t20 309, t24 233, t26 208 at 14:52)",
    "state": "planned"
   },
   {
@@ -229,7 +237,7 @@
    "file": "t28.mp4",
    "caption": "My cloud hit 100 % and it rained photos ☁️ My robot deleted his… then I saw what they were 🥹 #animation #3danimation #storytime #robot",
    "state": "planned",
-   "why": "TikTok's best slot; the 1 Jan make run adds two more and may move it"
+   "why": "TikTok's best slot; the 1 Jan make run adds two more and may move it; 1 Jan make run kept it (skeleton in the best Instagram slot / TikTok best slot)"
   },
   {
    "at": "2027-01-01T21:52+02:00",
@@ -237,6 +245,14 @@
    "file": "t31.mp4",
    "caption": "I updated to v18 and my robot couldn't find me 🤖💔 #animation #3danimation #storytime #robot",
    "why": "TikTok late slot (t21 190 there); different slot from Instagram",
+   "state": "planned"
+  },
+  {
+   "at": "2027-01-02T14:52+02:00",
+   "platform": "instagram",
+   "file": "t30.mp4",
+   "caption": "My robot's memory is full. To save a new day, he deletes an old one 🥹 The last card was the day we met.\n\nSend this to the one you never want to forget.\n\n#animation #3danimation #storytime #robot #tech",
+   "why": "length test on Instagram in the 14:52 slot (skeleton stories keep 11:52/19:52); 2 Jan make run may move it",
    "state": "planned"
   },
   {

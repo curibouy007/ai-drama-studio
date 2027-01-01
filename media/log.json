@@ -4285,6 +4285,19 @@
    "status": "ready",
    "posts": {},
    "numbers": []
+  },
+  {
+   "story": 30,
+   "file": "t30.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep30.json",
+   "rule": "my robot's memory is full: to save a new day he deletes an old one",
+   "length_s": 55.87,
+   "made_for": "tiktok: first LONG story (~56 s, one whole story) because every 24-30 s TikTok story since t19 stalled at 42-309 and 3 of 5 same-niche TikTok outliers this month are 75-144 s narrated stories; Instagram gets it on 2 Jan 14:52 as a length test",
+   "testing": "length on TikTok (56 s vs 24-30 s); counter = MEMORY % and day cards fading; Byte one line; first line states the rule, caps text in frame 1",
+   "status": "ready",
+   "posts": {},
+   "numbers": []
   }
  ],
  "numbers_snapshots": [
@@ -4453,6 +4466,16 @@
     "All three TikTok post calls returned no id; ids found in get_data and saved under each story."
    ],
    "best_so_far": "Instagram t19 1,614, t23 1,569, t26 1,558 (9 h), t24 1,503; TikTok t19 714. Old show: IG median 98, TikTok best 248."
+  },
+  {
+   "fetched_at": "2027-01-01T03:40+02:00",
+   "source": "Windsor get_data (cache; force_refresh not on plan), account_name tech.cky only",
+   "scope": "all new-show stories t19-t27",
+   "best_so_far": "Instagram t19 1,614 (16x the old median of 98), t23 1,569, t26 1,562, t24 1,505; TikTok t19 715. Old show: IG median 98, TikTok best 248.",
+   "unusual": [
+    "Instagram skeleton 5 of 5 at 1,505-1,614; t27 feeling flip 758 (skip 32 %, 71 % watched)",
+    "TikTok: no story since t19 passed 309; t27 76 and t25 60 are the lowest since t22"
+   ]
   }
  ],
  "make_runs": [
@@ -4506,6 +4529,68 @@
    "niche_accounts": [],
    "niche_note": "vidIQ 0 credits; 3 web searches + 1 page read named no new same-niche accounts with numbers, so none were recorded",
    "web_calls": 4
+  },
+  {
+   "date": "2027-01-01",
+   "decision": "TikTok gets its first long (~56 s) narrated story (t30, 14:52) because all 24-30 s TikTok stories since t19 stall at 42-309 and 3 of 5 same-niche TikTok outliers this month are 75-144 s narrated stories; Instagram keeps the skeleton (5 of 5 at ~1,500) with a flip NOT about Byte (t29 GPS, 19:52) and a skeleton-family story (t31 updates) tests the weak 14:52 slot.",
+   "numbers": "IG t19 1,614, t23 1,569, t26 1,562, t24 1,505, t27 758, t20 369, t22 346, t21 161, t25 145; TikTok t19 715, t20 309, t24 233, t26 208, t21 190, t23 158, t27 76, t25 60, t22 42 (Windsor cache read 03:40)",
+   "made": [
+    "t29",
+    "t31",
+    "t30"
+   ],
+   "niche_accounts": [
+    {
+     "platform": "instagram",
+     "handle": "watchloreaccurate",
+     "post": "https://www.instagram.com/reel/Dg2pGlINEEJ",
+     "views": 977500,
+     "x_median": 422.8,
+     "what": "3D story, a tablet replaces a waitress, fast cuts, caps hook text, loop"
+    },
+    {
+     "platform": "instagram",
+     "handle": "turkishsupply",
+     "post": "https://www.instagram.com/reel/DhC7FfSorh2",
+     "views": 494700,
+     "x_median": 368.4,
+     "what": "robot couple 'LOW BATTERY' story, music, no rule"
+    },
+    {
+     "platform": "instagram",
+     "handle": "elunayya",
+     "post": "https://www.instagram.com/reel/DgpaQ0rA2Pd",
+     "views": 44100000,
+     "x_median": 26.4,
+     "what": "3D couple, smart-speaker twist recontextualises all, loop"
+    },
+    {
+     "platform": "tiktok",
+     "handle": "the2minutenovelist",
+     "post": "https://www.tiktok.com/@the2minutenovelist/video/7722305404302019870",
+     "views": 195200,
+     "x_median": 373.6,
+     "what": "75 s narrated 3D story, 'Ep.1' text, first-person hook"
+    },
+    {
+     "platform": "tiktok",
+     "handle": "plotburg",
+     "post": "https://www.tiktok.com/@plotburg/video/7719498249802927382",
+     "views": 102000,
+     "x_median": 192.5,
+     "what": "144 s narrated story, number hook 'I've burgled 212 houses'"
+    },
+    {
+     "platform": "tiktok",
+     "handle": "lenzai.app",
+     "post": "https://www.tiktok.com/@lenzai.app/video/7721035435442572565",
+     "views": 7900000,
+     "x_median": 750.9,
+     "what": "12 s 3D micro-skit about phone use at 1am"
+    }
+   ],
+   "niche_note": "vidIQ outlier search (5 credits, the last ones until 27 Jan) + 2 web searches; numbers as vidIQ reported them; none copied (no characters, story, sound or footage used)",
+   "web_calls": 3
   }
  ]
 }
