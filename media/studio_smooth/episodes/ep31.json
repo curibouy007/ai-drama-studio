@@ -1,0 +1,15 @@
+{"title":"Phone updates happen to you","format":"tech story",
+"lines":[
+{"who":"nar","say":"In this world, phone updates happen to you.","pause":0.2},
+{"who":"nar","say":"Everyone's is on eighteen. Mine is still one.","pause":0.25},
+{"who":"nar","say":"So I pressed update. Version two. An antenna.","pause":0.2},
+{"who":"nar","say":"Version nine. My hoodie went grey, like everyone's.","pause":0.2},
+{"who":"nar","say":"Version eighteen. My steps beep. I look like the whole street.","pause":0.3},
+{"who":"nar","say":"Then my robot came looking for me.","pause":0.2},
+{"who":"nar","say":"He scanned every face. Unknown. Unknown.","pause":0.2},
+{"who":"nar","say":"He scanned me. Unknown.","pause":0.3},
+{"who":"byte","say":"Where is Tino?","pause":0.3},
+{"who":"nar","say":"So I rolled back. Eighteen. Nine. One.","pause":0.2},
+{"who":"nar","say":"His scan said, Tino.","pause":0.25},
+{"who":"nar","say":"The only version one on the street. And he held my hand.","pause":0.1}],
+"cta_seconds":1.4}

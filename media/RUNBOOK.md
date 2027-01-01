@@ -1,8 +1,8 @@
 # tech.cky autopilot runbook
 
-## Focus now (31 Dec 2026, 04:20, from real numbers; replace when newer numbers disagree)
-- Instagram: the t19 skeleton (a phone meter over every head, falls or climbs step by step, nobody helps, Byte gives his own until he goes dark, warm end on the frame-1 street) is now 3 of 3: t19 1,614, t23 1,566, t24 1,493 views (each ~15x the old median of 98), and t24 proved the 19:52 slot works on Instagram too. Other kinds stay ~160-370 (t20 369, t22 305, t21 161). Keep most Instagram stories in this skeleton; give each a NEW body change and a flip of what the number means in the last 4 s.
-- TikTok: only t19 broke out (709, 42 % full watch). Repeats of the same battery-style skeleton faded there (t24 219, t23 144, t22 40), so TikTok needs a different pull: t27 (screen time, feeling flip "it was him") tests that in TikTok's 17:52 slot on 31 Dec. If it also stays under ~300, try the long 60-90 s "Part 1" (stories.md idea 3) on TikTok next.
+## Focus now (1 Jan 2027, 03:40, from real numbers; replace when newer numbers disagree)
+- Instagram: the t19 skeleton is 5 of 5 (t19 1,614, t23 1,569, t26 1,562, t24 1,505; t28 airs 1 Jan). The feeling flip t27 got 758 (about half, still 7.7x the old median), other kinds 145-369 (t25 balloons 145 with a 50 % skip = worst opening). Keep most Instagram stories in the skeleton; t29 (GPS) tests a flip NOT about Byte.
+- TikTok: every 24-30 s story since t19 stalls at 42-309 (t19 715 is the only breakout; t27 76, t25 60). Niche check 1 Jan: 3 of 5 same-niche TikTok outliers this month are LONG narrated stories (75-144 s, first-person number hook). So t30 is the first ~60 s TikTok story (14:52 slot, the TikTok slot with the best average: t20 309, t24 233, t26 208). If t30 beats 309 at 24 h, make one long TikTok story every night.
 Before making a video also read "Focus from the numbers" in CONTROL.md on branch `control` (git show FETCH_HEAD:CONTROL.md after git fetch origin control).
 
 ## NEW SHOW FROM 29 DEC 2026: "TECH STORIES", 3 A DAY. This section wins over everything below it.
@@ -791,6 +791,7 @@ outliers 24-31 Dec, night scan 1 Jan 2027; countries not stated).
 - Day 17 at 24 h: 134 views, 104 reach (21 at 10.8 h), skip 36.5% (best of all 18 reels), avg watch 8.5 s of 21.9 s, 0 likes/shares/saves. The 11 h 'Tino-face sequel lost' read was wrong: third reel (Days 7, 13, 17) to grow ~5x after 11 h. Rule: never change direction on numbers under 24 h; Days 16 and 17 both land ~100 reach, so story-first is the steady default and the missing piece is still a send. Day 18 tests skit-to-tutorial ('DON'T SEND THAT.', Byte at frame 1, real rewrite prompt in the middle).
 - Day 18 early check (2.7 h, 20:36 Harare): 47 views, 38 reach, 0 interactions, skip 44.7%, avg watch 7.0 s of 21.7 s (32%). Normal start for the skit-to-tutorial test with Byte at frame 1 ('DON'T SEND THAT.'): 5th best 3 h reach of 18 (Day 16 97, Day 17 14). No save or comment for the copyable prompt yet. Per the 24 h rule, no direction change; judge at 24 h. Day 17 unchanged at 104 reach; followers 1, media count 18.
 - 31 Dec make run: t19-skeleton stories land ~1,500 Instagram views every time (t19, t23, t24) in any slot tried (11:52, 19:52), feeling/other rules ~160-370; on TikTok only the first skeleton story broke out (709) and repeats faded (219, 144), so Instagram and TikTok now get different kinds of story.
+- 1 Jan make run: IG skeleton 5 of 5 at ~1,500; TikTok short stories all stall under ~310, so TikTok now tests ~60 s narrated stories (niche: long narrated stories are the TikTok outliers).
 
 ## Money plan (once there is an audience)
 

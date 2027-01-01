@@ -209,11 +209,27 @@
   },
   {
    "at": "2027-01-01T19:52+02:00",
+   "platform": "instagram",
+   "file": "t29.mp4",
+   "caption": "Your GPS circle is where you are 📍 Mine said 500 m… then I turned my phone over.\n\nSend this to the friend who is always lost. What does yours say right now?\n\n#animation #3danimation #storytime #robot #tech",
+   "why": "skeleton story in the 19:52 Instagram slot (t24 1,505, t27 758 there)",
+   "state": "planned"
+  },
+  {
+   "at": "2027-01-01T19:52+02:00",
    "platform": "tiktok",
    "file": "t28.mp4",
    "caption": "My cloud hit 100 % and it rained photos ☁️ My robot deleted his… then I saw what they were 🥹 #animation #3danimation #storytime #robot",
    "state": "planned",
    "why": "TikTok's best slot; the 1 Jan make run adds two more and may move it"
+  },
+  {
+   "at": "2027-01-02T19:52+02:00",
+   "platform": "tiktok",
+   "file": "t29.mp4",
+   "caption": "My GPS said 500 m and I started to flicker 📍 Then I turned my phone over… #animation #3danimation #storytime #robot",
+   "why": "TikTok best slot (t19 715); 1 day after Instagram",
+   "state": "planned"
   }
  ]
 }

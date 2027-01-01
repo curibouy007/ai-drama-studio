@@ -1,0 +1,67 @@
+{
+"title": "Your GPS circle is where you are",
+"format": "tech story",
+"lines": [
+{
+"who": "nar",
+"say": "In this world, your GPS circle is how sure you are where you are.",
+"pause": 0.2
+},
+{
+"who": "nar",
+"say": "Everyone's is five metres. Mine is five hundred.",
+"pause": 0.25
+},
+{
+"who": "nar",
+"say": "At five hundred, I walked past my own door.",
+"pause": 0.2
+},
+{
+"who": "nar",
+"say": "At two thousand, I started to flicker.",
+"pause": 0.2
+},
+{
+"who": "nar",
+"say": "At nine thousand, I was everywhere and nowhere.",
+"pause": 0.25
+},
+{
+"who": "nar",
+"say": "People walked through me. Nobody stopped.",
+"pause": 0.3
+},
+{
+"who": "nar",
+"say": "Then my robot gave me his own GPS chip.",
+"pause": 0.2
+},
+{
+"who": "byte",
+"say": "Now you are found.",
+"pause": 0.25
+},
+{
+"who": "nar",
+"say": "My circle shrank. His grew.",
+"pause": 0.35
+},
+{
+"who": "nar",
+"say": "Then I turned my phone over.",
+"pause": 0.2
+},
+{
+"who": "nar",
+"say": "A sticker over the antenna. In my own handwriting.",
+"pause": 0.3
+},
+{
+"who": "nar",
+"say": "I peeled it. Three metres. Both of us.",
+"pause": 0.1
+}
+],
+"cta_seconds": 1.4
+}

@@ -1,5 +1,6 @@
 # Tech stories: ideas (best first; tick when used; keep at most 12 open)
 Each open idea: RULE (one sentence, spoken + printed in frame 1) | FRAME 1 | COUNTER | CHOICE | ENDING | why.
+MAKE RUN 1 Jan 2027, 03:40: niche check (vidIQ outlier search, posts since 2 Dec) found TikTok outliers in our niche are LONG narrated stories (the2minutenovelist 75 s 195K = 374x median, plotburg 144 s 102K = 193x, ai.contact.me 104 s 261K = 159x) with a first-person number hook; Instagram outliers are 3D tech-consequence stories with a caps hook and a loop (watchloreaccurate 977K = 423x, 'HE REPLACED HIS WAITRESS'). So t30 tests ~60 s on TikTok.
 RE-RANKED 31 Dec 2026, 04:36 Harare (night ideas run). Numbers used (Windsor, read 31 Dec 03:53, log.json): Instagram t19 1,614 (40 h),
 t23 1,566 (16 h), t24 1,493 (8 h) = the t19 skeleton is 3 of 3 at ~15x the old median of 98; other kinds t20 369, t22 305, t21 161.
 TikTok t19 709 (42 % full watch) then the skeleton faded: t24 219, t23 144, t22 40; t20 306, t21 189. t25-t28 have no numbers yet
@@ -24,9 +25,12 @@ no fruit or food characters.
 - [x] t26 "In this world, when your phone gets hot, so do you." (was open idea 1) t19 skeleton + flip: the heat was a new fan downloading for Byte. (made 31 Dec)
 - [x] t27 "In this world, your screen time floats over your head." (was open idea 4) flip: it was never the phone, it was Byte. (made 31 Dec)
 - [x] t28 "In this world, your phone's cloud is a real cloud over your head." (was open idea 2) full = it rains old photos; Byte deletes his own files, they were all photos of the two of them; Tino puts them back and lets it rain. (made 31 Dec, for 1 Jan)
+- [x] t29 "In this world, your GPS circle is how sure you are where you are." (was open idea 4) skeleton for Instagram, flip NOT about Byte: a "DO NOT PEEL" sticker in Tino's own handwriting covered the antenna. (made 1 Jan)
+- [x] t30 "My robot's memory is full. To save a new day, he has to delete an old one." (was open idea 1) first LONG TikTok story (~60 s, one whole story, no cliff): good days fade first, Tino deletes all his photos, the day-they-met card stays, Byte waves again. (made 1 Jan)
+- [x] t31 "In this world, phone updates happen to you." (was open idea 7) v1.0 -> antenna -> grey like everyone -> beeping; Byte's scan says UNKNOWN; roll back, "TINO". (made 1 Jan)
 
-## Open (11; re-ranked 31 Dec 04:36)
-1. [ ] **Robot memory full (TikTok 60-90 s "Part 1" test + Instagram montage cut).** RULE: "My robot's memory is full. To save a new day,
+## Open (8; re-ranked 31 Dec 04:36, ideas 1, 4 and 7 used 1 Jan)
+1. [x] (used 1 Jan, see Used) **Robot memory full (TikTok 60-90 s "Part 1" test + Instagram montage cut).** RULE: "My robot's memory is full. To save a new day,
    he must delete an old one." FRAME 1: Byte's face with "MEMORY 100 %" and a strip of day-cards behind him; line 2: "Everyone's robot
    forgets the bad days. Mine deletes the good ones first." COUNTER: days kept 365 -> 200 -> 30 -> 1, a card fades each step (learning to
    talk, first walk outside). CHOICE: Tino offers his phone's storage, which means deleting his own photos. ENDING Part 1 (cliff): one card
@@ -52,7 +56,7 @@ no fruit or food characters.
    the song plays and the whole town starts moving to it; back to the frame-1 room, "LOADING 0". | Why: a real annoyance made literal and
    escalated room -> street -> town (scan 30 Dec 1/3, our own premise), number-meaning flip (2/3). Never a camera/photo freeze. If t25
    (the first escalation story, airs today) beats t20/t22 at 24 h, make this next.
-4. [ ] **GPS circle (Instagram skeleton, flip NOT about Byte).** RULE: "In this world, your GPS circle is how sure you are where you are."
+4. [x] (used 1 Jan, see Used) **GPS circle (Instagram skeleton, flip NOT about Byte).** RULE: "In this world, your GPS circle is how sure you are where you are."
    FRAME 1: a sunny street, a small blue circle on the ground under every person with metres over it (5 m, 3 m, 8 m); Tino's circle is huge,
    "500 m", and his edges are blurry. Line 2: "Everyone's is 5 metres. Mine is 500." COUNTER: 500 m (he walks past his own door) -> 2 km
    (the street signs blur, he is half see-through) -> 9 km (he flickers between places: a park, a bridge, his school) -> "LOCATION UNKNOWN",
@@ -75,7 +79,7 @@ no fruit or food characters.
    out; on his door: "APPS 1", line: "One was all I needed." | Why: objects as characters were the clearest new TikTok signal of the week
    of 21 Dec (#aifruit 74.9M in 22 posts, #aistory 39.9M in 10; make-run note 31 Dec) and our objects are phone apps, never fruit or food;
    a feeling flip for TikTok that is not about Byte. Caption: "How many of yours would leave?"
-7. [ ] **Updates happen to you.** RULE: "In this world, phone updates happen to you." FRAME 1: a street, a version over every head ("v18",
+7. [x] (used 1 Jan, see Used) **Updates happen to you.** RULE: "In this world, phone updates happen to you." FRAME 1: a street, a version over every head ("v18",
    "v17", "v18"); Tino's "v1.0". Line 2: "Everyone's is on 18. Mine is still 1." COUNTER: he presses update: v2 (a new antenna on his head)
    -> v9 (his hair turns the same grey as everyone's, his steps beep) -> v18 (he looks like everyone in the street). CHOICE: Byte's eye
    scan on him says "UNKNOWN" and Byte backs away; stay v18 like everyone, or roll back. ENDING: he rolls back to v1.0, Byte's scan:
