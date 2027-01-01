@@ -208,6 +208,14 @@
    "why": "t19 skeleton #5 in the best Instagram slot; the 1 Jan make run adds two more per platform and may move it by the 24 h numbers"
   },
   {
+   "at": "2027-01-01T14:52+02:00",
+   "platform": "instagram",
+   "file": "t31.mp4",
+   "caption": "Phone updates happen to you 📲 At v18, my robot didn't know me anymore.\n\nSend this to the friend who never updates. Which version are you on?\n\n#animation #3danimation #storytime #robot #tech",
+   "why": "skeleton-family story in the 14:52 Instagram slot: tests whether 14:52 was weak (t21 161, t22 346, t25 145) because of the slot or because those were other kinds",
+   "state": "planned"
+  },
+  {
    "at": "2027-01-01T19:52+02:00",
    "platform": "instagram",
    "file": "t29.mp4",
@@ -222,6 +230,14 @@
    "caption": "My cloud hit 100 % and it rained photos ☁️ My robot deleted his… then I saw what they were 🥹 #animation #3danimation #storytime #robot",
    "state": "planned",
    "why": "TikTok's best slot; the 1 Jan make run adds two more and may move it"
+  },
+  {
+   "at": "2027-01-01T21:52+02:00",
+   "platform": "tiktok",
+   "file": "t31.mp4",
+   "caption": "I updated to v18 and my robot couldn't find me 🤖💔 #animation #3danimation #storytime #robot",
+   "why": "TikTok late slot (t21 190 there); different slot from Instagram",
+   "state": "planned"
   },
   {
    "at": "2027-01-02T19:52+02:00",

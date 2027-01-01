@@ -19,7 +19,7 @@ const CD=CARDS.map(([lab,bg,k])=>{const T_=mkTag(256,320),g=T_.g;g.fillStyle='#f
  g.restore();g.fillStyle='#10151f';g.font='38px Bungee';g.textAlign='center';g.fillText(lab,128,290);T_.x.needsUpdate=true;return T_});
 // card i: k = 1 shown, 0 gone; strip behind Byte
 function card(i,x,y,z,k=1,sc=1,rot=0){const C=CD[i];if(k<=.01){C.s.visible=false;return}C.s.visible=true;C.s.position.set(x,y-.6*(1-k),z);C.s.scale.set(1.0*sc,1.25*sc,1);C.s.material.opacity=k;C.s.material.rotation=rot}
-function strip(t,cx,cy,cz,gone,sc=.9){CD.forEach((C,i)=>{const k=1-gone[i];const x=cx+(i-1.5)*1.35*sc;card(i,x,cy+.12*Math.sin(t*1.5+i),cz,k,sc,.06*Math.sin(t+i))})}
+function strip(t,cx,cy,cz,gone,sc=.9){CD.forEach((C,i)=>{const k=1-gone[i];const x=cx+(i-1.5)*1.12*sc;card(i,x,cy+.12*Math.sin(t*1.5+i),cz,k,sc,.06*Math.sin(t+i))})}
 const del=(t,t0)=>E.in(cl((t-t0)/.8));
 function mkN(o,hair){const P=person(o);const m=std(hair,{roughness:.85});for(let i=0;i<70;i++){const a=Math.acos(1-1.1*(i+.5)/70),q=i*2.4,x=Math.sin(a)*Math.cos(q),y=Math.cos(a),z=Math.sin(a)*Math.sin(q);if(z>.3&&y<.55)continue;put(sph(.17,m),x*.6,.6+y*.58,z*.55-.03,P.Hd)}S.add(P.G);return P}
 const N1=mkN({skin:'#b9774c',jacket:'#9b5de5',trim:'#7238bd',pants:'#2b2f3a',closed:1},'#2a1810');
@@ -40,22 +40,22 @@ function screen(t,t0,k){const p=E.back(cl((t-t0)/.3));if(p<=0)return;o2.save();o
  for(let i=0;i<12;i++){const x=-180+(i%3)*150,y=-330+Math.floor(i/3)*130,a=1-cl(k*1.6-i*.05);if(a<=0)continue;o2.globalAlpha=a;o2.fillStyle=['#8fd0ff','#ffd28a','#b9e6a6','#ffb3c7','#c9b8ff','#9fe8de'][i%6];o2.beginPath();o2.roundRect(x-60,y-50-80*(1-a),120,110,12);o2.fill()}o2.globalAlpha=1;
  o2.fillStyle='rgba(255,255,255,.96)';o2.beginPath();o2.roundRect(-200,200,400,150,26);o2.fill();o2.fillStyle='#10151f';o2.font='34px Bungee';o2.textAlign='center';o2.fillText(k>0?'DELETING...':'DELETE ALL PHOTOS?',0,250);o2.fillStyle='#ff4b3a';o2.beginPath();o2.roundRect(-90,278,180,56,20);o2.fill();o2.fillStyle='#fff';o2.font='32px Bungee';o2.fillText('DELETE',0,316);o2.restore()}
 const CUSTOM={
-0:(t,u,q)=>{base();look(.2,3.9,10.6-1.2*q,.2,3.6,1.0,38);actByte(t,{x:.3,y:3.3,z:1.6,s:.95,f:{mouth:'flat',eye:1.05,py:-.2}});strip(t,.3,5.3,.2,[0,0,0,0],.95);mem(.3,6.95,1.0,100,1.9,pk(t,'FULL',0));
+0:(t,u,q)=>{base();look(.2,4.3,12.8-1.2*q,.2,4.1,1.0,38);actByte(t,{x:.3,y:3.3,z:1.6,s:.95,f:{mouth:'flat',eye:1.05,py:-.2}});strip(t,.3,5.3,.2,[0,0,0,0],.95);mem(.3,6.7,1.0,100,1.9,pk(t,'FULL',0));
  if(t<ST[1]-.1){const z=E.back(cl(t/.25));G.BIG=[["MY ROBOT'S MEMORY",504,1505,56,'#ffc83d',z],['IS FULL',504,1580,64,'#fff',z]]}},
-1:(t,u,q)=>{base();const pan=E.io(cl((t-at(1,'MINE')+.2)/.5));look(-1.2+1.6*pan,3.9,12.2-.4*q,-1.0+1.4*pan,3.6,1.0,38);act(TI,{x:-1.6,z:1.2,ry:.45,aL:[-.3,.3,0,-.6],f:{mouth:'flat',px:.8,brow:-6}});
+1:(t,u,q)=>{base();const pan=E.io(cl((t-at(1,'MINE')+.2)/.5));look(-1.2+1.6*pan,4.2,13.0-.4*q,-1.0+1.4*pan,3.9,1.0,38);act(TI,{x:-1.6,z:1.2,ry:.45,aL:[-.3,.3,0,-.6],f:{mouth:'flat',px:.8,brow:-6}});
  actByte(t,{x:1.0,y:3.2,z:1.5,ry:-.3,s:.85,f:{mouth:'flat',px:-.3}});strip(t,1.0,5.2,.2,[0,0,0,0],.8);mem(1.0,6.75,1.0,100,1.6)},
-2:(t,u,q)=>{const g=at(2,'GONE');base();look(.5,3.8,9.6-.5*q,.6,3.9,1.0,38);strip(t,.6,5.3,.2,GONE(t),.95);mem(.6,6.95,1.0,100,1.8);
+2:(t,u,q)=>{const g=at(2,'GONE');base();look(.5,4.3,11.8-.5*q,.6,4.1,1.0,38);strip(t,.6,5.3,.2,GONE(t),.95);mem(.6,6.7,1.0,100,1.8);
  actByte(t,{x:.6,y:3.2,z:1.6,s:.9,hands:t>at(2,'WAVE')-.3?STUCK(t):WAVE(t),f:t>g?{mouth:'sad',brow:-.4,eye:1.1}:{mouth:'smile'}});if(t>g)chips(t,g,.6-2.0,5.3,.4,['#8fd0ff','#fff'],14,2,1.0)},
 3:(t,u,q)=>{const g=at(3,'GONE'),ou=t>at(3,'OUTSIDE')-.4;base(false);look(.2,4.2,12.4-.5*q,.2,3.8,0,40);strip(t,.2,6.2,-.6,GONE(t),.85);
  act(TI,{x:-1.3,z:1.2,ry:.5,aR:[-1.2,.6,0,-.6],f:{mouth:'smile',px:.8}});actByte(t,{x:1.3,y:3.0,z:1.2,ry:-.4,s:.85,f:t>g?{mouth:'flat',eye:1.15,brow:.3,px:.6}:{mouth:'smile',px:-.5}});if(t>g){chips(t,g,.2-.55,6.2,-.4,['#b9e6a6','#fff'],14,2,1.0);if(ou)tag(1,1.3,5.3,1.6,'OUTSIDE?','#ff4b3a',1.5)}},
-4:(t,u,q)=>{const g=at(4,'GONE');base();look(.25-.2*q,3.7,8.8-.7*q,0,3.2,1.6,36);strip(t,0,5.4,-.2,GONE(t),.9);actByte(t,{x:0,y:3.1,z:1.6,s:.95,f:t>g?{mouth:'flat',brow:-.2,eye:.9}:{mouth:'happy',eye:1.08}});if(t>g)chips(t,g,.6,5.4,0,['#ffd28a','#fff'],14,2,1.0)},
-5:(t,u,q)=>{const r=at(5,'READING');base(true,2.7);look(-.2,3.9,6.2-.6*q,-.6,3.6,1.6,34);act(TI,{x:-1.1,z:1.2,ry:.5,aL:[-.2,.2,0,-.5],f:{mouth:'smile',px:.8,eye:1.05}});
+4:(t,u,q)=>{const g=at(4,'GONE');base();look(.25-.2*q,3.9,10.4-.7*q,0,3.6,1.6,36);strip(t,0,5.1,-.2,GONE(t),.85);actByte(t,{x:0,y:3.1,z:1.6,s:.95,f:t>g?{mouth:'flat',brow:-.2,eye:.9}:{mouth:'happy',eye:1.08}});if(t>g)chips(t,g,.6,5.4,0,['#ffd28a','#fff'],14,2,1.0)},
+5:(t,u,q)=>{const r=at(5,'READING');base(true,2.7);look(0,4.1,13.6-.6*q,-.1,3.8,1.4,38);act(TI,{x:-1.1,z:1.2,ry:.5,aL:[-.2,.2,0,-.5],f:{mouth:'smile',px:.8,eye:1.05}});
  actByte(t,{x:.9,y:3.4,z:1.9,ry:-.55,s:.85,f:{mouth:'flat',eye:1.1+.05*Math.sin(t*3),brow:.25,px:-.8}});if(t>r-.2)tag(1,.9,5.2,2.2,'TI..NO?','#ffc83d',1.4,pk(t,'READING',5))},
 6:(t,u,q)=>{const d=at(6,'DELETE');base();look(-.6,4.0,8.8-.5*q,-.8,3.7,1.2,36);act(TI,{x:-1.0,z:1.2,ry:.3,aL:PHONE_HI,aR:[-.1,.2,0,-.5],f:{mouth:'flat',px:.5,py:-.7,brow:-8}});
  actByte(t,{x:1.4,y:3.2,z:1.2,ry:-.4,s:.85,f:{mouth:'flat',px:-.5}});strip(t,1.4,5.2,.2,GONE(t),.8);if(t>d-.3)G.panel=tt=>{o2.fillStyle='rgba(8,12,24,.4)';o2.fillRect(0,0,W,H);screen(tt,d-.3,0)}},
 7:(t,u,q)=>{base();look(.25,3.7,8.6-.5*q,0,3.2,1.6,36);actByte(t,{x:0,y:3.1,z:1.6,s:.95,ry:.35*Math.sin(t*7),f:{mouth:'smile',eye:1.0,brow:-.3}});strip(t,0,5.4,-.2,GONE(t),.9)},
-8:(t,u,q)=>{const h=at(8,'HELD');base(true,2.6);look(.2,3.6,8.4-.6*q,0,3.3,1.6,36);actByte(t,{x:0,y:3.2,z:1.6,s:.95,hands:t>h?HOLD:undefined,f:{mouth:'flat',eye:1.05,py:.5}});
- if(t<h)strip(t,0,5.4,-.2,GONE(t),.9);else card(3,0,3.0,2.6,1,.9)},
+8:(t,u,q)=>{const h=at(8,'HELD');base(true,2.6);look(.2,3.9,10.0-.6*q,0,3.6,1.6,36);actByte(t,{x:0,y:3.2,z:1.6,s:.95,hands:t>h?HOLD:undefined,f:{mouth:'flat',eye:1.05,py:.5}});
+ const m=E.io(cl((t-h+.6)/.6));card(3,0,5.0-2.0*m,-.2+2.8*m,1,.95)},
 9:(t,u,q)=>{base(true,2.4);look(0,3.3,5.0-.4*q,0,3.2,1.6,34);card(3,0,3.25,2.6,1,1.0+.1*q);actByte(t,{x:0,y:3.2,z:1.6,s:.95,hands:HOLD,f:{mouth:'smile',eye:1.0,py:.6}})},
 10:(t,u,q)=>{base(true,1.6,NIGHT);look(.3,4.0,11.2-.5*q,.3,3.7,1.0,38);act(TI,{x:-1.4,z:1.2,ry:.45,aL:PHONE,f:{...SAD,px:.8}});
  actByte(t,{x:1.1,y:3.2,z:1.4,ry:-.3,s:.85,hands:HOLD,f:{mouth:'sad',brow:-.5,py:.5}});card(3,1.1,2.9,2.5,1,.7);mem(1.1,5.6,1.2,100,1.6,pk(t,'MORE',10));if(t>at(10,'DELETE')-.2)tag(1,1.1,6.4,1.2,'DELETE 1?','#ff4b3a',1.5)},

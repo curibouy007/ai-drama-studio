@@ -4272,6 +4272,19 @@
    "status": "ready",
    "posts": {},
    "numbers": []
+  },
+  {
+   "story": 31,
+   "file": "t31.mp4",
+   "branch": "techcky-videos",
+   "script": "media/studio_smooth/episodes/ep31.json",
+   "rule": "phone updates happen to you",
+   "length_s": 31.57,
+   "made_for": "both: odd-one-out version over every head (skeleton family) with a funny first half; Instagram 14:52, TikTok 21:52",
+   "testing": "body changes from the number (antenna, grey hoodie like everyone, beeping steps); flip = robot cannot recognise him; roll back",
+   "status": "ready",
+   "posts": {},
+   "numbers": []
   }
  ],
  "numbers_snapshots": [
