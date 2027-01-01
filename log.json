@@ -298,6 +298,35 @@
       "shares": 0,
       "saves": 1
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 695,
+      "avg_watch_s": 7.7,
+      "reactions": 13,
+      "new_followers": 1
+     },
+     "instagram": {
+      "views": 1286,
+      "avg_watch_s": 12.0,
+      "skip_rate": 0.242,
+      "likes": 8
+     },
+     "tiktok": {
+      "views": 112,
+      "avg_watch_s": 12.8,
+      "full_watch_rate": 0.254,
+      "likes": 6,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1370,
+      "likes": 5,
+      "avg_view_pct": 70.8,
+      "new_subscribers": 2,
+      "subs_per_1000_views": 1.5
+     }
     }
    ],
    "note": "file removed from the videos branch on 26 Dec (posted everywhere, only the newest 10 stay)"
@@ -601,6 +630,35 @@
       "shares": 0,
       "saves": 0
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 302,
+      "avg_watch_s": 4.8,
+      "reactions": 2,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 1278,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.404,
+      "likes": 13
+     },
+     "tiktok": {
+      "views": 167,
+      "avg_watch_s": 9.7,
+      "full_watch_rate": 0.218,
+      "likes": 4,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1293,
+      "likes": 10,
+      "avg_view_pct": 109.8,
+      "new_subscribers": 0,
+      "subs_per_1000_views": 0.0
+     }
     }
    ]
   },
@@ -854,6 +912,35 @@
      "youtube": {
       "views": 1120,
       "likes": 12
+     }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 282,
+      "avg_watch_s": 6.5,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 293,
+      "avg_watch_s": 8.9,
+      "skip_rate": 0.381,
+      "likes": 3
+     },
+     "tiktok": {
+      "views": 65,
+      "avg_watch_s": 8.2,
+      "full_watch_rate": 0.126,
+      "likes": 1,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1356,
+      "likes": 13,
+      "avg_view_pct": 72.7,
+      "new_subscribers": 1,
+      "subs_per_1000_views": 0.9
      }
     }
    ],
@@ -1112,6 +1199,35 @@
       "avg_view_s": 18,
       "avg_view_pct": 78.0
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 290,
+      "avg_watch_s": 6.9,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 153,
+      "avg_watch_s": 8.3,
+      "skip_rate": 0.368,
+      "likes": 1
+     },
+     "tiktok": {
+      "views": 57,
+      "avg_watch_s": 10.1,
+      "full_watch_rate": 0.147,
+      "likes": 2,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1322,
+      "likes": 11,
+      "avg_view_pct": 78.1,
+      "new_subscribers": 1,
+      "subs_per_1000_views": 0.8
+     }
     }
    ],
    "youtube_version": "ep03b.mp4: new looping ending without a question (25 Dec)"
@@ -1358,6 +1474,35 @@
       "subscribers": 0,
       "subs_per_1000_views": 0.0
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 5861,
+      "avg_watch_s": 13.3,
+      "reactions": 56,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 1977,
+      "avg_watch_s": 16.2,
+      "skip_rate": 0.242,
+      "likes": 12
+     },
+     "tiktok": {
+      "views": 296,
+      "avg_watch_s": 14.3,
+      "full_watch_rate": 0.329,
+      "likes": 6,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1218,
+      "likes": 4,
+      "avg_view_pct": 94.7,
+      "new_subscribers": 0,
+      "subs_per_1000_views": 0.0
+     }
     }
    ]
   },
@@ -1576,6 +1721,35 @@
       "likes": 12,
       "avg_viewed_pct": 75.3,
       "subscribers": 1,
+      "subs_per_1000_views": 0.8
+     }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 253,
+      "avg_watch_s": 15.9,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 164,
+      "avg_watch_s": 15.7,
+      "skip_rate": 0.391,
+      "likes": 1
+     },
+     "tiktok": {
+      "views": 179,
+      "avg_watch_s": 23.6,
+      "full_watch_rate": 0.2,
+      "likes": 9,
+      "new_followers": 4
+     },
+     "youtube": {
+      "views": 1305,
+      "likes": 13,
+      "avg_view_pct": 75.4,
+      "new_subscribers": 1,
       "subs_per_1000_views": 0.8
      }
     }
@@ -1810,6 +1984,35 @@
       "views": 1461,
       "likes": 8
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 304,
+      "avg_watch_s": 8.1,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 1673,
+      "avg_watch_s": 11.3,
+      "skip_rate": 0.317,
+      "likes": 13
+     },
+     "tiktok": {
+      "views": 233,
+      "avg_watch_s": 12.7,
+      "full_watch_rate": 0.456,
+      "likes": 7,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1466,
+      "likes": 8,
+      "avg_view_pct": 178.6,
+      "new_subscribers": 1,
+      "subs_per_1000_views": 0.7
+     }
     }
    ]
   },
@@ -2020,6 +2223,35 @@
       "subscribers": 2,
       "subs_per_1000_views": 1.4
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 268,
+      "avg_watch_s": 6.4,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 1495,
+      "avg_watch_s": 31.7,
+      "skip_rate": 0.267,
+      "likes": 62
+     },
+     "tiktok": {
+      "views": 53,
+      "avg_watch_s": 19.8,
+      "full_watch_rate": 0.148,
+      "likes": 3,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1416,
+      "likes": 19,
+      "avg_view_pct": 62.0,
+      "new_subscribers": 2,
+      "subs_per_1000_views": 1.4
+     }
     }
    ]
   },
@@ -2223,6 +2455,32 @@
       "views": 3,
       "likes": 0
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 321,
+      "avg_watch_s": 7.8,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 141,
+      "avg_watch_s": 11.1,
+      "skip_rate": 0.333,
+      "likes": 1
+     },
+     "tiktok": {
+      "views": 311,
+      "avg_watch_s": 15.2,
+      "full_watch_rate": 0.371,
+      "likes": 16,
+      "new_followers": 4
+     },
+     "youtube": {
+      "views": 3,
+      "likes": 0
+     }
     }
    ]
   },
@@ -2404,6 +2662,35 @@
       "subscribers": 4,
       "subs_per_1000_views": 3.3
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 209,
+      "avg_watch_s": 2.5,
+      "reactions": 2,
+      "new_followers": 1
+     },
+     "instagram": {
+      "views": 1254,
+      "avg_watch_s": 20.6,
+      "skip_rate": 0.344,
+      "likes": 47
+     },
+     "tiktok": {
+      "views": 43,
+      "avg_watch_s": 14.6,
+      "full_watch_rate": 0.071,
+      "likes": 1,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1213,
+      "likes": 19,
+      "avg_view_pct": 61.9,
+      "new_subscribers": 4,
+      "subs_per_1000_views": 3.3
+     }
     }
    ]
   },
@@ -2558,6 +2845,35 @@
       "subscribers": 0,
       "subs_per_1000_views": 0.0
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 279,
+      "avg_watch_s": 5.7,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 168,
+      "avg_watch_s": 9.5,
+      "skip_rate": 0.295,
+      "likes": 1
+     },
+     "tiktok": {
+      "views": 80,
+      "avg_watch_s": 11.6,
+      "full_watch_rate": 0.317,
+      "likes": 3,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1648,
+      "likes": 9,
+      "avg_view_pct": 84.6,
+      "new_subscribers": 0,
+      "subs_per_1000_views": 0.0
+     }
     }
    ]
   },
@@ -2707,6 +3023,35 @@
       "subscribers": 1,
       "subs_per_1000_views": 0.7
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 262,
+      "avg_watch_s": 3.7,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 230,
+      "avg_watch_s": 14.1,
+      "skip_rate": 0.368,
+      "likes": 0
+     },
+     "tiktok": {
+      "views": 228,
+      "avg_watch_s": 14.4,
+      "full_watch_rate": 0.327,
+      "likes": 4,
+      "new_followers": 1
+     },
+     "youtube": {
+      "views": 1624,
+      "likes": 3,
+      "avg_view_pct": 84.5,
+      "new_subscribers": 1,
+      "subs_per_1000_views": 0.6
+     }
     }
    ]
   },
@@ -2825,6 +3170,45 @@
       "views": 2415,
       "likes": 24
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 5590,
+      "avg_watch_s": 24.0,
+      "reactions": 76,
+      "new_followers": 3
+     },
+     "instagram": {
+      "views": 1766,
+      "avg_watch_s": 38.6,
+      "skip_rate": 0.301,
+      "likes": 37
+     },
+     "tiktok": {
+      "views": 47,
+      "avg_watch_s": 26.0,
+      "full_watch_rate": 0.138,
+      "likes": 1,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.85,
+       "2s": 0.69,
+       "3s": 0.64,
+       "5s": 0.61,
+       "10s": 0.51,
+       "20s": 0.4,
+       "30s": 0.33,
+       "60s": 0.29
+      }
+     },
+     "youtube": {
+      "views": 2482,
+      "likes": 24,
+      "avg_view_pct": 88.0,
+      "new_subscribers": 2,
+      "subs_per_1000_views": 0.8
+     }
     }
    ]
   },
@@ -2900,6 +3284,42 @@
      "youtube": {
       "views": 1596,
       "likes": 27
+     }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 8129,
+      "avg_watch_s": 26.0,
+      "reactions": 86,
+      "new_followers": 1
+     },
+     "instagram": {
+      "views": 1589,
+      "avg_watch_s": 46.5,
+      "skip_rate": 0.33,
+      "likes": 43
+     },
+     "tiktok": {
+      "views": 114,
+      "avg_watch_s": 28.5,
+      "full_watch_rate": 0.172,
+      "likes": 4,
+      "new_followers": 0,
+      "retention": {
+       "1s": 0.88,
+       "2s": 0.77,
+       "3s": 0.7,
+       "5s": 0.62,
+       "10s": 0.56,
+       "20s": 0.44,
+       "30s": 0.38,
+       "60s": 0.17
+      }
+     },
+     "youtube": {
+      "views": 2467,
+      "likes": 30
      }
     }
    ]
@@ -3009,6 +3429,32 @@
       "views": 1297,
       "likes": 13
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 270,
+      "avg_watch_s": 3.6,
+      "reactions": 1,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 147,
+      "avg_watch_s": 9.8,
+      "skip_rate": 0.416,
+      "likes": 1
+     },
+     "tiktok": {
+      "views": 144,
+      "avg_watch_s": 12.3,
+      "full_watch_rate": 0.327,
+      "likes": 6,
+      "new_followers": 0
+     },
+     "youtube": {
+      "views": 1644,
+      "likes": 14
+     }
     }
    ]
   },
@@ -3069,6 +3515,25 @@
       "avg_watch_s": 13.5,
       "reactions": 1,
       "followers": 0
+     }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 6876,
+      "avg_watch_s": 20.5,
+      "reactions": 52,
+      "new_followers": 0
+     },
+     "instagram": {
+      "views": 143,
+      "avg_watch_s": 14.9,
+      "skip_rate": 0.316,
+      "likes": 4
+     },
+     "youtube": {
+      "views": 1232,
+      "likes": 15
      }
     }
    ]
@@ -3138,6 +3603,34 @@
        "18s": 0.32
       }
      }
+    },
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 4578,
+      "avg_watch_s": 7.9,
+      "reactions": 12,
+      "new_followers": 0
+     },
+     "tiktok": {
+      "views": 281,
+      "avg_watch_s": 11.1,
+      "full_watch_rate": 0.348,
+      "likes": 7,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.87,
+       "2s": 0.72,
+       "3s": 0.64,
+       "5s": 0.55,
+       "10s": 0.43,
+       "18s": 0.33
+      }
+     },
+     "youtube": {
+      "views": 1082,
+      "likes": 6
+     }
     }
    ],
    "blocked": {
@@ -3190,7 +3683,35 @@
    "pattern": "an everyday thing made ILLEGAL (best recent Short of 'In This Town' on YouTube, 32x its normal) + a loving reason found late (our ep12 and ep13) + send-this line",
    "different": "a law and a court, a trip into the past, a second main character (grandma at nine, called Rosa), and the answer comes from grandpa",
    "ending": "payoff, then grandpa waves three times",
-   "loop": true
+   "loop": true,
+   "metrics_history": [
+    {
+     "read_at": "2027-01-01T02:15+02:00",
+     "facebook": {
+      "plays": 6790,
+      "avg_watch_s": 18.6,
+      "reactions": 45,
+      "new_followers": 2
+     },
+     "tiktok": {
+      "views": 128,
+      "avg_watch_s": 20.5,
+      "full_watch_rate": 0.139,
+      "likes": 2,
+      "new_followers": 1,
+      "retention": {
+       "1s": 0.86,
+       "2s": 0.75,
+       "3s": 0.65,
+       "5s": 0.57,
+       "10s": 0.46,
+       "20s": 0.29,
+       "30s": 0.23,
+       "60s": 0.13
+      }
+     }
+    }
+   ]
   },
   {
    "style": "smooth narrated, family cast, ACTION",
@@ -3228,6 +3749,83 @@
    "ending": "payoff, then cliffhanger (HELP in red, not his handwriting)",
    "loop": false,
    "part2": "due the next day on every account where part 1 went out: make it FIRST in the run of 1 January"
+  },
+  {
+   "style": "smooth narrated, family cast",
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "posts": {},
+   "id": "ep19",
+   "file": "ep19.mp4",
+   "name": "The empty magic book, part 2: the monster in my book wrote HELP",
+   "seconds": 63.3,
+   "format": "first-person life story, two parts",
+   "kind": "action (video 2 of 6 in the test)",
+   "cast": "family + Lantern Guard + Hugo, the boy behind the blank page",
+   "made_for": "TikTok first (part 1 goes out there on 1 January 11:37), then YouTube (two-part test for subscribers)",
+   "hook": "There is a monster inside my magic book. And last night, it wrote to me.",
+   "caption": "The monster in my book wrote me one word: HELP. So I wrote back.",
+   "youtube_title": "The Monster In My Magic Book Wrote Me ONE Word: HELP 📖🥹 (Part 2) #shorts",
+   "hashtags": [
+    "#anime",
+    "#animation",
+    "#3danimation",
+    "#magic"
+   ],
+   "tags": [
+    "3d animation",
+    "anime style",
+    "animated story",
+    "magic story",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "SERIES: in a big channel of our niche part 2 got only 17% of part 1 (16.7K against 96.9K), so this one is understandable alone: the whole situation in sentence 1, no recap. RETENTION seconds 2-5 (every video loses about 30 points there): an ink hand sticks out of the book in frame 1, a red word writes itself at 2.3 s, a deep voice at 4.2 s, torches at 5.5 s, a new place at 13 s",
+   "pattern": "supernatural ability + mini-series (Virlo) + a monster who turns out to be a child nobody was kind to (our warm stories)",
+   "different": "no fight at all: the hero wins by asking a question; a world inside a book; an enemy becomes the friend",
+   "ending": "payoff (somebody claps), then a small joke on the page (HUNGRY? ALWAYS)",
+   "loop": false,
+   "part1": "ep18"
+  },
+  {
+   "style": "smooth narrated, family cast",
+   "status": "ready",
+   "metrics": {},
+   "youtube": "waiting",
+   "posts": {},
+   "id": "ep20",
+   "file": "ep20.mp4",
+   "name": "In this town, everybody is scared of my dad",
+   "seconds": 61.5,
+   "format": "in this town",
+   "kind": "warm family story",
+   "cast": "family + street + 41 cats",
+   "made_for": "Facebook and Instagram first (long warm stories: 6,790-8,129 Facebook plays at 09:13; Instagram 1,254-1,766 at 21:13)",
+   "hook": "In this town, everybody is scared of my dad.",
+   "caption": "In this town, everybody is scared of my dad. Then I followed him at midnight 🐈",
+   "youtube_title": "Everybody Is SCARED Of My Dad... So I Followed Him At Midnight 🐈🥹 #shorts",
+   "hashtags": [
+    "#inthistown",
+    "#animation",
+    "#3danimation",
+    "#cats",
+    "#dad"
+   ],
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "cats",
+    "dad",
+    "storytime",
+    "shorts"
+   ],
+   "testing": "RETENTION: ep17 fell to 46% at 10 s and 29% at 20 s on TikTok, ep13 held 56% and 44%. Here an open question (what is in the bag?) runs from 8 s to 25 s, with two funny wrong answers on the way, and a second danger starts at 37 s. Numbers on screen: doors 1, 2, 3 and 41 cats. Hidden detail for sharp viewers: an orange tail sticks out of his cap in the first shot",
+   "pattern": "reputation against what we see (MidnightBloz) + a hidden sacrifice of a parent, found out by the child (3.1M Instagram breakout) + the same picture turned round at the end (doors close, doors open)",
+   "different": "no magic rule at all; dad is the hero; a mystery, then a rescue by animals",
+   "ending": "comeback (the doors open 1, 2, 3; his scary face does not work anymore)",
+   "loop": true
   }
  ],
  "account_totals": [
@@ -3323,6 +3921,26 @@
     "South Africa": 190
    },
    "note": "Facebook followers: 11 on 30 Dec (31 Dec shows 7, day not complete). YouTube through My_YouTube, subscribers per video only to 29 Dec"
+  },
+  {
+   "read_at": "2027-01-01T02:15+02:00",
+   "youtube_subscribers": 14,
+   "youtube_views": 24141,
+   "instagram_followers": 2,
+   "tiktok_followers": 12,
+   "facebook_followers": 15,
+   "facebook_plays": 41559,
+   "instagram_views": 13757,
+   "tiktok_views": 2538,
+   "youtube_countries_to_30_dec": {
+    "United States": 7188,
+    "Germany": 2761,
+    "Philippines": 1015,
+    "India": 780,
+    "United Kingdom": 766,
+    "South Africa": 296
+   },
+   "note": "Facebook followers 15 on 31 Dec (1 Jan shows 13, day not complete). YouTube views summed per video from list_videos"
   }
  ],
  "long_test": {
@@ -3354,12 +3972,13 @@
  },
  "two_part_test": {
   "part1": "ep18",
-  "part2": "ep19, to be made in the run of 1 January 02:11, before anything else",
+  "part2": "ep19, made 1 January",
   "order": {
-   "tiktok": "part 1 on 1 Jan 11:37, part 2 on 2 Jan 11:37",
-   "instagram": "1 Jan 15:37, then 2 Jan",
-   "facebook": "1 Jan 19:37, then 2 Jan",
-   "youtube": "1 Jan 23:43 (vidIQ), then 2 Jan"
-  }
+   "tiktok": "1 Jan 11:37, part 2 on 2 Jan 11:37",
+   "instagram": "1 Jan 15:37, part 2 on 2 Jan 15:37",
+   "facebook": "1 Jan 19:37, part 2 on 2 Jan 19:37",
+   "youtube": "1 Jan 23:43 (vidIQ), part 2 on 2 Jan 23:43 (vidIQ)"
+  },
+  "compare": "views of part 2 against part 1, and new followers per 1,000 views against single stories; niche example: 17%"
  }
 }

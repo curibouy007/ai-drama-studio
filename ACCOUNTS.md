@@ -129,6 +129,23 @@ Facebook and Instagram stories of ours above 60 s are fine as reels. Keep the se
 
 ## History
 
+### 1 Jan 2027 (same niche only)
+| Platform | Account | Numbers | What we take |
+|---|---|---|---|
+| YouTube | In This Town (@inthistownq5v0; seen before, the only channel page that could be read) | 25.2K subscribers, 12.2M views, 76 videos; 1.56M (an everyday thing is illegal, 1:06), 521K (a call from yourself at 80, 0:56), 412K (1:09); middle 36.6K | about a minute; one strange thing that is also sad or funny; part 2 gets 17% of part 1 |
+| YouTube | aysatv | 15.7K followers, 1.6M views on average (Virlo, 27 Dec, vendor) | ? |
+| YouTube | teotuiteo_roblox | 20.3K followers, 1.1M on average (same) | one town, a new adventure each time |
+| TikTok | bloxmp1 | 70.8K followers, 2.1M on average (same) | ? |
+| TikTok | unemployedsteve | one video 4.5M (1 Dec, Virlo) | ? |
+| TikTok | darksystemlukas | one video 247K (Virlo, 28 Dec) | a rule everybody follows except the hero |
+| Instagram | doom_scroll707 | one reel 8.5M (27 Nov, Virlo) | ? |
+| Instagram | buildermanbuilds, meowngastudio | one reel each, 354.6K and 118.4K (Virlo) | ? |
+| Facebook | none found with numbers | ? | search names no page of our niche; not filled up with others |
+**Pattern used tonight:** what everybody says against what we see, and a parent's hidden sacrifice found out by the child = ep20 (Facebook, Instagram; breakouts no. 2 and 13 in "What it says"); supernatural ability + second part that stands alone = ep19 (TikTok, YouTube).
+Do not make, already used by others: a letter stolen every night, no chairs allowed, a monster with a list, a lie leaves a mark, closed theatre, town on a giant cat, bed that runs after dreams, 100 blocks a day, thief who leaves things behind, call from yourself at 80, rain only on the rich side.
+None of the pages read tells of a feared father who feeds cats or a boy inside a book.
+Sources: the vidIQ and Virlo pages named in PLAYBOOK "What works", virlo.ai/agents/roblox-shorts-9qj35n, mel.fm (Russian Roblox series, July 2026). 3 searches and 8 pages, 3 pages without numbers or not readable.
+
 ### 31 Dec 2026 (same niche only)
 | Platform | Account | Numbers | What we take |
 |---|---|---|---|

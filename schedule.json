@@ -722,7 +722,7 @@
    "text": "In this town, every whisper makes mom's ears GROW 👂 We tried the roof. It did not help.\nSend this to a mom who hears everything.\n\n#inthistown #animation #3danimation #funny #mom",
    "state": "blocked",
    "why": "test: 13:13 was never tried on Instagram; short videos stay at 141-230 there in every slot, so the evening stays free for the long ep15",
-   "note": "31 Dec 13:14: not posted. Windsor lost access to Instagram @blockycky (first 'please authorize via Instagram', then 'account not available'); two tries, nothing went out. Owner must reconnect Instagram in Windsor; then this can be planned again. 31 Dec 21:15: Instagram works again (ep15 went out); the next make run can plan ep16 again"
+   "note": "31 Dec 13:14: not posted. Windsor lost access to Instagram @blockycky (first 'please authorize via Instagram', then 'account not available'); two tries, nothing went out. Owner must reconnect Instagram in Windsor; then this can be planned again. 31 Dec 21:15: Instagram works again (ep15 went out); the next make run can plan ep16 again. 1 Jan: planned again for 3 January 13:13"
   },
   {
    "at": "2026-12-31T15:37+02:00",
@@ -802,6 +802,15 @@
    "id": "18117935456577668"
   },
   {
+   "at": "2027-01-01T09:13+02:00",
+   "platform": "facebook",
+   "episode": "ep20",
+   "file": "ep20.mp4",
+   "text": "In this town, everybody is scared of my dad. Every night he sneaks out with a big black bag. So I followed him... 🐈🥹\nSend this to somebody who looks tough and has the softest heart.\n\n#family #cats",
+   "state": "planned",
+   "why": "number: long warm stories at 09:13 reached 8,129 and 6,790 plays (26.0 and 18.6 s watched), our two best with ep15"
+  },
+  {
    "at": "2027-01-01T11:37+02:00",
    "platform": "tiktok",
    "episode": "ep18",
@@ -812,30 +821,31 @@
   },
   {
    "at": "2027-01-01T15:37+02:00",
-   "platform": "youtube",
-   "episode": "ep17",
-   "file": "ep17.mp4",
-   "text": "One wave costs two dollars. I never knew why, until I saw who wrote the law 👋🥹\n\n#animation #3danimation #family #storytime #shorts",
-   "state": "planned",
-   "why": "number: 15:37 with long warm stories is our best start (ep12, ep13). After 14:41, so the long story at 11:41 keeps its three free hours. Title does not begin with 'In this town': the last four did",
-   "title": "Never Say Goodbye With Only ONE Wave 👋🥹 #shorts",
-   "tags": [
-    "3d animation",
-    "animated story",
-    "family story",
-    "grandma",
-    "storytime",
-    "shorts"
-   ]
-  },
-  {
-   "at": "2027-01-01T15:37+02:00",
    "platform": "instagram",
    "episode": "ep18",
    "file": "ep18.mp4",
    "text": "I was born in a village where everyone had magic. Everyone except me 📖\nPart 1. Part 2 tomorrow. Send this to someone who was told they can't.\n\n#anime #blackclover #animation #3danimation #storytime",
    "state": "planned",
    "why": "test of a new kind; it must not take 21:13 from the warm story. Shares the hour with YouTube on purpose, other episode"
+  },
+  {
+   "at": "2027-01-01T15:37+02:00",
+   "platform": "youtube",
+   "episode": "ep20",
+   "file": "ep20.mp4",
+   "text": "The neighbours say he is a thief. My best friend says he is a werewolf. Then I saw what was waiting for him in the old factory 🐈🥹\n\n#inthistown #cats #animation #storytime #shorts",
+   "state": "planned",
+   "why": "number: 15:37 with long warm stories is our best YouTube start (ep12 2,482, ep13 2,467). After 14:41, so the long story of 11:41 keeps its free hours",
+   "title": "Everybody Is SCARED Of My Dad... So I Followed Him At Midnight 🐈🥹 #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "cats",
+    "dad",
+    "storytime",
+    "shorts"
+   ]
   },
   {
    "at": "2027-01-01T17:13+02:00",
@@ -882,6 +892,97 @@
     "storytime",
     "shorts"
    ]
+  },
+  {
+   "at": "2027-01-02T11:37+02:00",
+   "platform": "tiktok",
+   "episode": "ep19",
+   "file": "ep19.mp4",
+   "text": "The monster in my book wrote ONE word: HELP 📖 Part 2\nSend this to someone who claps first\n\n#anime #blackclover #animation #magic",
+   "state": "planned",
+   "why": "two-part test: same account and hour as part 1 the day before"
+  },
+  {
+   "at": "2027-01-02T15:37+02:00",
+   "platform": "youtube",
+   "episode": "ep17",
+   "file": "ep17.mp4",
+   "text": "One wave costs two dollars. I never knew why, until I saw who wrote the law 👋🥹\n\n#animation #3danimation #family #storytime #shorts",
+   "state": "planned",
+   "why": "moved one day: the new ep20 takes the slot of 1 January, so each story has free hours between its platforms. 15:37 with a long warm story is our best YouTube start (2,482 and 2,467 views)",
+   "title": "Never Say Goodbye With Only ONE Wave 👋🥹 #shorts",
+   "tags": [
+    "3d animation",
+    "animated story",
+    "family story",
+    "grandma",
+    "storytime",
+    "shorts"
+   ]
+  },
+  {
+   "at": "2027-01-02T15:37+02:00",
+   "platform": "instagram",
+   "episode": "ep19",
+   "file": "ep19.mp4",
+   "text": "There is a monster inside my magic book. Last night it wrote me one word: HELP 📖🥹\nPart 2. Send this to the person who clapped when nobody else did.\n\n#anime #blackclover #animation #3danimation #storytime",
+   "state": "planned",
+   "why": "two-part test: same hour as part 1; 21:13 stays with the warm story"
+  },
+  {
+   "at": "2027-01-02T17:13+02:00",
+   "platform": "tiktok",
+   "episode": "ep20",
+   "file": "ep20.mp4",
+   "text": "Everybody is scared of my dad. I followed him at midnight 🐈\nSend this to someone who looks tough\n\n#inthistown #cats #animation #3danimation #dad",
+   "state": "planned",
+   "why": "number: 17:13 gave the long ep17 128 views in 11 h, more than any long story at 15:37, 19:37 or 23:37 except ep05; third look at this slot"
+  },
+  {
+   "at": "2027-01-02T19:37+02:00",
+   "platform": "facebook",
+   "episode": "ep19",
+   "file": "ep19.mp4",
+   "text": "Everybody said: burn the book. My little sister said: ask it. So I wrote to the monster inside... and it was crying 📖🥹\nPart 2.\n\n#anime #animation",
+   "state": "planned",
+   "why": "two-part test: same hour as part 1. 19:37 is strong here (6,876, 5,861, 5,590, and even the short ep16 4,578 in 6.6 h)"
+  },
+  {
+   "at": "2027-01-02T21:13+02:00",
+   "platform": "instagram",
+   "episode": "ep20",
+   "file": "ep20.mp4",
+   "text": "In this town, everybody is scared of my dad. The doors close when he walks by. Then one night I followed him 🐈🥹\nSend this to somebody who looks tough and has the softest heart.\n\n#inthistown #cats #animation #3danimation #storytime",
+   "state": "planned",
+   "why": "number: warm stories at 21:13 got 1,766, 1,589 and 1,254; ep15 had only 143 after 5 h on New Year's Eve, read it again first"
+  },
+  {
+   "at": "2027-01-02T23:43+02:00",
+   "platform": "youtube",
+   "episode": "ep19",
+   "file": "ep19.mp4",
+   "text": "Everybody said: burn the book. My little sister said: ask it. 📖🥹 Part 1 came out yesterday.\n\n#anime #animation #3danimation #storytime #shorts",
+   "state": "vidiq",
+   "why": "two-part test: same hour as part 1. The USA is by far our biggest country now (7,188 views to 30 Dec, Germany 2,761)",
+   "via": "vidiq",
+   "title": "The Monster In My Magic Book Wrote Me ONE Word: HELP 📖🥹 (Part 2) #shorts",
+   "tags": [
+    "3d animation",
+    "anime style",
+    "animated story",
+    "magic story",
+    "storytime",
+    "shorts"
+   ]
+  },
+  {
+   "at": "2027-01-03T13:13+02:00",
+   "platform": "instagram",
+   "episode": "ep16",
+   "file": "ep16.mp4",
+   "text": "In this town, every whisper makes mom's ears GROW 👂 We tried the roof. It did not help.\nSend this to a mom who hears everything.\n\n#inthistown #animation #3danimation #funny #mom",
+   "state": "planned",
+   "why": "planned again after the lost connection of 31 December; 13:13 was never tried on Instagram"
   }
  ]
 }
