@@ -107,7 +107,7 @@ S.ads=beats([
 S.brewer=beats([
  d=>{bg(C.Y);if(d<3)pt('FINALLY.',960,540,330,d,.3,C.K);else{man(960,1070,1.75,{...SE,arm:[.1,2.4]});glass(1190,420,.5,0,{d});tag('A BREWER!',960,160,170,d,3.2,C.R,C.W)}},
  d=>{hall();tank(300,1000,1.2,.8,d);tank(1620,1000,1.2,.8,d);man(960,1060,1.5,{...SE,arm:[.1,.4]});tag('FRANK SELLINGER',960,160,130,d,.3,C.K,C.Y);if(d>3.6)tag('EX-BUDWEISER',960,990,100,d,4.2,C.B,C.W)},
- d=>{if(d<4.6){bg(C.Y);cal('15',960,520,1.5,C.R);cross(960,560,260,E(d,1.2,.5),C.K);tag('THE SLOW WAY',960,980,110,d,.4,C.K,C.Y)}else{bar(d);counter(860);glass(960,870,1.5,0,{d,face:1,c:AM2});if(d>5)tag('GOOD AGAIN',960,130,150,d,5.2,GN,C.W);}}]);
+ d=>{if(d<4.6){bg(C.Y);cal('15',960,520,1.5,C.T);cross(960,590,230,E(d,1.2,.5),C.R);tag('THE SLOW WAY',960,980,110,d,.4,C.K,C.Y)}else{bar(d);counter(860);glass(960,870,1.5,0,{d,face:1,c:AM2});if(d>5)tag('GOOD AGAIN',960,130,150,d,5.2,GN,C.W);}}]);
 const stad=(d=0)=>{bg('#14203A');for(let j=0;j<4;j++)for(let i=0;i<32;i++)ci(30+i*62+(j%2)*30,150+j*62,22,[C.R,C.Y,C.W,C.B,GN][(i*7+j*3)%5],4);for(const X of[200,1720]){rr(X-90,20,180,70,6,C.G,9);for(let i=0;i<4;i++)ci(X-60+i*40,55,14,C.Y,0)}floor(420,'#3F8A4E');for(let i=0;i<9;i++){x.fillStyle='#FFFFFF88';x.fillRect(100+i*215,420,8,660)}};
 S.bowl=beats([
  d=>{stad(d);at(960,770,1,0,()=>{ci(0,0,0,C.K,0);x.beginPath();x.ellipse(0,0,230,140,-.4,0,7);x.fillStyle='#8A4B2A';x.fill();x.lineWidth=14;x.strokeStyle=C.K;x.stroke();at(0,0,1,-.4,()=>{rr(-80,-6,160,12,0,C.W,0);for(let i=0;i<5;i++)rr(-64+i*30,-26,10,52,0,C.W,0)})});tag('SUPER BOWL, 1981',960,500,120,d,2,C.K,C.Y);if(d>6)tag('LIVE',960,960,170,d,6.4,C.R,C.W)},
