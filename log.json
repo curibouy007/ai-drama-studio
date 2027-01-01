@@ -351,6 +351,118 @@
     "https://www.discovermagazine.com/cars-started-to-melt-on-the-street-underneath-a-skyscraper-because-of-this-design-flaw-49970",
     "https://www.npr.org/sections/thetwo-way/2015/09/02/436953192/-walkie-talkie-tower-roasts-competition-for-uk-s-worst-building"
    ]
+  },
+  {
+   "slug": "iridium",
+   "type": "long",
+   "topic": "Iridium satellite phone network, 1987-2000",
+   "title": "This $5 Billion Phone Network Worked. They Ordered It Destroyed.",
+   "id": "vMX8vX7-lfg",
+   "status": "scheduled",
+   "publish_at": "2027-01-02T19:30:00+02:00",
+   "seconds": 713,
+   "thumbnail": "pending: phone not verified",
+   "playlist": "PLPlRGwlWlBEI",
+   "check": {
+    "a_argument": "The machine worked; what failed was a plan that could only be tested by building all of it.",
+    "b_first_30s": "An engineer waits by his phone to destroy 74 working satellites; how does a working machine become worth less than nothing?",
+    "c_turns": "New scene, number or turn every 17 to 48 seconds.",
+    "d_order": "Opens on the kill order in 2000, goes back to a beach in 1987, passes the opening again two thirds in, ends in 2026.",
+    "e_no_filler": "All drawings new."
+   },
+   "sources": [
+    "https://www.smithsonianmag.com/air-space-magazine/the-rise-and-fall-and-rise-of-iridium-5615034/",
+    "https://economicsofspace.hbs.harvard.edu/resource/view-rise-and-fall-iridium",
+    "https://everand.com/book/393650104/Eccentric-Orbits-The-Iridium-Story",
+    "https://thespacereview.com/article/3022/1",
+    "https://philip.greenspun.com/blog/2017/03/03/resurrecting-iridium/",
+    "https://www.rcrwireless.com/20000320/archived-articles/iridiums-sky-falls",
+    "https://spaceflightnow.com/news/0003/18iridium/index.html",
+    "https://25iq.com/2017/04/14/a-dozen-lessons-about-business-valuation-from-the-iridium-debacle/",
+    "https://fortune.com/2016/10/22/iridium-satellites-airplanes",
+    "https://www.computerworld.com/article/1441325/iridium-satellite-launches-service-today.html",
+    "https://content.time.com/time/specials/packages/article/0,28804,1898610_1898625_1898640,00.html",
+    "https://pages.stern.nyu.edu/lcabral/teaching/iridium.pdf",
+    "https://news.wpcarey.asu.edu/20050506-iridiums-house-cards-analysis",
+    "https://iridium.com/blog/anniversary-celebrating-25-years",
+    "https://ifp.iridium.com/blog/2023/10",
+    "https://www.sec.gov/Archives/edgar/data/0001418819/000141881926000053/pressreleaseq32026.htm",
+    "https://www.unoosa.org/documents/pdf/PromotingSpaceSustainability/PresentationsCaseStudies/CaseStudies/Iridium_Case_Study_Report.pdf"
+   ]
+  },
+  {
+   "slug": "schlitz",
+   "type": "long",
+   "topic": "Schlitz beer, recipe cuts and the 1976 recall",
+   "title": "This Beer Got Worse One Small Step at a Time. Then It Collapsed.",
+   "id": "Tk_oh4ZkGu0",
+   "status": "scheduled",
+   "publish_at": "2027-01-02T16:40:00+02:00",
+   "seconds": 706,
+   "thumbnail": "pending: phone not verified",
+   "playlist": "PLPlRGwlWlBEI",
+   "check": {
+    "a_argument": "The flakes were only the first visible part; each saving was measured against last year's beer, never the original.",
+    "b_first_30s": "White flakes drift in a glass held to the light; would you drink it?",
+    "c_turns": "New scene or turn every 21 to 53 seconds (Hawaii warning, secret recall, threatening ads, live taste test, last batch).",
+    "d_order": "Opens on an object in 1976, then tells it in order from 1849 to the last batch in 2026; the staircase is the running picture.",
+    "e_no_filler": "All drawings new."
+   },
+   "sources": [
+    "https://beerconnoisseur.com/schlitz-how-milwaukees-famous-beer-became-infamous/",
+    "https://emke.uwm.edu/entry/schlitz-brewing-company/",
+    "https://time.com/archive/6700585/battling-brewer/",
+    "https://vinepair.com/articles/schlitz-history-ad-campaign/",
+    "https://vinepair.com/articles/hop-take-extended-shelf-life-miller-lite-the-schlitz-mistake",
+    "https://www.foodrepublic.com/2170831/midwest-beer-schlitz-disturbing-ad-campaign/",
+    "https://europafb.blogspot.com/2013/04/the-worst-advertisement-ever-schlitz-or.html",
+    "https://www.yoursforgoodfermentables.com/2017/02/pick-of-week-schlitz-vs-michelob-live.html",
+    "https://www.mentalfloss.com/food/classic-blind-taste-test-commercials",
+    "https://www.physics.smu.edu/pseudo/LocalOpt/beer.html",
+    "https://everything-everywhere.com/the-schlitz-mistake/",
+    "https://en.wikipedia.org/wiki/Joseph_Schlitz_Brewing_Company",
+    "https://en.wikipedia.org/wiki/1981_Schlitz_strike",
+    "https://www.npr.org/transcripts/nx-s1-5873434",
+    "https://www.washingtontimes.com/news/2026/may/20/schlitz-founded-1849-no-longer-tap/",
+    "https://abc7chicago.com/post/last-batch-schlitz-beer-brewed/19166772/",
+    "https://www.foxnews.com/food-drink/american-beer-drinkers-lament-demise-iconic-brand-177-years-many-cite-mistake.amp"
+   ],
+   "note": "No source says each recipe step was tested with drinkers, so the script says it was only a belief that nobody would notice. The 50 of 100 Michelob result has one detailed source (Yours for Good Fermentables)."
+  },
+  {
+   "slug": "c5-jet",
+   "type": "short",
+   "topic": "Sinclair C5 second life: jet engines, stunts, tankers",
+   "title": "It Flopped as a Car. Then It Got a Jet Engine. #Shorts",
+   "id": "kofSXupDalE",
+   "status": "scheduled",
+   "publish_at": "2027-01-02T12:20:00+02:00",
+   "seconds": 58,
+   "leads_to": "MmNX39gh0FU",
+   "sources": [
+    "https://99percentinvisible.org/article/ever-third-wheel-electric-tricycle-failed-gain-traction/",
+    "https://www.theautopian.com/you-can-buy-a-brand-new-sealed-in-box-sinclair-c5-and-relive-britains-biggest-motoring-failure/",
+    "https://oldwww.nvg.ntnu.no/sinclair/vehicles/c5.htm",
+    "https://gracesguide.co.uk/Sinclair_Vehicles",
+    "https://www.hagerty.co.uk/articles/automotive-history/freeze-frame-the-sinclair-c5-experiment-fails"
+   ]
+  },
+  {
+   "slug": "schlitz-ad",
+   "type": "short",
+   "topic": "Schlitz 1977 'Drink Schlitz or I'll kill you' adverts",
+   "title": "This Beer Ad Felt Like a Death Threat #Shorts",
+   "id": "lqHZ9Of8P7Q",
+   "status": "scheduled",
+   "publish_at": "2027-01-02T23:10:00+02:00",
+   "seconds": 54,
+   "leads_to": "Tk_oh4ZkGu0",
+   "sources": [
+    "https://vinepair.com/articles/schlitz-history-ad-campaign/",
+    "https://www.foodrepublic.com/2170831/midwest-beer-schlitz-disturbing-ad-campaign/",
+    "https://beerconnoisseur.com/schlitz-how-milwaukees-famous-beer-became-infamous/",
+    "https://europafb.blogspot.com/2013/04/the-worst-advertisement-ever-schlitz-or.html"
+   ]
   }
  ],
  "lessons": [
@@ -368,6 +480,11 @@
    "date": "2026-12-31",
    "numbers": "7 public videos (2 long, 5 Shorts). Views per list_videos: Fujifilm Short 9, Vasa Short 4, Kodak camera Short 4, Mars Short 2, Enron Short 2, Kodak long 1, Blockbuster long 0; channel total shown as 16. 1 subscriber (was 0). Long-form watch hours: 0 reported. Average percentage viewed of each long video: no analytics rows yet.",
    "lesson": "Too little data to judge anything (all under 500 views). No change made because of numbers. Thumbnails still refused with 403."
+  },
+  {
+   "date": "2027-01-01",
+   "numbers": "11 public videos (4 long, 7 Shorts). 1 subscriber. Channel total 27 views. Views per list_videos: Fujifilm Short 9, Juicero Short 8, Kodak camera Short 6, Enron Short 5, Vasa Short 4, Mars Short 2, Tacoma Short 2, Kodak long 1, Blockbuster long 0, Groundnut long 0, Mars long 0. Analytics (only 29 Dec available): 11 views, 2 minutes watched in total. Average percentage viewed: Fujifilm Short 100% (7 views), Kodak camera Short 17% (4 views). Long-form watch hours in 365 days: 0. Average percentage viewed of each long video: no rows yet.",
+   "lesson": "Too little data to judge anything (all under 500 views). No change made because of numbers. Watch: the long videos have had almost no views at all so far, the Shorts get a few. Thumbnails still refused with 403."
   }
  ]
 }
