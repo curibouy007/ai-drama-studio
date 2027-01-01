@@ -1,0 +1,21 @@
+{"voice":"am_fenrir","speed":1.12,"start":0.05,"gap":0.12,"lines":[
+["There is a monster inside my magic book. And last night, it wrote to me.",0.15],
+["Help me.",0.3,{"voice":"am_onyx","speed":0.78,"pitch":0.82}],
+["The Guard said: burn it! The whole village said: burn it! My little sister said: ask it.",0.25],
+["So I wrote: who are you? And the page grabbed my hand.",0.25],
+["It pulled me inside. Into a world made of stolen words.",0.3],
+["And there it was. Tall as a tower. No face. No name. I was so scared, I dropped my pencil.",0.35],
+["It picked it up. And gave it back to me.",0.45],
+["And then I heard it. Behind the blank page, somebody was crying.",0.35],
+["He was just a boy. His magic book was empty, too. And his whole village laughed.",0.2],
+["But nobody clapped.",0.45],
+["So he ate one word, to feel full. Then a book. Then a whole town. And he was still empty.",0.35],
+["I don't even have a name anymore.",0.35,{"voice":"am_puck","speed":0.92,"pitch":1.22}],
+["So I wrote him one.",1.0],
+["Hugo?",0.45,{"voice":"am_puck","speed":0.85,"pitch":1.22}],
+["And every word he ever ate flew home.",0.3],
+["The spells. The songs. The bedtime stories. My sister was back in the sky before I was.",0.3],
+["Then he stood in our street, and waited for everybody to laugh.",0.6],
+["And somebody clapped.",1.1],
+["My book is not empty anymore. And every second line is his handwriting.",0.6]
+]}
