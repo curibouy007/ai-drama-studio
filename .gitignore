@@ -6,3 +6,6 @@ maker/**/*.wav
 maker/**/pic.mp4
 maker/**/list.txt
 maker/**/*.mp4
+maker/*/r/*.ttf
+maker/*/r/lib.js
+maker/*/thumb.jpg
