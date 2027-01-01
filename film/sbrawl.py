@@ -24,7 +24,7 @@ for i,c in enumerate(CUT): # the air of every place
         add(fx,whoosh(.6,200,1800),c['t'],1.3)
 _a2=add
 for i,e in enumerate(EV):
-    k_=.42 if e.get('noh') else 1. # the opening punches stay under the announcer
+    k_=.42 if e.get('noh') else .55 if any(a_-.1<=e['t']<=b_ for a_,b_ in zip(ST,EN)) and not e.get('big') else 1. # the opening punches stay under the announcer
     add=lambda b,x,t,g=1,p=0,k_=k_:_a2(b,x,t,g*k_,p)
     t=e['t'];s=1 if e['who']=='A' else -1;K=e.get('slow',1);big=e.get('big',0)
     if K>1:add(fx,rise(.45*K**.5),t-.45*K**.5,1.1)
