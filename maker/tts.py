@@ -1,7 +1,7 @@
 import json,sys,os,soundfile as sf,numpy as np
 from kokoro_onnx import Kokoro
 d=sys.argv[1];ns={};exec(open(d+"/script.py").read(),ns);S=ns['S'];sp=ns.get('SPEED',1.0);short=sp!=1.0
-FIX=[("Huizenga","High-zenga"),("Uihlein","Ee-line"),("Colussy","Kuh-lussy"),("Chillgarde","Chill-guard"),("Bertiger","Bur-tigger")]+ns.get("FIX",[])
+FIX=[("Huizenga","High-zenga"),("Uihlein","Ee-line"),("Colussy","Kuh-lussy"),("Chillgarde","Chill-guard"),("Bertiger","Bur-tigger"),("Michelob","Mick-uh-lobe")]+ns.get("FIX",[])
 k=Kokoro("k.onnx","v.bin");SR=24000;out=[];tl=[];t=0.0
 def sil(s):return np.zeros(int(SR*s),np.float32)
 first,gap,end=(.12,.2,.25) if short else (.55,.42,.75)
