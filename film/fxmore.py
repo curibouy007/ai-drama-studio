@@ -101,6 +101,7 @@ def _fuse(o,t,a,b,O,at,scr,z,info,fi):
 def timer(o,t): # a round bomb with the seconds between the two bars
     T_=globals().get('TIMER')
     if not T_ or not T_[0]<=t<T_[3]:return o
+    if any(x<=t<y for x,y in T_[4:]):return o # hidden while somebody counts aloud
     a,ze,n,_=T_[:4];l=max(0.,n*(1-(t-a)/(ze-a)));k=int(np.ceil(l-1e-6));fr=l%1 if l>0 else 0;p=1+.13*max(0,(fr-.75)*4)+(.10*abs(S(t*16)) if 0<k<=3 else 0);big=t<globals().get('TITLE',0);x,y,R0=540,(330 if big else 262),(118 if big else 84)*p
     u=o.clip(0,255).astype(np.uint8).copy();cv2.circle(u,(x,int(y)),int(R0+8),(16,10,14),-1,cv2.LINE_AA);cc=(46,34,40) if k>3 else (40,30,190);cv2.circle(u,(x,int(y)),int(R0),cc,-1,cv2.LINE_AA);cv2.ellipse(u,(x,int(y)),(int(R0-9),int(R0-9)),0,-90,-90+360*l/n,(50,200,255),9,cv2.LINE_AA);cv2.ellipse(u,(int(x-R0*.36),int(y-R0*.42)),(int(R0*.24),int(R0*.13)),-40,0,360,(150,140,150),-1,cv2.LINE_AA)
     return text(u.astype(np.float32),str(k),x,y+4,int(R0*.98),'#ffffff' if k>3 else '#ffe14a',1.)

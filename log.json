@@ -1,6 +1,6 @@
 {
  "tournament": 1,
- "note": "times are Harare; the make run may move times inside the posting runs 10:43, 14:43, 18:43, 21:43. 31 Dec, Facebook only: fight 9 at 10:43 (the only fight ever posted at that hour had 251 plays after 5 hours, the most; second test), fight 10 at 21:43 (180 and 164 plays after about 3 hours, fastest start in the evening)",
+ "note": "times are Harare; the make run may move times inside the posting runs 10:43, 14:43, 18:43, 21:43. 1 Jan, Facebook only: fight 11 at 10:43, fight 12 at 18:43. Own numbers show no clear best hour (10:43 fights 2 and 9: 258 and 213 plays; 18:43 fights 4 and 7: 218 and 221; 21:43 fights 5, 8, 10: 206, 219, 149 after 3 h), so the two hours with the most plays per fight stay",
  "fights": [
   {
    "fight": 1,
@@ -342,13 +342,15 @@
    "b": "Goggles",
    "at": "2027-01-01T18:43+02:00",
    "winner": "Cherry Bomb",
-   "trick": "she explodes in 20 seconds and everybody waits for it; at zero nothing happens, then his own rocket chick lights the fuse; she is used to it, he is not",
+   "trick": "she explodes in 15 seconds and everybody waits for it; at zero the rain puts the fuse out, then his own chick lights it again with a match",
    "file": "t1-12.mp4",
-   "state": "planned",
+   "state": "ready",
    "caption_start": "Fight 12 of 15, QUARTER FINAL 🥊 Cherry Bomb vs Goggles",
    "note": "New fight format (PLAYBOOK, top section): three rings, referee, brawl.py",
    "opening": "countdown",
-   "test": "a countdown with a fuse from the first second to zero"
+   "test": "a countdown with a fuse from the first second to zero",
+   "seconds": 26.0,
+   "caption": "Fight 12 of 15, QUARTER FINAL 🥊 Cherry Bomb vs Goggles\nShe explodes in 15 seconds. 💣 Do NOT make her angry. Under the sea, a toy box and a rooftop in the rain. 🐥 Which ring next: jungle, train roof or clouds?\n\n#animation #3danimation #boxing #funny #thumptown"
   },
   {
    "fight": 13,
@@ -364,14 +366,15 @@
   },
   {
    "fight": 14,
-   "a": null,
-   "b": null,
+   "a": "Mossy",
+   "b": "Cherry Bomb",
    "at": "2027-01-02T18:43+02:00",
    "winner": null,
    "trick": "",
    "file": "t1-14.mp4",
    "state": "planned",
-   "caption_start": "Fight 14 of 15, SEMI FINAL 🥊 "
+   "caption_start": "Fight 14 of 15, SEMI FINAL 🥊 Mossy vs Cherry Bomb",
+   "note": "winners 11 and 12. Mossy is cut for the right side, Cherry Bomb for the left: flip both (mix2.py). Idea: fire against plants"
   },
   {
    "fight": 15,

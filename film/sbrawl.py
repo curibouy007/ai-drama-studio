@@ -59,7 +59,7 @@ for a_,k in J_['SFX']:
     if k=='stomp':add(fx,thump(1.2,34),a_,2.6);add(fx,slam(),a_,1.)
     if k=='fly':q=T(1.1);add(fx,np.sin(6.283*np.cumsum(520+1500*(q/1.1)**1.5+60*np.sin(6.283*9*q))/sr)*np.minimum(1,q*14)*(1-q/1.1)**.8,a_,.32)
 if J_.get('TIMER'):
-    a_,z_,n_,_=J_['TIMER'];s_=(z_-a_)/n_
+    a_,z_,n_,_=J_['TIMER'][:4];s_=(z_-a_)/n_
     for j in range(int(n_)+1):add(fx,click(),a_+j*s_,1.2 if j<n_-3 else 2.);add(fx,ding(88 if j<n_-3 else 95,.12),a_+j*s_,.16 if j<n_-3 else .4)
 # music: a drum line for every round, a little faster and higher each time
 RD=[c['t'] for c in CUT if c['thru']]+[D]

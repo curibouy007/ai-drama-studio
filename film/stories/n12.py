@@ -1,6 +1,6 @@
 # FIGHT 12, quarter final: Cherry Bomb beats Goggles. She explodes in 15 seconds: a fuse and a clock from the first second. At zero the rain puts it out, then his own chick lights it again. Under the sea > toy box > rooftop. Referee: Tusk
 BL={'A':[2.6,9.2],'B':[2.9,9.0],'R':[2.5,8.9,14.2]};TITLE=s_(1)-.02;NEXT=('BIG GINGER','LIL TWIG')
-G9='#ffd23e';RD='#ff5a4a';FU=dict(x=200,y=275,len=235,a=.75,z=e_(7));ZERO=e_(7);TIMER=(ZERO-15.,ZERO,15,e_(9)+.1);SFX=[]
+G9='#ffd23e';RD='#ff5a4a';FU=dict(x=200,y=275,len=235,a=.75,z=e_(7));ZERO=e_(7);TIMER=(ZERO-15.,ZERO,15,e_(9)+.1,(s_(7)-.04,ZERO));SFX=[]
 mv('A','hot',(0,0),(.28,0),(.5,.75),(1.9,.55),(3.7,.5),(3.85,.6),(6.0,.6),(6.4,.72),(10.0,.6),(10.9,.75),(13.7,.8),(15.2,1.),(ZERO+.1,1.),(ZERO+.7,.45),(s_(9),.5),(e_(9)+.1,1.),(e_(9)+.2,0))
 # 0. one shot: a punch, her face goes red, the fuse burns
 cut(0,'sea',((576,890,1.12),(470,700,1.24)),(-10,6),(-3,2),nobars=1,auto=0,ease='io')
